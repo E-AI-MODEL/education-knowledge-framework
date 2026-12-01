@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "98aba37fcbc127ca640f62022bf21c3da7ed283d",
+      "publication_blob_sha": "3b28d82b21a7175365b2975ee8284a8897c776ed",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "5551a20ffe1cb28dde0b836f59443234c3abc313",
+      "publication_blob_sha": "e045481b3f334d723837c853ad669b48a1c729d4",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,8 +518,8 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "2e1a08f6e81ff9c769c79e900021f1d1fcf442a3",
-      "availability": "local_exact",
+      "publication_blob_sha": "731b3977718e1c45136b67c127c2033fb1f201ac",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
         "blob_sha": "2e1a08f6e81ff9c769c79e900021f1d1fcf442a3",
@@ -554,8 +554,8 @@
     {
       "id": "ART-000046",
       "publication_path": "knowledge/candidates/production-001/README.md",
-      "publication_blob_sha": "2d87e07b5a877e6adef796a40df3c9b6c4eafba1",
-      "availability": "local_exact",
+      "publication_blob_sha": "d2976630912c8906abceb86d17d76d1618c1e0a6",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/production-001/README.md",
         "blob_sha": "2d87e07b5a877e6adef796a40df3c9b6c4eafba1",
@@ -626,8 +626,8 @@
     {
       "id": "ART-000052",
       "publication_path": "knowledge/candidates/production-pilot-002/README.md",
-      "publication_blob_sha": "9b44962210efc45537d72cc462ecf7f0daa75814",
-      "availability": "local_exact",
+      "publication_blob_sha": "b8603736ba149ce815d4f834785afe697377e843",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/production-pilot-002/README.md",
         "blob_sha": "9b44962210efc45537d72cc462ecf7f0daa75814",
@@ -5594,7 +5594,7 @@
     {
       "id": "ART-000466",
       "publication_path": "knowledge/engineering/README.md",
-      "publication_blob_sha": "72108b625fc1f433ca11bcd228d18b7e8d1acd2a",
+      "publication_blob_sha": "6ab46f5eff63387991aa7e2adc95187a1d3f1ecc",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/README.md",
@@ -5750,7 +5750,7 @@
     {
       "id": "ART-000479",
       "publication_path": "knowledge/framework/README.md",
-      "publication_blob_sha": "fffcefa0bc727b40ccabf1958139ce6b55c8b2a9",
+      "publication_blob_sha": "c809b519af9410ec312efc35deb4ba021a87ebe1",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/framework/README.md",
@@ -5762,7 +5762,7 @@
     {
       "id": "ART-000480",
       "publication_path": "knowledge/framework/USAGE.md",
-      "publication_blob_sha": "b6c1e98f9233c109577346103d6614ba67ab1d85",
+      "publication_blob_sha": "96c816f305d6de555f5b2987673744e8c2e41fde",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/framework/USAGE.md",
@@ -6074,7 +6074,7 @@
     {
       "id": "ART-000506",
       "publication_path": "knowledge/research/PRODUCTION-METHOD.md",
-      "publication_blob_sha": "a3ff10eb1b670e9f36f18b67bd73d83b0ca025ec",
+      "publication_blob_sha": "45f48f9858cdd271482573c79e6ebad26d186b23",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/research/PRODUCTION-METHOD.md",
@@ -6086,7 +6086,7 @@
     {
       "id": "ART-000507",
       "publication_path": "knowledge/research/SOURCE-PRESERVATION.md",
-      "publication_blob_sha": "662891260e3a1d198b70eeb7e129cc2c539d75f7",
+      "publication_blob_sha": "42416d310d5cbebaa4a17c82093a9246e58ddb9c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/research/SOURCE-PRESERVATION.md",
@@ -6886,6 +6886,54 @@
         "byte_size": 15985
       },
       "origin": "source_snapshot"
+    },
+    {
+      "id": "ART-000574",
+      "origin": "publication_native",
+      "publication_path": "docs/DATA-MODEL.md",
+      "publication_blob_sha": "dda744da1b11b844d7910039298191cff40b8de5",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/DATA-MODEL.md",
+        "blob_sha": "dda744da1b11b844d7910039298191cff40b8de5",
+        "byte_size": 5604
+      }
+    },
+    {
+      "id": "ART-000575",
+      "origin": "publication_native",
+      "publication_path": "docs/HANDOVER.md",
+      "publication_blob_sha": "8670415690d4afdda932207a4fd00291ec34e4c6",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/HANDOVER.md",
+        "blob_sha": "8670415690d4afdda932207a4fd00291ec34e4c6",
+        "byte_size": 7190
+      }
+    },
+    {
+      "id": "ART-000576",
+      "origin": "publication_native",
+      "publication_path": "docs/PUBLICATION.md",
+      "publication_blob_sha": "094e7f14736c8d23d06165506264151dd89518b9",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/PUBLICATION.md",
+        "blob_sha": "094e7f14736c8d23d06165506264151dd89518b9",
+        "byte_size": 3141
+      }
+    },
+    {
+      "id": "ART-000577",
+      "origin": "publication_native",
+      "publication_path": "docs/USE.md",
+      "publication_blob_sha": "b2efc9314a45d4971d3216af434d954eaa4d9b32",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/USE.md",
+        "blob_sha": "b2efc9314a45d4971d3216af434d954eaa4d9b32",
+        "byte_size": 4093
+      }
     }
   ],
   "sources": [

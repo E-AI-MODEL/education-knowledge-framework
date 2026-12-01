@@ -1,22 +1,28 @@
-# Publicatiestatus
+# Publicatiegegevens
 
-De publicatieversie heeft een eigen Git-geschiedenis. Zij is afgeleid van één vastgelegde ontwikkelversie; er is geen tweede, zelfstandig onderhouden taxonomie.
+Peildatum van de inhoudelijke momentopname: 1 december 2026.
 
-| Onderdeel | Opgenomen in deze versie |
+Het Education Knowledge Framework heeft een eigen Git-geschiedenis. De definities zijn overgebracht uit een vastgelegde ontwikkelversie. Het centrale register blijft de gezaghebbende definitie van de categorieën en relaties.
+
+| Onderdeel | Inhoud van deze versie |
 | --- | --- |
 | Framework 0.1.1-candidate | Alle 18 canonieke frameworkbestanden. 12 byte-identiek met de bron, zes redactioneel herzien of met bijgewerkte hashverwijzingen. |
-| Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen; één leesroute is redactioneel aangepast. |
-| Kennisproeven | Vijf oorspronkelijke kandidaatbatches (164 records, 173 relaties), manifesten, vergelijking en voorbeeldillustratie. |
-| Productiemethode | Vulplan, productie-instructies, bronbehoud en referentiekandidaten. Historische implementatienotities blijven afzonderlijk in het oorspronkelijke archief. |
-| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden geïnventariseerd, 91 bronregistraties en 1.695 historische vindplaatsen. De index vermeldt per bestand de werkelijke beschikbaarheid. |
-| Overige historische broncollecties en technisch assistentonderzoek | Nog niet volledig lokaal opgenomen. |
+| Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen. |
+| Kenniscollecties | Vijf gegevensbestanden met 164 records en 173 relaties, manifesten, vergelijking en voorbeeldillustratie. |
+| Kennisopbouw en onderhoud | Vulplan, instructies, bronbehoud en referentiegevallen. |
+| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen. Van de oorspronkelijke bestanden zijn 449 lokaal aanwezig en 124 geregistreerd als bewaard in het bronarchief. |
+| Technisch onderzoek en overige historische bronnen | Beschikbaarheid per bestand geregistreerd; verdere lokale overdracht staat in het [overdrachtsdocument](HANDOVER.md). |
 
-Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. De [gezamenlijke index](../knowledge/index/README.md) legt vast waar alle geïmporteerde en nog niet overgedragen bestanden staan of geregistreerd zijn. Oude brontermen staan alleen waar zij nodig zijn voor oorspronkelijke broninhoud, bronverantwoording of scoped aliassen.
+Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. Het [bestandsregister](../knowledge/index/registry.json) houdt ook de beschikbaarheid van historische bestanden bij. Nieuwe documentatie die in deze repository ontstaat krijgt een eigen bestandsidentiteit; zij verandert het aantal oorspronkelijke bestanden niet. Oude brontermen blijven herkenbaar in broninhoud, bronverantwoording en oorspronkelijke identificaties.
 
-## Controle
+## Kwaliteit en toepasselijkheid
 
-De automatische controles omvatten de frameworkexport, registerstructuur, kandidaatcontracten, onderbouwselectie, versiegebonden curriculumvergelijking en de gezamenlijke index. De resultaten staan bij de betreffende workflowuitvoering. Een geslaagde controle bewijst geen vakinhoudelijke of didactische validiteit, juridische cohorttoepassing, onafhankelijke review of algemene hergebruikrechten.
+De automatische controles omvatten frameworkexport, registerstructuur, kennisrecordcontracten, onderbouwselectie, versiegebonden curriculumvergelijking en de gezamenlijke index. Raadpleeg de resultaten in [GitHub Actions](https://github.com/E-AI-MODEL/education-knowledge-framework/actions). De inhoudelijke kwaliteitsstatus staat per record en relatie in de gegevens. De huidige pakketversie heeft nog geen formeel toegelaten kennisrecords, onafhankelijke vakinhoudelijke beoordeling of aangetoonde leerwinst. De praktische overdrachtsproef staat nog open.
 
-Het ontbreken van een lokaal historisch bronbestand blijft zichtbaar. Kandidaten met dergelijke bronnen zijn niet volledig lokaal herleidbaar. Alle oorspronkelijke bestanden blijven in de bewaarde ontwikkelversie beschikbaar. De verdere publicatie en normalisatie worden per bron beoordeeld.
+De curriculumregistratie heeft een eigen peildatum en toepasselijkheidscontract; deze gegevens bepalen niet zonder context welk programma op een school of cohort van toepassing is. De actuele dekking staat in de curriculumregisters.
 
-[Projectoverzicht](../README.md)
+## Toegang en gebruiksrechten
+
+De openbare repository is in te zien. Openbare inzage is geen algemene hergebruik- of herdistributielicentie. Rechten en toeschrijving worden per bron vastgelegd. De eigen publicatie- en licentievoorwaarden moeten bij een formele overdracht worden vastgesteld. Een historisch bestand dat alleen in het bronarchief is geregistreerd, is niet onderdeel van het lokale pakket; verwijzingen daarnaar zijn niet volledig lokaal oplosbaar.
+
+[Projectoverzicht](../README.md) · [Overdracht en beheer](HANDOVER.md)

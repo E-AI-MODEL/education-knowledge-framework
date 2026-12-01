@@ -1,6 +1,6 @@
-# Twee uitgewerkte voorbeelden
+# Vakinhoudelijke kennisbundels 002
 
-De proef laat zien hoe een beperkt onderwerp vanuit het curriculum wordt uitgewerkt tot afzonderlijke kennis, handelingen, doelen, taken, mogelijke fouten, ondersteuning en toetsbare criteria. De gegevens zijn kandidaten, geen beoordeelde landelijke leerlijnen.
+De twee kennisbundels verbinden curriculumdoelen met vakbegrippen, handelingen, doelen, taken, mogelijke fouten, ondersteuning en toetsbare criteria. Beide onderwerpen zijn uitgewerkt in alle 14 kennisfamilies. De gegevens hebben beoordelingsstatus kandidaat.
 
 | Onderwerp | Records | Relaties | Bestanden |
 | --- | ---: | ---: | --- |

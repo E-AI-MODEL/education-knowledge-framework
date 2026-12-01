@@ -1,4 +1,4 @@
-# Productiemethode v1 — onafhankelijke VO-kennis
+# Methode voor kennisopbouw en onderhoud (v1)
 
 Status: kandidaat, 1 december 2026. Uitwerking van [vulplan](../PLAN-VAN-AANPAK.md) en [G01–G05](../register/fill-protocol.json). Basiscommit f9f722f40fbd6c6b16b829a289cadaa2f40ece55. Masterregister v0.2, 337 recordcategorieën, 52 contracten, 66 relaties en 82 indexdimensies blijven leidend. Geen nieuwe taxonomie, verplichte projectgebonden classificatie, lesmethode, software of AI-rol.
 
@@ -16,7 +16,7 @@ Een tweede, afzonderlijke werkwijze is aantoonbaar in de Classroom-lesvoorbereid
 
 Bronarrays teruggelezen en geteld. Verder 174 bronitems, 55 paden en 109 path-relatie-items. Geen telling van zelfstandige, toegelaten kennis. Alle 95 vernieuwde nodes hebben lege misconceptie- en voorkennisarrays. Dat toont ontbrekende uitwerking, niet dat ieder doel zulke velden vereist. Sommige microstappen bevatten een hele reeks activiteiten; sommige beheersingsbeschrijvingen herhalen de doelzin. Bij schrijven is spreken als voorkennis geregistreerd zonder aangetoonde noodzakelijkheid. Bij breuken is de uitspraak over breuk en deling te onbepaald als misconceptie: een breuk kan juist een deling aanduiden bij een niet-nulnoemer. Behoud de bron; verbeter de afleiding. Zie [bronbewijs en referentiekandidaten](historical-method-evidence.json).
 
-## Productie per afgebakend doel of algemene kennisvraag
+## Kennis uitwerken per afgebakend doel of algemene kennisvraag
 
 | Werkstap | Opbrengst |
 | --- | --- |
@@ -32,7 +32,7 @@ Bronarrays teruggelezen en geteld. Verder 174 bronitems, 55 paden en 109 path-re
 
 ## Expliciete controle op toepasselijke families
 
-| Family | Productievraag |
+| Family | Inhoudelijke vraag |
 | --- | --- |
 | F01 | Welke exacte bron, doelversie, actor en context? |
 | F02 | Welke begrippen, eigenschappen, relaties, modellen, uitzonderingen en representaties? |
@@ -59,4 +59,4 @@ Zes contrasterende referentiekandidaten in het bewijsregister zijn ontwikkel- en
 
 Vergelijk per profiel en vergelijkbare context concrete veldinhoud, betekenisverlies, vakfouten, ontbrekende varianten, relatievoorwaarden, bewijs, rechten en zelfstandige bruikbaarheid. Vergelijk begin, midden en einde van batches. Geen totaalscore of lagere eisen bij grotere batches. Bij ernstige fout, afgebroken output, bronverlies of onverklaarde verschraling: stop toelating van getroffen pakket, onderzoek, herstel en hercontroleer. Werkpakketten mogen parallel lopen; geen losse bronimport zonder aansluitingstoets.
 
-De 731 nog niet inhoudelijk beoordeelde locatorroutes, 449 ongeclassificeerde historische bestandspaden en 42 te beoordelen curriculumvergelijkingsrelaties blijven geregistreerd. Normalisatie van bovenbouw/keuzevakken, syllabi, andere doelsets en praktijkonderwijs blijft een apart bronspoor. Geen wijziging aan bestaande dekkingsstatus. De twee [vakinhoudelijke productieproeven](../candidates/README.md) zijn inmiddels vastgelegd; onafhankelijke inhoudsreview, empirische validatie, rechtenvrijgave en overdrachtsproef blijven open.
+De 731 nog niet inhoudelijk beoordeelde locatorroutes, 449 ongeclassificeerde historische bestandspaden en 42 te beoordelen curriculumvergelijkingsrelaties blijven geregistreerd. Normalisatie van bovenbouw/keuzevakken, syllabi, andere doelsets en praktijkonderwijs blijft een apart bronspoor. Geen wijziging aan bestaande dekkingsstatus. De [vakinhoudelijke kenniscollecties](../candidates/README.md) zijn inmiddels vastgelegd; onafhankelijke inhoudsreview, empirische validatie, rechtenvrijgave en overdrachtsproef blijven open.

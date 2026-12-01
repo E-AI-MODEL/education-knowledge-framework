@@ -1,24 +1,28 @@
 # VO-kennisbank
 
-De beoogde kennisbank omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, leerwegen, vakken, profielen, beroepsgerichte programma's en afzonderlijke curriculumversies. De [visie](VISION.md) beschrijft de inhoudelijke opdracht.
+De VO-kennisbank beschrijft onderwijskennis in afzonderlijke, aan elkaar gekoppelde records. Een record kan bijvoorbeeld een vakbegrip, leerdoel, handeling, opdracht, mogelijke misconceptie, feedbackvorm of beoordelingscriterium zijn. Door de relaties vast te leggen kan dezelfde kennis in verschillende onderwijscontexten worden gevonden en gebruikt.
+
+De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, leerwegen, vakken, profielen, beroepsgerichte programma's en afzonderlijke curriculumversies. De [visie](VISION.md) beschrijft de inhoudelijke opdracht.
 
 ## Inhoud en vindroute
 
 | Onderdeel | Beschikbare inhoud |
 | --- | --- |
-| [Masterregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
-| [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties. |
-| [Kandidaatkennis](candidates/README.md) | 164 kandidaat-records, 173 relaties en een vergelijking van overlappende onderwerpen. |
-| [Gezamenlijke index](index/README.md) | Neutrale bron- en bestandidentiteiten, 91 bronregistraties en 1.695 historische vindplaatsen. |
-| [Productiemethode](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
-| [Vulplan](PLAN-VAN-AANPAK.md) | Werkwijze voor verdere landelijke dekking, kwaliteit en onderhoud. |
+| [Centraal begrippen- en classificatieregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
+| [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties, met versie- en toepassingsgegevens. |
+| [Kenniscollecties](candidates/README.md) | 164 kennisrecords en 173 relaties; algemene didactiek en uitgewerkte vakonderwerpen. |
+| [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen. |
+| [Methode voor kennisopbouw en onderhoud](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
+| [Plan voor uitbreiding en beheer](PLAN-VAN-AANPAK.md) | Werkwijze voor landelijke dekking, kwaliteit en onderhoud. |
 
-Een bronsectie is geen afzonderlijk leerdoel. Een kandidaat is geen toegelaten kennisrecord. De aantallen beschrijven verschillende soorten gegevens en worden niet opgeteld als kennisomvang. Er zijn nog geen definitief toegelaten records.
+Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De vijf kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
 
-De [frameworkexport](framework/README.md) bevat de definities zonder concrete kennisrecords of bronarchieven. De gezamenlijke index verwijst naar de gegevensbestanden, niet naar een tweede versie van de definities. De [technische hulpmiddelen](engineering/README.md) werken zonder een applicatieruntime.
+## Gebruik
 
-## Resterende bronopbouw
+Zoek een curriculumdoel op, selecteer de toepasselijke bronversie en raadpleeg de beschikbare kennis, handelingen, taken en criteria. Of begin bij een begrip, werkvorm of onderwijscontext. De [gebruikershandleiding](../docs/USE.md) geeft een concreet voorbeeld en de [beschrijving van het gegevensmodel](../docs/DATA-MODEL.md) legt de velden en verwijzingen uit.
 
-De oorspronkelijke ontwikkelbestanden blijven behouden. De historische broncollecties zijn nog niet allemaal lokaal opgenomen; hun vindplaatsen blijven beschikbaar in de index. Publicatie, inhoudelijke normalisatie en beoordeling zijn afzonderlijke stappen. Zie [bronbehoud](research/SOURCE-PRESERVATION.md) en de [publicatiestatus](../docs/PUBLICATION.md).
+Het [framework](framework/README.md) bevat de definities en kan ook zonder deze gegevens worden gebruikt. De [technische hulpmiddelen](engineering/README.md) controleren of bestanden, contracten en verwijzingen bij elkaar passen. Een afnemer kan eigen software gebruiken.
+
+De [overdrachtsdocumentatie](../docs/HANDOVER.md) geeft de actuele bestandsbeschikbaarheid, nog over te brengen bronnen en afspraken voor beheer. Zie ook [bronbehoud](research/SOURCE-PRESERVATION.md) en [publicatiegegevens](../docs/PUBLICATION.md).
 
 [Projectoverzicht](../README.md)

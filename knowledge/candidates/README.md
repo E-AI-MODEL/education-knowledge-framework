@@ -1,16 +1,16 @@
-# Kandidaatkennis
+# Kenniscollecties
 
-De proefbundels bevatten zelfstandige uitwerkingen volgens het masterregister. De broncollecties blijven afzonderlijk behouden. De gegevens zijn niet toegelaten tot een definitieve kennisbank.
+De kenniscollecties bevatten algemene didactische kennis en vakinhoudelijke uitwerkingen volgens het centrale begrippen- en classificatieregister. De records beschrijven onder meer begrippen, handelingen, doelen, criteria, taken, mogelijke fouten, feedback en beoordeling. De relaties leggen vast hoe die onderdelen in een gegeven context samenhangen.
 
-| Proef | Inhoud | Gegevens en herkomst |
+| Collectie | Inhoud | Gegevens en herkomst |
 | --- | --- | --- |
-| 001 | Tien algemene didactische records over kennis ophalen, feedback, herstel en ondersteuningsafbouw; acht relaties. | [Records](pilot-general-001.json) · [Manifest](pilot-general-001.manifest.json) |
-| Vakinhoudelijk 001 | 61 records en 56 relaties over rekenen en schrijven, inclusief bronverwerking. | [Bundels en bronnotities](production-001/README.md) |
-| Vakinhoudelijk 002 | 93 records en 109 relaties over twee afgebakende vakonderwerpen: breuken, procenten en verhoudingen, en doelgericht schrijven. | [Uitleg, gegevens en controle](production-pilot-002/README.md) |
+| Algemene didactiek | Tien records over kennis ophalen, feedback, herstel en ondersteuningsafbouw; acht relaties. | [Records](pilot-general-001.json) · [Manifest](pilot-general-001.manifest.json) |
+| Vakinhoudelijke kennisbundels 001 | 61 records en 56 relaties over rekenen en schrijven, inclusief bronverwerking. | [Bundels en bronnotities](production-001/README.md) |
+| Vakinhoudelijke kennisbundels 002 | 93 records en 109 relaties over breuken, procenten en verhoudingen, en doelgericht schrijven en reviseren. | [Uitleg, gegevens en controle](production-pilot-002/README.md) |
 
-Proef 001 gebruikt negen oorspronkelijke proefmappings. Beide vakinhoudelijke proeven gebruiken het uitgebreide kandidaatregister. De [vergelijking](COMPARISON.md) beschrijft overlap en aanvullende inhoud; de opgeslagen aantallen zijn geen unieke kennisobjecten. Historische codes zijn geen gebruiksvoorwaarde. De proeven hebben een begrensd bronbereik; het aantal records zegt niets over bewezen didactische kwaliteit of landelijke dekking.
+De eerste collectie gebruikt negen oorspronkelijke profielmappings. De twee vakinhoudelijke collecties gebruiken het uitgebreide register. In de [vergelijking](COMPARISON.md) staan overlappende onderwerpen en aanvullende inhoud; de opgeslagen aantallen zijn geen unieke kennisobjecten. De status van deze records is `candidate`; inhoud, herkomst en afzonderlijke kwaliteitsstatussen staan in elk gegevensbestand. Formele toelating is nog niet geregistreerd.
 
-## Uitvoerbare controle
+## Gegevens controleren
 
 Voer vanaf de map `knowledge/` uit:
 
@@ -23,6 +23,6 @@ python3 engineering/validation/validate.py candidates/production-pilot-002/nl.js
 python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
 ```
 
-De validator controleert onder meer verplichte en voorwaardelijke velden, profielversies, bronnen, lokale verwijzingen en relatievoorwaarden. De uitgebreide variant ondersteunt alle versiegebonden kandidaatcontracten. Een geslaagde controle laat geen records toe tot een definitieve kennisbank.
+De validator controleert onder meer verplichte en voorwaardelijke velden, profielversies, bronnen, lokale verwijzingen en relatievoorwaarden. De uitgebreide variant ondersteunt alle versiegebonden kandidaatcontracten. Structurele validatie en inhoudelijke beoordeling worden afzonderlijk geregistreerd.
 
-[Masterregister](../register/MASTER.md) · [Kennisbank](../README.md) · [Productiemethode](../research/PRODUCTION-METHOD.md)
+[Centraal register](../register/MASTER.md) · [Kennisbank](../README.md) · [Methode voor kennisopbouw](../research/PRODUCTION-METHOD.md)

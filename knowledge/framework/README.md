@@ -2,9 +2,9 @@
 
 Versie 0.1.1-candidate | 1 december 2026
 
-Een vakoverstijgende, machineleesbare taal om onderwijs te beschrijven, te ontwerpen, te bespreken en te onderzoeken. Het framework maakt zichtbaar welke kennis, menselijke handelingen, doelen, taken, ondersteuning, waarnemingen en beoordeling met elkaar samenhangen. Het kiest geen didactische methode namens de docent.
+Het Onafhankelijk Didactisch Framework is een verzameling definities, categorieën, relaties en inhoudelijke afspraken waarmee onderwijs kan worden beschreven. Het geeft docenten, onderwijsontwikkelaars, onderzoekers en ontwikkelaars een gemeenschappelijke taal voor kennis, menselijke handelingen, doelen, taken, ondersteuning, waarnemingen en beoordeling. Een gebruiker kan hiermee eigen onderwijsinhoud ordenen, vastleggen en vergelijken, ongeacht vak of didactische methode.
 
-## Twee producten, één register
+## Framework en kennisbank
 
 | Product | Wat wordt geleverd? |
 | --- | --- |
@@ -36,7 +36,7 @@ De onderstaande beschrijving is een leesroute, niet een tweede taxonomie. Voor d
 | F13 | Wie verricht welke handeling en hoe is het onderwijs ingericht, met of zonder AI? |
 | F14 | Welke begrippen, bronnen, onderbouwing en onzekerheden zijn relevant? |
 
-## Wat het ontwerp biedt
+## Definities, classificaties en contracten
 
 - 14 families, 79 parents en 444 childcategorieën, waarvan 337 recordtypen. De overige categorieën hebben rollen als facet, relatie of veld; het zijn geen afzonderlijke databaseschema's.
 - 66 [getypeerde relaties](../register/relations.json) en 82 [indexdimensies](../register/classifications-and-indexes.json). Een classificatie is geen bewijs van een inhoudelijke relatie; een relatie vraagt waar van toepassing context, richting en voorwaarden.
@@ -65,6 +65,6 @@ python3 engineering/validation/contract_registry.py
 
 De tweede opdracht is een structurele controle van de bestaande contracten. Optioneel kan een afnemer eigen kandidaat-records aan de bestaande validator aanbieden met `--extended` en het meegeleverde register. Python is alleen een optionele controle-/exportvoorziening; de JSON- en Markdown-bestanden kunnen met andere software of handmatig worden gelezen. De export bevat geen databankvulling, bronarchief, curriculumdata, benchmarks of applicatieruntime.
 
-## Status en rechten
+## Versie, beoordeling en rechten
 
-Dit is een zelfstandig beschreven kandidaat-framework. De contracten en definities zijn nog niet onafhankelijk inhoudelijk beoordeeld; wetenschappelijke houdbaarheid, praktische bruikbaarheid en effecten op leren zijn niet aangetoond. Structurele exporttests bewijzen geen didactische kwaliteit. De openbare inzage is geen algemene hergebruiklicentie; rechten voor herdistributie en verdere broncollecties worden afzonderlijk vastgesteld. Een technische export is geen landelijke vrijgave. De kennisbank, historische bronnen en lopende inhoudelijke werkvoorraad blijven ongewijzigd.
+Deze versie (0.1.1-candidate) bevat de zelfstandige definities en de bijbehorende structurele controles. De [validatieafspraken](VALIDATION.md) beschrijven de afzonderlijke beoordeling van definities, praktische toepassing en eventuele effecten op leren. Onafhankelijke inhoudelijke beoordeling en praktische overdrachtsproef staan nog open. Openbare inzage geeft geen algemene hergebruik- of herdistributielicentie. De frameworkexport draagt de definities over; kennisrecords en broncollecties vallen buiten deze afzonderlijke export.
