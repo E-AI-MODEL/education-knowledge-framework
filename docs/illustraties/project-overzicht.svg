@@ -13,7 +13,7 @@
 <rect x="24" y="212" width="512" height="148" rx="8" fill="#fff" stroke="#c6d2df"/>
 <text x="44" y="244" font-size="24" font-weight="700">VO-kennisbank</text>
 <text x="44" y="270" font-size="17">238 curriculumrecords · 364 bronsecties</text>
-<text x="44" y="296" font-size="17">164 kennisrecords · 173 relaties</text>
+<text x="44" y="296" font-size="17">211 kennisrecords · 186 relaties</text>
 <rect x="44" y="314" width="472" height="29" rx="4" fill="#e6eff6"/>
 <text x="56" y="334" font-size="15" fill="#37678e" font-weight="700">Gezamenlijke index: bronnen, bestanden, relaties</text>
 <path d="M536 276H608" fill="none" stroke="#52657b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>

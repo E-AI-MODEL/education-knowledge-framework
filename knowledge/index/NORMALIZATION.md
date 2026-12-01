@@ -6,9 +6,9 @@ De identiteitsregistratie maakt kennis die in verschillende collecties voorkomt 
 
 | Registratie | Aantal | Betekenis |
 | --- | ---: | --- |
-| Kennisrecords | 164 | Alle records uit de vijf kennisbestanden behouden hun identiteit. |
-| Relaties | 173 | Alle oorspronkelijke relatie-ID's, richtingen en voorwaarden blijven behouden. |
-| Vergelijkingsgroepen | 55 | Alle 164 records zijn eenmaal ingedeeld voor vergelijking van naam, definitie, type en onderwerp. |
+| Kennisrecords | 211 | Alle records uit de zes kennisbestanden behouden hun identiteit. |
+| Relaties | 186 | Alle oorspronkelijke relatie-ID's, richtingen en voorwaarden blijven behouden. |
+| Vergelijkingsgroepen | 71 | Alle 211 records zijn eenmaal ingedeeld voor vergelijking van naam, definitie, type en onderwerp. |
 | Gedeelde curriculumidentiteiten | 4 | Acht doelrecords verwijzen naar vier bestaande bronrecords; bronversie, selector en oorspronkelijke tekst worden gecontroleerd. |
 | Voorstellen voor gedeelde betekenis | 6 | Twaalf records delen per paar een afgebakende betekenis. De inhoudelijke velden, scope en verschillen zijn vergeleken. |
 
@@ -31,6 +31,21 @@ WI-FRACTION en PP002-WI-K01 delen de betekenis van een breuk als quotiënt in de
 
 WI-APPLY en PP002-WI-T02 bevatten beide een recept voor vier personen met 300 gram rijst dat naar zes personen wordt omgerekend. WI-APPLY combineert die berekening met een kortingsopgave. T02 vraagt twee oplossingsroutes of controle door terugrekenen. De taken blijven apart.
 
+## Historische bronkoppelingen
+
+Een bronkoppeling verbindt een geregistreerde historische vindplaats (LOC) met een kennisrecord. De koppeling is vastgelegd in het geregistreerde `source-routes.json` van de kenniscollectie en is via beide identiteiten vindbaar in de gezamenlijke catalogus. De koppeling bewaart de bronversie, selector, doelrecord, aard van de koppeling en onderbouwing. Zij verandert de oorspronkelijke classificatie niet.
+
+| Dispositie | Betekenis |
+| --- | --- |
+| `new_candidate_derivation` | Nieuw record met een expliciete bronafleiding. |
+| `existing_source_derivation` | Bestaand record met een aantoonbare afleiding uit dezelfde bronactiviteit. |
+| `related_existing_variant` | Bestaand record uit een andere bron met een verwante werkwijze; geen afleiding of gelijkwaardigheid. |
+| `historical_category_route` | Historische categorie verwijst via de afzonderlijk geregistreerde bronactiviteit naar het kennisrecord; geen inhoudelijke gelijkstelling. |
+
+Bij de eerste werkvormenbron behoren de activiteitvindplaatsen tot F07 en de oorspronkelijke promptcategorieën tot F10. De doelrecords gebruiken F07.P03.C04. Een categorie uit F10 is via haar bronactiviteit verbonden met het F07-record. De controle toetst het brontype, de bronfamilie, de versie, de activiteitverwijzing en het doelrecord, zonder beide classificaties gelijk te maken.
+
+De bronkoppelingen vormen geen tweede taxonomie of zelfstandige verzameling inhoudelijke relaties. Het [relatieregister](../register/relations.json) blijft leidend voor relaties tussen kennisrecords. Een bronafleiding heeft inhoudelijk aansluiting bij `derived_from` en `sourced_from`, maar wordt hier niet dubbel opgeslagen als kennisrelatie. Een historische categorie- of variantverwijzing is op zichzelf geen bewijs voor een `equivalent_to`- of `maps_source_classification`-relatie. Leg dergelijke inhoudelijke relaties alleen vast met een afzonderlijke onderbouwing en geldige endpoints. De catalogus telt bronroutes apart.
+
 ## Gebruik en onderhoud
 
 Vanaf de hoofdmap:
@@ -45,6 +60,6 @@ python3 knowledge/index/build_catalog.py --check
 
 [identity-decisions.json](identity-decisions.json) is de geregistreerde invoer van deze vergelijkingen. Elke beslissing is gekoppeld aan de exacte blobhash van de kennisbestanden. Nieuwe of gewijzigde records vragen een bijgewerkte vergelijking voordat de catalogus opnieuw kan worden gebouwd. Hergebruik een bestaande identiteit alleen binnen de vastgelegde betekenis en voorwaarden. Een gewijzigde betekenis of toepassingsgrens vraagt een expliciete revisiebeslissing.
 
-De structurele controle toetst volledigheid van de vergelijkingsregistratie, bronidentiteiten, recordtypes en profielidentiteit, versiegebondenheid, geldige groepslidmaatschappen en het behoud van kandidaatstatus. Zij beoordeelt niet automatisch de semantische gelijkwaardigheid of vakinhoudelijke kwaliteit. De vergelijking betreft de 164 bestaande kennisrecords; verdere inhoudelijke normalisatie van de 1.695 historische vindplaatsen en uitbreiding van de landelijke kennisbank volgen de bestaande kennisopbouwmethode.
+De structurele controle toetst volledigheid van de vergelijkingsregistratie, bronidentiteiten, recordtypes en profielidentiteit, versiegebondenheid, geldige groepslidmaatschappen en het behoud van kandidaatstatus. Zij beoordeelt niet automatisch de semantische gelijkwaardigheid of vakinhoudelijke kwaliteit. De vergelijking omvat de 211 bestaande kennisrecords. Van de 1.695 historische vindplaatsen zijn 64 uit de eerste werkvormenbron inhoudelijk verwerkt: 47 nieuwe records, twee bestaande werkvormen met een bronroute en vijftien historische categorieën met een activiteitverwijzing. Verdere bronuitwerking volgt dezelfde kennisopbouwmethode.
 
 [Gegevensmodel](../../docs/DATA-MODEL.md) · [Gezamenlijke index](README.md) · [Kenniscollecties](../candidates/README.md)

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 1,
+  "revision": 2,
   "as_of": "2026-12-01",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -24,6 +24,10 @@
     {
       "artifact_id": "ART-000055",
       "blob_sha": "215ad257798690b53df9038750b41d1b2fb8836d"
+    },
+    {
+      "artifact_id": "ART-000617",
+      "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
     }
   ],
   "comparisons": [
@@ -657,9 +661,11 @@
       "record_ids": [
         "DK-000001",
         "DK-000002",
-        "DK-000003"
+        "DK-000003",
+        "WF-000001",
+        "WF-000006"
       ],
-      "basis": "Instructie voor actief ophalen, herstel van onvolledige ophaalpoging en werkvorm voor voorkennis verzamelen zijn onderscheiden typen.",
+      "basis": "Instructie voor actief ophalen, herstel van onvolledige ophaalpoging en werkvorm voor voorkennis verzamelen zijn onderscheiden typen. Het woordweb onderzoekt associaties en verbindingen; de vorige-les-quiz onderzoekt eigen ophalen. De activiteiten en hulpvoorwaarden verschillen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -671,9 +677,12 @@
         "DK-000005",
         "DK-000006",
         "DK-000007",
-        "DK-000008"
+        "DK-000008",
+        "WF-000017",
+        "WF-000026",
+        "WF-000031"
       ],
-      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose.",
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -684,6 +693,192 @@
         "DK-000010"
       ],
       "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000056",
+      "label": "Lesdoel en eigen bewijs",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000002",
+        "WF-000042"
+      ],
+      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000057",
+      "label": "Beweringscontrole en argumentatie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000003",
+        "WF-000011",
+        "WF-000014",
+        "WF-000035"
+      ],
+      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000058",
+      "label": "Voorspelling en latere vergelijking",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "WF-000004"
+      ],
+      "basis": "Een vooraf vastgelegde verwachting wordt vergeleken met een latere uitkomst; de taak is niet hetzelfde als een eigen voorbeeld of een feitelijke broncontrole.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000059",
+      "label": "Eigen vraag en onzekerheid lokaliseren",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000005",
+        "WF-000022",
+        "WF-000041"
+      ],
+      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000060",
+      "label": "Waarneming en interpretatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "WF-000007"
+      ],
+      "basis": "Een beeld beschrijven en een begrensde interpretatie geven; deze activiteit is niet gelijk aan het zoeken van bewijs voor een vooraf gegeven bewering.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000061",
+      "label": "Beknopt formuleren",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000008",
+        "WF-000034",
+        "WF-000039",
+        "WF-000043"
+      ],
+      "basis": "Krantenkop, centrale zin, drie functies en tekenlimiet hebben andere vormvoorwaarden en soms een andere doelgroep. De bronbetekenis en afzonderlijke taken blijven behouden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000062",
+      "label": "Begrippen ordenen en relateren",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000009",
+        "WF-000027"
+      ],
+      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000063",
+      "label": "Eigen en gezamenlijke redenering",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000010",
+        "WF-000013",
+        "WF-000032"
+      ],
+      "basis": "Trio, denken-delen en schrijf-duo onderscheiden individuele voorbereiding, gezamenlijke afweging en afwisselende tekstbijdragen. Geen gezamenlijke uitkomst als individuele beheersing registreren.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000064",
+      "label": "Individuele respons en foutanalyse",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000012",
+        "WF-000016",
+        "WF-000028",
+        "WF-000038"
+      ],
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000065",
+      "label": "Zelfinschatting en controle",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000015",
+        "WF-000023",
+        "WF-000036",
+        "WF-000046"
+      ],
+      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000066",
+      "label": "Kwaliteit en aanpak vergelijken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000018",
+        "WF-000025",
+        "WF-000030",
+        "WF-000033"
+      ],
+      "basis": "Eigen antwoord versus model, rangschikking van antwoorden, werkstukken bekijken en oplossingsroutes vergelijken hebben verschillende objecten en beoordelingscriteria.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000067",
+      "label": "Procedure en verwoorde uitvoering",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000019",
+        "WF-000024"
+      ],
+      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000068",
+      "label": "Eigen voorbeeld en veranderde context",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000020",
+        "WF-000029"
+      ],
+      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000069",
+      "label": "Uitleg voor een nieuwe lezer",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "WF-000021"
+      ],
+      "basis": "Een begrip aan een specifieke ontvanger uitleggen is een vakoverstijgende werkvorm; de bestaande vakinhoudelijke schrijfdoelen en taken zijn afzonderlijke toepassingen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000070",
+      "label": "Tijdens uitvoering heroriënteren en vervolgen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000037",
+        "WF-000047"
+      ],
+      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000071",
+      "label": "Reflectie en uitgestelde voornemens",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000040",
+        "WF-000044",
+        "WF-000045"
+      ],
+      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

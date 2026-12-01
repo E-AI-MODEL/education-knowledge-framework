@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000005",
+  "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+  "source_artifact_id": "ART-000464",
+  "scope": "Alle 64 bestaande vindplaatsen van deze broncollectie: 49 werkvormen en 15 historische promptcategorieën.",
+  "routes": [
+    {
+      "locator_id": "LOC-000152",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/0",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000003",
+      "basis": "De bestaande werkvorm DK-000003 is expliciet afgeleid van deze brain dump-bron; tijd, aantallen en historische beslisregels blijven bronvarianten.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000153",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/1",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000001",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000154",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/2",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000002",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000155",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/3",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000003",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000156",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/4",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000004",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000157",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/5",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000005",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000158",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/6",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000006",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000159",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/7",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000007",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000160",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/8",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000008",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000161",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/9",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000009",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000162",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/10",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000010",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000163",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/11",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000011",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000164",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/12",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000012",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000165",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/13",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000013",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000166",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/14",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000014",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000167",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/15",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000015",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000168",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/16",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000016",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000169",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/17",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000017",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000170",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/18",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000018",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000171",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/19",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000019",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000172",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/20",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000020",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000173",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/21",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000021",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000174",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/22",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000022",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000175",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/23",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000023",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000176",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/24",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000024",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000177",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/25",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000025",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000178",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/26",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000026",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000179",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/27",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000027",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000180",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/28",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000028",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000181",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/29",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000029",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000182",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/30",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000030",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000183",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/31",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000031",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000184",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/32",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "related_existing_variant",
+      "target_record_id": "DK-000008",
+      "basis": "De bestaande DK-000008 beschrijft dezelfde algemene feedback- en revisieactiviteit vanuit een andere bron; de specifieke redo-variant met één feedbackpunt, korte tijd en uitlegzin blijft in deze bron beschikbaar. Dit is geen claim van exacte recordgelijkheid.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000185",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/33",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000032",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000186",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/34",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000033",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000187",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/35",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000034",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000188",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/36",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000035",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000189",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/37",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000036",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000190",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/38",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000037",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000191",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/39",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000038",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000192",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/40",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000039",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000193",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/41",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000040",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000194",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/42",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000041",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000195",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/43",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000042",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000196",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/44",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000043",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000197",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/45",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000044",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000198",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/46",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000045",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000199",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/47",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000046",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000200",
+      "source_id": "SRC-000005",
+      "selector": "/workforms/48",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000047",
+      "basis": "De bronactiviteit is uitgewerkt als een zelfstandig kandidaat-werkvormrecord volgens het bestaande profiel; bronvarianten en de oorspronkelijke inhoud zijn behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000201",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/0",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "DK-000003",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000152"
+    },
+    {
+      "locator_id": "LOC-000202",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/1",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000012",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000164"
+    },
+    {
+      "locator_id": "LOC-000203",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/2",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000013",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000165"
+    },
+    {
+      "locator_id": "LOC-000204",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/3",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000026",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000178"
+    },
+    {
+      "locator_id": "LOC-000205",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/4",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000030",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000182"
+    },
+    {
+      "locator_id": "LOC-000206",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/5",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000027",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000179"
+    },
+    {
+      "locator_id": "LOC-000207",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/6",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000014",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000166"
+    },
+    {
+      "locator_id": "LOC-000208",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/7",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000028",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000180"
+    },
+    {
+      "locator_id": "LOC-000209",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/8",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000015",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000167"
+    },
+    {
+      "locator_id": "LOC-000210",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/9",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000029",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000181"
+    },
+    {
+      "locator_id": "LOC-000211",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/10",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000016",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000168"
+    },
+    {
+      "locator_id": "LOC-000212",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/11",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000017",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000169"
+    },
+    {
+      "locator_id": "LOC-000213",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/12",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000039",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000192"
+    },
+    {
+      "locator_id": "LOC-000214",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/13",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000038",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000191"
+    },
+    {
+      "locator_id": "LOC-000215",
+      "source_id": "SRC-000005",
+      "selector": "/legacy_prompt_categories/14",
+      "source_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "disposition": "historical_category_route",
+      "target_record_id": "WF-000040",
+      "basis": "De historische promptcategorie verwijst naar dezelfde benoemde activiteit; fase- en commandkoppelingen blijven bronmetadata, geen nieuwe werkvorm.",
+      "production_admitted": false,
+      "activity_locator_id": "LOC-000193"
+    }
+  ],
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    },
+    {
+      "artifact_id": "ART-000617",
+      "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+    }
+  ]
+}
