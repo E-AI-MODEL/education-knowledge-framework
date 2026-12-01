@@ -64,7 +64,7 @@ def pointer(value, selector):
 
 def check_registered_payloads(root, registered):
     """Reject new files in managed payload directories unless registered."""
-    managed = ("knowledge/candidates", "knowledge/curriculum", "knowledge/engineering/curriculum")
+    managed = ("knowledge/candidates", "knowledge/curriculum", "knowledge/engineering/curriculum", "knowledge/sources")
     for folder in managed:
         directory = root / folder
         if directory.is_dir():
@@ -155,12 +155,29 @@ def build(reg, archive, root=ROOT, check_hashes=True):
     type_ids = {x["type_id"] for x in load(root / "knowledge/register/record-type-profile-status.json")["records"]}
     predicates = {x["id"] for x in load(root / "knowledge/register/relations.json")["relations"]}
 
+    archive_ref_status = Counter()
+    line_cache = {}
     for lid, x in locators.items():
         require(x["source_id"] in sources, f"Unknown historical source: {lid}")
         require(isinstance(x["selector"], str) and x["selector"], f"Missing source locator: {lid}")
         require(x["provenance"]["locator_artifact_id"] in arts, f"Missing locator provenance: {lid}")
         require(set(x["family_ids"]) <= family_ids and set(x["taxonomy_parent_ids"]) <= parent_ids and set(x["candidate_type_ids"]) <= type_ids, f"Unknown taxonomy route: {lid}")
         require(x["production_admitted"] is False, f"Historical source incorrectly admitted: {lid}")
+        snap = sources[x["source_id"]]["snapshot_artifact_id"]
+        selector = x["selector"]
+        if snap and arts[snap]["availability"] == "local_exact":
+            if selector.startswith("/"):
+                pointer(read_artifact(snap), selector)
+                archive_ref_status["archive_json_pointer_resolved"] += 1
+            elif re.fullmatch(r"L[1-9][0-9]*", selector):
+                if snap not in line_cache:
+                    line_cache[snap] = local_artifact(snap).read_text(encoding="utf-8").splitlines()
+                require(int(selector[1:]) <= len(line_cache[snap]), f"Unresolved archive line selector: {lid}")
+                archive_ref_status["archive_line_resolved"] += 1
+            else:
+                archive_ref_status["archive_unresolved"] += 1
+        else:
+            archive_ref_status["archive_unresolved"] += 1
 
     aliases = {}
     for x in reg["aliases"]:
@@ -258,7 +275,7 @@ def build(reg, archive, root=ROOT, check_hashes=True):
         require(e["subject_id"] in known and e["object_id"] in known, f"Unresolved combined relation: {e['id']}")
         require(e["predicate"] is None or e["predicate"] in predicates, f"Unknown predicate: {e['id']}")
     catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections))
-    return catalogue, dict(source_ref_status)
+    return catalogue, {**source_ref_status, **archive_ref_status}
 
 
 def verify(reg, archive, stored, root=ROOT, check_hashes=True):
@@ -294,7 +311,8 @@ def main():
         rows += [r for r in archive["locators"] if args.family in r["family_ids"]]
         print(json.dumps(rows, ensure_ascii=False, indent=2))
         return
-    print(json.dumps(dict(records=Counter(r["kind"] for r in cat["records"]), relations=Counter(r["kind"] for r in cat["relations"]), sources=len(reg["sources"]), artifacts=len(reg["artifacts"]), locators=len(archive["locators"]), candidate_source_references=status), indent=2))
+    print(json.dumps(dict(records=Counter(r["kind"] for r in cat["records"]), relations=Counter(r["kind"] for r in cat["relations"]), sources=len(reg["sources"]), artifacts=len(reg["artifacts"]), locators=len(archive["locators"]), candidate_source_references={k:v for k,v in status.items() if not k.startswith("archive_")},
+                          archive_source_references={k:v for k,v in status.items() if k.startswith("archive_")}), indent=2))
 
 
 if __name__ == "__main__":

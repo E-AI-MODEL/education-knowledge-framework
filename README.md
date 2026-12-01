@@ -18,7 +18,7 @@ Scholen kunnen de gegevens raadplegen bij curriculumontwikkeling en lesvoorberei
 
 ## Beschikbare inhoud
 
-Het framework bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De curriculumregistratie bevat 238 curriculumrecords en 364 wettelijke bronsecties. De kenniscollecties bevatten 164 records en 173 relaties in vijf gegevensbestanden, met concrete uitwerkingen voor onder meer breuken, procenten, verhoudingen en doelgericht schrijven en reviseren. De collecties overlappen gedeeltelijk; de aantallen beschrijven opgeslagen gegevens.
+Het framework bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De curriculumregistratie bevat 238 curriculumrecords en 364 wettelijke bronsecties. De kenniscollecties bevatten 164 records en 173 relaties in vijf gegevensbestanden, met concrete uitwerkingen voor onder meer breuken, procenten, verhoudingen en doelgericht schrijven en reviseren. De collecties overlappen gedeeltelijk; de aantallen beschrijven opgeslagen gegevens. De [historische broncollecties](knowledge/sources/README.md) bevatten daarnaast 64 oorspronkelijke bestanden en 1.695 geregistreerde vindplaatsen. Deze broninhoud is beschikbaar voor verdere uitwerking, met behoud van de oorspronkelijke versies en rechten.
 
 Bij curriculumgegevens blijven huidige, vernieuwde en toekomstige bronversies afzonderlijk herkenbaar. Bij kennisrecords staan context, herkomst en beoordelingsstatus in de gegevens. De reikwijdte is het gehele voortgezet onderwijs; de actuele dekking staat in de bron- en dekkingsregisters.
 

@@ -10,8 +10,9 @@ Het Education Knowledge Framework heeft een eigen Git-geschiedenis. De definitie
 | Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen. |
 | Kenniscollecties | Vijf gegevensbestanden met 164 records en 173 relaties, manifesten, vergelijking en voorbeeldillustratie. |
 | Kennisopbouw en onderhoud | Vulplan, instructies, bronbehoud en referentiegevallen. |
-| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen. Van de oorspronkelijke bestanden zijn 449 lokaal aanwezig en 124 geregistreerd als bewaard in het bronarchief. |
-| Technisch onderzoek en overige historische bronnen | Beschikbaarheid per bestand geregistreerd; verdere lokale overdracht staat in het [overdrachtsdocument](HANDOVER.md). |
+| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen. Van de oorspronkelijke bestanden zijn 513 lokaal aanwezig en 60 geregistreerd als bewaard in het bronarchief. |
+| Historische broncollecties | 64 oorspronkelijke bestanden, byte-identiek overgebracht; 1.695 vindplaatsen. De broncollecties zijn afzonderlijk beschikbaar in [knowledge/sources](../knowledge/sources/README.md). |
+| Technisch onderzoek en overige historische bestanden | 60 bestanden staan nog in het oorspronkelijke archief; zie [overdracht](HANDOVER.md). |
 
 Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. Het [bestandsregister](../knowledge/index/registry.json) houdt ook de beschikbaarheid van historische bestanden bij. Nieuwe documentatie die in deze repository ontstaat krijgt een eigen bestandsidentiteit; zij verandert het aantal oorspronkelijke bestanden niet. Oude brontermen blijven herkenbaar in broninhoud, bronverantwoording en oorspronkelijke identificaties.
 

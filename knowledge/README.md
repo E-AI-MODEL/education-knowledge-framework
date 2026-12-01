@@ -11,6 +11,7 @@ De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, 
 | [Centraal begrippen- en classificatieregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
 | [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties, met versie- en toepassingsgegevens. |
 | [Kenniscollecties](candidates/README.md) | 164 kennisrecords en 173 relaties; algemene didactiek en uitgewerkte vakonderwerpen. |
+| [Historische broncollecties](sources/README.md) | 64 oorspronkelijke bestanden met 1.695 vindplaatsen voor onder meer werkvormen, feedback, begrippen, vaardigheden en handelingen. |
 | [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen. |
 | [Methode voor kennisopbouw en onderhoud](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
 | [Plan voor uitbreiding en beheer](PLAN-VAN-AANPAK.md) | Werkwijze voor landelijke dekking, kwaliteit en onderhoud. |

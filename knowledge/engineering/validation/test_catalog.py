@@ -28,6 +28,23 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)
         self.assertGreater(status["not_locally_resolved"], 0)
+        self.assertEqual(status["archive_json_pointer_resolved"], 1288)
+        self.assertEqual(status["archive_line_resolved"], 407)
+        self.assertEqual(status.get("archive_unresolved", 0), 0)
+
+    def test_bad_archive_pointer_rejected(self):
+        a = copy.deepcopy(self.archive)
+        row = next(r for r in a["locators"] if r["selector"].startswith("/"))
+        row["selector"] = "/__nonexistent_archive_key__"
+        with self.assertRaisesRegex(ValueError, "Unresolved JSON pointer"):
+            catalog.build(self.reg, a, check_hashes=False)
+
+    def test_bad_archive_line_rejected(self):
+        a = copy.deepcopy(self.archive)
+        row = next(r for r in a["locators"] if r["selector"].startswith("L"))
+        row["selector"] = "L999999999"
+        with self.assertRaisesRegex(ValueError, "Unresolved archive line selector"):
+            catalog.build(self.reg, a, check_hashes=False)
 
     def test_duplicate_identity_rejected(self):
         reg = copy.deepcopy(self.reg)
@@ -57,10 +74,31 @@ class IndexTests(unittest.TestCase):
 
     def test_archive_cannot_appear_local(self):
         reg = copy.deepcopy(self.reg)
-        a = next(a for a in reg["artifacts"] if a["availability"] == "retained_in_source_archive")
-        a["publication_path"] = "knowledge/index/README.md"
-        with self.assertRaisesRegex(ValueError, "Archive-only artifact"):
-            catalog.build(reg, self.archive, check_hashes=False)
+        # Isolate this rule from the actual publication inventory: the fixture
+        # must also work after every historical artifact has been transferred.
+        artifact_id = "ART-999998"
+        path = "__test_archive_only__/source.json"
+        self.assertNotIn(artifact_id, {a["id"] for a in reg["artifacts"]})
+        self.assertNotIn(path, {a["publication_path"] for a in reg["artifacts"]})
+        self.assertNotIn(path, {a["provenance"]["path"] for a in reg["artifacts"]})
+        a = dict(
+            id=artifact_id, origin="source_snapshot",
+            publication_path=None, publication_blob_sha=None,
+            availability="retained_in_source_archive",
+            provenance=dict(path=path, blob_sha="a" * 40, byte_size=0))
+        reg["artifacts"].append(a)
+        reg["source_snapshot"]["artifact_count"] += 1
+        actual, _ = catalog.build(reg, self.archive, check_hashes=False)
+        self.assertEqual(actual, self.stored)
+        for field, value in (("publication_path", path),
+                             ("publication_blob_sha", "b" * 40)):
+            with self.subTest(field=field):
+                a[field] = value
+                try:
+                    with self.assertRaisesRegex(ValueError, "Archive-only artifact"):
+                        catalog.build(reg, self.archive, check_hashes=False)
+                finally:
+                    a[field] = None
 
     def test_duplicate_publication_path_rejected(self):
         reg = copy.deepcopy(self.reg)
@@ -99,13 +137,13 @@ class IndexTests(unittest.TestCase):
 
     def test_native_artifact_does_not_change_source_inventory(self):
         reg = copy.deepcopy(self.reg)
-        path = ROOT / "knowledge/index/README.md"
+        path = ROOT / "knowledge/index/catalog.json"
         digest = catalog.blob(path)
         reg["artifacts"].append(dict(
             id="ART-999999", origin="publication_native",
-            publication_path="knowledge/index/README.md",
+            publication_path="knowledge/index/catalog.json",
             publication_blob_sha=digest, availability="local_exact",
-            provenance=dict(path="knowledge/index/README.md", blob_sha=digest,
+            provenance=dict(path="knowledge/index/catalog.json", blob_sha=digest,
                             byte_size=path.stat().st_size)))
         actual, _ = catalog.build(reg, self.archive, check_hashes=True)
         self.assertEqual(actual, self.stored)
