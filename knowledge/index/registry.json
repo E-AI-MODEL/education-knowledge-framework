@@ -554,7 +554,7 @@
     {
       "id": "ART-000046",
       "publication_path": "knowledge/candidates/production-001/README.md",
-      "publication_blob_sha": "d2976630912c8906abceb86d17d76d1618c1e0a6",
+      "publication_blob_sha": "33c1386cb4dd76bd9671319d283313aacae888b1",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/production-001/README.md",
@@ -5594,7 +5594,7 @@
     {
       "id": "ART-000466",
       "publication_path": "knowledge/engineering/README.md",
-      "publication_blob_sha": "6ab46f5eff63387991aa7e2adc95187a1d3f1ecc",
+      "publication_blob_sha": "fa243efc9359e2fc74e6da1eba69af49120d985d",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/README.md",
@@ -5605,9 +5605,9 @@
     },
     {
       "id": "ART-000467",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/engineering/VALIDATION-PLAN.md",
+      "publication_blob_sha": "343b965ae478448155a094fe9d869f820925892e",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/VALIDATION-PLAN.md",
         "blob_sha": "343b965ae478448155a094fe9d869f820925892e",
@@ -5677,9 +5677,9 @@
     },
     {
       "id": "ART-000473",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/engineering/validation/test_extended_contracts.py",
+      "publication_blob_sha": "95e25fdab1c243d7d38c92e421020ca00d73a22a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_extended_contracts.py",
         "blob_sha": "95e25fdab1c243d7d38c92e421020ca00d73a22a",
@@ -5701,9 +5701,9 @@
     },
     {
       "id": "ART-000475",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/engineering/validation/test_production_001.py",
+      "publication_blob_sha": "31a93f9a1750906daf242d1efdae45f98451d690",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_production_001.py",
         "blob_sha": "31a93f9a1750906daf242d1efdae45f98451d690",
@@ -5713,9 +5713,9 @@
     },
     {
       "id": "ART-000476",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/engineering/validation/test_production_pilot_002.py",
+      "publication_blob_sha": "764ed65b0d3e466826c49934cfab7057469e583d",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_production_pilot_002.py",
         "blob_sha": "764ed65b0d3e466826c49934cfab7057469e583d",
@@ -5725,9 +5725,9 @@
     },
     {
       "id": "ART-000477",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/engineering/validation/test_validate.py",
+      "publication_blob_sha": "3460bd64e23c230123be275da1d24c082db996a1",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_validate.py",
         "blob_sha": "3460bd64e23c230123be275da1d24c082db996a1",
@@ -5809,9 +5809,9 @@
     },
     {
       "id": "ART-000484",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/register/INTEGRATION.md",
+      "publication_blob_sha": "8b3cf5448173239fb5a87688f42fc56fbe9c848e",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/register/INTEGRATION.md",
         "blob_sha": "8b3cf5448173239fb5a87688f42fc56fbe9c848e",
@@ -5857,9 +5857,9 @@
     },
     {
       "id": "ART-000488",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/register/collection-index.json",
+      "publication_blob_sha": "48a5e0497455af93f2968d50d7e1935ff1c0e1d5",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/register/collection-index.json",
         "blob_sha": "48a5e0497455af93f2968d50d7e1935ff1c0e1d5",
@@ -5929,9 +5929,9 @@
     },
     {
       "id": "ART-000494",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/register/historical-source-review-083.json",
+      "publication_blob_sha": "dd5da5cb045a506aae15eddf6688e9cefde9495b",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/register/historical-source-review-083.json",
         "blob_sha": "dd5da5cb045a506aae15eddf6688e9cefde9495b",
@@ -6001,9 +6001,9 @@
     },
     {
       "id": "ART-000500",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/register/source-index.json",
+      "publication_blob_sha": "386ba1b5684c4acdccb0f81dc4538ad1f6148012",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/register/source-index.json",
         "blob_sha": "386ba1b5684c4acdccb0f81dc4538ad1f6148012",
@@ -6013,9 +6013,9 @@
     },
     {
       "id": "ART-000501",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/history/register/source-locator-taxonomy-index.json",
+      "publication_blob_sha": "fe864f60fbe59bb053b27a7d40707b4ca6c9e1d3",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/register/source-locator-taxonomy-index.json",
         "blob_sha": "fe864f60fbe59bb053b27a7d40707b4ca6c9e1d3",
@@ -6903,7 +6903,7 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "f37c0a8fdec01a0b13cb50de6032a2fe62baa26c",
+      "publication_blob_sha": "12089c4e1beda1951428bcb8930b96045785b5da",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/HANDOVER.md",
@@ -6915,7 +6915,7 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "9bd1ca07a8aae3f03dcf3ba0242b444f60800d4f",
+      "publication_blob_sha": "28e8abd0ef80209109e0fa1e5968e314143913d6",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
@@ -6951,8 +6951,8 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "ce499ad87bbf25d43d5a3e2b9724a148cad8ec4a",
-      "availability": "local_exact",
+      "publication_blob_sha": "40720823c941c0536a106e0c0a8d8edb9d5f5f44",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/README.md",
         "blob_sha": "ce499ad87bbf25d43d5a3e2b9724a148cad8ec4a",
@@ -6975,8 +6975,8 @@
       "id": "ART-000581",
       "origin": "publication_native",
       "publication_path": "knowledge/sources/README.md",
-      "publication_blob_sha": "405478f20b673ceca065e2745865a4ce3edc7d35",
-      "availability": "local_exact",
+      "publication_blob_sha": "84a45e343d5595adbf9f4210c517a6a06175254d",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/sources/README.md",
         "blob_sha": "405478f20b673ceca065e2745865a4ce3edc7d35",
@@ -6995,6 +6995,73 @@
         "byte_size": 3103,
         "repository": "E-AI-MODEL/EAI-standard",
         "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7"
+      }
+    },
+    {
+      "id": "ART-000583",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_historical_integration.py",
+      "publication_blob_sha": "ef93010678aa534dc708cda5865a78f6cf53f4fa",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_historical_integration.py",
+        "blob_sha": "ef93010678aa534dc708cda5865a78f6cf53f4fa",
+        "byte_size": 3433
+      }
+    },
+    {
+      "id": "ART-000584",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_production_001.py",
+      "publication_blob_sha": "2ad093fd39e04094f1d55cf10b7dcced09e7e1ba",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_production_001.py",
+        "blob_sha": "2ad093fd39e04094f1d55cf10b7dcced09e7e1ba",
+        "byte_size": 8464,
+        "derived_from_artifact_id": "ART-000475",
+        "role": "adapted_executable_test"
+      }
+    },
+    {
+      "id": "ART-000585",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_production_pilot_002.py",
+      "publication_blob_sha": "8d0ec946b0b28736796f956d5445165b75bd6ac9",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_production_pilot_002.py",
+        "blob_sha": "8d0ec946b0b28736796f956d5445165b75bd6ac9",
+        "byte_size": 6861,
+        "derived_from_artifact_id": "ART-000476",
+        "role": "adapted_executable_test"
+      }
+    },
+    {
+      "id": "ART-000586",
+      "origin": "publication_native",
+      "publication_path": "knowledge/sources/history/README.md",
+      "publication_blob_sha": "74dbf86415cf2fd04c7657e4e67ce0642a275307",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/sources/history/README.md",
+        "blob_sha": "74dbf86415cf2fd04c7657e4e67ce0642a275307",
+        "byte_size": 2325
+      }
+    },
+    {
+      "id": "ART-000587",
+      "origin": "publication_native",
+      "publication_path": "knowledge/sources/history/research/historical-method-evidence.json",
+      "publication_blob_sha": "4afa982f8ad3fdbd69566d9e531df3e723eece0b",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/sources/history/research/historical-method-evidence.json",
+        "blob_sha": "4afa982f8ad3fdbd69566d9e531df3e723eece0b",
+        "byte_size": 9906,
+        "source_snapshot_artifact_id": "ART-000508",
+        "source_path": "knowledge/research/historical-method-evidence.json",
+        "role": "exact_original_revision"
       }
     }
   ],
