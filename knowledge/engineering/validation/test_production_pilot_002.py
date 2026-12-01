@@ -92,10 +92,13 @@ class ProductionPilotTests(unittest.TestCase):
         overview_text = ' '.join(overview.itertext())
         general = load(ROOT / 'candidates/pilot-general-001.json')
         first = ROOT / 'candidates' / 'production-001'
-        total = (sum(len(load(PILOT / f'{t}.json')['records']) for t in ('wi', 'nl'))
-                 + sum(len(load(first / f'production-001-{t}.json')['records']) for t in ('wi', 'nl'))
-                 + len(general['records']))
-        self.assertIn(f'{total} kandidaat-records', overview_text)
+        batches = [general] + [load(PILOT / f'{t}.json') for t in ('wi', 'nl')]
+        batches += [load(first / f'production-001-{t}.json') for t in ('wi', 'nl')]
+        record_ids = [r['id'] for b in batches for r in b['records']]
+        relation_ids = [r['id'] for b in batches for r in b['relations']]
+        self.assertEqual(len(record_ids), len(set(record_ids)))
+        self.assertEqual(len(relation_ids), len(set(relation_ids)))
+        self.assertIn(f'{len(record_ids)} kennisrecords · {len(relation_ids)} relaties', overview_text)
 
     def test_public_reading_routes(self):
         documents = [

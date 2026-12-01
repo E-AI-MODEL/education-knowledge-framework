@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "4c0757db4d1eb67f906da2ff52cd79671dff51c2",
+      "publication_blob_sha": "a68e14085ee67fd80943a466015b6224adb848d7",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "0ebab993496d9bd1d5d76b83b2ab7389c81cb0bd",
+      "publication_blob_sha": "3e5fb4039f083f0df06acb426d44714d842e845a",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "731b3977718e1c45136b67c127c2033fb1f201ac",
+      "publication_blob_sha": "207b5ed7a1bd816eaceb0ea09df3bcd61fcaba32",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -7027,8 +7027,8 @@
       "id": "ART-000585",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_production_pilot_002.py",
-      "publication_blob_sha": "8d0ec946b0b28736796f956d5445165b75bd6ac9",
-      "availability": "local_exact",
+      "publication_blob_sha": "7cb2f5a0e651f221d33f83d16fa4b623d514f5c4",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_production_pilot_002.py",
         "blob_sha": "8d0ec946b0b28736796f956d5445165b75bd6ac9",
