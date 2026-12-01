@@ -6939,8 +6939,8 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "4b7b2bba2c9bc9bd9abfc0dddddc08aebcffaf79",
-      "availability": "local_exact",
+      "publication_blob_sha": "e6ff3f63888c4ce9745f77be020ecd43af32e0e5",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
         "blob_sha": "4b7b2bba2c9bc9bd9abfc0dddddc08aebcffaf79",

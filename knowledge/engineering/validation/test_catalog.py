@@ -74,10 +74,31 @@ class IndexTests(unittest.TestCase):
 
     def test_archive_cannot_appear_local(self):
         reg = copy.deepcopy(self.reg)
-        a = next(a for a in reg["artifacts"] if a["availability"] == "retained_in_source_archive")
-        a["publication_path"] = "knowledge/index/README.md"
-        with self.assertRaisesRegex(ValueError, "Archive-only artifact"):
-            catalog.build(reg, self.archive, check_hashes=False)
+        # Isolate this rule from the actual publication inventory: the fixture
+        # must also work after every historical artifact has been transferred.
+        artifact_id = "ART-999998"
+        path = "__test_archive_only__/source.json"
+        self.assertNotIn(artifact_id, {a["id"] for a in reg["artifacts"]})
+        self.assertNotIn(path, {a["publication_path"] for a in reg["artifacts"]})
+        self.assertNotIn(path, {a["provenance"]["path"] for a in reg["artifacts"]})
+        a = dict(
+            id=artifact_id, origin="source_snapshot",
+            publication_path=None, publication_blob_sha=None,
+            availability="retained_in_source_archive",
+            provenance=dict(path=path, blob_sha="a" * 40, byte_size=0))
+        reg["artifacts"].append(a)
+        reg["source_snapshot"]["artifact_count"] += 1
+        actual, _ = catalog.build(reg, self.archive, check_hashes=False)
+        self.assertEqual(actual, self.stored)
+        for field, value in (("publication_path", path),
+                             ("publication_blob_sha", "b" * 40)):
+            with self.subTest(field=field):
+                a[field] = value
+                try:
+                    with self.assertRaisesRegex(ValueError, "Archive-only artifact"):
+                        catalog.build(reg, self.archive, check_hashes=False)
+                finally:
+                    a[field] = None
 
     def test_duplicate_publication_path_rejected(self):
         reg = copy.deepcopy(self.reg)
