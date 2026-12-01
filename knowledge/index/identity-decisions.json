@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 2,
+  "revision": 3,
   "as_of": "2026-12-01",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -28,6 +28,10 @@
     {
       "artifact_id": "ART-000617",
       "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+    },
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
     }
   ],
   "comparisons": [
@@ -680,19 +684,25 @@
         "DK-000008",
         "WF-000017",
         "WF-000026",
-        "WF-000031"
+        "WF-000031",
+        "WF-000054",
+        "WF-000067",
+        "WF-000098"
       ],
-      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik.",
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000055",
       "label": "Ondersteunde en zelfstandige uitvoering",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "DK-000010"
+        "DK-000010",
+        "WF-000057",
+        "WF-000100",
+        "WF-000101"
       ],
-      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords.",
+      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -701,9 +711,10 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "WF-000002",
-        "WF-000042"
+        "WF-000042",
+        "WF-000072"
       ],
-      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart.",
+      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart. Het afzonderlijk benoemen van taakproduct en leerdoel is verwant aan doelparafrase en eigen bewijs, maar richt zich op zelfregulatie tijdens taakuitvoering.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -714,9 +725,17 @@
         "WF-000003",
         "WF-000011",
         "WF-000014",
-        "WF-000035"
+        "WF-000035",
+        "WF-000065",
+        "WF-000078",
+        "WF-000079",
+        "WF-000080",
+        "WF-000081",
+        "WF-000082",
+        "WF-000083",
+        "WF-000084"
       ],
-      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs.",
+      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -736,9 +755,11 @@
       "record_ids": [
         "WF-000005",
         "WF-000022",
-        "WF-000041"
+        "WF-000041",
+        "WF-000066",
+        "WF-000075"
       ],
-      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel.",
+      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel. Een gerichte vraag, het lokaliseren van een vastlooppunt en het kiezen van voldoende hulp zijn afzonderlijke regulerende beslissingen; een startvraag en een onduidelijk punt blijven onderscheiden.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -795,9 +816,12 @@
         "WF-000012",
         "WF-000016",
         "WF-000028",
-        "WF-000038"
+        "WF-000038",
+        "WF-000086",
+        "WF-000087",
+        "WF-000088"
       ],
-      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records.",
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -808,9 +832,11 @@
         "WF-000015",
         "WF-000023",
         "WF-000036",
-        "WF-000046"
+        "WF-000046",
+        "WF-000064",
+        "WF-000074"
       ],
-      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie.",
+      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -821,9 +847,10 @@
         "WF-000018",
         "WF-000025",
         "WF-000030",
-        "WF-000033"
+        "WF-000033",
+        "WF-000060"
       ],
-      "basis": "Eigen antwoord versus model, rangschikking van antwoorden, werkstukken bekijken en oplossingsroutes vergelijken hebben verschillende objecten en beoordelingscriteria.",
+      "basis": "Eigen antwoord versus model, rangschikking van antwoorden, werkstukken bekijken en oplossingsroutes vergelijken hebben verschillende objecten en beoordelingscriteria. Een vergelijking gevolgd door eigen reconstructie voegt een aparte nieuwe uitvoering zonder voorbeeld toe. Antwoorden, werkstukken en oplossingsroutes vergelijken blijven verschillende activiteiten.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -832,9 +859,10 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "WF-000019",
-        "WF-000024"
+        "WF-000024",
+        "WF-000058"
       ],
-      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden.",
+      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden. Het pauzeren van hulp voor een eigen verklaring is een specifieke variant van verwoorde uitvoering; het is geen volledige procedurebeschrijving of hardopdenkprotocol.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -843,9 +871,13 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "WF-000020",
-        "WF-000029"
+        "WF-000029",
+        "WF-000059",
+        "WF-000062",
+        "WF-000063",
+        "WF-000099"
       ],
-      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim.",
+      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim. Nieuwe inhoud met dezelfde handeling, uitgestelde uitvoering, betekenisvol andere context en uitvoering na demonstratie hebben afzonderlijke bewijscondities. Het maken van een eigen voorbeeld blijft een andere activiteit.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -864,9 +896,12 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "WF-000037",
-        "WF-000047"
+        "WF-000047",
+        "WF-000068",
+        "WF-000073",
+        "WF-000076"
       ],
-      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast.",
+      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -876,9 +911,96 @@
       "record_ids": [
         "WF-000040",
         "WF-000044",
-        "WF-000045"
+        "WF-000045",
+        "WF-000056",
+        "WF-000077"
       ],
-      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast.",
+      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast. Terugblikken op concrete keuzes na hulp en procesreconstructie verschillen van een algemene inhoudsreflectie of toekomstig voornemen; er zijn specifieke beslismomenten nodig.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000072",
+      "label": "Leerdoel, taakstappen en taakontwerp",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000048",
+        "WF-000049",
+        "WF-000050",
+        "WF-000069",
+        "WF-000070"
+      ],
+      "basis": "Een brede taakanalyse, een doelhandeling kiezen, taakverdeling inventariseren, de opdracht herontwerpen en ondersteuning plus eigen vervolg plannen hebben verschillende producten en beslismomenten.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000073",
+      "label": "AI-gedrag onder verschillende condities",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000051",
+        "WF-000052"
+      ],
+      "basis": "Herhaalde antwoorden en promptvariatie onderzoeken verschillen binnen een omgeving; vergelijking van omgevingen onderzoekt bron- en systeemcondities. Geen van beide bewijst onderwijseffect.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000074",
+      "label": "Versies en herleidbare keuzes",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000053",
+        "WF-000055"
+      ],
+      "basis": "De eerste poging bewaren en versies vergelijken maakt wijzigingen zichtbaar; terugvolgen van één keuze vraagt een afzonderlijke reconstructie van herkomst en reden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000075",
+      "label": "Bewijs kiezen en beoordeling ontwerpen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000061",
+        "WF-000071"
+      ],
+      "basis": "Het kiezen van bewijs bij een uitspraak is een afwegingsactiviteit; herontwerp van een beoordeling verandert de opdracht en bewijsroute zelf.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000076",
+      "label": "Professioneel oordeel op grond van waarneming",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000085",
+        "WF-000089",
+        "WF-000090",
+        "WF-000092",
+        "WF-000093"
+      ],
+      "basis": "Waarneming scheiden van interpretatie, de claim begrenzen, onzekerheid vastleggen, zelfstandig oordelen vóór advies en de leerlingpositie toetsen hebben afzonderlijke professionele functies.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000077",
+      "label": "Proportionele onderwijsreactie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000091",
+        "WF-000094",
+        "WF-000102"
+      ],
+      "basis": "Vervolg kiezen op grond van leerlingwerk, de omvang van een maatregel afwegen en oefenen tegenover herinstructie kiezen hebben andere besliscriteria en toepassingsgrenzen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000078",
+      "label": "Ondersteuning ontwerpen en uitlokken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WF-000095",
+        "WF-000096",
+        "WF-000097"
+      ],
+      "basis": "Een doelhandeling kiezen vóór hulp, steun doseren en een niet-voorzeggende vraag ontwerpen zijn verschillende activiteiten; de gekozen hulp is afhankelijk van de leerlingrespons.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

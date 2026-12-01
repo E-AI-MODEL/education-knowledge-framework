@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000010",
+  "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+  "source_artifact_id": "ART-000465",
+  "scope": "Alle 57 geregistreerde werkvormvindplaatsen van de websitecollectie versie 1.1; twee bestaande records worden hergebruikt.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    },
+    {
+      "artifact_id": "ART-000617",
+      "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+    },
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000216",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/0",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000048",
+      "basis": "De bronactiviteit EAI-kaart is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000217",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/1",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000049",
+      "basis": "De bronactiviteit Kernhandeling-check is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000218",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/2",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000050",
+      "basis": "De bronactiviteit Task Density Map is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000219",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/3",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000051",
+      "basis": "De bronactiviteit Prompt Variation Lab is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000220",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/4",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000052",
+      "basis": "De bronactiviteit Toollab: dezelfde vraag, twee omgevingen is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000221",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/5",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000053",
+      "basis": "De bronactiviteit First Attempt & Version Comparison is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000222",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/6",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000054",
+      "basis": "De bronactiviteit Justification Mapping is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000223",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/7",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000055",
+      "basis": "De bronactiviteit Trace-back Prompting is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000224",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/8",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000056",
+      "basis": "De bronactiviteit Reflective Re-Entry is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000225",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/9",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000057",
+      "basis": "De bronactiviteit Controlled Detachment is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000226",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/10",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000058",
+      "basis": "De bronactiviteit Explain Before Continue is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000227",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/11",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000059",
+      "basis": "De bronactiviteit Fresh Item, Same Operation is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000228",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/12",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000060",
+      "basis": "De bronactiviteit Compare Then Reconstruct is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000229",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/13",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000061",
+      "basis": "De bronactiviteit Bewijs van leren is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000230",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/14",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000062",
+      "basis": "De bronactiviteit Delayed Reperformance is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000231",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/15",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000063",
+      "basis": "De bronactiviteit Transfer Task is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000232",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/16",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000064",
+      "basis": "De bronactiviteit Confidence vs Evidence is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000233",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/17",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000028",
+      "basis": "WF-000028 omvat al het lokaliseren van de eerste onjuistheid, verklaring, eigen correctie en een nieuw geval. De AI-gegenereerde voorbeeldredenering uit deze bron is een toepassingsvariant, geen afzonderlijke algemene werkvorm of exacte recordgelijkheid.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000234",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/18",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000008",
+      "basis": "DK-000008 is aantoonbaar afgeleid van de websiteactiviteit feedback-redo en bevat alle zes bronstappen, waaronder eigen revisie en een nieuwe toepassing. De bestaande bronverwijzing via slug verwijst naar deze exacte activiteit.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000235",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/19",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000065",
+      "basis": "De bronactiviteit Source Verification is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000236",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/20",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000066",
+      "basis": "De bronactiviteit Smallest Help Needed is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000237",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/21",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000067",
+      "basis": "De bronactiviteit Accept / Adapt / Reject is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000238",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/22",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000068",
+      "basis": "De bronactiviteit Resume Control is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000239",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/23",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000069",
+      "basis": "De bronactiviteit Herontwerp je opdracht is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000240",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/24",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000070",
+      "basis": "De bronactiviteit AI Role & Handback Plan is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000241",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/25",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000071",
+      "basis": "De bronactiviteit Assessment Redesign is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000242",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/26",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000072",
+      "basis": "De bronactiviteit Learning Goal vs Task Completion is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000243",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/27",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000073",
+      "basis": "De bronactiviteit Plan It Yourself is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000244",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/28",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000074",
+      "basis": "De bronactiviteit Monitoring Checkpoint is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000245",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/29",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000075",
+      "basis": "De bronactiviteit Find My Impasse is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000246",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/30",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000076",
+      "basis": "De bronactiviteit Strategy Switch from Evidence is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000247",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/31",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000077",
+      "basis": "De bronactiviteit Process Reconstruction is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000248",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/32",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000078",
+      "basis": "De bronactiviteit Hidden Assumption is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000249",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/33",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000079",
+      "basis": "De bronactiviteit Source Suitability is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000250",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/34",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000080",
+      "basis": "De bronactiviteit Evidence → Claim is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000251",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/35",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000081",
+      "basis": "De bronactiviteit Counterargument First is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000252",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/36",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000082",
+      "basis": "De bronactiviteit Perspective Weighing is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000253",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/37",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000083",
+      "basis": "De bronactiviteit Rebuttal Reconstruction is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000254",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/38",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000084",
+      "basis": "De bronactiviteit Conclusion Strength is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000255",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/39",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000085",
+      "basis": "De bronactiviteit Observation vs Inference is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000256",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/40",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000086",
+      "basis": "De bronactiviteit Discriminating Probe is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000257",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/41",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000087",
+      "basis": "De bronactiviteit First Breakdown is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000258",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/42",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000088",
+      "basis": "De bronactiviteit Competing Explanations is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000259",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/43",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000089",
+      "basis": "De bronactiviteit Bound the Claim is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000260",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/44",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000090",
+      "basis": "De bronactiviteit Preserve Uncertainty is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000261",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/45",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000091",
+      "basis": "De bronactiviteit Evidence → Next Response is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000262",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/46",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000092",
+      "basis": "De bronactiviteit Reconstruct Professional Judgement is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000263",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/47",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000093",
+      "basis": "De bronactiviteit Learner Voice Check is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000264",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/48",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000094",
+      "basis": "De bronactiviteit Proportionate Follow-up is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000265",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/49",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000095",
+      "basis": "De bronactiviteit Target Action First is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000266",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/50",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000096",
+      "basis": "De bronactiviteit Least Intrusive Support is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000267",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/51",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000097",
+      "basis": "De bronactiviteit Eliciting Question is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000268",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/52",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000098",
+      "basis": "De bronactiviteit Feedback Without Rewrite is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000269",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/53",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000099",
+      "basis": "De bronactiviteit Model → Reperform is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000270",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/54",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000100",
+      "basis": "De bronactiviteit Fade One Layer is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000271",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/55",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000101",
+      "basis": "De bronactiviteit Hand Back the Action is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000272",
+      "source_id": "SRC-000010",
+      "selector": "/workforms/56",
+      "source_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000102",
+      "basis": "De bronactiviteit Practice or Reteach? is uitgewerkt als zelfstandig record; doel, uitvoering, relevante respons en afweging zijn behouden, met expliciete criteria en begrenzing.",
+      "production_admitted": false
+    }
+  ]
+}

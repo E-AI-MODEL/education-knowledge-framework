@@ -1,0 +1,139 @@
+{
+  "batch_id": "workforms-002",
+  "scope_and_work_inventory": {
+    "scope": "Vakoverstijgende werkvormen voor het voortgezet onderwijs, waaronder professionele werkvormen voor docenten en teams en activiteiten rond ondersteuning en AI. Gebruik hangt af van leerdoel, doelgroep, taak, beschikbare hulp en gewenste waarneming. Geen voorgeschreven onderwijsmodel, AI-systeem, score of vaste lesvolgorde.",
+    "source_collection": "SRC-000010",
+    "source_locator_count": 57,
+    "source_workforms": 57,
+    "historical_prompt_categories": 0,
+    "expected_candidate_records": 55,
+    "expected_relations": 54,
+    "reused_record_ids": [
+      "WF-000028",
+      "DK-000008"
+    ],
+    "scope_status": "complete_registered_source_scope"
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Algemene didactische werkvormen; geen landelijke curriculumdekking afgeleid."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "F07.P03.C04": "workform"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": {
+    "required_content": 440,
+    "conditional_values": 110,
+    "conditional_not_applicable": 110
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "website-workforms-source",
+      "path": "content/workforms.json",
+      "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d"
+    }
+  ],
+  "generation_or_extraction_method_version": "Auteursuitwerking per bronactiviteit volgens PRODUCTION-METHOD.md en het bestaande werkvormprofiel; lege bronvelden expliciet uitgewerkt zonder ze als bronfeit te presenteren.",
+  "reference_set_version": {
+    "status": "candidate_not_independently_reviewed",
+    "references": [
+      "WF-000028",
+      "DK-000008"
+    ]
+  },
+  "review_plan": "Structurele validatie van alle records, relaties en bronroutes; inhoudelijke vak- en didactische review afzonderlijk.",
+  "rights_status": "Eigen kandidaatuitwerkingen; brongebonden rechten en externe hergebruiklicentie afzonderlijk beoordelen.",
+  "expected_deliverables": [
+    "records.json",
+    "source-routes.json",
+    "README.md",
+    "manifest.json"
+  ],
+  "created_record_ids": [
+    "WF-000048",
+    "WF-000049",
+    "WF-000050",
+    "WF-000051",
+    "WF-000052",
+    "WF-000053",
+    "WF-000054",
+    "WF-000055",
+    "WF-000056",
+    "WF-000057",
+    "WF-000058",
+    "WF-000059",
+    "WF-000060",
+    "WF-000061",
+    "WF-000062",
+    "WF-000063",
+    "WF-000064",
+    "WF-000065",
+    "WF-000066",
+    "WF-000067",
+    "WF-000068",
+    "WF-000069",
+    "WF-000070",
+    "WF-000071",
+    "WF-000072",
+    "WF-000073",
+    "WF-000074",
+    "WF-000075",
+    "WF-000076",
+    "WF-000077",
+    "WF-000078",
+    "WF-000079",
+    "WF-000080",
+    "WF-000081",
+    "WF-000082",
+    "WF-000083",
+    "WF-000084",
+    "WF-000085",
+    "WF-000086",
+    "WF-000087",
+    "WF-000088",
+    "WF-000089",
+    "WF-000090",
+    "WF-000091",
+    "WF-000092",
+    "WF-000093",
+    "WF-000094",
+    "WF-000095",
+    "WF-000096",
+    "WF-000097",
+    "WF-000098",
+    "WF-000099",
+    "WF-000100",
+    "WF-000101",
+    "WF-000102"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "author_prepared_ci_pending",
+    "record_blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300",
+    "source_routes_count": 57,
+    "semantic_review": "author_comparison_not_independently_reviewed",
+    "release_admission": false,
+    "actual_performance_records": 0
+  },
+  "coverage_delta": {
+    "candidate_records": 55,
+    "relations": 54,
+    "admitted_records": 0,
+    "complete_curriculum_goals": 0,
+    "historical_locator_routes": 57
+  },
+  "revision_log": [
+    {
+      "date": "2026-12-01",
+      "change": "Alle 57 geregistreerde websiteactiviteiten uitgewerkt of hergebruikt: 55 zelfstandige records, twee bestaande werkvormen, expliciete relaties en vergelijking met de eerdere werkvormen."
+    }
+  ]
+}

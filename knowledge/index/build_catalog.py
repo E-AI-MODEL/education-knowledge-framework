@@ -240,9 +240,18 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
-                require(loc["source_kind"] == "workform"
-                        and ((sid, loc["selector"]) in refs
-                             or (sid, "workforms[id=" + original["id"] + "]") in refs),
+                # Resolve legacy identifiers only when they uniquely identify
+                # this exact source activity; the canonical pointer is retained.
+                require(loc["source_kind"] == "workform" and isinstance(original, dict),
+                        f"Invalid existing workform derivation: {lid}")
+                selectors = {loc["selector"]}
+                for key in ("id", "slug"):
+                    value = original.get(key)
+                    if isinstance(value, str) and value and sum(
+                            isinstance(item, dict) and item.get(key) == value
+                            for item in raw_source["workforms"]) == 1:
+                        selectors.add(f"workforms[{key}={value}]")
+                require(any((sid, selector) in refs for selector in selectors),
                         f"Unresolved existing derivation: {lid}")
             elif kind == "related_existing_variant":
                 require(loc["source_kind"] == "workform"

@@ -6,9 +6,9 @@ De identiteitsregistratie maakt kennis die in verschillende collecties voorkomt 
 
 | Registratie | Aantal | Betekenis |
 | --- | ---: | --- |
-| Kennisrecords | 211 | Alle records uit de zes kennisbestanden behouden hun identiteit. |
-| Relaties | 186 | Alle oorspronkelijke relatie-ID's, richtingen en voorwaarden blijven behouden. |
-| Vergelijkingsgroepen | 71 | Alle 211 records zijn eenmaal ingedeeld voor vergelijking van naam, definitie, type en onderwerp. |
+| Kennisrecords | 266 | Alle records uit de zeven kennisbestanden behouden hun identiteit. |
+| Relaties | 240 | Alle oorspronkelijke relatie-ID's, richtingen en voorwaarden blijven behouden. |
+| Vergelijkingsgroepen | 78 | Alle 266 records zijn eenmaal ingedeeld voor vergelijking van naam, definitie, type en onderwerp. |
 | Gedeelde curriculumidentiteiten | 4 | Acht doelrecords verwijzen naar vier bestaande bronrecords; bronversie, selector en oorspronkelijke tekst worden gecontroleerd. |
 | Voorstellen voor gedeelde betekenis | 6 | Twaalf records delen per paar een afgebakende betekenis. De inhoudelijke velden, scope en verschillen zijn vergeleken. |
 
@@ -60,6 +60,6 @@ python3 knowledge/index/build_catalog.py --check
 
 [identity-decisions.json](identity-decisions.json) is de geregistreerde invoer van deze vergelijkingen. Elke beslissing is gekoppeld aan de exacte blobhash van de kennisbestanden. Nieuwe of gewijzigde records vragen een bijgewerkte vergelijking voordat de catalogus opnieuw kan worden gebouwd. Hergebruik een bestaande identiteit alleen binnen de vastgelegde betekenis en voorwaarden. Een gewijzigde betekenis of toepassingsgrens vraagt een expliciete revisiebeslissing.
 
-De structurele controle toetst volledigheid van de vergelijkingsregistratie, bronidentiteiten, recordtypes en profielidentiteit, versiegebondenheid, geldige groepslidmaatschappen en het behoud van kandidaatstatus. Zij beoordeelt niet automatisch de semantische gelijkwaardigheid of vakinhoudelijke kwaliteit. De vergelijking omvat de 211 bestaande kennisrecords. Van de 1.695 historische vindplaatsen zijn 64 uit de eerste werkvormenbron inhoudelijk verwerkt: 47 nieuwe records, twee bestaande werkvormen met een bronroute en vijftien historische categorieën met een activiteitverwijzing. Verdere bronuitwerking volgt dezelfde kennisopbouwmethode.
+De structurele controle toetst volledigheid van de vergelijkingsregistratie, bronidentiteiten, recordtypes en profielidentiteit, versiegebondenheid, geldige groepslidmaatschappen en het behoud van kandidaatstatus. Zij beoordeelt niet automatisch de semantische gelijkwaardigheid of vakinhoudelijke kwaliteit. De vergelijking omvat de 266 bestaande kennisrecords. Van de 1.695 historische vindplaatsen zijn 121 verwerkt via de twee werkvormenbronnen: samen 102 nieuwe records, vier verwijzingen naar bestaande werkvormen (waaronder hetzelfde feedbackrecord vanuit beide bronnen) en vijftien historische categorieën met een activiteitverwijzing. De tweede bron behoudt de oorspronkelijke, via unieke slug geadresseerde herkomst van het feedbackrecord; de foutanalyse is een verwante bronvariant. De 54 nieuwe relaties beschrijven voorwaardelijke vervolgstappen binnen het nieuwe kennisbestand. Vergelijkingen tussen kennisbestanden staan in de gezamenlijke identiteitsregistratie; bronroutes en vergelijkingsgroepen worden niet als extra kennisrelaties geteld. Verdere bronuitwerking volgt dezelfde kennisopbouwmethode.
 
 [Gegevensmodel](../../docs/DATA-MODEL.md) · [Gezamenlijke index](README.md) · [Kenniscollecties](../candidates/README.md)
