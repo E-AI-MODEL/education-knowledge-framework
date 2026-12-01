@@ -11,21 +11,19 @@ Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke 
 | Onderwijskennis | [Kenniscollecties](../knowledge/candidates/README.md), vijf gegevensbestanden, manifesten, bronnotities en vergelijking | 164 records, 173 relaties aanwezig; beoordelingsstatus per record |
 | Bronregistratie en vindbaarheid | [Index](../knowledge/index/README.md), bestandidentiteiten, bronversies, herkomst, vindplaatsen en afgeleide catalogus | Aanwezig; een deel van de oorspronkelijke bestanden staat alleen in het bronarchief |
 | Gegevensgebruik en onderhoud | [Handleiding](USE.md), [gegevensmodel](DATA-MODEL.md), [kennisopbouw](../knowledge/research/PRODUCTION-METHOD.md), [vulplan](../knowledge/PLAN-VAN-AANPAK.md) | Aanwezig |
-| Controles en publicatie | [Technische hulpmiddelen](../knowledge/engineering/README.md), [validatieafspraken](../knowledge/framework/VALIDATION.md), [publicatiegegevens](PUBLICATION.md) | Structurele controles aanwezig; oorspronkelijke aanvullende testbestanden nog niet allemaal lokaal |
+| Controles en publicatie | [Technische hulpmiddelen](../knowledge/engineering/README.md), [validatieafspraken](../knowledge/framework/VALIDATION.md), [publicatiegegevens](PUBLICATION.md) | Structurele controles en alle vier oorspronkelijke aanvullende testbestanden aanwezig; actuele tests in de CI |
 | Oorspronkelijke kenniscollecties | [Bronbestanden, bronnotities, licenties en oude indexen](../knowledge/sources/README.md) | Alle 64 oorspronkelijke bestanden lokaal aanwezig; 1.695 vindplaatsen |
 | Technisch onderzoek | Architectuur, onderzoeksverslagen, benchmarkprotocollen, resultaten en onderzoeksatlas | Afzonderlijk overdrachtsonderdeel, nog niet lokaal voltooid |
 
 ## Oorspronkelijke bestanden
 
-De [bestandsregistratie](../knowledge/index/registry.json) bevat de volledige inventaris van de vastgelegde bronmomentopname: 573 oorspronkelijke bestanden, waarvan 513 lokaal in deze publicatie. De overige 60 zijn geregistreerd met oorspronkelijke padnaam, blobhash en beschikbaarheid `retained_in_source_archive`. De actuele hashes en aantallen volgen steeds uit het register.
+De [bestandsregistratie](../knowledge/index/registry.json) bevat de volledige inventaris van de vastgelegde bronmomentopname: 573 oorspronkelijke bestanden, waarvan 523 lokaal in deze publicatie. De overige 50 zijn geregistreerd met oorspronkelijke padnaam, blobhash en beschikbaarheid `retained_in_source_archive`. De actuele hashes en aantallen volgen steeds uit het register.
 
 | Nog lokaal over te brengen | Bestanden | Vindroute in het register |
 | --- | ---: | --- |
-| Oorspronkelijke bron- en integratie-indexen en bronreview | 5 | ART-000484, 000488, 000494, 000500, 000501 |
-| Validatieplan en vier oorspronkelijke aanvullende testbestanden | 5 | ART-000467, 000473, 000475, 000476, 000477 |
 | Onderzoeksdocumentatie, benchmarks, illustraties, atlas, gebruikscasus en oorspronkelijke workflow | 50 | ART-000001, ART-000003 t/m 000035, ART-000037, ART-000559 t/m 000573 |
 
-De oorspronkelijke broncollecties (ART-000452 t/m ART-000465 en ART-000509 t/m ART-000558) zijn integraal opgenomen onder [knowledge/sources](../knowledge/sources/README.md). De bovenstaande tabel geeft de resterende bestandsoverdracht weer. De oorspronkelijke momentopname is vastgezet in `source_snapshot` (repository, commit en tree). Bekijk bijvoorbeeld `ART-000452` via de lookup in de [indexhandleiding](../knowledge/index/README.md). Behoud oude bestandsnamen binnen bronarchieven voor herleidbaarheid; gebruik neutrale collectienamen en vaste identifiers voor de nieuwe kennisbank.
+De oorspronkelijke broncollecties (ART-000452 t/m ART-000465 en ART-000509 t/m ART-000558) zijn integraal opgenomen onder [knowledge/sources](../knowledge/sources/README.md). Ook de tien oorspronkelijke bestanden voor [integratie, bronreviews en validatie](../knowledge/sources/history/README.md) zijn aanwezig. De bovenstaande tabel geeft de resterende bestandsoverdracht weer. De oorspronkelijke momentopname is vastgezet in `source_snapshot` (repository, commit en tree). Bekijk bijvoorbeeld `ART-000452` via de lookup in de [indexhandleiding](../knowledge/index/README.md). Behoud oude bestandsnamen binnen bronarchieven voor herleidbaarheid; gebruik neutrale collectienamen en vaste identifiers voor de nieuwe kennisbank.
 
 Verdere overdracht omvat de volledige geregistreerde broninhoud waar publicatierechten dat toelaten, inclusief historische versies en betekenisvolle verschillen. Een geregistreerde vindplaats is niet hetzelfde als een lokaal beschikbaar bronbestand. Een lokaal opgenomen bronbestand is nog geen genormaliseerd kennisrecord. Bewaar deze drie toestanden afzonderlijk.
 

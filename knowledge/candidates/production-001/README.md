@@ -23,9 +23,10 @@ Voer vanaf de repo-root uit:
 ```sh
 python3 knowledge/engineering/validation/validate.py knowledge/candidates/production-001/production-001-wi.json --extended
 python3 knowledge/engineering/validation/validate.py knowledge/candidates/production-001/production-001-nl.json --extended
+python3 -m unittest discover -s knowledge/engineering/validation -p 'test_production_001.py' -v
 ```
 
-De huidige CI voert de validator en de lokaal aanwezige tests uit. De oorspronkelijke specifieke testset test_production_001.py (ART-000475) is in het bronarchief geregistreerd, maar nog niet lokaal overgebracht. De oorspronkelijke controles omvatten structurele profielen, bronhashes, JSON-pointers, exacte doelzinnen, manifesten, lokale referenties, kandidaatstatus en negatieve mutaties. Raadpleeg de CI-uitvoer voor de feitelijk uitgevoerde controles. De controles worden niet als geslaagd in de records vastgelegd: de bestaande validator vereist not_checked voor alle kandidaatkwaliteitsdimensies; raadpleeg de daadwerkelijke CI-uitvoer. De maker heeft inhoudelijke afleidingen en samenhang gecontroleerd en correcties in beide manifesten vastgelegd. De oorspronkelijke modeluitvoer, volledige modelconfiguratie en aparte ongeziene referentieset zijn niet beschikbaar.
+De CI voert de validator en de [bundeltests](../../engineering/validation/test_production_001.py) uit. De [oorspronkelijke testcode en referentieversie](../../sources/history/README.md) zijn bewaard. De controles omvatten structurele profielen, bronhashes, JSON-pointers, exacte doelzinnen, manifesten, lokale referenties, kandidaatstatus en negatieve mutaties. Raadpleeg de CI-uitvoer voor de feitelijk uitgevoerde controles. De controles worden niet als geslaagd in de records vastgelegd: de bestaande validator vereist not_checked voor alle kandidaatkwaliteitsdimensies; raadpleeg de daadwerkelijke CI-uitvoer. De maker heeft inhoudelijke afleidingen en samenhang gecontroleerd en correcties in beide manifesten vastgelegd. De oorspronkelijke modeluitvoer, volledige modelconfiguratie en aparte ongeziene referentieset zijn niet beschikbaar.
 
 ## Resterend
 
