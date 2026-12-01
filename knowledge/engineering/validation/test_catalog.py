@@ -2,6 +2,7 @@
 import copy
 import importlib.util
 import unittest
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -72,6 +73,36 @@ class IndexTests(unittest.TestCase):
         a["locators"][0]["family_ids"] = ["F99"]
         with self.assertRaisesRegex(ValueError, "Unknown taxonomy route"):
             catalog.build(self.reg, a, check_hashes=False)
+
+    def test_unregistered_payload_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            payload = root / "knowledge/candidates/new.json"
+            payload.parent.mkdir(parents=True)
+            payload.write_text("{}", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Unregistered payload file"):
+                catalog.check_registered_payloads(root, set())
+            catalog.check_registered_payloads(root, {payload.resolve()})
+
+    def test_undeclared_batch_rejected(self):
+        reg = copy.deepcopy(self.reg)
+        reg["inputs"]["candidate_batch_artifact_ids"].pop()
+        with self.assertRaisesRegex(ValueError, "Undeclared or missing candidate batch"):
+            catalog.build(reg, self.archive, check_hashes=False)
+
+    def test_native_artifact_does_not_change_source_inventory(self):
+        reg = copy.deepcopy(self.reg)
+        path = ROOT / "knowledge/index/README.md"
+        digest = catalog.blob(path)
+        reg["artifacts"].append(dict(
+            id="ART-999999", origin="publication_native",
+            publication_path="knowledge/index/README.md",
+            publication_blob_sha=digest, availability="local_exact",
+            provenance=dict(path="knowledge/index/README.md", blob_sha=digest,
+                            byte_size=path.stat().st_size)))
+        actual, _ = catalog.build(reg, self.archive, check_hashes=True)
+        self.assertEqual(actual, self.stored)
+        self.assertEqual(reg["source_snapshot"]["artifact_count"], 573)
 
     def test_bad_pointer_rejected(self):
         with self.assertRaisesRegex(ValueError, "Unresolved JSON pointer"):

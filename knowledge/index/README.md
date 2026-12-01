@@ -12,7 +12,7 @@ Deze index geeft één vindroute naar de kennisbank. De definitie van een record
 ## Identiteit en versies
 
 - SRC identificeert een geregistreerde bronversie of een geïdentificeerde bronverwijzing. Het is geen automatische gelijkstelling van intellectuele werken. De oorspronkelijke bronidentificatie blijft bewaard als herkomst.
-- ART identificeert een geregistreerd bestand; de exacte bron- en publicatiehash staan afzonderlijk vast. Een bestandshash bewijst geen betekenisgelijkheid.
+- ART identificeert een geregistreerd bestand; de exacte bron- en publicatiehash staan afzonderlijk vast. Een bestandshash bewijst geen betekenisgelijkheid. Nieuwe bestanden krijgen een eigen herkomst (publicatie-eigen), zonder het aantal bestanden in de oorspronkelijke bronmomentopname te wijzigen.
 - COL identificeert een collectie, LOC een historische bronvindplaats. De bestaande curriculum-, record- en relatie-ID's blijven behouden. Bronsecties hebben een samengestelde identiteit (bronregistratie en oorspronkelijk sectienummer).
 - De register-, framework-, taxonomie-, bron- en recordversies hebben hun eigen betekenis. Identifiers worden bij een nieuwe import niet hernummerd. Een gewijzigde betekenis of broneditie vereist een geregistreerde revisie en expliciete koppeling.
 - Een alias binnen een proefbestand is alleen geldig binnen dat bestand. De globale verwijzing verbindt alias, bronidentiteit, exacte hash en opgenomen bronversie.
@@ -31,7 +31,7 @@ python3 knowledge/index/build_catalog.py --lookup PP002-WI-K01
 python3 knowledge/index/build_catalog.py --family F09
 ```
 
-Na gecontroleerde toevoeging van een collectie of bronversie wordt de afgeleide catalogus opnieuw gegenereerd met `--write`. GitHub Actions toetst of de opgeslagen catalogus exact overeenkomt met de geregistreerde invoer. De controles toetsen lokale bestandsintegriteit, bronidentiteiten, JSON-pointers, relatieverwijzingen en toegestane taxonomieroutes. Historische of niet-lokale bronselectors blijven expliciet onbevestigd.
+Na gecontroleerde toevoeging van een collectie of bronversie wordt de afgeleide catalogus opnieuw gegenereerd met `--write`. Nieuwe gegevensbestanden in de curriculum- en kandidaatcollecties moeten in het register staan. Een nieuwe kandidaatbatch moet bovendien als invoer zijn geregistreerd. De controle weigert ongeregistreerde bestanden en niet-aangewezen batches. GitHub Actions toetst of de opgeslagen catalogus exact overeenkomt met de geregistreerde invoer. De controles toetsen lokale bestandsintegriteit, bronidentiteiten, JSON-pointers, relatieverwijzingen en toegestane taxonomieroutes. Historische of niet-lokale bronselectors blijven expliciet onbevestigd.
 
 De publicatieversie bevat alle eerder vastgelegde curriculumsecties en de vijf kandidaatbatches. De oorspronkelijke historische broncollecties zijn nog niet volledig in deze publicatie opgenomen. Hun vindplaatsen blijven geregistreerd; inhoudelijke normalisatie en publicatierechten worden afzonderlijk beoordeeld.
 

@@ -62,6 +62,18 @@ def pointer(value, selector):
     return value
 
 
+def check_registered_payloads(root, registered):
+    """Reject new files in managed payload directories unless registered."""
+    managed = ("knowledge/candidates", "knowledge/curriculum", "knowledge/engineering/curriculum")
+    for folder in managed:
+        directory = root / folder
+        if directory.is_dir():
+            for path in directory.rglob("*"):
+                if not path.is_file() or "__pycache__" in path.parts or path.suffix == ".pyc":
+                    continue
+                require(path.resolve() in registered, f"Unregistered payload file: {path.relative_to(root)}")
+
+
 def build(reg, archive, root=ROOT, check_hashes=True):
     require(reg["schema_version"] == "1.0-candidate", "Unsupported registry schema")
     arts = unique(reg["artifacts"], "id", "artifacts")
@@ -70,8 +82,11 @@ def build(reg, archive, root=ROOT, check_hashes=True):
     locators = unique(archive["locators"], "id", "archive locators")
     for group, prefix in ((arts, "ART"), (sources, "SRC"), (collections, "COL"), (locators, "LOC")):
         require(all(re.fullmatch(prefix + r"-[0-9]{6}", k) for k in group), f"Invalid {prefix} namespace")
-    require(len(arts) == reg["source_snapshot"]["artifact_count"], "Source inventory count mismatch")
-    old_paths = unique([{"path": a["provenance"]["path"], "item": a} for a in arts.values()], "path", "original file paths")
+    require(all(a["origin"] in ("source_snapshot", "publication_native") for a in arts.values()), "Unknown artifact origin")
+    baseline = [a for a in arts.values() if a["origin"] == "source_snapshot"]
+    require(len(baseline) == reg["source_snapshot"]["artifact_count"], "Source inventory count mismatch")
+    old_paths = unique([{"path": a["provenance"]["path"], "item": a} for a in baseline], "path", "original file paths")
+    current_paths = unique([{"path": a["publication_path"], "item": a} for a in arts.values() if a["publication_path"]], "path", "publication file paths")
     local_paths = set()
     cache = {}
 
@@ -88,8 +103,12 @@ def build(reg, archive, root=ROOT, check_hashes=True):
 
     def by_old_path(path):
         path = path if path.startswith("knowledge/") else "knowledge/" + path
-        require(path in old_paths, f"Unregistered input path: {path}")
-        return old_paths[path]["item"]["id"]
+        if path in old_paths:
+            item = old_paths[path]["item"]
+            require(path not in current_paths or current_paths[path]["item"]["id"] == item["id"], f"Ambiguous source/publication path: {path}")
+            return item["id"]
+        require(path in current_paths, f"Unregistered input path: {path}")
+        return current_paths[path]["item"]["id"]
 
     for aid, a in arts.items():
         old = a["provenance"]["blob_sha"]
@@ -105,6 +124,8 @@ def build(reg, archive, root=ROOT, check_hashes=True):
             require((old == new) == (a["availability"] == "local_exact"), f"Wrong revision status: {aid}")
             if check_hashes:
                 require(blob(p) == new, f"Publication hash mismatch: {aid} {p.name}")
+
+    check_registered_payloads(root, local_paths)
 
     old_sources = {}
     for sid, s in sources.items():
@@ -182,6 +203,17 @@ def build(reg, archive, root=ROOT, check_hashes=True):
             raw = read_artifact(aid)
             require(raw["id"] == x["id"] and raw["source_id"] == m["source_id"], f"Wrong source section: {x['id']}")
             records.append(dict(id=f"SEC:{sid}:{x['id']}", kind="source_section", artifact_id=aid, pointer="", source_ids=[sid], type_id=None, edition=sources[sid]["source_version"], status="preserved_source_section", manifest_artifact_id=mid, manifest_pointer=f"/records/{n}", source_section_id=x["id"], production_admitted=False))
+
+    declared_batches = set(inputs["candidate_batch_artifact_ids"])
+    require(len(declared_batches) == len(inputs["candidate_batch_artifact_ids"]), "Duplicate candidate batch declaration")
+    actual_batches = set()
+    for aid, a in arts.items():
+        p = a["publication_path"]
+        if p and p.startswith("knowledge/candidates/") and p.endswith(".json"):
+            candidate = read_artifact(aid)
+            if isinstance(candidate, dict) and {"batch_id", "records", "relations", "sources"} <= candidate.keys():
+                actual_batches.add(aid)
+    require(declared_batches == actual_batches, "Undeclared or missing candidate batch")
 
     seen_aliases = set()
     source_ref_status = Counter()

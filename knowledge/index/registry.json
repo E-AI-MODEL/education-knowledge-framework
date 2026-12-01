@@ -20,7 +20,8 @@
         "path": ".github/workflows/knowledge-validation.yml",
         "blob_sha": "453cd7494f79c3ee1b3face6e8e8bd36dcbf82c5",
         "byte_size": 1406
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000002",
@@ -31,7 +32,8 @@
         "path": "README.md",
         "blob_sha": "20d29b42a4308fdc478ca49dd34bbcf61be037d8",
         "byte_size": 3613
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000003",
@@ -42,7 +44,8 @@
         "path": "benchmarks/4A-STARTCONTRACT.md",
         "blob_sha": "99fc0b6c0e43a83444461f55bbd58c16d5f37e98",
         "byte_size": 7329
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000004",
@@ -53,7 +56,8 @@
         "path": "benchmarks/PROTOCOL.md",
         "blob_sha": "e8fa4c78cffa6e0832db6b2fdb5c94175b72f2b8",
         "byte_size": 7114
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000005",
@@ -64,7 +68,8 @@
         "path": "benchmarks/SCHAALMODEL.md",
         "blob_sha": "1254fa92b56f7f9130a3e38f217ca09f8baa5029",
         "byte_size": 8596
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000006",
@@ -75,7 +80,8 @@
         "path": "benchmarks/TECHNISCHE-PROEVEN.md",
         "blob_sha": "03ec6ad1ea00486e08c509bb276c1029ffc03b86",
         "byte_size": 8385
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000007",
@@ -86,7 +92,8 @@
         "path": "benchmarks/scale-scenarios.json",
         "blob_sha": "b42b90635f890bc32a0730abea7f56c7ac17362f",
         "byte_size": 959
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000008",
@@ -97,7 +104,8 @@
         "path": "curriculum/french-havo2/USE-CASE.md",
         "blob_sha": "28b64e436998500deee581618688f4e8d3738fac",
         "byte_size": 3282
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000009",
@@ -108,7 +116,8 @@
         "path": "docs/PLAN.md",
         "blob_sha": "79538e6acb54c44d8f920f091ca90482ba475945",
         "byte_size": 11458
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000010",
@@ -119,7 +128,8 @@
         "path": "docs/TECHNICAL-RESEARCH.md",
         "blob_sha": "dbe93d8d2f12951aa21d8a2822c24d8233d8e945",
         "byte_size": 4079
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000011",
@@ -130,7 +140,8 @@
         "path": "docs/illustraties/PROJECTDIAGRAMMEN.md",
         "blob_sha": "a4efd7575e96cb66921e2750dc20d00869f4a07d",
         "byte_size": 1234
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000012",
@@ -141,7 +152,8 @@
         "path": "docs/illustraties/atlas/ARCHIEF-V1.md",
         "blob_sha": "56cecc07514d0357aa3f065293c0258ea9b28858",
         "byte_size": 25797
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000013",
@@ -152,7 +164,8 @@
         "path": "docs/illustraties/atlas/README.md",
         "blob_sha": "c3cc65240ddd9d5e9f260da3d23b88a280329519",
         "byte_size": 13286
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000014",
@@ -163,7 +176,8 @@
         "path": "docs/illustraties/atlas/archief-v1.html",
         "blob_sha": "eb5c52b87c0108ad59696bcb95e7e7f0e53644e2",
         "byte_size": 174110
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000015",
@@ -174,7 +188,8 @@
         "path": "docs/illustraties/atlas/atlas-registry.json",
         "blob_sha": "4ef4c3d0177c4453b85ba2dbd63ff24bf29d9695",
         "byte_size": 140780
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000016",
@@ -185,7 +200,8 @@
         "path": "docs/illustraties/atlas/build-atlas.mjs",
         "blob_sha": "1e6679701b37fa3978a7bcd18d46f842740d37e3",
         "byte_size": 33611
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000017",
@@ -196,7 +212,8 @@
         "path": "docs/illustraties/atlas/d01-kenniskaart.svg",
         "blob_sha": "695a679758c4a0685b5782cdb598c71fdbddbd1f",
         "byte_size": 8333
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000018",
@@ -207,7 +224,8 @@
         "path": "docs/illustraties/atlas/d02-ontwerpgeschiedenis.svg",
         "blob_sha": "b709434f1af1e69b46f84c2bd01124ad0b5407ac",
         "byte_size": 5953
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000019",
@@ -218,7 +236,8 @@
         "path": "docs/illustraties/atlas/d03-mechanismen.svg",
         "blob_sha": "22f89fbaf0a249c56daf3f4e7ac7071d43e34907",
         "byte_size": 9744
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000020",
@@ -229,7 +248,8 @@
         "path": "docs/illustraties/atlas/d04-varianten-abcd.svg",
         "blob_sha": "c00583460efac85853059b4bf9f8061bde6b8202",
         "byte_size": 7930
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000021",
@@ -240,7 +260,8 @@
         "path": "docs/illustraties/atlas/d05-bewijsroute.svg",
         "blob_sha": "76baae0bfccaec0f6ef3c60520f0d49b4866f343",
         "byte_size": 9892
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000022",
@@ -251,7 +272,8 @@
         "path": "docs/illustraties/atlas/d06-eerdere-proeven.svg",
         "blob_sha": "c6efdd59d51c7a0c774b1053b9933426f6ba736f",
         "byte_size": 6121
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000023",
@@ -262,7 +284,8 @@
         "path": "docs/illustraties/atlas/d07-orchestrator.svg",
         "blob_sha": "70fe52e7cfaf72cb8c3443aeb2f790cc48436dc7",
         "byte_size": 7331
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000024",
@@ -273,7 +296,8 @@
         "path": "docs/illustraties/atlas/d08-detailronde.svg",
         "blob_sha": "5ebcc6364323b79b9b5e76410ff60930f4a91b96",
         "byte_size": 7167
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000025",
@@ -284,7 +308,8 @@
         "path": "docs/illustraties/atlas/d09-besloten-mechanismen.svg",
         "blob_sha": "32bf7235481d6e4ba0e55b7109d86d471e3ad91c",
         "byte_size": 6195
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000026",
@@ -295,7 +320,8 @@
         "path": "docs/illustraties/atlas/d10-historische-verdieping.svg",
         "blob_sha": "0b0273bf0065dbc804511680d12035e238b34574",
         "byte_size": 4512
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000027",
@@ -306,7 +332,8 @@
         "path": "docs/illustraties/atlas/d11-mechanismen-vergelijking.svg",
         "blob_sha": "995487b97405223ccebdb7ac1107699044022a11",
         "byte_size": 4490
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000028",
@@ -317,7 +344,8 @@
         "path": "docs/illustraties/atlas/d12-combinatie.svg",
         "blob_sha": "46625cf9f56b713f22c1b757af2e5b2c28223070",
         "byte_size": 8428
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000029",
@@ -328,7 +356,8 @@
         "path": "docs/illustraties/atlas/d13-versies-en-context.svg",
         "blob_sha": "38e2fadbb0f7516495bd4ec0ddb82a15547eb050",
         "byte_size": 4975
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000030",
@@ -339,7 +368,8 @@
         "path": "docs/illustraties/atlas/d14-strategie.svg",
         "blob_sha": "1be33a99fcfa6dce6e5e9f5d3039f231ac5c8079",
         "byte_size": 6655
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000031",
@@ -350,7 +380,8 @@
         "path": "docs/illustraties/atlas/d15-modelaanroepen.svg",
         "blob_sha": "8a07651804038163f930af62a7b23cc33ca29b23",
         "byte_size": 6517
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000032",
@@ -361,7 +392,8 @@
         "path": "docs/illustraties/atlas/d16-varianten.svg",
         "blob_sha": "83b8f4cf6b91d8c2d747eec01428d949d66852d8",
         "byte_size": 6560
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000033",
@@ -372,7 +404,8 @@
         "path": "docs/illustraties/atlas/d17-historisch-bewijs.svg",
         "blob_sha": "4c42b1afeb228e3ee6d0b57ab4242c7b02fd7677",
         "byte_size": 6663
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000034",
@@ -383,7 +416,8 @@
         "path": "docs/illustraties/atlas/d18-proefmatrix.svg",
         "blob_sha": "64e2eefc11f27e22fa3e3b914b7ceda6ad9e7d0f",
         "byte_size": 7878
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000035",
@@ -394,7 +428,8 @@
         "path": "docs/illustraties/atlas/index.html",
         "blob_sha": "9694377e0d0e97ba4c203eab2a515470c429122a",
         "byte_size": 67498
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000036",
@@ -405,7 +440,8 @@
         "path": "docs/illustraties/kennisrelaties.svg",
         "blob_sha": "3b4b1183b58b1f8a2a58aa208f31120b623d3b37",
         "byte_size": 5756
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000037",
@@ -416,7 +452,8 @@
         "path": "docs/illustraties/onderzoeksindeling.svg",
         "blob_sha": "9f4b2ed253ae7b1d3d1216c15810b6fb7d218943",
         "byte_size": 6532
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000038",
@@ -427,7 +464,8 @@
         "path": "docs/illustraties/project-overzicht.svg",
         "blob_sha": "8f48e8b10066532007061909bac4f81f82150ac4",
         "byte_size": 3431
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000039",
@@ -438,7 +476,8 @@
         "path": "knowledge/PLAN-VAN-AANPAK.md",
         "blob_sha": "5ff5d296f684de3755ad3320797514e8a11d890a",
         "byte_size": 20558
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000040",
@@ -449,7 +488,8 @@
         "path": "knowledge/README.md",
         "blob_sha": "3f465fbcd726b13eae7c17b3f40b2bf7dcb3a013",
         "byte_size": 4188
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000041",
@@ -460,7 +500,8 @@
         "path": "knowledge/VISION.md",
         "blob_sha": "2eb6fd5d6d669c957516df465b3564e630145ce8",
         "byte_size": 2702
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000042",
@@ -471,7 +512,8 @@
         "path": "knowledge/candidates/COMPARISON.md",
         "blob_sha": "31c0ae5e0f55718589238d69b58f0a69bc4dc71a",
         "byte_size": 2764
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000043",
@@ -482,7 +524,8 @@
         "path": "knowledge/candidates/README.md",
         "blob_sha": "2e1a08f6e81ff9c769c79e900021f1d1fcf442a3",
         "byte_size": 2339
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000044",
@@ -493,7 +536,8 @@
         "path": "knowledge/candidates/pilot-general-001.json",
         "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30",
         "byte_size": 49060
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000045",
@@ -504,7 +548,8 @@
         "path": "knowledge/candidates/pilot-general-001.manifest.json",
         "blob_sha": "319faaa57f1cb749db8989be8e6e72b5f1b676fa",
         "byte_size": 4143
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000046",
@@ -515,7 +560,8 @@
         "path": "knowledge/candidates/production-001/README.md",
         "blob_sha": "2d87e07b5a877e6adef796a40df3c9b6c4eafba1",
         "byte_size": 3824
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000047",
@@ -526,7 +572,8 @@
         "path": "knowledge/candidates/production-001/production-001-nl.json",
         "blob_sha": "356734a92692cafd277c7c355bb007f4a001410b",
         "byte_size": 125700
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000048",
@@ -537,7 +584,8 @@
         "path": "knowledge/candidates/production-001/production-001-nl.manifest.json",
         "blob_sha": "1d34a1d693ba2aa62f3e83814fbf092cde3eed8d",
         "byte_size": 23523
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000049",
@@ -548,7 +596,8 @@
         "path": "knowledge/candidates/production-001/production-001-wi.json",
         "blob_sha": "1262cd14fe2291b5115bd7d2451492964b6093e6",
         "byte_size": 118403
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000050",
@@ -559,7 +608,8 @@
         "path": "knowledge/candidates/production-001/production-001-wi.manifest.json",
         "blob_sha": "35a0ced5d0c4df0223dae82aa573ce24637ad980",
         "byte_size": 23012
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000051",
@@ -570,7 +620,8 @@
         "path": "knowledge/candidates/production-001/source-notes.json",
         "blob_sha": "6140661c8da33e79a61fa582c0c3c3e0b36643b0",
         "byte_size": 1655
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000052",
@@ -581,7 +632,8 @@
         "path": "knowledge/candidates/production-pilot-002/README.md",
         "blob_sha": "9b44962210efc45537d72cc462ecf7f0daa75814",
         "byte_size": 2052
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000053",
@@ -592,7 +644,8 @@
         "path": "knowledge/candidates/production-pilot-002/REVIEW.md",
         "blob_sha": "1dc3fed1ededefbeaa5b22668d8ea62042b9c0e0",
         "byte_size": 3566
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000054",
@@ -603,7 +656,8 @@
         "path": "knowledge/candidates/production-pilot-002/SCOPE.md",
         "blob_sha": "0203e11a7c48dfba9f3fee9e65d5cbcf98506081",
         "byte_size": 4105
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000055",
@@ -614,7 +668,8 @@
         "path": "knowledge/candidates/production-pilot-002/nl.json",
         "blob_sha": "215ad257798690b53df9038750b41d1b2fb8836d",
         "byte_size": 180158
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000056",
@@ -625,7 +680,8 @@
         "path": "knowledge/candidates/production-pilot-002/nl.manifest.json",
         "blob_sha": "c1cff17f2d1a8987c9d986246e96f1f379a189c3",
         "byte_size": 6265
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000057",
@@ -636,7 +692,8 @@
         "path": "knowledge/candidates/production-pilot-002/wi.json",
         "blob_sha": "4687f08c5057834b592a939d2a8f6a84d8023420",
         "byte_size": 187276
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000058",
@@ -647,7 +704,8 @@
         "path": "knowledge/candidates/production-pilot-002/wi.manifest.json",
         "blob_sha": "ff5e6131b3b638df4a4300ce2e7774bfe2aed4b4",
         "byte_size": 6315
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000059",
@@ -658,7 +716,8 @@
         "path": "knowledge/curriculum/README.md",
         "blob_sha": "478ab64f9f792df64fae0cf692000e24bbc33f4f",
         "byte_size": 4660
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000060",
@@ -669,7 +728,8 @@
         "path": "knowledge/curriculum/applicability-contract.json",
         "blob_sha": "04a5318b0146f41d9a81b14dc883875efe999b3e",
         "byte_size": 5557
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000061",
@@ -680,7 +740,8 @@
         "path": "knowledge/curriculum/coverage.json",
         "blob_sha": "a1e13458cccbd623b3ce80b82b0b9b4ea6ca8233",
         "byte_size": 4652
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000062",
@@ -691,7 +752,8 @@
         "path": "knowledge/curriculum/crosswalk-2006-2026.json",
         "blob_sha": "292084c7cad086b4ba444051ad9506e4b4f22c89",
         "byte_size": 89085
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000063",
@@ -702,7 +764,8 @@
         "path": "knowledge/curriculum/crosswalk-relations.json",
         "blob_sha": "d7cf804d3c58a8cf106da51a09ba6b8f9018875d",
         "byte_size": 2761
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000064",
@@ -713,7 +776,8 @@
         "path": "knowledge/curriculum/crosswalk-version-lock.json",
         "blob_sha": "e9909340cb3e778bfe7a8dc086daff07b5b9b1c5",
         "byte_size": 179215
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000065",
@@ -724,7 +788,8 @@
         "path": "knowledge/curriculum/goals-baseline-2006.json",
         "blob_sha": "f26fa0b7c3c2ba87077233d0d6edb3640d6451c8",
         "byte_size": 105851
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000066",
@@ -735,7 +800,8 @@
         "path": "knowledge/curriculum/goals-revised-2026.json",
         "blob_sha": "88a48c28a458a8424c929332166eb3784f32b503",
         "byte_size": 134574
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000067",
@@ -746,7 +812,8 @@
         "path": "knowledge/curriculum/selection-test-results.json",
         "blob_sha": "bdad3fc463d28e01f40c509633b69b604bbbcca3",
         "byte_size": 4423
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000068",
@@ -757,7 +824,8 @@
         "path": "knowledge/curriculum/source-audit.json",
         "blob_sha": "8b8e707536e1746f4a879f8408da6a943eba627d",
         "byte_size": 13133
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000069",
@@ -768,7 +836,8 @@
         "path": "knowledge/curriculum/source-versions/stb-2021-521-bijlage-1.html",
         "blob_sha": "8374992708a31531a536e3871ea36905df6ec880",
         "byte_size": 33647
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000070",
@@ -779,7 +848,8 @@
         "path": "knowledge/curriculum/source-versions/stb-2026-198-artikel-II.html",
         "blob_sha": "c3e05b5da5f50edec7392009faf61371db67356d",
         "byte_size": 107611
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000071",
@@ -790,7 +860,8 @@
         "path": "knowledge/curriculum/source-versions/underbouw-2025-nodes.json",
         "blob_sha": "258d1991a51c8856187c124588f47fc7738b9849",
         "byte_size": 435056
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000072",
@@ -801,7 +872,8 @@
         "path": "knowledge/curriculum/source-versions/underbouw-2025-paths.json",
         "blob_sha": "f2797647baf8ad80a9c65d0faacdc5c16d806a06",
         "byte_size": 60684
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000073",
@@ -812,7 +884,8 @@
         "path": "knowledge/curriculum/source-versions/underbouw-2025-source.json",
         "blob_sha": "bc4366d3a26de1acd784c317c005576db5f2eac3",
         "byte_size": 154600
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000074",
@@ -823,7 +896,8 @@
         "path": "knowledge/curriculum/sources.json",
         "blob_sha": "0868e2087ec3a0a4790190173fa0e084b3d25751",
         "byte_size": 16789
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000075",
@@ -834,7 +908,8 @@
         "path": "knowledge/curriculum/upper-secondary/README.md",
         "blob_sha": "ae16499f603744f8e6574186dfefa702e22fefba",
         "byte_size": 2031
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000076",
@@ -845,7 +920,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-manifest.json",
         "blob_sha": "8a2f6584d82619b74375ec0151f0d7b4784eafd0",
         "byte_size": 22189
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000077",
@@ -856,7 +932,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-01.json",
         "blob_sha": "63d0c516c67a5f874342df539fa4eda2127e9a5a",
         "byte_size": 5536
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000078",
@@ -867,7 +944,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-02.json",
         "blob_sha": "3b0cff2f8d6bf334becfa697655a431222946e5d",
         "byte_size": 79757
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000079",
@@ -878,7 +956,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-03.json",
         "blob_sha": "c1b52ba9f8655eae56f3252fc7a2801c46723e4f",
         "byte_size": 74387
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000080",
@@ -889,7 +968,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-04.json",
         "blob_sha": "193097e6b8a62e97229a242bd295b98de16fd999",
         "byte_size": 70521
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000081",
@@ -900,7 +980,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-05.json",
         "blob_sha": "bd6ffd37c07ca63d5e1544f91a6d96e53c1f1e0b",
         "byte_size": 48436
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000082",
@@ -911,7 +992,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-06.json",
         "blob_sha": "9788c7759e8d2c7a974572b60ece8fad505a956a",
         "byte_size": 41664
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000083",
@@ -922,7 +1004,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-07.json",
         "blob_sha": "d457af5382aae6c77708cb5e6883bb2b2d8b9bee",
         "byte_size": 56218
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000084",
@@ -933,7 +1016,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-08.json",
         "blob_sha": "2ac65460d96de12ad8e2330ae171d44b043f2b8e",
         "byte_size": 45405
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000085",
@@ -944,7 +1028,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-09.json",
         "blob_sha": "d1c1fbea335112af5ca0a13fffc7d27abf35a6e0",
         "byte_size": 63509
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000086",
@@ -955,7 +1040,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-10.json",
         "blob_sha": "8f6f72895aecb6a9baa76da3bd073c31e12b57fd",
         "byte_size": 48083
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000087",
@@ -966,7 +1052,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-11.json",
         "blob_sha": "a3ea41f71644cbaf3b8d9f9023ec903dcc4f622a",
         "byte_size": 48046
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000088",
@@ -977,7 +1064,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-12.json",
         "blob_sha": "c9e1110f6dc3c0fb2014da608a5db1fd3c991952",
         "byte_size": 59103
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000089",
@@ -988,7 +1076,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-13.json",
         "blob_sha": "998bcb45faed55bcb4110c8c3e65d96c8b134182",
         "byte_size": 1103
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000090",
@@ -999,7 +1088,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-14.json",
         "blob_sha": "b5f84476c1abdd70c3104c86c04f3db1e61843c7",
         "byte_size": 7510
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000091",
@@ -1010,7 +1100,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-15.json",
         "blob_sha": "be8cd17c9238eb538959a57e1030c6f973cf1efb",
         "byte_size": 13763
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000092",
@@ -1021,7 +1112,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-16.json",
         "blob_sha": "1b36febeb735d8fde7d49cd8c5b2f0447688f5ec",
         "byte_size": 18604
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000093",
@@ -1032,7 +1124,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-17.json",
         "blob_sha": "a6a986f17fe314b57bc48109b753e5725948d15c",
         "byte_size": 1127
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000094",
@@ -1043,7 +1136,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-18.json",
         "blob_sha": "159d1a13f4f1839a0004a77e1fb0149faab6589a",
         "byte_size": 2820
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000095",
@@ -1054,7 +1148,8 @@
         "path": "knowledge/curriculum/upper-secondary/amendment-sections/revision-19.json",
         "blob_sha": "1c944d26841d28b3d38b50dbf3a927b0062ce205",
         "byte_size": 28892
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000096",
@@ -1065,7 +1160,8 @@
         "path": "knowledge/curriculum/upper-secondary/as-is-manifest.json",
         "blob_sha": "644a87fd293c11f2c825cec520015bf96604b5a8",
         "byte_size": 93466
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000097",
@@ -1076,7 +1172,8 @@
         "path": "knowledge/curriculum/upper-secondary/coverage.json",
         "blob_sha": "5c27d2370ab2202eaa29c309d14540a5fe10e67b",
         "byte_size": 3681
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000098",
@@ -1087,7 +1184,8 @@
         "path": "knowledge/curriculum/upper-secondary/import-audit.json",
         "blob_sha": "9e1f2689a8289d14d0607f0f5da85b0db152bfa8",
         "byte_size": 1240
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000099",
@@ -1098,7 +1196,8 @@
         "path": "knowledge/curriculum/upper-secondary/renewal-source-index.json",
         "blob_sha": "7f08f895609734e45052b87769077c0e6512e80a",
         "byte_size": 10074
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000100",
@@ -1109,7 +1208,8 @@
         "path": "knowledge/curriculum/upper-secondary/revised-vmbo-math-endterms.json",
         "blob_sha": "2dd7e946b4c0ccfc7242174075ff652e5c98b653",
         "byte_size": 374613
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000101",
@@ -1120,7 +1220,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-001.json",
         "blob_sha": "e77a6bceaf9e965987111488b80847b3e9aacf99",
         "byte_size": 13853
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000102",
@@ -1131,7 +1232,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-002.json",
         "blob_sha": "fa4c45df3ab4a691d9c766089471a781b1b9b690",
         "byte_size": 16097
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000103",
@@ -1142,7 +1244,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-003.json",
         "blob_sha": "6d236f8900320e10662748c83b8c0a1c9a7317fc",
         "byte_size": 29853
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000104",
@@ -1153,7 +1256,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-004.json",
         "blob_sha": "72e7f3419ec815e3fbed182b2cdd29e605aa5d8e",
         "byte_size": 13976
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000105",
@@ -1164,7 +1268,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-005.json",
         "blob_sha": "d800e9db774dfef436883b1935aa5179fa6f8d50",
         "byte_size": 32926
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000106",
@@ -1175,7 +1280,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-006.json",
         "blob_sha": "2fb296a02d8b7b6e97fa1056470d35c0313e4749",
         "byte_size": 27193
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000107",
@@ -1186,7 +1292,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-007.json",
         "blob_sha": "b5ac712d2ddda38e4f47e9a40d6fa25d4c736c63",
         "byte_size": 23529
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000108",
@@ -1197,7 +1304,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-008.json",
         "blob_sha": "2fa0067305a16cf9c19799f5e963773a10da54d5",
         "byte_size": 21812
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000109",
@@ -1208,7 +1316,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-009.json",
         "blob_sha": "72b58397a234ec112e88cb056fd3e0f8cea72141",
         "byte_size": 12574
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000110",
@@ -1219,7 +1328,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-010.json",
         "blob_sha": "c8439d0bed2607c460279251c40e9f2fdc9a225f",
         "byte_size": 10148
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000111",
@@ -1230,7 +1340,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-011.json",
         "blob_sha": "113866b41ee3903f2c65040c6e8342a5358f9098",
         "byte_size": 17347
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000112",
@@ -1241,7 +1352,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-012.json",
         "blob_sha": "9e73ca86aa77c6e4266de5ad2c3a68e0d3e8d9a9",
         "byte_size": 16936
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000113",
@@ -1252,7 +1364,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-013.json",
         "blob_sha": "d3e04e2a75fa94f7759bff7a1634af1c147afc9d",
         "byte_size": 17172
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000114",
@@ -1263,7 +1376,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-014.json",
         "blob_sha": "3af6c8bc3b7341d19a92d0ecf3bcce8a1fe6ff05",
         "byte_size": 14460
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000115",
@@ -1274,7 +1388,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-015.json",
         "blob_sha": "6607cdbcec8d4003d0e78c50708f112a671f35f8",
         "byte_size": 16047
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000116",
@@ -1285,7 +1400,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-016.json",
         "blob_sha": "6d4aceedf2e0abec5a90b8d163469feaf018948b",
         "byte_size": 18389
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000117",
@@ -1296,7 +1412,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-017.json",
         "blob_sha": "3353b7c364a0a21b33f24032c135cec30a029c72",
         "byte_size": 12737
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000118",
@@ -1307,7 +1424,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-018.json",
         "blob_sha": "e915f0f24503dc41cff55b27a827dc39d9f0d296",
         "byte_size": 31450
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000119",
@@ -1318,7 +1436,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-019.json",
         "blob_sha": "f44fa2ed7fec36b8021213ba09b22280a4753b15",
         "byte_size": 29006
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000120",
@@ -1329,7 +1448,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-020.json",
         "blob_sha": "7bcff7694553ca3cde0982268aec988d96cd2602",
         "byte_size": 38973
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000121",
@@ -1340,7 +1460,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-021.json",
         "blob_sha": "6345d2bcaa0f2d6d3fe4a549c3c7b231b051f4e3",
         "byte_size": 34849
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000122",
@@ -1351,7 +1472,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-022.json",
         "blob_sha": "eb1bc1e314c5c12d496366602936b8e9000ec870",
         "byte_size": 38453
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000123",
@@ -1362,7 +1484,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-023.json",
         "blob_sha": "0c24b2369cc642894d97030e97ac533fe47348de",
         "byte_size": 35592
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000124",
@@ -1373,7 +1496,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-024.json",
         "blob_sha": "ad0620534a4122f40ec53af8cf0fa692338c9071",
         "byte_size": 20348
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000125",
@@ -1384,7 +1508,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-025.json",
         "blob_sha": "5be49c08ce3c393b873cc4e6cfea971a93a8792c",
         "byte_size": 24888
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000126",
@@ -1395,7 +1520,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-026.json",
         "blob_sha": "0c2ff18d6696d8e61d53a6b62e6b3316fdbe53cc",
         "byte_size": 58784
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000127",
@@ -1406,7 +1532,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-027.json",
         "blob_sha": "c5e82626de1fd05ed24da9641da2ae2b2dec4268",
         "byte_size": 21892
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000128",
@@ -1417,7 +1544,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-028.json",
         "blob_sha": "2102813d54f0f658daa96e35c54b32dd5f610236",
         "byte_size": 21345
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000129",
@@ -1428,7 +1556,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-029.json",
         "blob_sha": "08a344dcf9bc1d3048245402f05947e7a028ab45",
         "byte_size": 34211
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000130",
@@ -1439,7 +1568,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-030.json",
         "blob_sha": "1c67576829ba78c9ea35fbb1e61774f59b139b87",
         "byte_size": 32358
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000131",
@@ -1450,7 +1580,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-031.json",
         "blob_sha": "06f64cf7463b9351ee9a9d85037e8599151be9e5",
         "byte_size": 15897
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000132",
@@ -1461,7 +1592,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-032.json",
         "blob_sha": "73b255edab0528194479f3abf6fd4f7166aba655",
         "byte_size": 21920
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000133",
@@ -1472,7 +1604,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-033.json",
         "blob_sha": "961fa58d02119f1c8d40b552ed672c472f18e2c8",
         "byte_size": 19146
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000134",
@@ -1483,7 +1616,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-034.json",
         "blob_sha": "e14d627a3959e8c0564820257dbdcf56246e52db",
         "byte_size": 37385
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000135",
@@ -1494,7 +1628,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-035.json",
         "blob_sha": "c46cf967a5b9056076e27fb331c09505e130811e",
         "byte_size": 35290
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000136",
@@ -1505,7 +1640,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-036.json",
         "blob_sha": "d1789314df3464cf4c88efdd0946b51cb91371d4",
         "byte_size": 20782
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000137",
@@ -1516,7 +1652,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-037.json",
         "blob_sha": "eb29a951287b1c09cde1905a0ad5f7ee7a120eaf",
         "byte_size": 17201
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000138",
@@ -1527,7 +1664,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-038.json",
         "blob_sha": "7d6358b557685de0554c224a4aff8a888d9f1843",
         "byte_size": 11336
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000139",
@@ -1538,7 +1676,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-039.json",
         "blob_sha": "019e0abf34bc25c2163e0bc0a4b9720a02c9f100",
         "byte_size": 8878
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000140",
@@ -1549,7 +1688,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-040.json",
         "blob_sha": "20e1fed6f0a29f4373f7d71dcec28aef140343d6",
         "byte_size": 9253
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000141",
@@ -1560,7 +1700,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-041.json",
         "blob_sha": "5452573c1350f4c75eec364abd554967d4876ef4",
         "byte_size": 11368
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000142",
@@ -1571,7 +1712,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-042.json",
         "blob_sha": "fd85b2a08a2d6e1e2ca3e90b13bec3b00fb8cbb9",
         "byte_size": 11339
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000143",
@@ -1582,7 +1724,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-043.json",
         "blob_sha": "1f4eaaa51ca806e5c61c1609c1bd1c7723e84494",
         "byte_size": 13252
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000144",
@@ -1593,7 +1736,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-044.json",
         "blob_sha": "ac0f4e1d71ef20aa12999c17b99682283f2b2f9f",
         "byte_size": 11977
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000145",
@@ -1604,7 +1748,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-045.json",
         "blob_sha": "e07a86ea0b2323cfb1c5c13f63b55a1705334a0d",
         "byte_size": 11632
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000146",
@@ -1615,7 +1760,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-046.json",
         "blob_sha": "b590cc1b3e0fb88b8278f863039a37a158c159da",
         "byte_size": 10682
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000147",
@@ -1626,7 +1772,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-047.json",
         "blob_sha": "61f5c83bc0817f6795271a612c28adc7ab1a6acc",
         "byte_size": 10776
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000148",
@@ -1637,7 +1784,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-048.json",
         "blob_sha": "82c2d92e70076d4d5b378279a67b8cd21817c795",
         "byte_size": 10747
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000149",
@@ -1648,7 +1796,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-049.json",
         "blob_sha": "d2319d90a3b929b05244d429473ab7dd0226b1b4",
         "byte_size": 7593
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000150",
@@ -1659,7 +1808,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-050.json",
         "blob_sha": "4d5c9b5e52f0ba32cba7bdf7613f587345b6f9c3",
         "byte_size": 7621
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000151",
@@ -1670,7 +1820,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-051.json",
         "blob_sha": "1892f7a29748e11ba4ee1ef0bdcef6808b7fa56a",
         "byte_size": 7625
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000152",
@@ -1681,7 +1832,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-052.json",
         "blob_sha": "72c19c3546a59a546c7f74a41a70c82e811a7782",
         "byte_size": 7653
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000153",
@@ -1692,7 +1844,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-053.json",
         "blob_sha": "41da7440f753c37c11f98fd29b446281d3f01db6",
         "byte_size": 7641
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000154",
@@ -1703,7 +1856,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-054.json",
         "blob_sha": "c3233f972e5bc2ad5c3f240949d6448c425f37c9",
         "byte_size": 7669
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000155",
@@ -1714,7 +1868,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-055.json",
         "blob_sha": "6ac28f0ed2775fff44b9110f4733c9b8f0f8bb24",
         "byte_size": 11636
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000156",
@@ -1725,7 +1880,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-056.json",
         "blob_sha": "472b9e3fca29e7824102331868ae8e8362083123",
         "byte_size": 13181
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000157",
@@ -1736,7 +1892,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-057.json",
         "blob_sha": "741a5272b7b36db708eb87b33fae198aef3cc5c0",
         "byte_size": 21387
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000158",
@@ -1747,7 +1904,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-058.json",
         "blob_sha": "5eb8e67a0b7f6da7bcf7eaccc67d8f9ce361f358",
         "byte_size": 18905
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000159",
@@ -1758,7 +1916,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-059.json",
         "blob_sha": "58dcabf2981fe96a02b7208a9fdfe6395d7781a9",
         "byte_size": 42800
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000160",
@@ -1769,7 +1928,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-060.json",
         "blob_sha": "2c6463b99f2975c57ecf3d9c8bc575043cfe6dbe",
         "byte_size": 41603
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000161",
@@ -1780,7 +1940,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-061.json",
         "blob_sha": "b8ea07ad8ea10c886f99b0e66d940e37f41b9f87",
         "byte_size": 42308
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000162",
@@ -1791,7 +1952,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-062.json",
         "blob_sha": "00afdec0dffe9de6e889482ba78a9b56b779d07b",
         "byte_size": 39093
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000163",
@@ -1802,7 +1964,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/hv-introduction.json",
         "blob_sha": "9e9bb1670e8c0c383b3969f301f98ec1e661f3f5",
         "byte_size": 9849
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000164",
@@ -1813,7 +1976,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/law-articles.json",
         "blob_sha": "1c02d98f1bfc5409bc1b7b65909482804cfaf99e",
         "byte_size": 36814
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000165",
@@ -1824,7 +1988,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-0.json",
         "blob_sha": "24ce4e86d69a07f00364cf62b8082682760f75a5",
         "byte_size": 6488
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000166",
@@ -1835,7 +2000,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-1.json",
         "blob_sha": "eee3b03f898046858d97d0974a0681d635aa8abb",
         "byte_size": 23162
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000167",
@@ -1846,7 +2012,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-10.json",
         "blob_sha": "bc9f8c605f26da496fa0ad1d757e66d8d1892af4",
         "byte_size": 28412
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000168",
@@ -1857,7 +2024,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-11.json",
         "blob_sha": "630a14765680274c01509818e29121a0c360ed02",
         "byte_size": 7575
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000169",
@@ -1868,7 +2036,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-12.json",
         "blob_sha": "ef31750c990280affa4e9f6685e8efaa4713582c",
         "byte_size": 16531
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000170",
@@ -1879,7 +2048,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-13.json",
         "blob_sha": "beab19c1864c44f6a1960ce47e78ca486a7322e4",
         "byte_size": 21015
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000171",
@@ -1890,7 +2060,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-14.json",
         "blob_sha": "e25fa4fec32814b597937d39e940c9c8cfa3245a",
         "byte_size": 31917
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000172",
@@ -1901,7 +2072,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-15.json",
         "blob_sha": "978f70874965a949d9b1f20f59c62a034e8a3dd7",
         "byte_size": 23619
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000173",
@@ -1912,7 +2084,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-16.json",
         "blob_sha": "6c3887d23cabf8eb0d2f5dd5d7f1efc6e4febf15",
         "byte_size": 27800
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000174",
@@ -1923,7 +2096,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-17.json",
         "blob_sha": "25ac4ee04083523e5937b0b34d3ea9c96dba5d5b",
         "byte_size": 43838
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000175",
@@ -1934,7 +2108,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-18.json",
         "blob_sha": "34766e3c81912829be576380cdf6ffbf4fde7988",
         "byte_size": 37907
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000176",
@@ -1945,7 +2120,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-19.json",
         "blob_sha": "a86a2272c7247b418d5dddc341ab688ca4a5b4b7",
         "byte_size": 18766
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000177",
@@ -1956,7 +2132,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-2.json",
         "blob_sha": "7144905ccc94c243dd6d8da507c7dc708fc0e7d5",
         "byte_size": 18769
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000178",
@@ -1967,7 +2144,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-20.json",
         "blob_sha": "963a50f8b76693ab35edce0b424978cf06e70a78",
         "byte_size": 15408
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000179",
@@ -1978,7 +2156,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-21.json",
         "blob_sha": "c4cc5ff7c841f23a4726b98afd8220499a9b0b95",
         "byte_size": 13229
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000180",
@@ -1989,7 +2168,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-22.json",
         "blob_sha": "1f19fd7acd9d31f75d898d8d0ff96f1f779d9046",
         "byte_size": 13509
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000181",
@@ -2000,7 +2180,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-23.json",
         "blob_sha": "8374485796d27ff40237b428c592d590294c5fe2",
         "byte_size": 14556
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000182",
@@ -2011,7 +2192,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-3.json",
         "blob_sha": "abcb33e5f50329b2e257cbe08a02982ebe485338",
         "byte_size": 18379
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000183",
@@ -2022,7 +2204,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-4.json",
         "blob_sha": "cfae279741506c16ed652800d002f55410b0dfb8",
         "byte_size": 27787
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000184",
@@ -2033,7 +2216,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-5.json",
         "blob_sha": "86b545474819e60198c99aec3b1cec861644536c",
         "byte_size": 18772
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000185",
@@ -2044,7 +2228,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-52.json",
         "blob_sha": "5b2ba10203c5923f95359ca34576e6ea3aa75ebd",
         "byte_size": 18402
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000186",
@@ -2055,7 +2240,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-53.json",
         "blob_sha": "9603745c0e64ffab4cf1366ac30526cfe421f1b3",
         "byte_size": 53199
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000187",
@@ -2066,7 +2252,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-54.json",
         "blob_sha": "37b91f2fb3a4e7a38af67e236e7c0735d91ea882",
         "byte_size": 53078
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000188",
@@ -2077,7 +2264,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-55-1.json",
         "blob_sha": "9fb445d99ebc5c1af04018094febb9ca13a6f996",
         "byte_size": 47607
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000189",
@@ -2088,7 +2276,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-55.json",
         "blob_sha": "012036c04b576d95e2f384476f2275f6e922f008",
         "byte_size": 49418
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000190",
@@ -2099,7 +2288,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-56.json",
         "blob_sha": "fe92d1e9a86326bc2ea704cf9e4065d82a487fb8",
         "byte_size": 69106
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000191",
@@ -2110,7 +2300,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-57.json",
         "blob_sha": "85b3f586994f30bd8ac36399011130793775dc05",
         "byte_size": 54662
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000192",
@@ -2121,7 +2312,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-58.json",
         "blob_sha": "2bc753cf9342f8cd99150363b02f980b1175d624",
         "byte_size": 73618
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000193",
@@ -2132,7 +2324,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-59.json",
         "blob_sha": "44aa99efc7e6b730cc4bf4e5f6643d9f39941d0f",
         "byte_size": 70066
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000194",
@@ -2143,7 +2336,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-6.json",
         "blob_sha": "07c9cfbc315b5d269f067489e14d1a3882a67f5a",
         "byte_size": 18765
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000195",
@@ -2154,7 +2348,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-60.json",
         "blob_sha": "25e25eade0453b1721837c8580cb7169e8e893cb",
         "byte_size": 52653
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000196",
@@ -2165,7 +2360,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-61.json",
         "blob_sha": "7218ef324d3057375d16cb370a6343d225d611a0",
         "byte_size": 52323
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000197",
@@ -2176,7 +2372,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-62.json",
         "blob_sha": "bf6f77e1dd09107bd0a5fbbf0bfea978ba210e47",
         "byte_size": 53163
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000198",
@@ -2187,7 +2384,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-63.json",
         "blob_sha": "46e45f90e76e6327675b7923ca54e2f8992e0877",
         "byte_size": 21494
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000199",
@@ -2198,7 +2396,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-64.json",
         "blob_sha": "e2ff439672d8a1ad14a9c7a455ae6dca71871ab1",
         "byte_size": 22700
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000200",
@@ -2209,7 +2408,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-65.json",
         "blob_sha": "687dc21c088e524ac9efd4f39fae5f64dc8762e9",
         "byte_size": 23614
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000201",
@@ -2220,7 +2420,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-66.json",
         "blob_sha": "f5288a355e2fd5dee5db824c50ac17fd8c50bead",
         "byte_size": 23446
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000202",
@@ -2231,7 +2432,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-67.json",
         "blob_sha": "4c5dd4de4101809f1156219580516b38a22e4cb5",
         "byte_size": 22778
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000203",
@@ -2242,7 +2444,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-68.json",
         "blob_sha": "a18e7d26fe0cc105b0c060457ba00a2110e75ed1",
         "byte_size": 22640
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000204",
@@ -2253,7 +2456,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-69.json",
         "blob_sha": "b27a157db30aa0cfbf944a78d7dd1c8d5ba103cf",
         "byte_size": 23194
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000205",
@@ -2264,7 +2468,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-7.json",
         "blob_sha": "87e195fcf07515dc0e1ec188cefa17e50b4f727b",
         "byte_size": 17733
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000206",
@@ -2275,7 +2480,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-70.json",
         "blob_sha": "75ef191df3c7bc3fb8b6a5a31062c77a29682de9",
         "byte_size": 22370
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000207",
@@ -2286,7 +2492,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-71.json",
         "blob_sha": "7eacdbbbc9c3fd48def2036a1b55264e84913c63",
         "byte_size": 22986
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000208",
@@ -2297,7 +2504,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-72.json",
         "blob_sha": "cef82357241cb4eeb5425b5451c6cb362825eafe",
         "byte_size": 23912
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000209",
@@ -2308,7 +2516,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-73.json",
         "blob_sha": "723587c6e53fd71199cb9592fd5e5bee775f745d",
         "byte_size": 22986
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000210",
@@ -2319,7 +2528,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-74.json",
         "blob_sha": "1774c6c15a013b0d69f4ed2444aa8502a6543d59",
         "byte_size": 22976
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000211",
@@ -2330,7 +2540,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-75.json",
         "blob_sha": "63f0d4d1f623b6718cb497b649b66ddf811f6fa9",
         "byte_size": 23942
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000212",
@@ -2341,7 +2552,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-76.json",
         "blob_sha": "4562cec3a495ca14f2a47ce8f3c6d1a9c9a7a1cc",
         "byte_size": 23626
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000213",
@@ -2352,7 +2564,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-8-variant-2.json",
         "blob_sha": "a6c4e81739ec631fe66bb783a9ace639cc2b4502",
         "byte_size": 20650
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000214",
@@ -2363,7 +2576,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-8.json",
         "blob_sha": "ed9b76e41d25df94fd62709c5182cb9ac24e02b0",
         "byte_size": 21015
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000215",
@@ -2374,7 +2588,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-2-9.json",
         "blob_sha": "296ef1886cf79974e7999d86e6572ef95ded215a",
         "byte_size": 17112
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000216",
@@ -2385,7 +2600,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-introduction.json",
         "blob_sha": "c76c6b85a022c0d84832c639307b04f37b5bb89c",
         "byte_size": 19051
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000217",
@@ -2396,7 +2612,8 @@
         "path": "knowledge/curriculum/upper-secondary/source-sections/vmbo-lob-tl.json",
         "blob_sha": "cf7ce6ee8bfde0780a52beabcc0bd2f9af10b7aa",
         "byte_size": 10839
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000218",
@@ -2407,7 +2624,8 @@
         "path": "knowledge/curriculum/upper-secondary/transition-register.json",
         "blob_sha": "a36d1c4017f551a3e27247bb677be8da1d672229",
         "byte_size": 2753
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000219",
@@ -2418,7 +2636,8 @@
         "path": "knowledge/curriculum/version-lock-test-results.json",
         "blob_sha": "c0db565ac5ae31f17794a68c867ca4e6a0379e87",
         "byte_size": 1783
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000220",
@@ -2429,7 +2648,8 @@
         "path": "knowledge/curriculum/views.json",
         "blob_sha": "c2f6135455a9ad6bfffcc06ab496c6b6e537aa28",
         "byte_size": 4167
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000221",
@@ -2440,7 +2660,8 @@
         "path": "knowledge/curriculum/vocational-electives/README.md",
         "blob_sha": "a4eca3065db096d009de11707e8dfbdd4a7c92f1",
         "byte_size": 822
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000222",
@@ -2451,7 +2672,8 @@
         "path": "knowledge/curriculum/vocational-electives/manifest.json",
         "blob_sha": "32711ef520ad139ebb8856c73e1bb0139442412d",
         "byte_size": 142477
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000223",
@@ -2462,7 +2684,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel1.json",
         "blob_sha": "0cb55bccc4477d7d105958e67d7016e082aac5d6",
         "byte_size": 5695
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000224",
@@ -2473,7 +2696,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel2.json",
         "blob_sha": "5b2cbf7522054cff9133e6c87f5594f18415f8c6",
         "byte_size": 4424
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000225",
@@ -2484,7 +2708,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel3.json",
         "blob_sha": "946cd5b1d290a9115280f061a7c89c6fc3da7559",
         "byte_size": 5444
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000226",
@@ -2495,7 +2720,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel4.json",
         "blob_sha": "552e0f3fab90e521d2e518cff73fc20d105802bf",
         "byte_size": 5635
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000227",
@@ -2506,7 +2732,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel5.json",
         "blob_sha": "39f674298519661dc430c7a871d615be1c97a433",
         "byte_size": 5492
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000228",
@@ -2517,7 +2744,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel6.json",
         "blob_sha": "6962718b347102f8ae31bf1f6b93f7be64716bee",
         "byte_size": 3983
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000229",
@@ -2528,7 +2756,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel6a_1.json",
         "blob_sha": "1983d2cf501f42974e387efdeebef1c020a09c60",
         "byte_size": 4047
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000230",
@@ -2539,7 +2768,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel6a_2.json",
         "blob_sha": "646d2ed4c2c8920a4070146f7b601387e81ad7d3",
         "byte_size": 4107
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000231",
@@ -2550,7 +2780,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel7.json",
         "blob_sha": "cf4fa002402d7aafd4994f877451bb845023b1e6",
         "byte_size": 3736
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000232",
@@ -2561,7 +2792,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Artikel8.json",
         "blob_sha": "f22c5a154d6cc29ba8a946ecc89ec9b0ab5523c8",
         "byte_size": 4233
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000233",
@@ -2572,7 +2804,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage1.json",
         "blob_sha": "6ead0b04ded68b80fc6698fd90052ee494f658e8",
         "byte_size": 3918
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000234",
@@ -2583,7 +2816,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage1_Divisie.json",
         "blob_sha": "8cf3f96ee9d9b9445c3fec44ddb9b2fee78883f2",
         "byte_size": 867
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000235",
@@ -2594,7 +2828,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage1_Divisie_Divisie_1.json",
         "blob_sha": "6dc63e9a3ac0bd313c8f7777f13ce04399137332",
         "byte_size": 1088
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000236",
@@ -2605,7 +2840,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage1_Divisie_Divisie_2.json",
         "blob_sha": "2ba515f2299ab9f434bdabef29bcfe16fed43081",
         "byte_size": 11622
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000237",
@@ -2616,7 +2852,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage1_Divisie_Divisie_3.json",
         "blob_sha": "fa51fe8330ca45db9838fde88d22e211d64b7fe1",
         "byte_size": 3718
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000238",
@@ -2627,7 +2864,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage2.json",
         "blob_sha": "781bef921e9a0d290651987408db56aef6304356",
         "byte_size": 3918
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000239",
@@ -2638,7 +2876,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage2_Divisie.json",
         "blob_sha": "2323f5fcfb091c1a09977719b391387b2139b87a",
         "byte_size": 18773
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000240",
@@ -2649,7 +2888,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3.json",
         "blob_sha": "d75620d11e9fc8a3b45fa39ff4eb3ae92ef5053e",
         "byte_size": 3881
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000241",
@@ -2660,7 +2900,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie.json",
         "blob_sha": "ade48947f9592142ffc3b2efa1210cecbbdcce6a",
         "byte_size": 799
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000242",
@@ -2671,7 +2912,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie.json",
         "blob_sha": "9fdcb4c649321d2cb852c9899b72756a25db6e5c",
         "byte_size": 1504
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000243",
@@ -2682,7 +2924,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1.json",
         "blob_sha": "509221f40825882d37463e5a732acd87b9fd282b",
         "byte_size": 21362
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000244",
@@ -2693,7 +2936,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.10.json",
         "blob_sha": "c4561d299013f90917e8b8aa13a8249728184cf8",
         "byte_size": 21985
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000245",
@@ -2704,7 +2948,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.11.json",
         "blob_sha": "fdb44de1c1f43abd74517589d38e04df78b43900",
         "byte_size": 25874
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000246",
@@ -2715,7 +2960,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.12.json",
         "blob_sha": "3c198a14fe6fb9387ca2eeb5f855c9e8b83ac572",
         "byte_size": 21631
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000247",
@@ -2726,7 +2972,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.13.json",
         "blob_sha": "4cd5362acd0da6576523455b5f3ce7111ad4b36a",
         "byte_size": 14777
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000248",
@@ -2737,7 +2984,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.14.json",
         "blob_sha": "5d476b7ea40d629aff51ab137af17751b2f0642b",
         "byte_size": 23136
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000249",
@@ -2748,7 +2996,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.15.json",
         "blob_sha": "13ca240f4d81ce9e964818d1a779c62a9b09651a",
         "byte_size": 23592
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000250",
@@ -2759,7 +3008,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.16.json",
         "blob_sha": "17b235f89a6b16ab77beda241e0099a94d9fc2b2",
         "byte_size": 27718
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000251",
@@ -2770,7 +3020,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.17.json",
         "blob_sha": "721d9734ad63e4224c3431c27ce1c82bbd5f1d19",
         "byte_size": 29008
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000252",
@@ -2781,7 +3032,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.18.json",
         "blob_sha": "7498ad37ea729dd3babc310187557d6a2d3ff214",
         "byte_size": 24649
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000253",
@@ -2792,7 +3044,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.19.json",
         "blob_sha": "34c116bbbd71cc56d36e63b7841f53ecf6e9320e",
         "byte_size": 26988
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000254",
@@ -2803,7 +3056,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.2.json",
         "blob_sha": "a5a579598f842dcb69f47e1705f8dc251665311e",
         "byte_size": 21760
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000255",
@@ -2814,7 +3068,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.20.json",
         "blob_sha": "fc74e166a2999ec20bafc28760a07febc1202c2a",
         "byte_size": 19700
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000256",
@@ -2825,7 +3080,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.21.json",
         "blob_sha": "2c5f6e61ea6cfaee6dd9361b1715355c28ebfa9e",
         "byte_size": 20483
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000257",
@@ -2836,7 +3092,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.22.json",
         "blob_sha": "389ed8b5bd0a2ebd72f1bf9657cb72582d3253ac",
         "byte_size": 19371
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000258",
@@ -2847,7 +3104,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.23.json",
         "blob_sha": "620c37fe29545ad547c68287845a8dbe44514438",
         "byte_size": 31586
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000259",
@@ -2858,7 +3116,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.24.json",
         "blob_sha": "8d493b57da4e4936b48aad632a3d6aed4c3d4695",
         "byte_size": 12008
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000260",
@@ -2869,7 +3128,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.25.json",
         "blob_sha": "4938e0e5412116e4d6804e1d969dc9d3dc9edba6",
         "byte_size": 23200
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000261",
@@ -2880,7 +3140,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.26.json",
         "blob_sha": "5787cce142c94d3aef1806893ccf45d575fd1fac",
         "byte_size": 20028
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000262",
@@ -2891,7 +3152,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.27.json",
         "blob_sha": "71e54dc722186f16f3b39f105937e894d96223d4",
         "byte_size": 27657
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000263",
@@ -2902,7 +3164,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.28.json",
         "blob_sha": "7d1ff15bd25088491797cdfab8e7aa799605160f",
         "byte_size": 24615
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000264",
@@ -2913,7 +3176,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.29.json",
         "blob_sha": "ca3256e96d4b8d09d3cf6a1cbd5b972092a4f737",
         "byte_size": 23571
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000265",
@@ -2924,7 +3188,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.3.json",
         "blob_sha": "b5d372cfb2b452bc110f2bd3ceda2bcfb558dae8",
         "byte_size": 11166
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000266",
@@ -2935,7 +3200,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.4.json",
         "blob_sha": "95f9dfd3f9e9c80fcda7f438d5690ce0841da321",
         "byte_size": 18837
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000267",
@@ -2946,7 +3212,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.5.json",
         "blob_sha": "7325d04209e98ef06a5357b7f146a77e6721706b",
         "byte_size": 17365
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000268",
@@ -2957,7 +3224,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.6.json",
         "blob_sha": "03a359147e3c5cd4ff14b896694f51e993beee39",
         "byte_size": 19030
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000269",
@@ -2968,7 +3236,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.7.json",
         "blob_sha": "c2b84f13a80b24acaba42f56a108370baebe6b49",
         "byte_size": 25508
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000270",
@@ -2979,7 +3248,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.8.json",
         "blob_sha": "f7f245d04b581028b7d33e13591f8f963d7a2f84",
         "byte_size": 23537
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000271",
@@ -2990,7 +3260,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie1.1_Divisie1.9.json",
         "blob_sha": "3d92027aa4dbd7f46bee40578542834355f3ecd0",
         "byte_size": 17246
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000272",
@@ -3001,7 +3272,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10.json",
         "blob_sha": "a70ea4fc5b7df137b009469632b5b3ee965b7987",
         "byte_size": 919
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000273",
@@ -3012,7 +3284,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie.json",
         "blob_sha": "e520502d09fe7e3cfd05041d973de6435bc0e35b",
         "byte_size": 17542
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000274",
@@ -3023,7 +3296,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.1.json",
         "blob_sha": "d31a9c01ccf620d26a4061b52729dfe2867a08eb",
         "byte_size": 20451
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000275",
@@ -3034,7 +3308,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.10.json",
         "blob_sha": "2eefc0a14f9b63013acc759916917d07d063f389",
         "byte_size": 37520
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000276",
@@ -3045,7 +3320,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.11.json",
         "blob_sha": "1114480040e69aae4ce60a34f0135909344027de",
         "byte_size": 27528
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000277",
@@ -3056,7 +3332,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.12.json",
         "blob_sha": "98e8c0824011239d2014945d6ac96521cd612155",
         "byte_size": 34495
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000278",
@@ -3067,7 +3344,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.13.json",
         "blob_sha": "9e76af69baa0d9cc480d7fda70ae3cda9d7a0af1",
         "byte_size": 27506
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000279",
@@ -3078,7 +3356,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.14.json",
         "blob_sha": "51042dad331b87d5fea1b97721aa9d024c4c6ea0",
         "byte_size": 21631
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000280",
@@ -3089,7 +3368,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.15.json",
         "blob_sha": "aa0aea795e2836794da446a29c8b4d0033aa7bdd",
         "byte_size": 25731
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000281",
@@ -3100,7 +3380,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.16.json",
         "blob_sha": "b6a16a5647594fa4be8832b4e8c60ddedcb7563c",
         "byte_size": 16393
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000282",
@@ -3111,7 +3392,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.2.json",
         "blob_sha": "8faa40ca34a50e7db414377d27f0e27aa4706824",
         "byte_size": 16381
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000283",
@@ -3122,7 +3404,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.3.json",
         "blob_sha": "265b29629cac8440b365e95c5bc871b8c09c9355",
         "byte_size": 12980
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000284",
@@ -3133,7 +3416,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.5.json",
         "blob_sha": "81ff8e1acb7df695acf5dd9e5ae7cde04a942a73",
         "byte_size": 18626
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000285",
@@ -3144,7 +3428,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.6.json",
         "blob_sha": "512d56f6bdc41a925df5d2f0f7438724e8b258bf",
         "byte_size": 19353
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000286",
@@ -3155,7 +3440,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.7.json",
         "blob_sha": "1496a6512bcbe4bd6a4f977ed37e85eb142608db",
         "byte_size": 19221
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000287",
@@ -3166,7 +3452,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.8.json",
         "blob_sha": "5aa76a42461ced82a7c5284a79219444185c8026",
         "byte_size": 23815
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000288",
@@ -3177,7 +3464,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie10_Divisie10.9.json",
         "blob_sha": "447f6510c509a4910a0a05784147637b124a9d41",
         "byte_size": 27432
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000289",
@@ -3188,7 +3476,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2.json",
         "blob_sha": "2c33e98a8e532a589cb1d044410c4a5aaa77a8a1",
         "byte_size": 928
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000290",
@@ -3199,7 +3488,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.1.json",
         "blob_sha": "64e18250d21f394c968cf8210f9476bb033159a2",
         "byte_size": 20840
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000291",
@@ -3210,7 +3500,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.10.json",
         "blob_sha": "bcb74eab9b20770939cacebb15d0f41be946a8d8",
         "byte_size": 38903
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000292",
@@ -3221,7 +3512,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.11.json",
         "blob_sha": "b4cfd379fc7fa4be879c038f67042d731b27b8cb",
         "byte_size": 18884
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000293",
@@ -3232,7 +3524,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.12.json",
         "blob_sha": "bde4daa6ef6718550d27e8a4602ea28c21c9f1d5",
         "byte_size": 24184
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000294",
@@ -3243,7 +3536,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.13.json",
         "blob_sha": "1760eca0f5429d150eed211aeb22a95b9f1d924f",
         "byte_size": 26801
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000295",
@@ -3254,7 +3548,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.14.json",
         "blob_sha": "65a7f207269f89d2c1253f92c8f0fa8509f52b03",
         "byte_size": 21109
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000296",
@@ -3265,7 +3560,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.15.json",
         "blob_sha": "71d507ecd76dce940e280626af4f643984cdefd5",
         "byte_size": 14166
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000297",
@@ -3276,7 +3572,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.16.json",
         "blob_sha": "273b160106ecb88b981606daf08519950a2573fa",
         "byte_size": 12828
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000298",
@@ -3287,7 +3584,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.17.json",
         "blob_sha": "78353c9fd34f9374fa702e54f632972b8d0a1e1b",
         "byte_size": 26362
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000299",
@@ -3298,7 +3596,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.18.json",
         "blob_sha": "36114201d0a01a2d544e020dfdfd4ce68b77bc33",
         "byte_size": 19606
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000300",
@@ -3309,7 +3608,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.19.json",
         "blob_sha": "fcabbf28b30d6c00fb3f314e4b9503b1dc6ad9e7",
         "byte_size": 23626
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000301",
@@ -3320,7 +3620,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.2.json",
         "blob_sha": "06bcceff3c56539c884f2d536c6475742b5b5c81",
         "byte_size": 13779
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000302",
@@ -3331,7 +3632,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.20.json",
         "blob_sha": "b043fbc47b09812dd5caf48ffb2382daeb98e8b2",
         "byte_size": 41311
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000303",
@@ -3342,7 +3644,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.21.json",
         "blob_sha": "0eb2c90798dd33a49c8379fc86c86a1b7113608e",
         "byte_size": 18757
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000304",
@@ -3353,7 +3656,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.22.json",
         "blob_sha": "a53c9f52f1d850b31db0e4e1c279e50ccd5f7c81",
         "byte_size": 26282
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000305",
@@ -3364,7 +3668,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.23.json",
         "blob_sha": "fb7eaf88e52dbc556b05c0beb3777939b8a9a506",
         "byte_size": 22238
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000306",
@@ -3375,7 +3680,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.24.json",
         "blob_sha": "1bd402c89a9044daa7b932a63313235653585311",
         "byte_size": 14227
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000307",
@@ -3386,7 +3692,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.25.json",
         "blob_sha": "02395eb6d030a4528a163ef95012f5203e0f0fd1",
         "byte_size": 21787
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000308",
@@ -3397,7 +3704,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.26.json",
         "blob_sha": "9ac5845af1b74e68dc98cd8a9daffb4d2ae05927",
         "byte_size": 20190
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000309",
@@ -3408,7 +3716,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.27.json",
         "blob_sha": "d4c1320b43bf7228104425999c264b48bbc4e40c",
         "byte_size": 18191
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000310",
@@ -3419,7 +3728,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.28.json",
         "blob_sha": "a5fd08ef24aaf0a9ffbfa2cccf827a02b049f806",
         "byte_size": 12739
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000311",
@@ -3430,7 +3740,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.29.json",
         "blob_sha": "fad4af65e1a7a01e55d6c4973c980d85e912686f",
         "byte_size": 22712
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000312",
@@ -3441,7 +3752,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.3.json",
         "blob_sha": "2c5841950c09dbf90a0d2b1b1e5db5c43741b957",
         "byte_size": 22911
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000313",
@@ -3452,7 +3764,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.4.json",
         "blob_sha": "d9ea708d23a2aafb4393d746151da8b4469b16ec",
         "byte_size": 18238
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000314",
@@ -3463,7 +3776,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.5.json",
         "blob_sha": "4a7dde225a6f57c2cac3a3f5e0d2a7a0e9251890",
         "byte_size": 28631
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000315",
@@ -3474,7 +3788,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.6.json",
         "blob_sha": "02f2e250c82bb7b4a45fb6ed4a87d4596dad1416",
         "byte_size": 28435
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000316",
@@ -3485,7 +3800,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.7.json",
         "blob_sha": "b6fc0f1c4448fa4f40a9ab81f19b88196188c378",
         "byte_size": 31489
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000317",
@@ -3496,7 +3812,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.8.json",
         "blob_sha": "f931e74fac110148d7f627db51090b63e5f4bb00",
         "byte_size": 23988
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000318",
@@ -3507,7 +3824,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie2_Divisie2.9.json",
         "blob_sha": "55f68589be34e549a2efae91b5b8d5882cabaff8",
         "byte_size": 38703
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000319",
@@ -3518,7 +3836,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3.json",
         "blob_sha": "75154aeae274dd83f8733b6a14521b5ba4a436e0",
         "byte_size": 895
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000320",
@@ -3529,7 +3848,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.1.json",
         "blob_sha": "1d4f348b70df407029bd81ab87a71fa9a82729c5",
         "byte_size": 15978
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000321",
@@ -3540,7 +3860,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.10.json",
         "blob_sha": "13829782385d6c34bd32514ae78ef6c25b72e051",
         "byte_size": 24418
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000322",
@@ -3551,7 +3872,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.11.json",
         "blob_sha": "46a29c3bae4b4e220118ab4b32dda04a0ca3f2c3",
         "byte_size": 20313
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000323",
@@ -3562,7 +3884,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.12.json",
         "blob_sha": "c2476d4012c5e786a1c3aa985db0d2bf7c677814",
         "byte_size": 27081
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000324",
@@ -3573,7 +3896,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.13.json",
         "blob_sha": "592f65ab3b4906484ed5be1e35b0ad2a4a3e9b64",
         "byte_size": 24809
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000325",
@@ -3584,7 +3908,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.14.json",
         "blob_sha": "056b30dcf38070230994f85d1bcafe0c6afd83b5",
         "byte_size": 16586
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000326",
@@ -3595,7 +3920,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.15.json",
         "blob_sha": "b3daa67a1662550ba641b91d5722b5b4b5315412",
         "byte_size": 29255
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000327",
@@ -3606,7 +3932,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.16.json",
         "blob_sha": "7fbd332a3471487aeda95c53aace88e1795689c9",
         "byte_size": 20767
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000328",
@@ -3617,7 +3944,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.17.json",
         "blob_sha": "a482d297493bb0f658cc72680450ddfb0beaafac",
         "byte_size": 32112
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000329",
@@ -3628,7 +3956,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.2.json",
         "blob_sha": "4520f19ed4ea272241de30eb515e78776620a693",
         "byte_size": 16103
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000330",
@@ -3639,7 +3968,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.3.json",
         "blob_sha": "a5e40cac19ce3595911133b7926a6c2027c13133",
         "byte_size": 21017
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000331",
@@ -3650,7 +3980,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.4.json",
         "blob_sha": "0f44885ea5c9d69b5ad453cc488264dfc3011275",
         "byte_size": 15103
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000332",
@@ -3661,7 +3992,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.5.json",
         "blob_sha": "cd3c939b26198fb8764717c10b9890203d580a29",
         "byte_size": 19441
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000333",
@@ -3672,7 +4004,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.6.json",
         "blob_sha": "67720d0a8e1b30d28ba1ca9811b1f853a2d2bfe9",
         "byte_size": 18122
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000334",
@@ -3683,7 +4016,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.7.json",
         "blob_sha": "fa1cfed1a0db98814651d958a1f20dbe64f0e1c6",
         "byte_size": 22309
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000335",
@@ -3694,7 +4028,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.8.json",
         "blob_sha": "4a0c5fb9d586171ec20dfa07018420977ab44a5c",
         "byte_size": 17530
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000336",
@@ -3705,7 +4040,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie3_Divisie3.9.json",
         "blob_sha": "f2dab438ae13625ae16aedd152b7bd5675db05fb",
         "byte_size": 21906
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000337",
@@ -3716,7 +4052,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4.json",
         "blob_sha": "8f802dd24c60c24e1b327f72dd43301b137dd0fa",
         "byte_size": 898
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000338",
@@ -3727,7 +4064,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.1.json",
         "blob_sha": "9a9f6f05214a418912e56af043cae4c6835bb4c8",
         "byte_size": 39787
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000339",
@@ -3738,7 +4076,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.10.json",
         "blob_sha": "4f574dd1e9ad5c8f8a2d5fb02acb7d7c37bcd0fe",
         "byte_size": 18379
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000340",
@@ -3749,7 +4088,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.11.json",
         "blob_sha": "19a03916b0ef3a01271b147e5900ed2d589689fb",
         "byte_size": 23779
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000341",
@@ -3760,7 +4100,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.12.json",
         "blob_sha": "049fd45ac110bf4480ebdb74e8290c2f2a3e2b86",
         "byte_size": 18615
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000342",
@@ -3771,7 +4112,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.13.json",
         "blob_sha": "181b3ddc8c7e2bcc15482a42c18659b53ccc41ad",
         "byte_size": 13069
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000343",
@@ -3782,7 +4124,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.14.json",
         "blob_sha": "ffa5d9de22db1aa8d84f41329daafc930d5ade46",
         "byte_size": 16598
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000344",
@@ -3793,7 +4136,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.15.json",
         "blob_sha": "7ab01c830acf04fb5a56850745c1634acb548d3a",
         "byte_size": 14749
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000345",
@@ -3804,7 +4148,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.16.json",
         "blob_sha": "da75f0c6083943bd50d8ab762089ad458e420f03",
         "byte_size": 14329
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000346",
@@ -3815,7 +4160,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.17.json",
         "blob_sha": "ba9e126eafe39d987987b2260c6eec7f6be3d6d7",
         "byte_size": 20667
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000347",
@@ -3826,7 +4172,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.2.json",
         "blob_sha": "695eac512ff68d41e8efd4af10d0f9aa6a43474e",
         "byte_size": 25931
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000348",
@@ -3837,7 +4184,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.3.json",
         "blob_sha": "5a62ab6b6879e2ca8a2296318d85c4db00c39c2d",
         "byte_size": 28382
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000349",
@@ -3848,7 +4196,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.4.json",
         "blob_sha": "a89c82341758d53c6bd80dcd714853fd04490053",
         "byte_size": 25640
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000350",
@@ -3859,7 +4208,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.5.json",
         "blob_sha": "ac8d41642b7f7f8ab96cc074752dff7b481022f9",
         "byte_size": 20315
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000351",
@@ -3870,7 +4220,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.6.json",
         "blob_sha": "e18287bbb88f61999520badd9afe81dd1b356375",
         "byte_size": 14858
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000352",
@@ -3881,7 +4232,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.7.json",
         "blob_sha": "320c44c22a98aa4f1c53e8a3252cf85f411e9a4b",
         "byte_size": 18213
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000353",
@@ -3892,7 +4244,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.8.json",
         "blob_sha": "82c1091f27876be08fe5db1bf47bf64522235542",
         "byte_size": 20761
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000354",
@@ -3903,7 +4256,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie4_Divisie4.9.json",
         "blob_sha": "a223d28b53e714b434a91be631646d2a039fed61",
         "byte_size": 31880
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000355",
@@ -3914,7 +4268,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5.json",
         "blob_sha": "2d828a5adb0a09b0bef9c6643a56b195dad0e5de",
         "byte_size": 886
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000356",
@@ -3925,7 +4280,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.1.json",
         "blob_sha": "5b911dca0063d4268f65dd0fe55f5dc8651d55bb",
         "byte_size": 27086
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000357",
@@ -3936,7 +4292,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.10.json",
         "blob_sha": "6d460248114a64ce8da70f3b19328870508c9aac",
         "byte_size": 21990
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000358",
@@ -3947,7 +4304,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.11.json",
         "blob_sha": "ce606f73a3180840671e760c8cb27d90fb76ece3",
         "byte_size": 35411
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000359",
@@ -3958,7 +4316,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.12.json",
         "blob_sha": "fa0635e92dbc167817da8baeca7d3b42e973400a",
         "byte_size": 26523
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000360",
@@ -3969,7 +4328,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.13.json",
         "blob_sha": "0c761f6b5648264248d108b8249713f8c1d9f4a3",
         "byte_size": 16683
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000361",
@@ -3980,7 +4340,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.14.json",
         "blob_sha": "9a1394756f25856967658eabf56f3cbace9aecfd",
         "byte_size": 47330
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000362",
@@ -3991,7 +4352,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.15.json",
         "blob_sha": "a546bc306a0b4e48799d53e793e4cea3bddac498",
         "byte_size": 22575
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000363",
@@ -4002,7 +4364,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.16.json",
         "blob_sha": "ff166cb1cde6c37dd6b92c9a4c3d9f39915b7eb9",
         "byte_size": 11071
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000364",
@@ -4013,7 +4376,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.17.json",
         "blob_sha": "50dde12c562f872a7c4d61f520d1f1b326700eb3",
         "byte_size": 14540
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000365",
@@ -4024,7 +4388,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.18.json",
         "blob_sha": "394d813b81e0d328a40fa38dbcec42f0f9a5a46f",
         "byte_size": 24751
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000366",
@@ -4035,7 +4400,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.19.json",
         "blob_sha": "76298ab190426f8a50fc14e0c415611af1017940",
         "byte_size": 11967
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000367",
@@ -4046,7 +4412,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.2.json",
         "blob_sha": "d0fe7f1879aa832b77cd005c5e861f6f99432a38",
         "byte_size": 26975
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000368",
@@ -4057,7 +4424,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.20.json",
         "blob_sha": "e39f1a8b128f226735f40fe074430a6023d6e710",
         "byte_size": 17424
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000369",
@@ -4068,7 +4436,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.3.json",
         "blob_sha": "71e88fb4bbbde50d3edabafc65dbd9026c29ba74",
         "byte_size": 16602
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000370",
@@ -4079,7 +4448,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.4.json",
         "blob_sha": "d3e450120a3c8f87019b748ce755944320a7bd5f",
         "byte_size": 20342
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000371",
@@ -4090,7 +4460,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.5.json",
         "blob_sha": "e620b6e5eebe9f285dfb192b11ba41dd73312e0b",
         "byte_size": 36497
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000372",
@@ -4101,7 +4472,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.6.json",
         "blob_sha": "f6bf52d66a039c9cb734ced271e86fb21889410d",
         "byte_size": 19202
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000373",
@@ -4112,7 +4484,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.7.json",
         "blob_sha": "7148e2b04a3c794472a5dd6d6528f410b9b8f03a",
         "byte_size": 33125
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000374",
@@ -4123,7 +4496,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.8.json",
         "blob_sha": "df05c7db4d8867b7c783452fb16057a120982b29",
         "byte_size": 24487
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000375",
@@ -4134,7 +4508,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie5_Divisie5.9.json",
         "blob_sha": "c8969726141ca5ffca44dc44ce088a8d49b45712",
         "byte_size": 16850
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000376",
@@ -4145,7 +4520,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6.json",
         "blob_sha": "174575a22bea9cb54252d7df63fa7ceb3faaf779",
         "byte_size": 871
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000377",
@@ -4156,7 +4532,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.1.json",
         "blob_sha": "e62cfddb84cebad123bd0d3828726054ec593a30",
         "byte_size": 20357
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000378",
@@ -4167,7 +4544,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.10.json",
         "blob_sha": "2813957cd780c76743e7fe8cd290259148e256d0",
         "byte_size": 29781
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000379",
@@ -4178,7 +4556,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.11.json",
         "blob_sha": "1d2272451627f4916493e6954e15b72ee889cc5d",
         "byte_size": 31278
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000380",
@@ -4189,7 +4568,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.12.json",
         "blob_sha": "cd2f74028762a721f9bb5be00b511fbbd59ed9fb",
         "byte_size": 31650
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000381",
@@ -4200,7 +4580,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.13.json",
         "blob_sha": "8dbd81bb56d79fb6b9a94c52f3eada6329d0a07a",
         "byte_size": 24903
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000382",
@@ -4211,7 +4592,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.14.json",
         "blob_sha": "e10f44e2dc8793825db3335c02fbdbd5fb415cd2",
         "byte_size": 31349
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000383",
@@ -4222,7 +4604,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.15.json",
         "blob_sha": "68172b543b9d8aa344416c36330e73724cf7c332",
         "byte_size": 26748
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000384",
@@ -4233,7 +4616,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.16.json",
         "blob_sha": "6b9d7f5a05de18902129df11fa4f84a0c4f6a8aa",
         "byte_size": 36562
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000385",
@@ -4244,7 +4628,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.17.json",
         "blob_sha": "48277aa272322f42a1f9bd7b19315ccd1ec06fd0",
         "byte_size": 26588
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000386",
@@ -4255,7 +4640,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.2.json",
         "blob_sha": "fabc0bde26a6924e44934c807f4fb7447140db58",
         "byte_size": 26659
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000387",
@@ -4266,7 +4652,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.3.json",
         "blob_sha": "83b69740d9aac1d2a6611ae67e4c04b7c6893628",
         "byte_size": 17149
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000388",
@@ -4277,7 +4664,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.4.json",
         "blob_sha": "5b1bcdf2a3f909c3778568f85cb8c797fc9ef30f",
         "byte_size": 24934
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000389",
@@ -4288,7 +4676,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.5.json",
         "blob_sha": "527b8590d096dcdd2e0b8c158f2feff1f9f0de04",
         "byte_size": 21438
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000390",
@@ -4299,7 +4688,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.6.json",
         "blob_sha": "2301a65af1e7a6147cb47976a040cbf8664a20d4",
         "byte_size": 16887
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000391",
@@ -4310,7 +4700,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.7.json",
         "blob_sha": "01725c1c7d0f9d8553d18ff554d2cce9950e110d",
         "byte_size": 15844
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000392",
@@ -4321,7 +4712,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.8.json",
         "blob_sha": "5c2a7936f1c1a69f1bdc48c386f566629ed09986",
         "byte_size": 19229
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000393",
@@ -4332,7 +4724,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie6_Divisie6.9.json",
         "blob_sha": "eebdf78f9c1b8a105d0421e2554749de589c0535",
         "byte_size": 24957
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000394",
@@ -4343,7 +4736,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7.json",
         "blob_sha": "b6485323eb4355e6be6c11e513e6e54dc84390a1",
         "byte_size": 892
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000395",
@@ -4354,7 +4748,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.1.json",
         "blob_sha": "7dad9557a460a8aa0b62d27c50059e85f90363a7",
         "byte_size": 17099
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000396",
@@ -4365,7 +4760,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.10.json",
         "blob_sha": "d155df18ad352aff38162618dc72533844591e2b",
         "byte_size": 18613
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000397",
@@ -4376,7 +4772,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.11.json",
         "blob_sha": "de36f00a1232e29efe0faf71eb516e4138839e3b",
         "byte_size": 11828
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000398",
@@ -4387,7 +4784,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.12.json",
         "blob_sha": "6a2cd53c1ec548a1b829a47216f6218acce1dcb3",
         "byte_size": 12381
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000399",
@@ -4398,7 +4796,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.13.json",
         "blob_sha": "eb351ec5f29ec5eb866f6fe88965a8da32024300",
         "byte_size": 18307
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000400",
@@ -4409,7 +4808,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.14.json",
         "blob_sha": "7e76b68ac4745898068a8f758a667c2ad5f82be3",
         "byte_size": 22305
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000401",
@@ -4420,7 +4820,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.15.json",
         "blob_sha": "ffeb196982a813802da9f3488979997e70a25146",
         "byte_size": 11969
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000402",
@@ -4431,7 +4832,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.16.json",
         "blob_sha": "8cf88c470e0288e5db24eddcad1b354a9313cf16",
         "byte_size": 12949
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000403",
@@ -4442,7 +4844,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.17.json",
         "blob_sha": "ee6209462f69f85c3002d76d9c70f280024ce72f",
         "byte_size": 18347
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000404",
@@ -4453,7 +4856,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.18.json",
         "blob_sha": "7a095f7a4d4aa47da4eba0aea028f9280093c838",
         "byte_size": 11619
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000405",
@@ -4464,7 +4868,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.19.json",
         "blob_sha": "23db99a9a26f5ecb00e1a20e347e9f3c94487666",
         "byte_size": 15786
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000406",
@@ -4475,7 +4880,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.2.json",
         "blob_sha": "d5a9056c1da76b5751ce1a9400f9f8f64f3dd181",
         "byte_size": 16113
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000407",
@@ -4486,7 +4892,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.3.json",
         "blob_sha": "bb6bdd7ebb0c86cfe0974179db1a9c3bbc546cfa",
         "byte_size": 16526
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000408",
@@ -4497,7 +4904,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.4.json",
         "blob_sha": "f12d4d0f2a6d4aa3af3ac24043022f9c40a24bce",
         "byte_size": 14424
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000409",
@@ -4508,7 +4916,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.5.json",
         "blob_sha": "adedc26aa1db17ce99ddf6ed0499a21de378be97",
         "byte_size": 15836
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000410",
@@ -4519,7 +4928,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.6.json",
         "blob_sha": "bb303785737cd6c43a29cf8da833322b951d302b",
         "byte_size": 19660
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000411",
@@ -4530,7 +4940,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.7.json",
         "blob_sha": "5b10953416bd829c4e32428003ebf1f1f943e726",
         "byte_size": 22059
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000412",
@@ -4541,7 +4952,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.8.json",
         "blob_sha": "3581b66f45cb3e4378ef9fa876714d1d54922731",
         "byte_size": 13232
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000413",
@@ -4552,7 +4964,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie7_Divisie7.9.json",
         "blob_sha": "bb0e39e237e2803762308b9030614982cd44b89c",
         "byte_size": 21512
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000414",
@@ -4563,7 +4976,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8.json",
         "blob_sha": "538c59a4118f06fb5a591d9d5f27a847c7bd7e7b",
         "byte_size": 913
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000415",
@@ -4574,7 +4988,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.1.json",
         "blob_sha": "521bdaa9c0e4496fb6fef5764ff4626496526da1",
         "byte_size": 28936
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000416",
@@ -4585,7 +5000,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.10.json",
         "blob_sha": "8b4a2ef8a7a2f66d8efc45db32a13c6bd7e09506",
         "byte_size": 13858
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000417",
@@ -4596,7 +5012,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.11.json",
         "blob_sha": "2f3c8708970000f53e491a3cc5081c2dcf6eddfe",
         "byte_size": 16149
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000418",
@@ -4607,7 +5024,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.12.json",
         "blob_sha": "2a11e5ba5e77bda2b2213f5d35867acf0e071863",
         "byte_size": 11977
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000419",
@@ -4618,7 +5036,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.13.json",
         "blob_sha": "e876343f949f3859b82b4e1125951e57f3525802",
         "byte_size": 15740
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000420",
@@ -4629,7 +5048,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.2.json",
         "blob_sha": "fa70fdc9aee8388bdab03467df41078346152d6c",
         "byte_size": 14670
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000421",
@@ -4640,7 +5060,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.3.json",
         "blob_sha": "96a1be48ed989cb4393dbd2c4e8e0c3ebc5ab87a",
         "byte_size": 14625
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000422",
@@ -4651,7 +5072,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.4.json",
         "blob_sha": "6936ebdf0bacdb188b8eac31ad0432007f19b01d",
         "byte_size": 13874
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000423",
@@ -4662,7 +5084,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.5.json",
         "blob_sha": "50d0e0567531562f68ae387d569ef3ff7d8c4d30",
         "byte_size": 11125
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000424",
@@ -4673,7 +5096,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.6.json",
         "blob_sha": "6d4ad7d4bea49e0fbdc632fb0667a9ee72db57cb",
         "byte_size": 16759
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000425",
@@ -4684,7 +5108,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.7.json",
         "blob_sha": "7a32365bd9bedb481723c53cdbea6797e356224a",
         "byte_size": 15767
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000426",
@@ -4695,7 +5120,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.8.json",
         "blob_sha": "150bb57c3c441c008ac69856b2d652ff36966341",
         "byte_size": 15420
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000427",
@@ -4706,7 +5132,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie8_Divisie8.9.json",
         "blob_sha": "4e3d0d14c268d0800fde003a470c6c90c03c8897",
         "byte_size": 15488
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000428",
@@ -4717,7 +5144,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9.json",
         "blob_sha": "b9e87ef72686923c782f607c8a322029608bff8f",
         "byte_size": 841
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000429",
@@ -4728,7 +5156,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.1.json",
         "blob_sha": "8d7b2c4865822ec1d3b0fb63406045e0d4af6671",
         "byte_size": 25832
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000430",
@@ -4739,7 +5168,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.10.json",
         "blob_sha": "7fe5d249ea38c334e119ea337c3197ee79055250",
         "byte_size": 18536
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000431",
@@ -4750,7 +5180,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.11.json",
         "blob_sha": "19f8ac90ca971f0b35672a15439586a71845c9ed",
         "byte_size": 19858
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000432",
@@ -4761,7 +5192,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.12.json",
         "blob_sha": "c80b706cdcabacff8c41950f0cd45ae4a18d3b78",
         "byte_size": 21367
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000433",
@@ -4772,7 +5204,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.13.json",
         "blob_sha": "99865e9fff84656e9eb1fda5ab36f4a2a818cf08",
         "byte_size": 28539
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000434",
@@ -4783,7 +5216,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.14.json",
         "blob_sha": "cd06b9910400b73c063eca876ccc066f3877c07f",
         "byte_size": 25469
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000435",
@@ -4794,7 +5228,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.15.json",
         "blob_sha": "828f96f2c09af3bd08c75abfcaea1d258e61d385",
         "byte_size": 29350
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000436",
@@ -4805,7 +5240,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.16.json",
         "blob_sha": "1de15d2c0441ae75bd27aa3da5a70e8313f43c09",
         "byte_size": 19601
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000437",
@@ -4816,7 +5252,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.17.json",
         "blob_sha": "1b4a1c73f7f891be54f71f1404eebb4680af77a7",
         "byte_size": 23555
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000438",
@@ -4827,7 +5264,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.18.json",
         "blob_sha": "549bbf84cfe31664ccf3faa1cd0606782b5308d5",
         "byte_size": 19012
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000439",
@@ -4838,7 +5276,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.2.json",
         "blob_sha": "e5dd28f1ffa9c04eb6b2b5561e0226ec8b5e5d34",
         "byte_size": 19153
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000440",
@@ -4849,7 +5288,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.20.json",
         "blob_sha": "67e78b7e1790ba13b4a5fc40c27bddfb21e315fd",
         "byte_size": 19194
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000441",
@@ -4860,7 +5300,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.21.json",
         "blob_sha": "f1ffa96f42ec9901ab71bb53ce462ad141a6ba84",
         "byte_size": 30466
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000442",
@@ -4871,7 +5312,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.3.json",
         "blob_sha": "65db26ef73d52113bf5ebbe50c6d49167e5c41e6",
         "byte_size": 25282
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000443",
@@ -4882,7 +5324,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.4.json",
         "blob_sha": "7a843bab99cbd501f1d3f5e99335f5ed5a90097c",
         "byte_size": 22313
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000444",
@@ -4893,7 +5336,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.5.json",
         "blob_sha": "5c811d4201cd8f97d6ff1ec5f2b3061a8c76f8b1",
         "byte_size": 21948
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000445",
@@ -4904,7 +5348,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.6.json",
         "blob_sha": "bc13e15d9af965485b452810f5bb0a4543466fe2",
         "byte_size": 21068
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000446",
@@ -4915,7 +5360,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.7.json",
         "blob_sha": "b18a5c1fd557b720d2f23136b1a3dd70fd7a7854",
         "byte_size": 23550
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000447",
@@ -4926,7 +5372,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.8.json",
         "blob_sha": "8231f734903fc0ce842994cc8f5990526dc2548f",
         "byte_size": 20253
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000448",
@@ -4937,7 +5384,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie9.9.json",
         "blob_sha": "484a145f90f724a0d94e56bb510be0b0d7488c17",
         "byte_size": 29031
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000449",
@@ -4948,7 +5396,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/Bijlage3_Divisie_Divisie9_Divisie919.json",
         "blob_sha": "202d978b636f9053e5e6e38483a713596e6272f8",
         "byte_size": 19087
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000450",
@@ -4959,7 +5408,8 @@
         "path": "knowledge/curriculum/vocational-electives/sections/regulation-preamble.json",
         "blob_sha": "20652b947fa242f3ac02ab8e115afa65388b3b9a",
         "byte_size": 623
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000451",
@@ -4970,7 +5420,8 @@
         "path": "knowledge/curriculum/vocational-electives/source-extraction-report.json",
         "blob_sha": "31d5048acac2af123d4502611de5d4fa5382a59e",
         "byte_size": 879
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000452",
@@ -4981,7 +5432,8 @@
         "path": "knowledge/data/README.md",
         "blob_sha": "97e2bb804e2e34da258192811971c759eb378617",
         "byte_size": 1380
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000453",
@@ -4992,7 +5444,8 @@
         "path": "knowledge/data/catalog.json",
         "blob_sha": "feaa3eae4cd159d9dec1501be3eb840cf66a4e31",
         "byte_size": 492628
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000454",
@@ -5003,7 +5456,8 @@
         "path": "knowledge/data/manifest.json",
         "blob_sha": "9e90c80eff8b7212ab9079d79d742ebb976e968c",
         "byte_size": 5508
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000455",
@@ -5014,7 +5468,8 @@
         "path": "knowledge/data/source-versions/hub-16.json",
         "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
         "byte_size": 392203
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000456",
@@ -5025,7 +5480,8 @@
         "path": "knowledge/data/source-versions/learn-12-3.json",
         "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
         "byte_size": 146439
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000457",
@@ -5036,7 +5492,8 @@
         "path": "knowledge/data/source-versions/ssot-17-LICENSE.txt",
         "blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
         "byte_size": 1475
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000458",
@@ -5047,7 +5504,8 @@
         "path": "knowledge/data/source-versions/ssot-17-commands.json",
         "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
         "byte_size": 85561
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000459",
@@ -5058,7 +5516,8 @@
         "path": "knowledge/data/source-versions/ssot-17-fixes.json",
         "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
         "byte_size": 80337
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000460",
@@ -5069,7 +5528,8 @@
         "path": "knowledge/data/source-versions/ssot-17-flags.json",
         "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
         "byte_size": 28654
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000461",
@@ -5080,7 +5540,8 @@
         "path": "knowledge/data/source-versions/ssot-17-micro-observations.json",
         "blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
         "byte_size": 7335
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000462",
@@ -5091,7 +5552,8 @@
         "path": "knowledge/data/source-versions/ssot-17-microdescriptors.json",
         "blob_sha": "d845ec570e5be41beaec69443dfc9a0bde5c3781",
         "byte_size": 63182
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000463",
@@ -5102,7 +5564,8 @@
         "path": "knowledge/data/source-versions/ssot-17-rubrics.json",
         "blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
         "byte_size": 58045
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000464",
@@ -5113,7 +5576,8 @@
         "path": "knowledge/data/source-versions/ssot-17-workforms.json",
         "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
         "byte_size": 225139
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000465",
@@ -5124,7 +5588,8 @@
         "path": "knowledge/data/source-versions/website-workforms.json",
         "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
         "byte_size": 217461
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000466",
@@ -5135,7 +5600,8 @@
         "path": "knowledge/engineering/README.md",
         "blob_sha": "4944e489e11c96c9fa0d1aa134b14ae8b3001225",
         "byte_size": 1633
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000467",
@@ -5146,7 +5612,8 @@
         "path": "knowledge/engineering/VALIDATION-PLAN.md",
         "blob_sha": "343b965ae478448155a094fe9d869f820925892e",
         "byte_size": 2723
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000468",
@@ -5157,7 +5624,8 @@
         "path": "knowledge/engineering/curriculum/selection.mjs",
         "blob_sha": "f191554682b3921e485428e37dd214cfb776e7df",
         "byte_size": 14494
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000469",
@@ -5168,7 +5636,8 @@
         "path": "knowledge/engineering/curriculum/test-selection.mjs",
         "blob_sha": "5a7468be779bd1097dd1d8e649f476126cde21ef",
         "byte_size": 482
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000470",
@@ -5179,7 +5648,8 @@
         "path": "knowledge/engineering/curriculum/test-version-lock.mjs",
         "blob_sha": "5483b41fd2e2b260bb8bdc10dbd6c451a1623c87",
         "byte_size": 969
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000471",
@@ -5190,7 +5660,8 @@
         "path": "knowledge/engineering/curriculum/version-lock.mjs",
         "blob_sha": "c975ce7b7b7b184a9976c5fa5f1284c109c3c35d",
         "byte_size": 4320
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000472",
@@ -5201,7 +5672,8 @@
         "path": "knowledge/engineering/validation/contract_registry.py",
         "blob_sha": "ca163e36b54aeff5f6a5b693e75304c7061d52d1",
         "byte_size": 7553
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000473",
@@ -5212,7 +5684,8 @@
         "path": "knowledge/engineering/validation/test_extended_contracts.py",
         "blob_sha": "95e25fdab1c243d7d38c92e421020ca00d73a22a",
         "byte_size": 11020
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000474",
@@ -5223,7 +5696,8 @@
         "path": "knowledge/engineering/validation/test_framework_export.py",
         "blob_sha": "b4e1f487ca1c80b1b6f93f2591bcaf67b05a6c5d",
         "byte_size": 4015
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000475",
@@ -5234,7 +5708,8 @@
         "path": "knowledge/engineering/validation/test_production_001.py",
         "blob_sha": "31a93f9a1750906daf242d1efdae45f98451d690",
         "byte_size": 8092
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000476",
@@ -5245,7 +5720,8 @@
         "path": "knowledge/engineering/validation/test_production_pilot_002.py",
         "blob_sha": "764ed65b0d3e466826c49934cfab7057469e583d",
         "byte_size": 6742
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000477",
@@ -5256,7 +5732,8 @@
         "path": "knowledge/engineering/validation/test_validate.py",
         "blob_sha": "3460bd64e23c230123be275da1d24c082db996a1",
         "byte_size": 6825
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000478",
@@ -5267,7 +5744,8 @@
         "path": "knowledge/engineering/validation/validate.py",
         "blob_sha": "8d9709c58f7eee8e10ed78c034138829745b2261",
         "byte_size": 11726
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000479",
@@ -5278,7 +5756,8 @@
         "path": "knowledge/framework/README.md",
         "blob_sha": "339bb38ebafb61afe9baf9f9156028d41270c9cf",
         "byte_size": 6104
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000480",
@@ -5289,7 +5768,8 @@
         "path": "knowledge/framework/USAGE.md",
         "blob_sha": "484b46a6e4d1f1a1b4439e18f37e1782dd1a256b",
         "byte_size": 6010
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000481",
@@ -5300,7 +5780,8 @@
         "path": "knowledge/framework/VALIDATION.md",
         "blob_sha": "70ae3bf95f54fc3658122ad80110ccfd54f91f70",
         "byte_size": 6101
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000482",
@@ -5311,7 +5792,8 @@
         "path": "knowledge/framework/export.py",
         "blob_sha": "62f563a871fcd90e776ec6fd4836f0f8f0eb15e2",
         "byte_size": 7273
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000483",
@@ -5322,7 +5804,8 @@
         "path": "knowledge/framework/manifest.json",
         "blob_sha": "90ba81bdba9b2f97432d77462d7fdb98c9b43f92",
         "byte_size": 5710
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000484",
@@ -5333,7 +5816,8 @@
         "path": "knowledge/register/INTEGRATION.md",
         "blob_sha": "8b3cf5448173239fb5a87688f42fc56fbe9c848e",
         "byte_size": 8651
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000485",
@@ -5344,7 +5828,8 @@
         "path": "knowledge/register/MASTER.md",
         "blob_sha": "d50a0263fd698870cd262209c912c97015facfba",
         "byte_size": 2922
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000486",
@@ -5355,7 +5840,8 @@
         "path": "knowledge/register/active-type-profiles.json",
         "blob_sha": "d29666a06fd83da367df92b263719bc004f369ce",
         "byte_size": 1118
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000487",
@@ -5366,7 +5852,8 @@
         "path": "knowledge/register/classifications-and-indexes.json",
         "blob_sha": "f375fff275e567d8eafada1237c1e8126061fb27",
         "byte_size": 46265
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000488",
@@ -5377,7 +5864,8 @@
         "path": "knowledge/register/collection-index.json",
         "blob_sha": "48a5e0497455af93f2968d50d7e1935ff1c0e1d5",
         "byte_size": 4829
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000489",
@@ -5388,7 +5876,8 @@
         "path": "knowledge/register/contract-decisions.json",
         "blob_sha": "e8d4282cd2f4e3769077bd3c848ec6cdcb3d8998",
         "byte_size": 12458
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000490",
@@ -5399,7 +5888,8 @@
         "path": "knowledge/register/curriculum-taxonomy-links.json",
         "blob_sha": "f8cc8088912adda221202a07f549395ebbfa88dc",
         "byte_size": 123216
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000491",
@@ -5410,7 +5900,8 @@
         "path": "knowledge/register/families-01-07.json",
         "blob_sha": "4f5eb3346cb30379356ad750c8be5877c0c3127f",
         "byte_size": 54993
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000492",
@@ -5421,7 +5912,8 @@
         "path": "knowledge/register/families-08-14.json",
         "blob_sha": "65c0abfbc2126dd13e996dcc4727a647d94b736c",
         "byte_size": 58518
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000493",
@@ -5432,7 +5924,8 @@
         "path": "knowledge/register/fill-protocol.json",
         "blob_sha": "879d5f4ff936b672d107b408eb097707ee2d7618",
         "byte_size": 8498
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000494",
@@ -5443,7 +5936,8 @@
         "path": "knowledge/register/historical-source-review-083.json",
         "blob_sha": "dd5da5cb045a506aae15eddf6688e9cefde9495b",
         "byte_size": 108327
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000495",
@@ -5454,7 +5948,8 @@
         "path": "knowledge/register/quality-profiles.json",
         "blob_sha": "9a348d1aa38b39f1b3a19f75d89913e78014d0d8",
         "byte_size": 35702
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000496",
@@ -5465,7 +5960,8 @@
         "path": "knowledge/register/record-contracts-addendum.json",
         "blob_sha": "5ae2b5231295b096bf7ba1fe79497265bc839bf4",
         "byte_size": 38510
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000497",
@@ -5476,7 +5972,8 @@
         "path": "knowledge/register/record-contracts.json",
         "blob_sha": "8eb963300821f2e41f66d7c4de8702c8f7b82f95",
         "byte_size": 11982
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000498",
@@ -5487,7 +5984,8 @@
         "path": "knowledge/register/record-type-profile-status.json",
         "blob_sha": "bd1a290cdc97f5f864da96b982b9cfe57e489dfe",
         "byte_size": 163105
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000499",
@@ -5498,7 +5996,8 @@
         "path": "knowledge/register/relations.json",
         "blob_sha": "62a532e9ddc1bf42f61ff3a803fca3e5c62ad9d4",
         "byte_size": 33052
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000500",
@@ -5509,7 +6008,8 @@
         "path": "knowledge/register/source-index.json",
         "blob_sha": "386ba1b5684c4acdccb0f81dc4538ad1f6148012",
         "byte_size": 54453
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000501",
@@ -5520,7 +6020,8 @@
         "path": "knowledge/register/source-locator-taxonomy-index.json",
         "blob_sha": "fe864f60fbe59bb053b27a7d40707b4ca6c9e1d3",
         "byte_size": 499700
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000502",
@@ -5531,7 +6032,8 @@
         "path": "knowledge/register/supplementary-contract-review.json",
         "blob_sha": "c9334fc60f2966e418547ee93e830d62eea07f33",
         "byte_size": 100879
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000503",
@@ -5542,7 +6044,8 @@
         "path": "knowledge/register/supplementary-quality-profiles.json",
         "blob_sha": "729345211721fc71af932ec05e9bd48718064da5",
         "byte_size": 60983
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000504",
@@ -5553,7 +6056,8 @@
         "path": "knowledge/register/type-profile-candidates.json",
         "blob_sha": "ee8a8fce73dbc15bec35bf6b79dd7a527c25578d",
         "byte_size": 419523
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000505",
@@ -5564,7 +6068,8 @@
         "path": "knowledge/research/PRODUCTION-INSTRUCTIONS.md",
         "blob_sha": "51bb829eced67da98d61107bb4d3eb51a89e0a05",
         "byte_size": 5788
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000506",
@@ -5575,7 +6080,8 @@
         "path": "knowledge/research/PRODUCTION-METHOD.md",
         "blob_sha": "032843f81968f15dc1794bb6540ab534af2945c5",
         "byte_size": 8907
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000507",
@@ -5586,7 +6092,8 @@
         "path": "knowledge/research/SOURCE-PRESERVATION.md",
         "blob_sha": "07b5c8ad4ac870c5d785a0282033f5570397d0b0",
         "byte_size": 3600
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000508",
@@ -5597,7 +6104,8 @@
         "path": "knowledge/research/historical-method-evidence.json",
         "blob_sha": "4afa982f8ad3fdbd69566d9e531df3e723eece0b",
         "byte_size": 9906
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000509",
@@ -5608,7 +6116,8 @@
         "path": "knowledge/source-expansion-002/README.md",
         "blob_sha": "d56456fbbbcdba2c2d2448cdafe5eab2961dfd9f",
         "byte_size": 1724
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000510",
@@ -5619,7 +6128,8 @@
         "path": "knowledge/source-expansion-002/batch-summary.json",
         "blob_sha": "849f1cb4644d2a7f52635843830d70f2dfd1d54d",
         "byte_size": 630
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000511",
@@ -5630,7 +6140,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/LICENSE",
         "blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2",
         "byte_size": 10280
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000512",
@@ -5641,7 +6152,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/NOTICE",
         "blob_sha": "fcbe82fcb1f7c04b08f74928f5003833d63382de",
         "byte_size": 646
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000513",
@@ -5652,7 +6164,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/README.md",
         "blob_sha": "aa8f47d3231e93a60a897688285073335a0dbcbe",
         "byte_size": 6914
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000514",
@@ -5663,7 +6176,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/dictionary.schema.json",
         "blob_sha": "de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
         "byte_size": 5616
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000515",
@@ -5674,7 +6188,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/en.md",
         "blob_sha": "40fab8327d1502ad34d014107331cdb11a56c7da",
         "byte_size": 63127
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000516",
@@ -5685,7 +6200,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/nl.md",
         "blob_sha": "1ea1341db8ad88901de9819bbf1fab8075fdbb13",
         "byte_size": 66408
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000517",
@@ -5696,7 +6212,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/sector-terms.schema.json",
         "blob_sha": "88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
         "byte_size": 2148
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000518",
@@ -5707,7 +6224,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/sector-terms.yaml",
         "blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
         "byte_size": 9923
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000519",
@@ -5718,7 +6236,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/terms.yaml",
         "blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
         "byte_size": 97709
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000520",
@@ -5729,7 +6248,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/README.md",
         "blob_sha": "d08d856ca493c17a3623230d96dcbc230182427a",
         "byte_size": 3901
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000521",
@@ -5740,7 +6260,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/current-status.yaml",
         "blob_sha": "4eabbcf381656b6b9e7262afb92b1b260bbaf9bd",
         "byte_size": 3354
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000522",
@@ -5751,7 +6272,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/resolution-log.yaml",
         "blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
         "byte_size": 2838
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000523",
@@ -5762,7 +6284,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/skill-microstructure-coverage.yaml",
         "blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
         "byte_size": 34232
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000524",
@@ -5773,7 +6296,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/README.md",
         "blob_sha": "a1002e2e1e98af341c295413434ccc1c949cc972",
         "byte_size": 2526
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000525",
@@ -5784,7 +6308,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-01.json",
         "blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
         "byte_size": 11065
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000526",
@@ -5795,7 +6320,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-02.json",
         "blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
         "byte_size": 10752
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000527",
@@ -5806,7 +6332,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-03.json",
         "blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
         "byte_size": 10633
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000528",
@@ -5817,7 +6344,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-04.json",
         "blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
         "byte_size": 10362
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000529",
@@ -5828,7 +6356,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/index.yaml",
         "blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
         "byte_size": 3008
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000530",
@@ -5839,7 +6368,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/argumentation.yaml",
         "blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
         "byte_size": 15559
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000531",
@@ -5850,7 +6380,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/learner-retrieval-and-independent-performance.yaml",
         "blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
         "byte_size": 8870
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000532",
@@ -5861,7 +6392,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/learner-self-regulation-and-metacognition.yaml",
         "blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
         "byte_size": 17149
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000533",
@@ -5872,7 +6404,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-diagnostic-judgement.yaml",
         "blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
         "byte_size": 10281
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000534",
@@ -5883,7 +6416,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-pedagogical-judgement.yaml",
         "blob_sha": "f425d7a2e18cbb69e40adf8de39f0707f42d80a2",
         "byte_size": 11655
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000535",
@@ -5894,7 +6428,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-scaffolding-and-feedback.yaml",
         "blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
         "byte_size": 9565
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000536",
@@ -5905,7 +6440,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/remediation/interventions.yaml",
         "blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
         "byte_size": 4076
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000537",
@@ -5916,7 +6452,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/ai-interaction.yaml",
         "blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
         "byte_size": 8011
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000538",
@@ -5927,7 +6464,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/learner.yaml",
         "blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
         "byte_size": 16216
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000539",
@@ -5938,7 +6476,8 @@
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/teacher.yaml",
         "blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
         "byte_size": 17770
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000540",
@@ -5949,7 +6488,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/LICENSE",
         "blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
         "byte_size": 1475
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000541",
@@ -5960,7 +6500,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/compatibility/ssot.compatibility_map.17.0.0.json",
         "blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
         "byte_size": 12979
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000542",
@@ -5971,7 +6512,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/core/ssot.core.17.0.0.json",
         "blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
         "byte_size": 4985
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000543",
@@ -5982,7 +6524,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
         "blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
         "byte_size": 58552
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000544",
@@ -5993,7 +6536,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
         "blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
         "byte_size": 12032
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000545",
@@ -6004,7 +6548,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.governance.17.0.0.json",
         "blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
         "byte_size": 5945
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000546",
@@ -6015,7 +6560,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.scoring.17.0.0.json",
         "blob_sha": "7f805221fb92a1ff4cc31f52a65ba32bace94406",
         "byte_size": 7808
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000547",
@@ -6026,7 +6572,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.trace.17.0.0.json",
         "blob_sha": "d73285f2f7e5af8ecbbe76c2b0095a5792a28bfc",
         "byte_size": 5633
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000548",
@@ -6037,7 +6584,8 @@
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/ssot.family.json",
         "blob_sha": "3d26f81aa2b589bdaad2dbad1134ef338b493c53",
         "byte_size": 9446
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000549",
@@ -6048,7 +6596,8 @@
         "path": "knowledge/source-expansion-002/source-versions/eaihub/src/data/ssot_v15.json",
         "blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
         "byte_size": 144619
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000550",
@@ -6059,7 +6608,8 @@
         "path": "knowledge/source-expansion-002/ssot-hub-inventory.json",
         "blob_sha": "4aacc641244969e26736b931a5e8ed85eb512b11",
         "byte_size": 69095
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000551",
@@ -6070,7 +6620,8 @@
         "path": "knowledge/source-expansion-002/ssot-hub-locators.json",
         "blob_sha": "24abf14f81dc149ad9323eea9882d94394100ac1",
         "byte_size": 97983
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000552",
@@ -6081,7 +6632,8 @@
         "path": "knowledge/source-expansion-002/ssot-hub-manifest.json",
         "blob_sha": "9ce0a1d2c4fde0d9bbeedb3641c61a008a91709d",
         "byte_size": 7310
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000553",
@@ -6092,7 +6644,8 @@
         "path": "knowledge/source-expansion-002/standard-dictionary-actions-locators.json",
         "blob_sha": "c3198d36489cc1f0d4e03927c63cf913b9cc74ed",
         "byte_size": 61317
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000554",
@@ -6103,7 +6656,8 @@
         "path": "knowledge/source-expansion-002/standard-dictionary-actions-manifest.json",
         "blob_sha": "4297ba031696a23e7daecd885f200d15b6438756",
         "byte_size": 8419
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000555",
@@ -6114,7 +6668,8 @@
         "path": "knowledge/source-expansion-002/standard-inventory.json",
         "blob_sha": "65e1b3df3092de735a7369dc3eb366220b72a302",
         "byte_size": 37612
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000556",
@@ -6125,7 +6680,8 @@
         "path": "knowledge/source-expansion-002/standard-registry-locators.json",
         "blob_sha": "bc8b4bc6b40009a98860578991a6d491697a6558",
         "byte_size": 94454
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000557",
@@ -6136,7 +6692,8 @@
         "path": "knowledge/source-expansion-002/standard-registry-manifest.json",
         "blob_sha": "8830d4d472574472a35ddd5b8781f4cb33239113",
         "byte_size": 10002
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000558",
@@ -6147,7 +6704,8 @@
         "path": "knowledge/source-expansion-002/verification.json",
         "blob_sha": "8120923ad2ce064a23fbfc083f9eac5723d2ffaa",
         "byte_size": 2107
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000559",
@@ -6158,7 +6716,8 @@
         "path": "research/COMBINATIE-HYPOTHESE.md",
         "blob_sha": "661d0ce8c1f80576c38800899ba747b821430e12",
         "byte_size": 9015
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000560",
@@ -6169,7 +6728,8 @@
         "path": "research/FASE-3B-3C-BESLUIT.md",
         "blob_sha": "c79b3224814a9543b96f0b402a52bf866b22dfb2",
         "byte_size": 7986
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000561",
@@ -6180,7 +6740,8 @@
         "path": "research/FUNCTIONELE-EISEN.md",
         "blob_sha": "a213fb57648ffddfabc26c22763cdfffff765612",
         "byte_size": 8493
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000562",
@@ -6191,7 +6752,8 @@
         "path": "research/HERGEBRUIK.md",
         "blob_sha": "06147352f0b2aad6b3a38691c3de1f10d353edbd",
         "byte_size": 6379
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000563",
@@ -6202,7 +6764,8 @@
         "path": "research/ONDERZOEKSINDELING.md",
         "blob_sha": "da413ddc7498bf37381d92fa599226d552edb5c7",
         "byte_size": 9772
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000564",
@@ -6213,7 +6776,8 @@
         "path": "research/TECHNIEKAUDIT.md",
         "blob_sha": "789d79ab99480163dfde97998948d273b37e8bf9",
         "byte_size": 14533
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000565",
@@ -6224,7 +6788,8 @@
         "path": "research/TECHNISCHE-SPECIFICATIE.md",
         "blob_sha": "f30158d9d398680be3fa5da9d7b0a87923162f8a",
         "byte_size": 12034
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000566",
@@ -6235,7 +6800,8 @@
         "path": "research/VERKENNING.md",
         "blob_sha": "9edeb8160b739f8865b40cc24224550bf51d9f74",
         "byte_size": 12182
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000567",
@@ -6246,7 +6812,8 @@
         "path": "research/neon/BRONNEN.md",
         "blob_sha": "a23c1b397a156392228335a8961db4abafd88bb1",
         "byte_size": 5471
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000568",
@@ -6257,7 +6824,8 @@
         "path": "research/register/RONDE-01.md",
         "blob_sha": "f9cc45336e8c2f3a3cb3b80b7bc6e3cb889c88e1",
         "byte_size": 10985
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000569",
@@ -6268,7 +6836,8 @@
         "path": "research/register/RONDE-09-AFGELEID.md",
         "blob_sha": "610353ac4d5afd7d96b2ffa64472240c482f7467",
         "byte_size": 15618
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000570",
@@ -6279,7 +6848,8 @@
         "path": "research/register/RONDE-09.md",
         "blob_sha": "0c54ed06b93a91b609829aa8e50ba442678bf394",
         "byte_size": 18133
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000571",
@@ -6290,7 +6860,8 @@
         "path": "research/register/RONDE-10-VERDIEPING.md",
         "blob_sha": "fe10f13c5141570c50b22222f32fe6405a30fe3f",
         "byte_size": 19454
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000572",
@@ -6301,7 +6872,8 @@
         "path": "research/register/RONDE-11-VERGELIJKING.md",
         "blob_sha": "4040c250b574bd6e31e6ed3778ec1138be9d476f",
         "byte_size": 10818
-      }
+      },
+      "origin": "source_snapshot"
     },
     {
       "id": "ART-000573",
@@ -6312,7 +6884,8 @@
         "path": "research/register/public-repositories.json",
         "blob_sha": "498f1af55269537829f62943d635d6bff206f7f9",
         "byte_size": 15985
-      }
+      },
+      "origin": "source_snapshot"
     }
   ],
   "sources": [
