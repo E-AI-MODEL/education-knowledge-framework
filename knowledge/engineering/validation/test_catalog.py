@@ -58,8 +58,15 @@ class IndexTests(unittest.TestCase):
     def test_archive_cannot_appear_local(self):
         reg = copy.deepcopy(self.reg)
         a = next(a for a in reg["artifacts"] if a["availability"] == "retained_in_source_archive")
-        a["publication_path"] = "README.md"
+        a["publication_path"] = "knowledge/index/README.md"
         with self.assertRaisesRegex(ValueError, "Archive-only artifact"):
+            catalog.build(reg, self.archive, check_hashes=False)
+
+    def test_duplicate_publication_path_rejected(self):
+        reg = copy.deepcopy(self.reg)
+        local = [a for a in reg["artifacts"] if a["publication_path"]]
+        local[1]["publication_path"] = local[0]["publication_path"]
+        with self.assertRaisesRegex(ValueError, "publication file paths: duplicate"):
             catalog.build(reg, self.archive, check_hashes=False)
 
     def test_catalogue_cannot_invent_relation(self):
