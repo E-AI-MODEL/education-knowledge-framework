@@ -15,6 +15,8 @@ De bestanden in deze map bewaren de oorspronkelijke integratie, bronreviews, bro
 
 De oorspronkelijke paden in deze documenten en JSON-bestanden verwijzen naar de bronmomentopname. Zoek het oorspronkelijke pad op in [registry.json](../../index/registry.json) via `provenance.path`; `publication_path` vermeldt de huidige locatie. Voor de exacte revisie van een bestand gebruikt u de bijbehorende blobhash. Historische links hoeven niet rechtstreeks vanuit deze archiefmap te werken.
 
+De [oorspronkelijke revisies](original-revisions/README.md) bewaren daarnaast de exacte bronversies van alle redactioneel herziene publicatiebestanden; de referentieversie hierboven is daar één van.
+
 De oorspronkelijke aanvullende contracttests en validatortests zijn rechtstreeks opgenomen in de actuele testmap. De twee bundeltests zijn aangepast aan de huidige documentatie en de bewaarde referentieversie; de oorspronkelijke broncode blijft hier beschikbaar.
 
 [Broncollecties](../README.md) · [Overdracht en beheer](../../../docs/HANDOVER.md)

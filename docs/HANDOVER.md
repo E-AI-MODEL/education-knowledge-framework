@@ -1,6 +1,6 @@
 # Overdracht en beheer
 
-Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke bestanden daarbij horen, hoe zij de gegevens kan beheren en welke onderdelen nog uit de oorspronkelijke broncollecties moeten worden overgebracht. Het uitgangspunt is de huidige stand van de bestanden (as-is), niet een toekomstige volledige landelijke vulling.
+Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke bestanden daarbij horen, hoe zij de gegevens kan beheren en hoe de oorspronkelijke bronmomentopname behouden blijft. Het uitgangspunt is de huidige stand van de bestanden (as-is), niet een toekomstige volledige landelijke vulling.
 
 ## Overdrachtspakket
 
@@ -9,29 +9,44 @@ Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke 
 | Definities | [Framework](../knowledge/framework/README.md), centraal register, profielen, relatiebetekenissen en kwaliteitsafspraken | 18 canonieke bestanden en de frameworkexport aanwezig |
 | Curriculum | [Curriculumregistratie](../knowledge/curriculum/README.md), bronversies, toepassingsvoorwaarden, dekkingsregister en vergelijkingen | 238 curriculumrecords, 364 bronsecties aanwezig |
 | Onderwijskennis | [Kenniscollecties](../knowledge/candidates/README.md), vijf gegevensbestanden, manifesten, bronnotities en vergelijking | 164 records, 173 relaties aanwezig; beoordelingsstatus per record |
-| Bronregistratie en vindbaarheid | [Index](../knowledge/index/README.md), bestandidentiteiten, bronversies, herkomst, vindplaatsen en afgeleide catalogus | Aanwezig; een deel van de oorspronkelijke bestanden staat alleen in het bronarchief |
+| Bronregistratie en vindbaarheid | [Index](../knowledge/index/README.md), bestandidentiteiten, bronversies, herkomst, vindplaatsen en afgeleide catalogus | Alle 573 oorspronkelijke bestandidentiteiten lokaal beschikbaar |
 | Gegevensgebruik en onderhoud | [Handleiding](USE.md), [gegevensmodel](DATA-MODEL.md), [kennisopbouw](../knowledge/research/PRODUCTION-METHOD.md), [vulplan](../knowledge/PLAN-VAN-AANPAK.md) | Aanwezig |
 | Controles en publicatie | [Technische hulpmiddelen](../knowledge/engineering/README.md), [validatieafspraken](../knowledge/framework/VALIDATION.md), [publicatiegegevens](PUBLICATION.md) | Structurele controles en alle vier oorspronkelijke aanvullende testbestanden aanwezig; actuele tests in de CI |
 | Oorspronkelijke kenniscollecties | [Bronbestanden, bronnotities, licenties en oude indexen](../knowledge/sources/README.md) | Alle 64 oorspronkelijke bestanden lokaal aanwezig; 1.695 vindplaatsen |
-| Technisch onderzoek | Architectuur, onderzoeksverslagen, benchmarkprotocollen, resultaten en onderzoeksatlas | Afzonderlijk overdrachtsonderdeel, nog niet lokaal voltooid |
+| Technisch onderzoek | [Specificaties, onderzoeksverslagen, benchmarkprotocollen, onderzoeksatlas en gebruikscasus](../technical-research/README.md) | Alle 50 geregistreerde oorspronkelijke onderzoeksbestanden lokaal aanwezig |
 
 ## Oorspronkelijke bestanden
 
-De [bestandsregistratie](../knowledge/index/registry.json) bevat de volledige inventaris van de vastgelegde bronmomentopname: 573 oorspronkelijke bestanden, waarvan 523 lokaal in deze publicatie. De overige 50 zijn geregistreerd met oorspronkelijke padnaam, blobhash en beschikbaarheid `retained_in_source_archive`. De actuele hashes en aantallen volgen steeds uit het register.
+De [bestandsregistratie](../knowledge/index/registry.json) bevat 573 oorspronkelijke bestandidentiteiten. Alle zijn lokaal beschikbaar: 550 bestanden zijn in hun oorspronkelijke vorm opgenomen, 23 hebben een redactioneel herziene publicatieversie. Ook van deze 23 is de exacte oorspronkelijke versie afzonderlijk lokaal bewaard. De bronmomentopname is vastgezet in `source_snapshot` (repository, commit en tree).
 
-| Nog lokaal over te brengen | Bestanden | Vindroute in het register |
+| Overdrachtsdeel | Bestanden | Vindroute |
 | --- | ---: | --- |
-| Onderzoeksdocumentatie, benchmarks, illustraties, atlas, gebruikscasus en oorspronkelijke workflow | 50 | ART-000001, ART-000003 t/m 000035, ART-000037, ART-000559 t/m 000573 |
+| Eerder overgedragen framework, curriculum, kennisbundels en bijbehorende bestanden | 449 | [Kennisbank](../knowledge/README.md) en centrale index |
+| Historische kennis- en broncollecties | 64 | [Broncollecties](../knowledge/sources/README.md) |
+| Oorspronkelijke integratie, bronreviews en validatie | 10 | [Historische integratie](../knowledge/sources/history/README.md) |
+| Technisch onderzoek, benchmarks, specificaties, illustraties, atlas en workflow | 50 | [Technisch onderzoek](../technical-research/README.md) |
+| **Totaal** | **573** | [Bestandsregister](../knowledge/index/registry.json) |
 
-De oorspronkelijke broncollecties (ART-000452 t/m ART-000465 en ART-000509 t/m ART-000558) zijn integraal opgenomen onder [knowledge/sources](../knowledge/sources/README.md). Ook de tien oorspronkelijke bestanden voor [integratie, bronreviews en validatie](../knowledge/sources/history/README.md) zijn aanwezig. De bovenstaande tabel geeft de resterende bestandsoverdracht weer. De oorspronkelijke momentopname is vastgezet in `source_snapshot` (repository, commit en tree). Bekijk bijvoorbeeld `ART-000452` via de lookup in de [indexhandleiding](../knowledge/index/README.md). Behoud oude bestandsnamen binnen bronarchieven voor herleidbaarheid; gebruik neutrale collectienamen en vaste identifiers voor de nieuwe kennisbank.
+De exacte oorspronkelijke versies bij redactionele wijzigingen worden via `provenance.source_snapshot_artifact_id` aan hun bestaande ART-identiteit gekoppeld. De extra archiefkopieën en nieuwe publicatiedocumenten tellen niet mee bij de 573 oorspronkelijke bestanden. De [historische revisies](../knowledge/sources/history/original-revisions/README.md) zijn geen tweede beheerde taxonomie. Gebruik de actuele publicatiepaden en definities voor nieuwe kennisrecords.
 
-Verdere overdracht omvat de volledige geregistreerde broninhoud waar publicatierechten dat toelaten, inclusief historische versies en betekenisvolle verschillen. Een geregistreerde vindplaats is niet hetzelfde als een lokaal beschikbaar bronbestand. Een lokaal opgenomen bronbestand is nog geen genormaliseerd kennisrecord. Bewaar deze drie toestanden afzonderlijk.
+De oorspronkelijke bestandsnamen en relatieve verwijzingen blijven in archiefbestanden bewaard. De [indexhandleiding](../knowledge/index/README.md) legt uit hoe een oorspronkelijke padnaam naar een actuele lokale locatie of de exacte bronversie wordt herleid. Een lokaal bewaard bronbestand is nog geen genormaliseerd kennisrecord.
 
 ## Technisch onderzoek
 
-Het digitale assistentonderzoek heeft eigen vragen en bewijsmateriaal. Tot het overdrachtspakket behoren de technische specificaties, functionele eisen, onderzoeksindeling, vergelijkingen en besluiten, experimenten, benchmarkprotocollen en resultaten, schaalmodel, technische audits, de onderzoeksatlas en oorspronkelijke validatietests. In het bestandsregister zijn de bronpaden en hashes vastgelegd; de onderzoeksbestanden zijn nog niet volledig lokaal overgebracht.
+Het [digitale assistentonderzoek](../technical-research/README.md) heeft eigen vragen en bewijsmateriaal. Het pakket bevat de 50 onderzoeksbestanden uit de bronmomentopname, met technische specificaties, functionele eisen, onderzoeksindeling, vergelijkingen en besluiten, beschreven experimenten, benchmarkprotocollen, schaalmodel, technische audits, onderzoeksatlas en oorspronkelijke workflow. De workflow is als historisch bestand bewaard en niet actief gemaakt. De documenten verwijzen ook naar onderzoek buiten de vastgelegde momentopname; die externe code, gegevens en resultaten worden niet als lokaal overgedragen gepresenteerd.
 
 De ontvanger moet kunnen reconstrueren welke technische varianten zijn onderzocht, welke aannames en testcondities zijn gebruikt, welke resultaten zijn waargenomen en welke uitkomsten nog niet beschikbaar zijn. Maak per onderzoek een verwijzing naar de gebruikte code-, data- en documentversies. Houd een voorgesteld ontwerp, gerealiseerde code, uitgevoerde test en waargenomen resultaat afzonderlijk herkenbaar. De kennisbank en het framework vereisen deze assistent of een AI-model niet.
+
+## Oorspronkelijke momentopname herstellen
+
+Met Python 3, vanaf de hoofdmap van de repository:
+
+```sh
+python3 knowledge/index/export_source_snapshot.py --check
+python3 knowledge/index/export_source_snapshot.py --output /pad/naar/nieuwe-bronmap
+```
+
+De [exportfunctie](../knowledge/index/export_source_snapshot.py) controleert de oorspronkelijke blobhash en bestandsgrootte van alle 573 bestanden en reconstrueert de oorspronkelijke Git-tree-identiteit. De uitvoer bevat uitsluitend de oorspronkelijke bestanden met hun oorspronkelijke paden. De doelmap mag niet bestaan en moet buiten de actieve repository liggen. De huidige kennisbank blijft ongewijzigd. De oorspronkelijke workflow wordt alleen als bestand geëxporteerd; de export voert geen historische code uit.
 
 ## Uitgifte en beheer
 

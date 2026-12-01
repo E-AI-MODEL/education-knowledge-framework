@@ -10,12 +10,12 @@ Het Education Knowledge Framework heeft een eigen Git-geschiedenis. De definitie
 | Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen. |
 | Kenniscollecties | Vijf gegevensbestanden met 164 records en 173 relaties, manifesten, vergelijking en voorbeeldillustratie. |
 | Kennisopbouw en onderhoud | Vulplan, instructies, bronbehoud en referentiegevallen. |
-| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen. Van de oorspronkelijke bestanden zijn 523 lokaal aanwezig en 50 geregistreerd als bewaard in het bronarchief. |
+| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen. Alle 573 oorspronkelijke bestandidentiteiten zijn lokaal aanwezig. Van 550 is de publicatieversie byte-identiek met de bron; bij 23 is de oorspronkelijke versie apart bewaard. |
 | Historische broncollecties | 64 oorspronkelijke bestanden, byte-identiek overgebracht; 1.695 vindplaatsen. De broncollecties zijn afzonderlijk beschikbaar in [knowledge/sources](../knowledge/sources/README.md). |
 | Historische integratie en validatie | Tien oorspronkelijke bestanden, inclusief bronindex, 814 oorspronkelijke taxonomieroutes, 83 bronreviews en vier aanvullende testbestanden. Zie [historische integratie](../knowledge/sources/history/README.md). |
-| Technisch onderzoek en overige historische bestanden | 50 bestanden staan nog in het oorspronkelijke archief; zie [overdracht](HANDOVER.md). |
+| Technisch onderzoek | 50 oorspronkelijke onderzoeksbestanden, byte-identiek overgebracht in [technical-research](../technical-research/README.md). |
 
-Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. Het [bestandsregister](../knowledge/index/registry.json) houdt ook de beschikbaarheid van historische bestanden bij. Nieuwe documentatie die in deze repository ontstaat krijgt een eigen bestandsidentiteit; zij verandert het aantal oorspronkelijke bestanden niet. Oude brontermen blijven herkenbaar in broninhoud, bronverantwoording en oorspronkelijke identificaties.
+Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. Het [bestandsregister](../knowledge/index/registry.json) houdt ook de beschikbaarheid van historische bestanden bij. Nieuwe documentatie die in deze repository ontstaat krijgt een eigen bestandsidentiteit; zij verandert het aantal oorspronkelijke bestanden niet. De [bronexport](../knowledge/index/export_source_snapshot.py) biedt een controle op de volledige oorspronkelijke Git-tree en een zelfstandige export. Oude brontermen blijven herkenbaar in broninhoud, bronverantwoording en oorspronkelijke identificaties.
 
 ## Kwaliteit en toepasselijkheid
 
@@ -25,6 +25,6 @@ De curriculumregistratie heeft een eigen peildatum en toepasselijkheidscontract;
 
 ## Toegang en gebruiksrechten
 
-De openbare repository is in te zien. Openbare inzage is geen algemene hergebruik- of herdistributielicentie. Rechten en toeschrijving worden per bron vastgelegd. De eigen publicatie- en licentievoorwaarden moeten bij een formele overdracht worden vastgesteld. Een historisch bestand dat alleen in het bronarchief is geregistreerd, is niet onderdeel van het lokale pakket; verwijzingen daarnaar zijn niet volledig lokaal oplosbaar.
+De openbare repository is in te zien. Openbare inzage is geen algemene hergebruik- of herdistributielicentie. Rechten en toeschrijving worden per bron vastgelegd. De eigen publicatie- en licentievoorwaarden moeten bij een formele overdracht worden vastgesteld. De volledige geregistreerde bronmomentopname is lokaal beschikbaar. Verwijzingen naar externe bronnen of latere ontwikkelversies vallen buiten deze bestandsoverdracht.
 
 [Projectoverzicht](../README.md) · [Overdracht en beheer](HANDOVER.md)

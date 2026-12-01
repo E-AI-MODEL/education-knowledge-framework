@@ -8,6 +8,7 @@ Deze index geeft één vindroute naar de kennisbank. De definitie van een record
 | [catalog.json](catalog.json) | Afgeleide zoekindex van curriculumrecords, bronsecties, kandidaatkennis en relaties. |
 | [archive-locators.json](archive-locators.json) | Historische bronvindplaatsen met hun bestaande zoekroutes. Geen toegelaten kennisrecords. |
 | [build_catalog.py](build_catalog.py) | Bouwt de zoekindex opnieuw op en controleert verwijzingen en bronversies. |
+| [export_source_snapshot.py](export_source_snapshot.py) | Controleert de oorspronkelijke 573 bestanden en reconstrueert de bronmomentopname buiten de actieve repository. |
 
 ## Identiteit en versies
 
@@ -20,6 +21,12 @@ Deze index geeft één vindroute naar de kennisbank. De definitie van een record
 
 De gebruikte principes sluiten aan op de [HOVI API-opzet](https://api.hovi.nl/api-opzet/) en de [Edu-V-afspraken voor catalogusinformatie](https://edu-v.atlassian.net/wiki/spaces/AFSPRAKENS/pages/1169588225): vaste identiteiten, versiegebonden metadata en scheiding van aggregatieniveaus. HOVI beschrijft onderwijsaanbod en Edu-V beschrijft onder meer leermaterialen; dit register doet geen aanspraak op formele conformiteit met die standaarden.
 
+## Oorspronkelijke bestanden en revisies
+
+De 573 oorspronkelijke bestandidentiteiten zijn lokaal beschikbaar. Bij een ongewijzigd bestand zijn de oorspronkelijke en actuele blobhash gelijk. Bij een redactioneel herziene publicatieversie bewaart een afzonderlijk ART-record de exacte oorspronkelijke versie. Zoek in het register op het oorspronkelijke `provenance.path`; gebruik `publication_path` voor de actuele locatie. Zoek bij een herziene versie de bijbehorende archiefkopie via `provenance.source_snapshot_artifact_id` en de oorspronkelijke blobhash. De [historische revisies](../sources/history/original-revisions/README.md) staan buiten het actieve register.
+
+De onderzoeksbestanden staan in [COL-000009](../../technical-research/README.md), gescheiden van de curriculum- en kennisrecords. De gezamenlijke index maakt ze vindbaar; zij worden niet als didactische kennisrecords geteld.
+
 ## Gebruik
 
 Vanaf de hoofdmap van de repository:
@@ -29,9 +36,11 @@ python3 knowledge/index/build_catalog.py --check
 python3 knowledge/index/build_catalog.py --lookup NLVO-KD2006-22
 python3 knowledge/index/build_catalog.py --lookup PP002-WI-K01
 python3 knowledge/index/build_catalog.py --family F09
+python3 knowledge/index/build_catalog.py --lookup COL-000009
+python3 knowledge/index/export_source_snapshot.py --check
 ```
 
-Na gecontroleerde toevoeging van een collectie of bronversie wordt de afgeleide catalogus opnieuw gegenereerd met `--write`. Nieuwe bestanden in de curriculum-, kennis- en broncollecties moeten in het register staan. Een nieuwe kandidaatbatch moet bovendien als invoer zijn geregistreerd. De controle weigert ongeregistreerde bestanden en niet-aangewezen batches. GitHub Actions toetst of de opgeslagen catalogus exact overeenkomt met de geregistreerde invoer. De controles toetsen lokale bestandsintegriteit, bronidentiteiten, JSON-pointers, relatieverwijzingen en toegestane taxonomieroutes. De lokale historische JSON-pointers en regelselectors worden eveneens op oplosbaarheid gecontroleerd. De controle van een selector bewijst geen inhoudelijke juistheid. Afwijkende selectornotaties in de oorspronkelijke algemene didactiekcollectie blijven expliciet onbevestigd.
+Na gecontroleerde toevoeging van een collectie of bronversie wordt de afgeleide catalogus opnieuw gegenereerd met `--write`. Nieuwe bestanden in de curriculum-, kennis- en broncollecties en in het technische onderzoeksarchief moeten in het register staan. Een nieuwe kandidaatbatch moet bovendien als invoer zijn geregistreerd. De controle weigert ongeregistreerde bestanden en niet-aangewezen batches. GitHub Actions toetst of de opgeslagen catalogus exact overeenkomt met de geregistreerde invoer. De controles toetsen lokale bestandsintegriteit, bronidentiteiten, JSON-pointers, relatieverwijzingen en toegestane taxonomieroutes. De lokale historische JSON-pointers en regelselectors worden eveneens op oplosbaarheid gecontroleerd. De controle van een selector bewijst geen inhoudelijke juistheid. Afwijkende selectornotaties in de oorspronkelijke algemene didactiekcollectie blijven expliciet onbevestigd.
 
 De publicatieversie bevat alle eerder vastgelegde curriculumsecties en de vijf kandidaatbatches. De twee [historische broncollecties](../sources/README.md) zijn volledig lokaal opgenomen: 64 oorspronkelijke bestanden en 1.695 vindplaatsen. De index verwijst naar de lokale bronversies met behoud van alle bestaande identificaties. De [oorspronkelijke integratie-indexen en bronreviews](../sources/history/README.md) zijn lokaal bewaard. De aanvullende tests vergelijken de 88 oorspronkelijke bronidentiteiten, vijf aliassen, 814 taxonomieroutes en 83 bronreviews met de actuele index. Inhoudelijke normalisatie en publicatierechten worden afzonderlijk beoordeeld.
 

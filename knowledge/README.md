@@ -24,6 +24,6 @@ Zoek een curriculumdoel op, selecteer de toepasselijke bronversie en raadpleeg d
 
 Het [framework](framework/README.md) bevat de definities en kan ook zonder deze gegevens worden gebruikt. De [technische hulpmiddelen](engineering/README.md) controleren of bestanden, contracten en verwijzingen bij elkaar passen. Een afnemer kan eigen software gebruiken.
 
-De [overdrachtsdocumentatie](../docs/HANDOVER.md) geeft de actuele bestandsbeschikbaarheid, nog over te brengen bronnen en afspraken voor beheer. Zie ook [bronbehoud](research/SOURCE-PRESERVATION.md) en [publicatiegegevens](../docs/PUBLICATION.md).
+De [overdrachtsdocumentatie](../docs/HANDOVER.md) geeft de volledige pakketinhoud, bronversies en afspraken voor beheer. Zie ook [bronbehoud](research/SOURCE-PRESERVATION.md) en [publicatiegegevens](../docs/PUBLICATION.md).
 
 [Projectoverzicht](../README.md)
