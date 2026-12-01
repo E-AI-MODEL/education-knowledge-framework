@@ -14,11 +14,13 @@ Scholen kunnen de gegevens raadplegen bij curriculumontwikkeling en lesvoorberei
 | [VO-kennisbank](knowledge/README.md) | Curriculumbronnen, wettelijke doelversies, kennisrecords, uitgewerkte vakonderwerpen en hun relaties. |
 | [Gezamenlijke index](knowledge/index/README.md) | Eén vindroute naar de geregistreerde bronnen, bestanden, records en relaties. |
 | [Technische hulpmiddelen](knowledge/engineering/README.md) | Gegevens selecteren, controleren en exporteren. |
-| [Digitaal assistentonderzoek](docs/HANDOVER.md#technisch-onderzoek) | Afzonderlijk onderzoeks- en ontwikkelspoor, waarvan de overdracht nog openstaat. |
+| [Digitaal assistentonderzoek](technical-research/README.md) | Afzonderlijk onderzoek naar technische varianten, vergelijkingsprotocollen, eerder onderzoek en schaalbaarheid. |
 
 ## Beschikbare inhoud
 
 Het framework bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De curriculumregistratie bevat 238 curriculumrecords en 364 wettelijke bronsecties. De kenniscollecties bevatten 164 records en 173 relaties in vijf gegevensbestanden, met concrete uitwerkingen voor onder meer breuken, procenten, verhoudingen en doelgericht schrijven en reviseren. De collecties overlappen gedeeltelijk; de aantallen beschrijven opgeslagen gegevens. De [historische broncollecties](knowledge/sources/README.md) bevatten daarnaast 64 oorspronkelijke bestanden en 1.695 geregistreerde vindplaatsen. Deze broninhoud is beschikbaar voor verdere uitwerking, met behoud van de oorspronkelijke versies en rechten.
+
+De volledige geregistreerde bronmomentopname van 573 oorspronkelijke bestanden is lokaal beschikbaar, inclusief de oorspronkelijke versies van 23 redactioneel herziene bestanden. De [overdrachtsdocumentatie](docs/HANDOVER.md) geeft de vindroute, het bereik en de werkwijze om de oorspronkelijke momentopname zelfstandig te exporteren.
 
 Bij curriculumgegevens blijven huidige, vernieuwde en toekomstige bronversies afzonderlijk herkenbaar. Bij kennisrecords staan context, herkomst en beoordelingsstatus in de gegevens. De reikwijdte is het gehele voortgezet onderwijs; de actuele dekking staat in de bron- en dekkingsregisters.
 
@@ -26,7 +28,7 @@ Bij curriculumgegevens blijven huidige, vernieuwde en toekomstige bronversies af
 
 - [Gebruikershandleiding](docs/USE.md): kennis opzoeken, relaties volgen en gegevens uitlezen.
 - [Gegevensmodel](docs/DATA-MODEL.md): opbouw, identifiers, versies, velden en import.
-- [Overdracht en beheer](docs/HANDOVER.md): pakketinhoud, onderhoud en nog te leveren onderdelen.
+- [Overdracht en beheer](docs/HANDOVER.md): pakketinhoud, uitgifte, onderhoud en beheer.
 - [Publicatiegegevens](docs/PUBLICATION.md): exacte versies, omvang, controles en gebruiksrechten.
 
 De gegevens zijn als JSON en Markdown beschikbaar; de meegeleverde Python- en JavaScript-hulpmiddelen zijn optioneel. Er is geen AI-model of oorspronkelijke applicatie nodig om de lokale bestanden te lezen. Raadpleeg de rechteninformatie voordat u bestanden verder distribueert.

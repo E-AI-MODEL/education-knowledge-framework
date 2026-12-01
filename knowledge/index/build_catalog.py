@@ -64,7 +64,7 @@ def pointer(value, selector):
 
 def check_registered_payloads(root, registered):
     """Reject new files in managed payload directories unless registered."""
-    managed = ("knowledge/candidates", "knowledge/curriculum", "knowledge/engineering/curriculum", "knowledge/sources")
+    managed = ("knowledge/candidates", "knowledge/curriculum", "knowledge/engineering/curriculum", "knowledge/sources", "technical-research")
     for folder in managed:
         directory = root / folder
         if directory.is_dir():
