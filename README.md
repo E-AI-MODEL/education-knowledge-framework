@@ -1,28 +1,32 @@
 # Education Knowledge Framework
 
-Een onafhankelijk project voor het voortgezet onderwijs. Het beschrijft onderwijskennis, didactische begrippen, leerdoelen, menselijke handelingen, opdrachten, diagnostiek en beoordeling in een samenhangende structuur.
+Een onafhankelijk didactisch framework en een kennisbank voor het Nederlandse voortgezet onderwijs. De verzameling brengt curriculum, vakinhoud, menselijke handelingen, leerdoelen, didactiek, opdrachten, diagnostiek en beoordeling met elkaar in verband. De gegevens zijn vastgelegd in open bestandsformaten met vaste identificaties, herkomst en versies.
+
+Scholen kunnen de gegevens raadplegen bij curriculumontwikkeling en lesvoorbereiding. Onderzoekers kunnen de samenhang tussen doelen, handelingen en didactische keuzes bestuderen. Ontwikkelaars en landelijke beheerorganisaties kunnen de structuur en de beschikbare inhoud in een eigen omgeving onderbrengen. Het framework schrijft geen onderwijsmodel, AI-gebruik of software voor.
 
 ![Framework, kennisbank en afzonderlijk technisch onderzoek](docs/illustraties/project-overzicht.svg)
 
-## Leesroute
+## Onderdelen
 
-| Onderdeel | Inhoud |
+| Onderdeel | Functie |
 | --- | --- |
-| [Onafhankelijk Didactisch Framework](knowledge/framework/README.md) | Definities, indelingen, relaties, inhoudelijke contracten en een zelfstandige export. |
-| [VO-kennisbank](knowledge/README.md) | Curriculumbronnen, kandidaatkennis, productieproeven en toepassingsvoorwaarden. |
-| [Gezamenlijke index](knowledge/index/README.md) | Eén vindroute naar de geregistreerde bronnen, bestanden, curriculumrecords, kandidaten en relaties. |
-| Digitaal assistentonderzoek | Afzonderlijk technisch onderzoek; de onderzoeksdocumentatie en resultaten zijn nog niet in deze publicatie opgenomen. |
+| [Onafhankelijk Didactisch Framework](knowledge/framework/README.md) | Definities, categorieën, relaties, inhoudelijke eisen en classificaties waarmee onderwijskennis wordt beschreven. Ook zelfstandig te gebruiken. |
+| [VO-kennisbank](knowledge/README.md) | Curriculumbronnen, wettelijke doelversies, kennisrecords, uitgewerkte vakonderwerpen en hun relaties. |
+| [Gezamenlijke index](knowledge/index/README.md) | Eén vindroute naar de geregistreerde bronnen, bestanden, records en relaties. |
+| [Technische hulpmiddelen](knowledge/engineering/README.md) | Gegevens selecteren, controleren en exporteren. |
+| [Digitaal assistentonderzoek](docs/HANDOVER.md#technisch-onderzoek) | Afzonderlijk onderzoeks- en ontwikkelspoor, waarvan de overdracht nog openstaat. |
 
-## Onderwijskennis
+## Beschikbare inhoud
 
-Het framework bevat 14 families, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De kennisbank gebruikt dezelfde definities. De [curriculumregistratie](knowledge/curriculum/README.md) bewaart huidige en vernieuwde wettelijke bronversies en hun toepassingsvoorwaarden afzonderlijk.
+Het framework bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De curriculumregistratie bevat 238 curriculumrecords en 364 wettelijke bronsecties. De kenniscollecties bevatten 164 records en 173 relaties in vijf gegevensbestanden, met concrete uitwerkingen voor onder meer breuken, procenten, verhoudingen en doelgericht schrijven en reviseren. De collecties overlappen gedeeltelijk; de aantallen beschrijven opgeslagen gegevens.
 
-De [productieproeven](knowledge/candidates/README.md) bevatten 164 kandidaat-records en 173 kandidaatrelaties, verdeeld over vijf bestanden. Er is deels inhoudelijke overlap. Twee vakinhoudelijke onderwerpen zijn in meer detail uitgewerkt: breuken, decimalen, procenten en verhoudingen; en doelgericht schrijven en reviseren. De [productiemethode](knowledge/research/PRODUCTION-METHOD.md) beschrijft hoe broninhoud, kennis, handelingen, doelen, taken, mogelijke fouten en ondersteuning worden uitgewerkt.
+Bij curriculumgegevens blijven huidige, vernieuwde en toekomstige bronversies afzonderlijk herkenbaar. Bij kennisrecords staan context, herkomst en beoordelingsstatus in de gegevens. De reikwijdte is het gehele voortgezet onderwijs; de actuele dekking staat in de bron- en dekkingsregisters.
 
-Het framework is ook zonder concrete vakinhoud of AI te gebruiken. Er is geen runtimekoppeling met een onderwijsapplicatie.
+## Aan de slag
 
-## Stand van zaken
+- [Gebruikershandleiding](docs/USE.md): kennis opzoeken, relaties volgen en gegevens uitlezen.
+- [Gegevensmodel](docs/DATA-MODEL.md): opbouw, identifiers, versies, velden en import.
+- [Overdracht en beheer](docs/HANDOVER.md): pakketinhoud, onderhoud en nog te leveren onderdelen.
+- [Publicatiegegevens](docs/PUBLICATION.md): exacte versies, omvang, controles en gebruiksrechten.
 
-De eerste publicatieversie van het framework (0.1.1-candidate) en de gezamenlijke index (0.1.0-candidate) zijn ontwerpversies. Het bestandspakket bevat 238 curriculumrecords, 364 bewaarde wettelijke bronsecties en de vijf kandidaatbatches. De oorspronkelijke historische broncollecties zijn nog niet volledig lokaal opgenomen; de index houdt hun vindplaatsen en beschikbaarheid bij.
-
-De [publicatiestatus](docs/PUBLICATION.md) legt het overgedragen bereik vast. De [validatieafspraken](knowledge/framework/VALIDATION.md) maken onderscheid tussen structurele controle, inhoudelijke beoordeling en praktische toepassing. Er is geen volledige landelijke dekking, onafhankelijke inhoudsbeoordeling, aangetoonde leerwinst of productievrijgave. Openbare inzage is geen algemene hergebruiklicentie.
+De gegevens zijn als JSON en Markdown beschikbaar; de meegeleverde Python- en JavaScript-hulpmiddelen zijn optioneel. Er is geen AI-model of oorspronkelijke applicatie nodig om de lokale bestanden te lezen. Raadpleeg de rechteninformatie voordat u bestanden verder distribueert.

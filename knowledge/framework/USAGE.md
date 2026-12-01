@@ -1,6 +1,6 @@
 # Gebruik van het didactische framework
 
-Versie 0.1.1-candidate. Dit document legt gebruiksafspraken vast, geen nieuwe taxonomie, nieuw didactisch model of verplichte onderwijsroute. De bestaande registerdefinities en contracten blijven leidend.
+Versie 0.1.1-candidate. Gebruik het framework om onderwijs te beschrijven, onderwijs te ontwerpen, observaties te duiden of prestaties te beoordelen. Kies per vraag de passende begrippen, records en relaties uit het centrale register. De definities en contracten bepalen hoe de gegevens worden vastgelegd; de gebruiker bepaalt de onderwijsroute.
 
 ## Vier afzonderlijke gebruiksvormen
 
@@ -40,7 +40,7 @@ interventie    --has_followup_criterion---> vervolgcriterium
 
 Een afnemer kan een keten gedeeltelijk gebruiken, meerdere routes naast elkaar bewaren of een alternatief voor een interventie beschrijven. De volgorde in een diagram dwingt geen volgorde in onderwijs af. Een antwoordpatroon kan verschillende oorzaken hebben. Een vervolgcriterium is nog geen uitgevoerde beoordeling. Pas bij werkelijke passende observatie of prestatie kan een begrensde conclusie worden onderbouwd.
 
-## Beslisruimte en onzekerheid
+## Onderwijsbeslissingen en toepassingsvoorwaarden
 
 Het framework levert een taal, inhoudscontracten en voorwaarden voor het formuleren en toetsen van onderwijsbeslissingen. Het levert nog geen gevalideerde regelengine die een unieke interventie kiest. De gebruiker beoordeelt het doel, beschikbare bewijs, context, alternatieven en professionele ruimte. Een afnemer kan eigen beslisregels toevoegen als apart gebruiksprofiel, met herkomst, voorwaarden, begrenzing en beoordeling; hij mag de bestaande betekenis niet stilzwijgend vervangen of zijn regels presenteren als onderdeel van het masterregister. Geen historisch projectlabel, score of slashcommand is vereist. AI is optioneel, net als andere hulpmiddelen.
 
@@ -48,4 +48,4 @@ Het framework levert een taal, inhoudscontracten en voorwaarden voor het formule
 
 De ontvanger krijgt de exacte definitiebestanden, manifest, gebruiksinstructies, kwaliteitsafspraken en optionele controlesoftware. De machineleesbare definitiebestanden zijn ook zonder Python of internet toegankelijk. Voor de kennisbank zelf zijn bronrecords, inhoud en rechten apart nodig; de frameworkexport hoeft die niet te bevatten. Bronverwijzingen in ontwerpherkomst zijn transparantie over de voorgeschiedenis, geen verplichte runtime-invoer. Een nieuw profiel of gewijzigde registerbetekenis vraagt versionering en expliciete beoordeling, geen lokale kopie van een gewijzigde mastertaxonomie.
 
-De huidige export is een kandidaat-ontwerp. Of een andere partij de definities zonder mondelinge toelichting consequent toepast, moet nog worden aangetoond.
+De huidige export draagt de definities en de gebruiksdocumentatie zelfstandig over. De onafhankelijke praktische afnemerscontrole staat nog open; de [validatieafspraken](VALIDATION.md) beschrijven hoe die wordt uitgevoerd.

@@ -16,4 +16,4 @@ Eigen onderwijsinhoud kan worden opgenomen onder de bestaande toestemming van de
 
 Oudere projecttermen en classificaties blijven herkenbaar in oorspronkelijke bronnen en hun herkomstvelden. Zij zijn geen verplichte kennisbankdefinities. Bij normalisatie krijgt zelfstandige kennis een eigen record met een bronverwijzing en een expliciete beoordeling van de betekenis.
 
-[Productiemethode](PRODUCTION-METHOD.md) · [Kandidaatproeven](../candidates/README.md)
+[Methode voor kennisopbouw](PRODUCTION-METHOD.md) · [Kenniscollecties](../candidates/README.md)
