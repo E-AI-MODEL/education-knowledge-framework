@@ -30,14 +30,15 @@ class WorkformSourceTests(unittest.TestCase):
     def read_artifact(cls, aid):
         return catalog.load(REPO / cls.arts[aid]["publication_path"])
 
-    def routes(self, doc):
+    def routes(self, doc, locators=None):
         known = {r["id"]: copy.deepcopy(r) for r in self.stored["records"]}
         for row in known.values():
             row.pop("historical_locator_ids", None)
         def reader(aid):
             return doc if aid == self.route_aid else self.read_artifact(aid)
         return catalog.build_source_routes(self.registry, self.arts, self.sources,
-                                           self.locators, known, self.aliases, reader)
+                                           self.locators if locators is None else locators,
+                                           known, self.aliases, reader)
 
     def test_complete_source_and_manifest(self):
         rows = self.routes(self.doc)
@@ -83,6 +84,26 @@ class WorkformSourceTests(unittest.TestCase):
         row["target_record_id"] = "WF-000047"
         with self.assertRaisesRegex(ValueError, "Historical category does not match activity"):
             self.routes(doc)
+
+    def test_historical_categories_keep_distinct_source_family(self):
+        categories = [r for r in self.doc["routes"]
+                      if r["disposition"] == "historical_category_route"]
+        self.assertEqual(len(categories), 15)
+        for row in categories:
+            self.assertIn("F10", self.locators[row["locator_id"]]["family_ids"])
+            self.assertNotIn("F07", self.locators[row["locator_id"]]["family_ids"])
+            self.assertIn("F07", self.locators[row["activity_locator_id"]]["family_ids"])
+        self.assertEqual(self.routes(self.doc), self.stored["source_routes"])
+
+    def test_wrong_source_family_rejected(self):
+        for kind, wrong_family in (("historical_category_route", "F07"),
+                                   ("new_candidate_derivation", "F10")):
+            with self.subTest(disposition=kind):
+                row = next(r for r in self.doc["routes"] if r["disposition"] == kind)
+                locators = copy.deepcopy(self.locators)
+                locators[row["locator_id"]]["family_ids"] = [wrong_family]
+                with self.assertRaisesRegex(ValueError, "Incompatible route target"):
+                    self.routes(self.doc, locators)
 
     def test_stale_source_rejected(self):
         doc = copy.deepcopy(self.doc)

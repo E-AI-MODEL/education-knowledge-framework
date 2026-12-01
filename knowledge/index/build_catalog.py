@@ -222,14 +222,17 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             require(rid in known and known[rid]["kind"] == "candidate_record",
                     f"Unknown route target: {lid}")
             member = known[rid]
+            kind = route["disposition"]
+            # The source classification belongs to the locator, not its target.
+            # An F10 prompt category refers to an F07 activity through a separate route.
+            expected_family = "F10" if kind == "historical_category_route" else "F07"
             require(member["artifact_id"] in versions
                     and member["type_id"] == "F07.P03.C04"
-                    and "F07" in loc["family_ids"]
+                    and expected_family in loc["family_ids"]
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
             original = pointer(raw_source, route["selector"])
-            kind = route["disposition"]
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
@@ -253,6 +256,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                 activity = rows[activity_id]
                 require(activity["disposition"] != "historical_category_route"
                         and locators[activity_id]["source_kind"] == "workform"
+                        and "F07" in locators[activity_id]["family_ids"]
                         and activity["target_record_id"] == rid
                         and original["name"] == pointer(raw_source, activity["selector"])["name"],
                         f"Historical category does not match activity: {lid}")

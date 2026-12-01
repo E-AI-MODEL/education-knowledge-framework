@@ -6963,7 +6963,7 @@
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "7619726297d2ae42123a44d23b5c57da2f8f1349",
+      "publication_blob_sha": "037db71e142137a7bd6ff6745d1efb006cc0f370",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
@@ -7458,7 +7458,7 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "410dea7be064de1fc69a8067ed6696895f1f6e9b",
+      "publication_blob_sha": "db50f238a6e841dcab1fbf4b1112d9529c8a6112",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",
@@ -7542,8 +7542,8 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "c70fc417e0c2d8cfa3914b955663a90a9938f70a",
-      "availability": "local_exact",
+      "publication_blob_sha": "0809163d4b88089ce28572499f876760fde4e288",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
         "blob_sha": "c70fc417e0c2d8cfa3914b955663a90a9938f70a",

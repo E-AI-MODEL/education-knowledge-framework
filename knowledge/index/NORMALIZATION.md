@@ -31,6 +31,21 @@ WI-FRACTION en PP002-WI-K01 delen de betekenis van een breuk als quotiënt in de
 
 WI-APPLY en PP002-WI-T02 bevatten beide een recept voor vier personen met 300 gram rijst dat naar zes personen wordt omgerekend. WI-APPLY combineert die berekening met een kortingsopgave. T02 vraagt twee oplossingsroutes of controle door terugrekenen. De taken blijven apart.
 
+## Historische bronkoppelingen
+
+Een bronkoppeling verbindt een geregistreerde historische vindplaats (LOC) met een kennisrecord. De koppeling is vastgelegd in het geregistreerde `source-routes.json` van de kenniscollectie en is via beide identiteiten vindbaar in de gezamenlijke catalogus. De koppeling bewaart de bronversie, selector, doelrecord, aard van de koppeling en onderbouwing. Zij verandert de oorspronkelijke classificatie niet.
+
+| Dispositie | Betekenis |
+| --- | --- |
+| `new_candidate_derivation` | Nieuw record met een expliciete bronafleiding. |
+| `existing_source_derivation` | Bestaand record met een aantoonbare afleiding uit dezelfde bronactiviteit. |
+| `related_existing_variant` | Bestaand record uit een andere bron met een verwante werkwijze; geen afleiding of gelijkwaardigheid. |
+| `historical_category_route` | Historische categorie verwijst via de afzonderlijk geregistreerde bronactiviteit naar het kennisrecord; geen inhoudelijke gelijkstelling. |
+
+Bij de eerste werkvormenbron behoren de activiteitvindplaatsen tot F07 en de oorspronkelijke promptcategorieën tot F10. De doelrecords gebruiken F07.P03.C04. Een categorie uit F10 is via haar bronactiviteit verbonden met het F07-record. De controle toetst het brontype, de bronfamilie, de versie, de activiteitverwijzing en het doelrecord, zonder beide classificaties gelijk te maken.
+
+De bronkoppelingen vormen geen tweede taxonomie of zelfstandige verzameling inhoudelijke relaties. Het [relatieregister](../register/relations.json) blijft leidend voor relaties tussen kennisrecords. Een bronafleiding heeft inhoudelijk aansluiting bij `derived_from` en `sourced_from`, maar wordt hier niet dubbel opgeslagen als kennisrelatie. Een historische categorie- of variantverwijzing is op zichzelf geen bewijs voor een `equivalent_to`- of `maps_source_classification`-relatie. Leg dergelijke inhoudelijke relaties alleen vast met een afzonderlijke onderbouwing en geldige endpoints. De catalogus telt bronroutes apart.
+
 ## Gebruik en onderhoud
 
 Vanaf de hoofdmap:
