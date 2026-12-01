@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "3b28d82b21a7175365b2975ee8284a8897c776ed",
+      "publication_blob_sha": "2a17f88ae2f1a09a8705cf88fa3aeccdaa397473",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "e045481b3f334d723837c853ad669b48a1c729d4",
+      "publication_blob_sha": "fa16bee27a56b893c6e48fb94374f7bb529bc1ac",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -5425,9 +5425,9 @@
     },
     {
       "id": "ART-000452",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/README.md",
+      "publication_blob_sha": "97e2bb804e2e34da258192811971c759eb378617",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/README.md",
         "blob_sha": "97e2bb804e2e34da258192811971c759eb378617",
@@ -5437,9 +5437,9 @@
     },
     {
       "id": "ART-000453",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/catalog.json",
+      "publication_blob_sha": "feaa3eae4cd159d9dec1501be3eb840cf66a4e31",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/catalog.json",
         "blob_sha": "feaa3eae4cd159d9dec1501be3eb840cf66a4e31",
@@ -5449,9 +5449,9 @@
     },
     {
       "id": "ART-000454",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/manifest.json",
+      "publication_blob_sha": "9e90c80eff8b7212ab9079d79d742ebb976e968c",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/manifest.json",
         "blob_sha": "9e90c80eff8b7212ab9079d79d742ebb976e968c",
@@ -5461,9 +5461,9 @@
     },
     {
       "id": "ART-000455",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/hub-16.json",
+      "publication_blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/hub-16.json",
         "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
@@ -5473,9 +5473,9 @@
     },
     {
       "id": "ART-000456",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/learn-12-3.json",
+      "publication_blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/learn-12-3.json",
         "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
@@ -5485,9 +5485,9 @@
     },
     {
       "id": "ART-000457",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-LICENSE.txt",
+      "publication_blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-LICENSE.txt",
         "blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
@@ -5497,9 +5497,9 @@
     },
     {
       "id": "ART-000458",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-commands.json",
+      "publication_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-commands.json",
         "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
@@ -5509,9 +5509,9 @@
     },
     {
       "id": "ART-000459",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-fixes.json",
+      "publication_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-fixes.json",
         "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
@@ -5521,9 +5521,9 @@
     },
     {
       "id": "ART-000460",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-flags.json",
+      "publication_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-flags.json",
         "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
@@ -5533,9 +5533,9 @@
     },
     {
       "id": "ART-000461",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-micro-observations.json",
+      "publication_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-micro-observations.json",
         "blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
@@ -5545,9 +5545,9 @@
     },
     {
       "id": "ART-000462",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-microdescriptors.json",
+      "publication_blob_sha": "d845ec570e5be41beaec69443dfc9a0bde5c3781",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-microdescriptors.json",
         "blob_sha": "d845ec570e5be41beaec69443dfc9a0bde5c3781",
@@ -5557,9 +5557,9 @@
     },
     {
       "id": "ART-000463",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-rubrics.json",
+      "publication_blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-rubrics.json",
         "blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
@@ -5569,9 +5569,9 @@
     },
     {
       "id": "ART-000464",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/ssot-17-workforms.json",
+      "publication_blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/ssot-17-workforms.json",
         "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b",
@@ -5581,9 +5581,9 @@
     },
     {
       "id": "ART-000465",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-001/source-versions/website-workforms.json",
+      "publication_blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/data/source-versions/website-workforms.json",
         "blob_sha": "f402bdbf573c7eba3e464e03db085a8f680dff2d",
@@ -6086,7 +6086,7 @@
     {
       "id": "ART-000507",
       "publication_path": "knowledge/research/SOURCE-PRESERVATION.md",
-      "publication_blob_sha": "42416d310d5cbebaa4a17c82093a9246e58ddb9c",
+      "publication_blob_sha": "92581db9b5e9714da2ee2c5ae8c68a4b7a335781",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/research/SOURCE-PRESERVATION.md",
@@ -6109,9 +6109,9 @@
     },
     {
       "id": "ART-000509",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/README.md",
+      "publication_blob_sha": "d56456fbbbcdba2c2d2448cdafe5eab2961dfd9f",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/README.md",
         "blob_sha": "d56456fbbbcdba2c2d2448cdafe5eab2961dfd9f",
@@ -6121,9 +6121,9 @@
     },
     {
       "id": "ART-000510",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/batch-summary.json",
+      "publication_blob_sha": "849f1cb4644d2a7f52635843830d70f2dfd1d54d",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/batch-summary.json",
         "blob_sha": "849f1cb4644d2a7f52635843830d70f2dfd1d54d",
@@ -6133,9 +6133,9 @@
     },
     {
       "id": "ART-000511",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/LICENSE",
+      "publication_blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/LICENSE",
         "blob_sha": "137069b823873b8bcf42979bcf8e9371052d26a2",
@@ -6145,9 +6145,9 @@
     },
     {
       "id": "ART-000512",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/NOTICE",
+      "publication_blob_sha": "fcbe82fcb1f7c04b08f74928f5003833d63382de",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/NOTICE",
         "blob_sha": "fcbe82fcb1f7c04b08f74928f5003833d63382de",
@@ -6157,9 +6157,9 @@
     },
     {
       "id": "ART-000513",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/README.md",
+      "publication_blob_sha": "aa8f47d3231e93a60a897688285073335a0dbcbe",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/README.md",
         "blob_sha": "aa8f47d3231e93a60a897688285073335a0dbcbe",
@@ -6169,9 +6169,9 @@
     },
     {
       "id": "ART-000514",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/dictionary.schema.json",
+      "publication_blob_sha": "de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/dictionary.schema.json",
         "blob_sha": "de93fc3ce2aac7a0de1c6a1cf9dab6680e231698",
@@ -6181,9 +6181,9 @@
     },
     {
       "id": "ART-000515",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/en.md",
+      "publication_blob_sha": "40fab8327d1502ad34d014107331cdb11a56c7da",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/en.md",
         "blob_sha": "40fab8327d1502ad34d014107331cdb11a56c7da",
@@ -6193,9 +6193,9 @@
     },
     {
       "id": "ART-000516",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/nl.md",
+      "publication_blob_sha": "1ea1341db8ad88901de9819bbf1fab8075fdbb13",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/nl.md",
         "blob_sha": "1ea1341db8ad88901de9819bbf1fab8075fdbb13",
@@ -6205,9 +6205,9 @@
     },
     {
       "id": "ART-000517",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/sector-terms.schema.json",
+      "publication_blob_sha": "88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/sector-terms.schema.json",
         "blob_sha": "88a2b4b82dfc8dbb9a77285c3bf2bcc0fdfb1609",
@@ -6217,9 +6217,9 @@
     },
     {
       "id": "ART-000518",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/sector-terms.yaml",
+      "publication_blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/sector-terms.yaml",
         "blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
@@ -6229,9 +6229,9 @@
     },
     {
       "id": "ART-000519",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/dictionary/terms.yaml",
+      "publication_blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/dictionary/terms.yaml",
         "blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
@@ -6241,9 +6241,9 @@
     },
     {
       "id": "ART-000520",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/README.md",
+      "publication_blob_sha": "d08d856ca493c17a3623230d96dcbc230182427a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/README.md",
         "blob_sha": "d08d856ca493c17a3623230d96dcbc230182427a",
@@ -6253,9 +6253,9 @@
     },
     {
       "id": "ART-000521",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/coverage/current-status.yaml",
+      "publication_blob_sha": "4eabbcf381656b6b9e7262afb92b1b260bbaf9bd",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/current-status.yaml",
         "blob_sha": "4eabbcf381656b6b9e7262afb92b1b260bbaf9bd",
@@ -6265,9 +6265,9 @@
     },
     {
       "id": "ART-000522",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/coverage/resolution-log.yaml",
+      "publication_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/resolution-log.yaml",
         "blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
@@ -6277,9 +6277,9 @@
     },
     {
       "id": "ART-000523",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/coverage/skill-microstructure-coverage.yaml",
+      "publication_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/coverage/skill-microstructure-coverage.yaml",
         "blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
@@ -6289,9 +6289,9 @@
     },
     {
       "id": "ART-000524",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/human-actions/README.md",
+      "publication_blob_sha": "a1002e2e1e98af341c295413434ccc1c949cc972",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/README.md",
         "blob_sha": "a1002e2e1e98af341c295413434ccc1c949cc972",
@@ -6301,9 +6301,9 @@
     },
     {
       "id": "ART-000525",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/human-actions/nl/part-01.json",
+      "publication_blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-01.json",
         "blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
@@ -6313,9 +6313,9 @@
     },
     {
       "id": "ART-000526",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/human-actions/nl/part-02.json",
+      "publication_blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-02.json",
         "blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
@@ -6325,9 +6325,9 @@
     },
     {
       "id": "ART-000527",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/human-actions/nl/part-03.json",
+      "publication_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-03.json",
         "blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
@@ -6337,9 +6337,9 @@
     },
     {
       "id": "ART-000528",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/human-actions/nl/part-04.json",
+      "publication_blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/human-actions/nl/part-04.json",
         "blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
@@ -6349,9 +6349,9 @@
     },
     {
       "id": "ART-000529",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/index.yaml",
+      "publication_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/index.yaml",
         "blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
@@ -6361,9 +6361,9 @@
     },
     {
       "id": "ART-000530",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/argumentation.yaml",
+      "publication_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/argumentation.yaml",
         "blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
@@ -6373,9 +6373,9 @@
     },
     {
       "id": "ART-000531",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/learner-retrieval-and-independent-performance.yaml",
+      "publication_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/learner-retrieval-and-independent-performance.yaml",
         "blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
@@ -6385,9 +6385,9 @@
     },
     {
       "id": "ART-000532",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/learner-self-regulation-and-metacognition.yaml",
+      "publication_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/learner-self-regulation-and-metacognition.yaml",
         "blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
@@ -6397,9 +6397,9 @@
     },
     {
       "id": "ART-000533",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/teacher-diagnostic-judgement.yaml",
+      "publication_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-diagnostic-judgement.yaml",
         "blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
@@ -6409,9 +6409,9 @@
     },
     {
       "id": "ART-000534",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/teacher-pedagogical-judgement.yaml",
+      "publication_blob_sha": "f425d7a2e18cbb69e40adf8de39f0707f42d80a2",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-pedagogical-judgement.yaml",
         "blob_sha": "f425d7a2e18cbb69e40adf8de39f0707f42d80a2",
@@ -6421,9 +6421,9 @@
     },
     {
       "id": "ART-000535",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/microstructures/teacher-scaffolding-and-feedback.yaml",
+      "publication_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/microstructures/teacher-scaffolding-and-feedback.yaml",
         "blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
@@ -6433,9 +6433,9 @@
     },
     {
       "id": "ART-000536",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/remediation/interventions.yaml",
+      "publication_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/remediation/interventions.yaml",
         "blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
@@ -6445,9 +6445,9 @@
     },
     {
       "id": "ART-000537",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/skills/ai-interaction.yaml",
+      "publication_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/ai-interaction.yaml",
         "blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
@@ -6457,9 +6457,9 @@
     },
     {
       "id": "ART-000538",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/skills/learner.yaml",
+      "publication_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/learner.yaml",
         "blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
@@ -6469,9 +6469,9 @@
     },
     {
       "id": "ART-000539",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/registries/skills/teacher.yaml",
+      "publication_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/EAI-standard/registries/skills/teacher.yaml",
         "blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
@@ -6481,9 +6481,9 @@
     },
     {
       "id": "ART-000540",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/LICENSE",
+      "publication_blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/LICENSE",
         "blob_sha": "b0f27e225ebbf9d26c850f282d78166bfd8660d2",
@@ -6493,9 +6493,9 @@
     },
     {
       "id": "ART-000541",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/compatibility/ssot.compatibility_map.17.0.0.json",
+      "publication_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/compatibility/ssot.compatibility_map.17.0.0.json",
         "blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
@@ -6505,9 +6505,9 @@
     },
     {
       "id": "ART-000542",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/core/ssot.core.17.0.0.json",
+      "publication_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/core/ssot.core.17.0.0.json",
         "blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
@@ -6517,9 +6517,9 @@
     },
     {
       "id": "ART-000543",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
+      "publication_blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.constraints.17.0.0.json",
         "blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a",
@@ -6529,9 +6529,9 @@
     },
     {
       "id": "ART-000544",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
+      "publication_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.context.17.0.0.json",
         "blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
@@ -6541,9 +6541,9 @@
     },
     {
       "id": "ART-000545",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/modules/ssot.governance.17.0.0.json",
+      "publication_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.governance.17.0.0.json",
         "blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
@@ -6553,9 +6553,9 @@
     },
     {
       "id": "ART-000546",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/modules/ssot.scoring.17.0.0.json",
+      "publication_blob_sha": "7f805221fb92a1ff4cc31f52a65ba32bace94406",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.scoring.17.0.0.json",
         "blob_sha": "7f805221fb92a1ff4cc31f52a65ba32bace94406",
@@ -6565,9 +6565,9 @@
     },
     {
       "id": "ART-000547",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/modules/ssot.trace.17.0.0.json",
+      "publication_blob_sha": "d73285f2f7e5af8ecbbe76c2b0095a5792a28bfc",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/modules/ssot.trace.17.0.0.json",
         "blob_sha": "d73285f2f7e5af8ecbbe76c2b0095a5792a28bfc",
@@ -6577,9 +6577,9 @@
     },
     {
       "id": "ART-000548",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/SSOT_17/ssot.family.json",
+      "publication_blob_sha": "3d26f81aa2b589bdaad2dbad1134ef338b493c53",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/SSOT_17/ssot.family.json",
         "blob_sha": "3d26f81aa2b589bdaad2dbad1134ef338b493c53",
@@ -6589,9 +6589,9 @@
     },
     {
       "id": "ART-000549",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/source-versions/eaihub/src/data/ssot_v15.json",
+      "publication_blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/source-versions/eaihub/src/data/ssot_v15.json",
         "blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
@@ -6601,9 +6601,9 @@
     },
     {
       "id": "ART-000550",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/ssot-hub-inventory.json",
+      "publication_blob_sha": "4aacc641244969e26736b931a5e8ed85eb512b11",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/ssot-hub-inventory.json",
         "blob_sha": "4aacc641244969e26736b931a5e8ed85eb512b11",
@@ -6613,9 +6613,9 @@
     },
     {
       "id": "ART-000551",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/ssot-hub-locators.json",
+      "publication_blob_sha": "24abf14f81dc149ad9323eea9882d94394100ac1",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/ssot-hub-locators.json",
         "blob_sha": "24abf14f81dc149ad9323eea9882d94394100ac1",
@@ -6625,9 +6625,9 @@
     },
     {
       "id": "ART-000552",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/ssot-hub-manifest.json",
+      "publication_blob_sha": "9ce0a1d2c4fde0d9bbeedb3641c61a008a91709d",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/ssot-hub-manifest.json",
         "blob_sha": "9ce0a1d2c4fde0d9bbeedb3641c61a008a91709d",
@@ -6637,9 +6637,9 @@
     },
     {
       "id": "ART-000553",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/standard-dictionary-actions-locators.json",
+      "publication_blob_sha": "c3198d36489cc1f0d4e03927c63cf913b9cc74ed",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/standard-dictionary-actions-locators.json",
         "blob_sha": "c3198d36489cc1f0d4e03927c63cf913b9cc74ed",
@@ -6649,9 +6649,9 @@
     },
     {
       "id": "ART-000554",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/standard-dictionary-actions-manifest.json",
+      "publication_blob_sha": "4297ba031696a23e7daecd885f200d15b6438756",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/standard-dictionary-actions-manifest.json",
         "blob_sha": "4297ba031696a23e7daecd885f200d15b6438756",
@@ -6661,9 +6661,9 @@
     },
     {
       "id": "ART-000555",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/standard-inventory.json",
+      "publication_blob_sha": "65e1b3df3092de735a7369dc3eb366220b72a302",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/standard-inventory.json",
         "blob_sha": "65e1b3df3092de735a7369dc3eb366220b72a302",
@@ -6673,9 +6673,9 @@
     },
     {
       "id": "ART-000556",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/standard-registry-locators.json",
+      "publication_blob_sha": "bc8b4bc6b40009a98860578991a6d491697a6558",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/standard-registry-locators.json",
         "blob_sha": "bc8b4bc6b40009a98860578991a6d491697a6558",
@@ -6685,9 +6685,9 @@
     },
     {
       "id": "ART-000557",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/standard-registry-manifest.json",
+      "publication_blob_sha": "8830d4d472574472a35ddd5b8781f4cb33239113",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/standard-registry-manifest.json",
         "blob_sha": "8830d4d472574472a35ddd5b8781f4cb33239113",
@@ -6697,9 +6697,9 @@
     },
     {
       "id": "ART-000558",
-      "publication_path": null,
-      "publication_blob_sha": null,
-      "availability": "retained_in_source_archive",
+      "publication_path": "knowledge/sources/collection-002/verification.json",
+      "publication_blob_sha": "8120923ad2ce064a23fbfc083f9eac5723d2ffaa",
+      "availability": "local_exact",
       "provenance": {
         "path": "knowledge/source-expansion-002/verification.json",
         "blob_sha": "8120923ad2ce064a23fbfc083f9eac5723d2ffaa",
@@ -6903,8 +6903,8 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "8670415690d4afdda932207a4fd00291ec34e4c6",
-      "availability": "local_exact",
+      "publication_blob_sha": "f37c0a8fdec01a0b13cb50de6032a2fe62baa26c",
+      "availability": "local_revised",
       "provenance": {
         "path": "docs/HANDOVER.md",
         "blob_sha": "8670415690d4afdda932207a4fd00291ec34e4c6",
@@ -6915,8 +6915,8 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "094e7f14736c8d23d06165506264151dd89518b9",
-      "availability": "local_exact",
+      "publication_blob_sha": "9bd1ca07a8aae3f03dcf3ba0242b444f60800d4f",
+      "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
         "blob_sha": "094e7f14736c8d23d06165506264151dd89518b9",
@@ -6934,6 +6934,68 @@
         "blob_sha": "b2efc9314a45d4971d3216af434d954eaa4d9b32",
         "byte_size": 4093
       }
+    },
+    {
+      "id": "ART-000578",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_catalog.py",
+      "publication_blob_sha": "4b7b2bba2c9bc9bd9abfc0dddddc08aebcffaf79",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_catalog.py",
+        "blob_sha": "4b7b2bba2c9bc9bd9abfc0dddddc08aebcffaf79",
+        "byte_size": 6968
+      }
+    },
+    {
+      "id": "ART-000579",
+      "origin": "publication_native",
+      "publication_path": "knowledge/index/README.md",
+      "publication_blob_sha": "ce499ad87bbf25d43d5a3e2b9724a148cad8ec4a",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/index/README.md",
+        "blob_sha": "ce499ad87bbf25d43d5a3e2b9724a148cad8ec4a",
+        "byte_size": 4383
+      }
+    },
+    {
+      "id": "ART-000580",
+      "origin": "publication_native",
+      "publication_path": "knowledge/index/build_catalog.py",
+      "publication_blob_sha": "3ceeacacee8cb1355b5913ca89b0bb686ab1df8c",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/index/build_catalog.py",
+        "blob_sha": "3ceeacacee8cb1355b5913ca89b0bb686ab1df8c",
+        "byte_size": 18602
+      }
+    },
+    {
+      "id": "ART-000581",
+      "origin": "publication_native",
+      "publication_path": "knowledge/sources/README.md",
+      "publication_blob_sha": "405478f20b673ceca065e2745865a4ce3edc7d35",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/sources/README.md",
+        "blob_sha": "405478f20b673ceca065e2745865a4ce3edc7d35",
+        "byte_size": 2497
+      }
+    },
+    {
+      "id": "ART-000582",
+      "origin": "publication_native",
+      "publication_path": "knowledge/sources/collection-002/source-versions/EAI-standard/LICENSE-SCOPE.md",
+      "publication_blob_sha": "31b2556b3ceab54d1f19020f5a654c6882f160a4",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "LICENSE-SCOPE.md",
+        "blob_sha": "31b2556b3ceab54d1f19020f5a654c6882f160a4",
+        "byte_size": 3103,
+        "repository": "E-AI-MODEL/EAI-standard",
+        "source_tree_sha": "d176da11a76e1cc6ce0472099c6b62134db73df7"
+      }
     }
   ],
   "sources": [
@@ -6943,7 +7005,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000463",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -6966,7 +7028,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000458",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -6989,7 +7051,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000460",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7012,7 +7074,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000459",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7035,7 +7097,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000464",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7058,7 +7120,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000461",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7081,7 +7143,7 @@
       "source_version": "17.0.0",
       "snapshot_artifact_id": "ART-000462",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7104,7 +7166,7 @@
       "source_version": "16.2.0-governed",
       "snapshot_artifact_id": "ART-000455",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7127,7 +7189,7 @@
       "source_version": "12.3.0",
       "snapshot_artifact_id": "ART-000456",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -7150,7 +7212,7 @@
       "source_version": "1.1",
       "snapshot_artifact_id": "ART-000465",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "not_independently_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8070,7 +8132,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000540",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8093,7 +8155,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000541",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8116,7 +8178,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000542",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8139,7 +8201,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000543",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8162,7 +8224,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000544",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8185,7 +8247,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000545",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8208,7 +8270,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000546",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8231,7 +8293,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000547",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8254,7 +8316,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000548",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8277,7 +8339,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000549",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8300,7 +8362,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000511",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8323,7 +8385,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000512",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8346,7 +8408,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000513",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8369,7 +8431,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000514",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8392,7 +8454,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000515",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8415,7 +8477,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000516",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8438,7 +8500,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000517",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8461,7 +8523,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000518",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8484,7 +8546,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000519",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8507,7 +8569,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000524",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8530,7 +8592,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000525",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8553,7 +8615,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000526",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8576,7 +8638,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000527",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8599,7 +8661,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000528",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8622,7 +8684,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000520",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8645,7 +8707,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000521",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8668,7 +8730,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000522",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8691,7 +8753,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000523",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8714,7 +8776,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000529",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8737,7 +8799,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000530",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8760,7 +8822,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000531",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8783,7 +8845,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000532",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8806,7 +8868,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000533",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8829,7 +8891,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000534",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8852,7 +8914,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000535",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8875,7 +8937,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000536",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8898,7 +8960,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000537",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8921,7 +8983,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000538",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -8944,7 +9006,7 @@
       "source_version": null,
       "snapshot_artifact_id": "ART-000539",
       "manifest_artifact_id": null,
-      "availability": "retained_in_source_archive",
+      "availability": "local",
       "source_status": "preserved_unmodified_not_semantically_reviewed",
       "rights": {
         "statement": "Brongebonden rechten; geen algemene hergebruikvrijgave.",
@@ -9211,7 +9273,19 @@
       "status": "source_archive",
       "artifact_ids": [
         "ART-000454",
-        "ART-000453"
+        "ART-000453",
+        "ART-000452",
+        "ART-000455",
+        "ART-000456",
+        "ART-000457",
+        "ART-000458",
+        "ART-000459",
+        "ART-000460",
+        "ART-000461",
+        "ART-000462",
+        "ART-000463",
+        "ART-000464",
+        "ART-000465"
       ],
       "provenance": {
         "original_id": "first-source-collections"
@@ -9307,7 +9381,50 @@
         "ART-000553",
         "ART-000556",
         "ART-000550",
-        "ART-000555"
+        "ART-000555",
+        "ART-000509",
+        "ART-000510",
+        "ART-000511",
+        "ART-000512",
+        "ART-000513",
+        "ART-000514",
+        "ART-000515",
+        "ART-000516",
+        "ART-000517",
+        "ART-000518",
+        "ART-000519",
+        "ART-000520",
+        "ART-000521",
+        "ART-000522",
+        "ART-000523",
+        "ART-000524",
+        "ART-000525",
+        "ART-000526",
+        "ART-000527",
+        "ART-000528",
+        "ART-000529",
+        "ART-000530",
+        "ART-000531",
+        "ART-000532",
+        "ART-000533",
+        "ART-000534",
+        "ART-000535",
+        "ART-000536",
+        "ART-000537",
+        "ART-000538",
+        "ART-000539",
+        "ART-000540",
+        "ART-000541",
+        "ART-000542",
+        "ART-000543",
+        "ART-000544",
+        "ART-000545",
+        "ART-000546",
+        "ART-000547",
+        "ART-000548",
+        "ART-000549",
+        "ART-000558",
+        "ART-000582"
       ],
       "provenance": {
         "original_id": "source-expansion-002"

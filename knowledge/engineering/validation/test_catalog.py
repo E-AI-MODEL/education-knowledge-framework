@@ -28,6 +28,23 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)
         self.assertGreater(status["not_locally_resolved"], 0)
+        self.assertEqual(status["archive_json_pointer_resolved"], 1288)
+        self.assertEqual(status["archive_line_resolved"], 407)
+        self.assertEqual(status.get("archive_unresolved", 0), 0)
+
+    def test_bad_archive_pointer_rejected(self):
+        a = copy.deepcopy(self.archive)
+        row = next(r for r in a["locators"] if r["selector"].startswith("/"))
+        row["selector"] = "/__nonexistent_archive_key__"
+        with self.assertRaisesRegex(ValueError, "Unresolved JSON pointer"):
+            catalog.build(self.reg, a, check_hashes=False)
+
+    def test_bad_archive_line_rejected(self):
+        a = copy.deepcopy(self.archive)
+        row = next(r for r in a["locators"] if r["selector"].startswith("L"))
+        row["selector"] = "L999999999"
+        with self.assertRaisesRegex(ValueError, "Unresolved archive line selector"):
+            catalog.build(self.reg, a, check_hashes=False)
 
     def test_duplicate_identity_rejected(self):
         reg = copy.deepcopy(self.reg)
@@ -99,13 +116,13 @@ class IndexTests(unittest.TestCase):
 
     def test_native_artifact_does_not_change_source_inventory(self):
         reg = copy.deepcopy(self.reg)
-        path = ROOT / "knowledge/index/README.md"
+        path = ROOT / "knowledge/index/catalog.json"
         digest = catalog.blob(path)
         reg["artifacts"].append(dict(
             id="ART-999999", origin="publication_native",
-            publication_path="knowledge/index/README.md",
+            publication_path="knowledge/index/catalog.json",
             publication_blob_sha=digest, availability="local_exact",
-            provenance=dict(path="knowledge/index/README.md", blob_sha=digest,
+            provenance=dict(path="knowledge/index/catalog.json", blob_sha=digest,
                             byte_size=path.stat().st_size)))
         actual, _ = catalog.build(reg, self.archive, check_hashes=True)
         self.assertEqual(actual, self.stored)

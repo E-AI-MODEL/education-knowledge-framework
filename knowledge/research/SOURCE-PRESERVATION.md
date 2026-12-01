@@ -2,6 +2,8 @@
 
 Alle bronversies en oorspronkelijke betekenissen blijven behouden. De [gezamenlijke index](../index/README.md) onderscheidt daadwerkelijk opgenomen bestanden, nog niet lokaal beschikbare bronversies en externe bronverwijzingen.
 
+De twee [historische broncollecties](../sources/README.md) zijn integraal opgenomen: 64 oorspronkelijke bestanden met hun bronmanifesten en licenties. De gezamenlijke index geeft de lokale paden en oorspronkelijke hashes.
+
 ## Inhoud
 
 - Vakinhoud, curriculumversies, doelen, criteria, leerpaden, microstappen, voorkennis, diagnostische vragen, misconcepties, antwoordpatronen, taken, interventies, feedback, ondersteuning en afbouw.
