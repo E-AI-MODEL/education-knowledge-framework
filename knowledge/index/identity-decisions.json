@@ -1,0 +1,852 @@
+{
+  "schema_version": "1.0",
+  "revision": 1,
+  "as_of": "2026-12-01",
+  "status": "author_comparison_not_independently_reviewed",
+  "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
+  "batch_versions": [
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    },
+    {
+      "artifact_id": "ART-000049",
+      "blob_sha": "1262cd14fe2291b5115bd7d2451492964b6093e6"
+    },
+    {
+      "artifact_id": "ART-000047",
+      "blob_sha": "356734a92692cafd277c7c355bb007f4a001410b"
+    },
+    {
+      "artifact_id": "ART-000057",
+      "blob_sha": "4687f08c5057834b592a939d2a8f6a84d8023420"
+    },
+    {
+      "artifact_id": "ART-000055",
+      "blob_sha": "215ad257798690b53df9038750b41d1b2fb8836d"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "CMP-000001",
+      "label": "Wiskunde: kerndoel 22 (2006)",
+      "disposition": "shared_source_identity",
+      "record_ids": [
+        "WI-ASIS",
+        "PP002-WI-B01"
+      ],
+      "basis": "Exact dezelfde oorspronkelijke doelzin, broneditie en bronselector. De uitwerkingen en toepassingsnotities blijven apart.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000002",
+      "label": "Wiskunde: subdoel 10A (2026)",
+      "disposition": "shared_source_identity",
+      "record_ids": [
+        "WI-TOBE",
+        "PP002-WI-B02"
+      ],
+      "basis": "Exact dezelfde oorspronkelijke doelzin en subdoelselector; de volledige wettelijke uitwerking en de geselecteerde deelinhoud blijven onderscheiden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000003",
+      "label": "Nederlands: kerndoel 1 (2006)",
+      "disposition": "shared_source_identity",
+      "record_ids": [
+        "NL-ASIS",
+        "PP002-NL-B01"
+      ],
+      "basis": "Exact dezelfde oorspronkelijke doelzin en bronselector. De concrete schrijfbundels dekken slechts deelinhoud.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000004",
+      "label": "Nederlands: subdoel 3A (2026)",
+      "disposition": "shared_source_identity",
+      "record_ids": [
+        "NL-TOBE",
+        "PP002-NL-B02"
+      ],
+      "basis": "Exact dezelfde brondoelidentiteit; bronverwerking en selectie uit onderdelen a–e zijn contextverschillen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000005",
+      "label": "Breuk als getal en deel-geheelmodel",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "WI-FRACTION",
+        "PP002-WI-K01",
+        "PP002-WI-K02"
+      ],
+      "basis": "De eerste twee beschrijven de breuk als quotiënt. K02 heeft een eigen type en beschrijft de deel-geheelrepresentatie en gelijke eenheden. Bewaar ook het eenheidsdeel, voorbeelden, voorwaarden en de afzonderlijke relaties.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000006",
+      "label": "Gelijkwaardige notaties en plaatswaarde",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-EQUIV",
+        "PP002-WI-K03",
+        "PP002-WI-K04"
+      ],
+      "basis": "WI-EQUIV combineert breukgelijkwaardigheid, decimale/procentnotatie en exactheid. K03 legt de rekenregel afzonderlijk vast, K04 de decimale plaatswaarde. Verschillende typegrenzen en inhoudelijke omvang.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000007",
+      "label": "Percentage en referentie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-PERCENT",
+        "PP002-WI-K05",
+        "PP002-WI-K06"
+      ],
+      "basis": "WI-PERCENT omvat zowel p/100 als keuze van B. K05 beschrijft de getalsverhouding en K06 de referentiehoeveelheid. Samengesteld en afzonderlijk concept niet als volledig gelijkwaardig registreren.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000008",
+      "label": "Evenredigheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-RATIO",
+        "PP002-WI-K07"
+      ],
+      "basis": "De inhoud gaat over dezelfde evenredigheidsrelatie, maar WI-RATIO is een begripsrecord en K07 een eigenschap met expliciete gronden en procentvoorbeeld. Behoud type, context en bewijsreden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000009",
+      "label": "Afgeleide rekendoelen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-GOAL",
+        "PP002-WI-G01",
+        "PP002-WI-G02"
+      ],
+      "basis": "Het gecombineerde doel omvat notatie, vergelijking en contextrekening. G01 en G02 scheiden waardebehoud en procent-/verhoudingsrekening; doelcriteria blijven bij hun eigen doel.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000010",
+      "label": "Rekenhandelingen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-ACTION",
+        "PP002-WI-A01",
+        "PP002-WI-A02"
+      ],
+      "basis": "Eerste record combineert groottevergelijking en redeneren; A01 onderscheidt representaties en omzetting, A02 referentiekeuze en evenredigheid.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000011",
+      "label": "Rekenmicrohandelingen en beslissingen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-BASE",
+        "WI-CONVERT",
+        "PP002-WI-M01",
+        "PP002-WI-M02",
+        "PP002-WI-M03"
+      ],
+      "basis": "Referentie kiezen is als beslissing beschreven in WI-BASE en als handeling in M03; omzetting, quotiënt bepalen en keuze van omzettingsroute zijn verschillende operaties. Typeverschil blijft expliciet.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000012",
+      "label": "Rekencriteria",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-C1",
+        "WI-C2",
+        "PP002-WI-C01",
+        "PP002-WI-C02"
+      ],
+      "basis": "Vergelijken en verklaring versus waardebehoud; korting/stijging en eenheid versus contextueel passende verhouding met controle. Criteria zijn gekoppeld aan verschillende doelen en taken.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000013",
+      "label": "Uitleg en didactische inrichting rekenen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-PRINCIPLE",
+        "PP002-WI-P01",
+        "PP002-WI-I01"
+      ],
+      "basis": "Getalvergelijking op dezelfde schaal, modeling van een referentiekeuze en concrete strookuitleg zijn onderscheiden didactische bijdragen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000014",
+      "label": "Uitgewerkt kortingsvoorbeeld",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "WI-EXAMPLE",
+        "PP002-WI-I02"
+      ],
+      "basis": "Beide tonen €80, 25% korting, €20 korting en €60 betaalprijs. De hoofdrekenroute, doelhandeling, annotaties en koppelingen verschillen; behoud beide toepassingen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000015",
+      "label": "Diagnostische rekentaken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-DIAG",
+        "PP002-WI-D01",
+        "PP002-WI-D02"
+      ],
+      "basis": "Gedeelde 3/5 tegenover 3/8-vraag, andere vervolgvergelijkingen en extra vraag boven één in D01. D02 onderzoekt referentie bij twee bedragen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000016",
+      "label": "Oefentaken rekenen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-APPLY",
+        "PP002-WI-T01",
+        "PP002-WI-T02"
+      ],
+      "basis": "WI-APPLY combineert korting en recept; T02 gebruikt hetzelfde recept maar eist twee routes of terugrekenen. T01 vraagt omzetting en onderscheid exact/benaderd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000017",
+      "label": "Nieuwe, latere en gewijzigde rekentaken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-CHECK",
+        "PP002-WI-T03",
+        "PP002-WI-T04",
+        "PP002-WI-T05"
+      ],
+      "basis": "Prijsstijging, nieuwe korting, latere notatiecontrole en kaartschaling hebben andere taakinhoud, tijd- en contextvoorwaarden. Niet tot één meetuitkomst samenvoegen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000018",
+      "label": "Noemermisconceptie, respons en hypothese",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-M1",
+        "PP002-WI-X01",
+        "WI-PATTERN",
+        "PP002-WI-R01",
+        "PP002-WI-R02",
+        "PP002-WI-Y01",
+        "PP002-WI-Y02"
+      ],
+      "basis": "WI-M1 en X01 beschrijven een verwante onjuiste opvatting met verschillend type en bereik. De foutresponsen verwijzen naar eigen taken. R02 is een geldige respons, Y01 en Y02 concurrerende verklaringen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000019",
+      "label": "Percentage boven 100%",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "WI-M2",
+        "PP002-WI-X02",
+        "WI-REPAIR2"
+      ],
+      "basis": "Beide misconceptierecords beschrijven de categorische onmogelijkheid van percentages boven 100%. De probes, mogelijke verklaringen en herstelroutes verschillen. REPAIR2 is een interventie, geen misconceptie.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000020",
+      "label": "Percentage als bedrag",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "PP002-WI-X03",
+        "PP002-WI-R03",
+        "PP002-WI-Y03",
+        "PP002-WI-H02"
+      ],
+      "basis": "Onderscheid mogelijke onjuiste opvatting, concreet foutantwoord, diagnostische hypothese en herstel van referentieafhankelijkheid.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000021",
+      "label": "Breukfeedback en herstel",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-FEEDBACK",
+        "WI-REPAIR",
+        "PP002-WI-H01"
+      ],
+      "basis": "De concrete feedbackzin, herstelhandeling en het uitgebreidere herstelpatroon met alternatieve verklaring en vervolgcontrole zijn verschillende recordtypen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000022",
+      "label": "Ondersteuning, hints en afbouw",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "DK-000009",
+        "WI-FADE",
+        "NL-FADE",
+        "PP002-WI-S01",
+        "PP002-NL-S01"
+      ],
+      "basis": "Algemeen afbouwpatroon, vakspecifieke afbouw en gerichte hints hebben eigen trigger, handeling, voorwaarden en vervolgtaak. Een hint is geen afbouwbesluit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000023",
+      "label": "Rekenbeoordeling",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-ASSESS",
+        "PP002-WI-E02"
+      ],
+      "basis": "Antwoordmodellen horen bij eigen taken en rekenroutes. De €64-/receptopdracht en contextberekening hebben verschillende criteria en referentieresponsen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000024",
+      "label": "Bewijsontwerp rekenen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-EVIDENCE",
+        "PP002-WI-E01"
+      ],
+      "basis": "WI-CHECK onderzoekt prijsstijging; T03 korting met gewijzigde prijs. Beiden begrenzen onmiddellijke zelfstandigheid; hulpvoorwaarden en bewijstaak blijven apart.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000025",
+      "label": "Ontwikkelingsroute rekenen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-ROUTE",
+        "PP002-WI-L01"
+      ],
+      "basis": "Verwante route van getalswaarde naar context. Instap, onderlinge koppelingen en diagnostische voorwaarden blijven per uitwerking bewaard.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000026",
+      "label": "Redelijkheidscontrole rekenen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-MONITOR",
+        "PP002-WI-M04",
+        "PP002-WI-Z01"
+      ],
+      "basis": "Vooraf schatten en achteraf toetsen, concrete microcontrole en zelfregulatie zijn verschillende omvang en classificatie; behoud de condities.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000027",
+      "label": "Taakverdeling rekenen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "WI-CONFIG",
+        "PP002-WI-O01"
+      ],
+      "basis": "Uitvoering zonder AI en eigen referentiekeuze zijn verwant, maar recordtypen en beoogde handelingen verschillen. Geen AI-gebruik als voorwaarde.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000028",
+      "label": "Bron- en bewijsgrenzen rekenen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "WI-LIMIT",
+        "PP002-WI-U01"
+      ],
+      "basis": "Brongebonden beperking van aanbevelingen tegenover openstaande dekking en bewijsgrenzen van een collectie. Geen kwaliteits- of effectclaim afleiden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000029",
+      "label": "Communicatiedoel",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "NL-PURPOSE",
+        "PP002-NL-K01"
+      ],
+      "basis": "Zelfde begrip: het beoogde effect van een tekst bij de lezer. Concrete verzoeken, voorbeelden, reikwijdte en relaties blijven als aparte uitwerkingen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000030",
+      "label": "Lezer, publiek en register",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "NL-AUDIENCE",
+        "PP002-NL-K02",
+        "PP002-NL-K03"
+      ],
+      "basis": "Publieksafstemming is niet hetzelfde als de bedoelde lezer en diens voorkennis; register en aanspreekvorm zijn een aspect van afstemming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000031",
+      "label": "Functionele tekststructuur",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "NL-STRUCTURE",
+        "PP002-NL-K04"
+      ],
+      "basis": "Gedeelde betekenis: informatie ordenen en verbinden zodat de bedoelde lezer de bedoeling kan volgen. De voorbeelden en keuzes voor ordening verschillen; geen vaste sjabloonvolgorde.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000032",
+      "label": "Bronverwerking in eigen woorden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "NL-SOURCE"
+      ],
+      "basis": "Bronselectie, behoud van betekenis en herkenbare herkomst zijn een zelfstandig begrip in collectie 001; bronverwerking is niet volledig uitgewerkt in collectie 002.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000033",
+      "label": "Revisie als begrip",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-REVISION",
+        "PP002-NL-K05"
+      ],
+      "basis": "Herziening en verbetering in NL-REVISION tegenover expliciete heroverweging met mogelijke wijziging of gemotiveerd behoud in K05. De laatste nuance mag niet wegvallen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000034",
+      "label": "Afgeleide schrijfdoelen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-GOAL",
+        "PP002-NL-G01",
+        "PP002-NL-G02"
+      ],
+      "basis": "NL-GOAL combineert tekst, revisie en bronverwerking; G01 en G02 splitsen schrijven voor verschillende lezers en controle/revisie. Bronvoorwaarden verschillen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000035",
+      "label": "Schrijven en reviseren als handelingen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-ACTION",
+        "PP002-NL-A01",
+        "PP002-NL-A02"
+      ],
+      "basis": "NL-ACTION combineert schrijven, informatiecontrole en aanpassen. A01 en A02 onderscheiden formuleren en reviseren; type, taak en eigen keuzes blijven apart.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000036",
+      "label": "Schrijfmicrohandelingen en beslissingen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "NL-CHOOSE",
+        "NL-REVISE",
+        "PP002-NL-M01",
+        "PP002-NL-M02",
+        "PP002-NL-M03",
+        "PP002-NL-M04"
+      ],
+      "basis": "Doel/lezer concretiseren, feiten selecteren, volgorde en formulering kiezen en tekst controleren zijn afzonderlijke operaties. Gemotiveerd behoud en broncontrole blijven herkenbaar.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000037",
+      "label": "Schrijfcriteria",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-C1",
+        "NL-C2",
+        "PP002-NL-C01",
+        "PP002-NL-C02",
+        "PP002-NL-C03"
+      ],
+      "basis": "Bibliotheektijden, bron A/B en probleemroute zijn taakspecifiek. C01–C03 scheiden feiten/toestemming, afstemming en revisiebeslissing voor andere taken.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000038",
+      "label": "Schrijfinstructie en didactiek",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "NL-PRINCIPLE",
+        "PP002-NL-P01",
+        "PP002-NL-I01"
+      ],
+      "basis": "Tekstcontrast, modeling van een revisiekeuze en concrete uitleg over lezersbehoefte zijn onderscheiden didactische bijdragen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000039",
+      "label": "Uitgewerkte schrijfvoorbeelden",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-EXAMPLE",
+        "PP002-NL-I02"
+      ],
+      "basis": "Brongetrouwe mededeling met inlevertijden tegenover een doelgerichte tekstwijziging met reden; verschillende teksten, doelhandelingen en informatievoorwaarden.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000040",
+      "label": "Diagnostische schrijftaken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-DIAG",
+        "PP002-NL-D01"
+      ],
+      "basis": "Vergelijking van twee bibliotheekteksten versus informatiebehoefte van docent en klasgenoot bij een onvolledig verzoek; verschillende signalen en vragen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000041",
+      "label": "Schrijfoefeningen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-APPLY",
+        "PP002-NL-T01",
+        "PP002-NL-T02"
+      ],
+      "basis": "Brongebonden mededeling voor nieuwe leerlingen tegenover twee berichten voor verschillende lezers en aparte controle van concepten.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000042",
+      "label": "Nieuwe, latere en gewijzigde schrijftaken",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-CHECK",
+        "PP002-NL-T03",
+        "PP002-NL-T04",
+        "PP002-NL-T05"
+      ],
+      "basis": "E-mail met bronfeiten, nieuwe planningstaak, latere uitvoering en openbare oproep verschillen in genre, tijd, bronnen en ontvangers.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000043",
+      "label": "Tekstlengte en duidelijkheid",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "NL-M1",
+        "NL-PATTERN",
+        "NL-FEEDBACK",
+        "NL-REPAIR",
+        "PP002-NL-X02"
+      ],
+      "basis": "Langere tekst altijd begrijpelijker versus extra woorden maken elk bericht beter, met verschillend type en bereik. Foutrespons, feedback en herstel zijn geen synoniemen van de opvatting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000044",
+      "label": "Revisie bij sterke schrijvers",
+      "disposition": "scoped_shared_meaning",
+      "record_ids": [
+        "NL-M2",
+        "PP002-NL-X03",
+        "NL-REPAIR2",
+        "PP002-NL-H02"
+      ],
+      "basis": "De twee misconceptierecords beschrijven dezelfde veronderstelling dat goede schrijvers geen revisie nodig hebben. Probes en verklaringen verschillen; herstelhandeling en herstelpatroon blijven eigen records.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000045",
+      "label": "Aangenomen gedeelde voorkennis",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "PP002-NL-X01",
+        "PP002-NL-R01",
+        "PP002-NL-R02",
+        "PP002-NL-Y01",
+        "PP002-NL-Y02",
+        "PP002-NL-H01"
+      ],
+      "basis": "Ongeldige opvatting, foutrespons, geldige analyse, twee mogelijke verklaringen en gerichte herstelroute houden ieder hun eigen betekenis.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000046",
+      "label": "Aanvraag en bevestiging",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "PP002-NL-R03",
+        "PP002-NL-R04",
+        "PP002-NL-Y03"
+      ],
+      "basis": "Foutieve bevestiging van een nog onbevestigde ruimte, geldige alternatieve berichten en mogelijke oorzaak zijn afzonderlijke gegevens.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000047",
+      "label": "Schrijfbeoordeling",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-ASSESS",
+        "PP002-NL-E02"
+      ],
+      "basis": "Beoordelingsbasis voor bronmededeling tegenover rubric met feiten, afstemming en revisie; taak, bewijs en kwaliteitsdescriptoren verschillen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000048",
+      "label": "Bewijsontwerp schrijven",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-EVIDENCE",
+        "PP002-NL-E01"
+      ],
+      "basis": "NL-CHECK vereist eigen bronvergelijking en een revisiebeslissing; T03 twee eigen teksten met nieuwe feiten en lezers. Geen gelijkstelling van hulpvoorwaarden of bewijs.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000049",
+      "label": "Ontwikkelingsroute schrijven",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-ROUTE",
+        "PP002-NL-L01"
+      ],
+      "basis": "Beide beschrijven doelkeuze, informatie, formulering en controle. De eigen taak- en routekoppelingen blijven bewaard.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000050",
+      "label": "Zelfregulatie schrijven",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-MONITOR",
+        "PP002-NL-Z01"
+      ],
+      "basis": "Bronvergelijking en controle vanuit de lezer tegenover algemene bewaking van begrijpelijkheid en juistheid in een andere taakcontext.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000051",
+      "label": "Taakverdeling schrijven",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "NL-CONFIG",
+        "PP002-NL-O01"
+      ],
+      "basis": "Uitvoering zonder AI en eigen schrijven/reviseren hebben verschillende recordtypen en context; hulpmiddelen zijn niet verplicht.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000052",
+      "label": "Bron- en bewijsgrenzen schrijven",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "NL-LIMIT",
+        "PP002-NL-U01"
+      ],
+      "basis": "Beperking van een algemene aanbeveling tegenover openstaande schrijfdoelen en bewijsgrenzen. Geen gelijkstelling van bronstatus en dekking.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000053",
+      "label": "Kennis ophalen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "DK-000001",
+        "DK-000002",
+        "DK-000003"
+      ],
+      "basis": "Instructie voor actief ophalen, herstel van onvolledige ophaalpoging en werkvorm voor voorkennis verzamelen zijn onderscheiden typen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000054",
+      "label": "Feedback beoordelen en hernieuwd uitvoeren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "DK-000004",
+        "DK-000005",
+        "DK-000006",
+        "DK-000007",
+        "DK-000008"
+      ],
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000055",
+      "label": "Ondersteunde en zelfstandige uitvoering",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DK-000010"
+      ],
+      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords.",
+      "review_depth": "record_definition_and_type_comparison"
+    }
+  ],
+  "identities": [
+    {
+      "id": "NID-000001",
+      "kind": "curriculum_source_identity",
+      "label": "Kerndoel 22 (2006)",
+      "type_id": "F01.P03.C01",
+      "canonical_curriculum_id": "NLVO-KD2006-22",
+      "record_ids": [
+        "WI-ASIS",
+        "PP002-WI-B01"
+      ],
+      "comparison_id": "CMP-000001",
+      "meaning_scope": "Oorspronkelijke curriculumidentiteit, editie baseline_2006, exacte doelzin en bronselector /records/21.",
+      "status": "source_identity_matched",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000002",
+      "kind": "curriculum_source_identity",
+      "label": "Subdoel 10A (2026)",
+      "type_id": "F01.P03.C03",
+      "canonical_curriculum_id": "NLVO-KD2026-10-A",
+      "record_ids": [
+        "WI-TOBE",
+        "PP002-WI-B02"
+      ],
+      "comparison_id": "CMP-000002",
+      "meaning_scope": "Oorspronkelijke curriculumidentiteit, editie revised_2026, exacte doelzin en bronselector /records/9/subgoals/0.",
+      "status": "source_identity_matched",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000003",
+      "kind": "curriculum_source_identity",
+      "label": "Kerndoel 1 (2006)",
+      "type_id": "F01.P03.C01",
+      "canonical_curriculum_id": "NLVO-KD2006-01",
+      "record_ids": [
+        "NL-ASIS",
+        "PP002-NL-B01"
+      ],
+      "comparison_id": "CMP-000003",
+      "meaning_scope": "Oorspronkelijke curriculumidentiteit, editie baseline_2006, exacte doelzin en bronselector /records/0.",
+      "status": "source_identity_matched",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000004",
+      "kind": "curriculum_source_identity",
+      "label": "Subdoel 3A (2026)",
+      "type_id": "F01.P03.C03",
+      "canonical_curriculum_id": "NLVO-KD2026-03-A",
+      "record_ids": [
+        "NL-TOBE",
+        "PP002-NL-B02"
+      ],
+      "comparison_id": "CMP-000004",
+      "meaning_scope": "Oorspronkelijke curriculumidentiteit, editie revised_2026, exacte doelzin en bronselector /records/2/subgoals/0.",
+      "status": "source_identity_matched",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000005",
+      "kind": "scoped_shared_meaning",
+      "label": "Breuk als quotiënt",
+      "type_id": "F02.P01.C02",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "WI-FRACTION",
+        "PP002-WI-K01"
+      ],
+      "comparison_id": "CMP-000005",
+      "meaning_scope": "Voor gehele a ≥ 0 en b > 0 drukt a/b de waarde van de deling a : b uit. De algemene niet-nulvoorwaarde, deel-geheelinterpretatie en concrete voorbeelden blijven in de bronrecords.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000006",
+      "kind": "scoped_shared_meaning",
+      "label": "Kortingsvoorbeeld €80 en 25%",
+      "type_id": "F07.P02.C01",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "WI-EXAMPLE",
+        "PP002-WI-I02"
+      ],
+      "comparison_id": "CMP-000014",
+      "meaning_scope": "Zelfde uitgangsbedrag en korting; €20 korting, €60 betaalprijs. Alleen het gedeelde rekenvoorbeeld heeft dezelfde identiteit; de uitgewerkte routes en doelkoppelingen niet.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000007",
+      "kind": "scoped_shared_meaning",
+      "label": "Onjuiste opvatting: percentage boven 100% onmogelijk",
+      "type_id": "F09.P01.C01",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "WI-M2",
+        "PP002-WI-X02"
+      ],
+      "comparison_id": "CMP-000019",
+      "meaning_scope": "Gedeelde categorische onjuiste opvatting. Beide contrasteren p/100 als verhouding met een contextueel begrensd aandeel. Geen gelijkstelling van mogelijke oorzaken, diagnose, frequentie of herstel.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000008",
+      "kind": "scoped_shared_meaning",
+      "label": "Communicatiedoel",
+      "type_id": "F02.P01.C02",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "NL-PURPOSE",
+        "PP002-NL-K01"
+      ],
+      "comparison_id": "CMP-000029",
+      "meaning_scope": "Het beoogde effect van een tekst bij de bedoelde lezer, binnen functionele schrijftaken. Concrete tekstvorm, verzoek, informatiebehoefte en voorbeelden blijven gekoppeld aan de eigen records.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000009",
+      "kind": "scoped_shared_meaning",
+      "label": "Functionele tekststructuur",
+      "type_id": "F02.P01.C02",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "NL-STRUCTURE",
+        "PP002-NL-K04"
+      ],
+      "comparison_id": "CMP-000031",
+      "meaning_scope": "De ordening en verbinding van informatie zodat de lezer de bedoeling kan volgen. Geen universele voorgeschreven tekstvolgorde; de concrete uitwerkingen en voorbeelden blijven afzonderlijk.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    },
+    {
+      "id": "NID-000010",
+      "kind": "scoped_shared_meaning",
+      "label": "Onjuiste opvatting: goede schrijvers hoeven niet te reviseren",
+      "type_id": "F09.P01.C01",
+      "canonical_curriculum_id": null,
+      "record_ids": [
+        "NL-M2",
+        "PP002-NL-X03"
+      ],
+      "comparison_id": "CMP-000044",
+      "meaning_scope": "Gedeelde veronderstelling dat revisie alleen voor zwakke schrijvers nodig is. Controle, mogelijke wijziging of gemotiveerd behoud blijven relevant. Geen gelijkstelling van probes, oorzaken of leerlingwaarnemingen.",
+      "status": "author_scope_comparison",
+      "record_merge": false,
+      "production_admitted": false
+    }
+  ]
+}

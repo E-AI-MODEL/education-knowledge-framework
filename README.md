@@ -12,7 +12,7 @@ Scholen kunnen de gegevens raadplegen bij curriculumontwikkeling en lesvoorberei
 | --- | --- |
 | [Onafhankelijk Didactisch Framework](knowledge/framework/README.md) | Definities, categorieën, relaties, inhoudelijke eisen en classificaties waarmee onderwijskennis wordt beschreven. Ook zelfstandig te gebruiken. |
 | [VO-kennisbank](knowledge/README.md) | Curriculumbronnen, wettelijke doelversies, kennisrecords, uitgewerkte vakonderwerpen en hun relaties. |
-| [Gezamenlijke index](knowledge/index/README.md) | Eén vindroute naar de geregistreerde bronnen, bestanden, records en relaties. |
+| [Gezamenlijke index](knowledge/index/README.md) | Eén vindroute naar de geregistreerde bronnen, bestanden, records, gedeelde identiteiten en relaties. |
 | [Technische hulpmiddelen](knowledge/engineering/README.md) | Gegevens selecteren, controleren en exporteren. |
 | [Digitaal assistentonderzoek](technical-research/README.md) | Afzonderlijk onderzoek naar technische varianten, vergelijkingsprotocollen, eerder onderzoek en schaalbaarheid. |
 
