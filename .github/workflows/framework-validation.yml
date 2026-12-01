@@ -17,12 +17,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Check contract registry
         run: python3 engineering/validation/contract_registry.py
       - name: Check framework integrity
         run: python3 framework/export.py --check
+      - name: Check combined catalogue
+        run: python3 index/build_catalog.py --check
       - name: Run structural and export tests
         run: python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
+      - name: Validate five candidate batches
+        run: |
+          python3 engineering/validation/validate.py candidates/pilot-general-001.json
+          python3 engineering/validation/validate.py candidates/production-001/production-001-wi.json --extended
+          python3 engineering/validation/validate.py candidates/production-001/production-001-nl.json --extended
+          python3 engineering/validation/validate.py candidates/production-pilot-002/wi.json --extended
+          python3 engineering/validation/validate.py candidates/production-pilot-002/nl.json --extended
+      - name: Verify curriculum selection and version lock
+        run: |
+          node engineering/curriculum/test-selection.mjs
+          node engineering/curriculum/test-version-lock.mjs
       - name: Verify standalone export
         run: |
           python3 framework/export.py --output "$RUNNER_TEMP/framework-export"

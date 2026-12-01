@@ -1,0 +1,269 @@
+"""Build the combined catalogue from its registered inputs, without network access.
+
+The catalogue is a derived view. It is not a second authority for definitions,
+source editions, candidate semantics or admission decisions.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+from collections import Counter
+
+ROOT = Path(__file__).resolve().parents[2]
+INDEX = ROOT / "knowledge/index"
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def unique(rows, key, label):
+    result = {}
+    for row in rows:
+        k = row[key]
+        require(isinstance(k, str) and k and k not in result, f"{label}: duplicate or invalid ID {k!r}")
+        result[k] = row
+    return result
+
+
+def blob(path):
+    data = path.read_bytes()
+    return hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+
+
+def safe_path(root, relative):
+    require(isinstance(relative, str) and relative and not Path(relative).is_absolute(), f"Invalid relative path: {relative}")
+    p = (root / relative).resolve()
+    require(p.is_relative_to(root.resolve()) and p.is_file(), f"Missing or unsafe local artifact: {relative}")
+    return p
+
+
+def pointer(value, selector):
+    if selector == "":
+        return value
+    require(isinstance(selector, str) and selector.startswith("/"), f"Invalid JSON pointer: {selector}")
+    for raw in selector[1:].split("/"):
+        require(re.search(r"~(?![01])", raw) is None, f"Invalid JSON pointer escape: {selector}")
+        key = raw.replace("~1", "/").replace("~0", "~")
+        try:
+            if isinstance(value, list):
+                require(re.fullmatch(r"0|[1-9][0-9]*", key) is not None, f"Invalid array pointer: {selector}")
+                value = value[int(key)]
+            else:
+                value = value[key]
+        except (IndexError, KeyError, TypeError) as exc:
+            raise ValueError(f"Unresolved JSON pointer: {selector}") from exc
+    return value
+
+
+def build(reg, archive, root=ROOT, check_hashes=True):
+    require(reg["schema_version"] == "1.0-candidate", "Unsupported registry schema")
+    arts = unique(reg["artifacts"], "id", "artifacts")
+    sources = unique(reg["sources"], "id", "sources")
+    collections = unique(reg["collections"], "id", "collections")
+    locators = unique(archive["locators"], "id", "archive locators")
+    for group, prefix in ((arts, "ART"), (sources, "SRC"), (collections, "COL"), (locators, "LOC")):
+        require(all(re.fullmatch(prefix + r"-[0-9]{6}", k) for k in group), f"Invalid {prefix} namespace")
+    require(len(arts) == reg["source_snapshot"]["artifact_count"], "Source inventory count mismatch")
+    old_paths = unique([{"path": a["provenance"]["path"], "item": a} for a in arts.values()], "path", "original file paths")
+    local_paths = set()
+    cache = {}
+
+    def local_artifact(aid):
+        require(aid in arts, f"Unknown artifact: {aid}")
+        a = arts[aid]
+        require(a["availability"] in ("local_exact", "local_revised"), f"Artifact not locally available: {aid}")
+        return safe_path(root, a["publication_path"])
+
+    def read_artifact(aid):
+        if aid not in cache:
+            cache[aid] = load(local_artifact(aid))
+        return cache[aid]
+
+    def by_old_path(path):
+        path = path if path.startswith("knowledge/") else "knowledge/" + path
+        require(path in old_paths, f"Unregistered input path: {path}")
+        return old_paths[path]["item"]["id"]
+
+    for aid, a in arts.items():
+        old = a["provenance"]["blob_sha"]
+        require(re.fullmatch(r"[a-f0-9]{40}", old) is not None, f"Invalid source hash: {aid}")
+        if a["availability"] == "retained_in_source_archive":
+            require(a["publication_path"] is None and a["publication_blob_sha"] is None, f"Archive-only artifact has a local path: {aid}")
+        else:
+            p = local_artifact(aid)
+            require(p not in local_paths, f"Duplicate local artifact path: {p}")
+            local_paths.add(p)
+            new = a["publication_blob_sha"]
+            require(re.fullmatch(r"[a-f0-9]{40}", new) is not None, f"Invalid publication hash: {aid}")
+            require((old == new) == (a["availability"] == "local_exact"), f"Wrong revision status: {aid}")
+            if check_hashes:
+                require(blob(p) == new, f"Publication hash mismatch: {aid} {p.name}")
+
+    old_sources = {}
+    for sid, s in sources.items():
+        original = s["provenance"]["original_id"]
+        if original is not None:
+            require(original not in old_sources, f"Duplicate source registration alias: {original}")
+            old_sources[original] = sid
+        for aid in (s["snapshot_artifact_id"], s["manifest_artifact_id"], s["rights"]["evidence_artifact_id"], s["provenance"]["manifest_artifact_id"], s["provenance"]["index_artifact_id"]):
+            require(aid is None or aid in arts, f"Unknown source artifact: {sid} {aid}")
+        aid = s["snapshot_artifact_id"]
+        mid = s["manifest_artifact_id"]
+        if aid:
+            require(s["provenance"]["blob_sha"] == arts[aid]["provenance"]["blob_sha"], f"Wrong source snapshot identity: {sid}")
+        expected = "local" if any(x and arts[x]["availability"] == "local_exact" for x in (aid, mid)) else ("retained_in_source_archive" if aid else "reference_only")
+        require(s["availability"] == expected, f"Wrong source availability: {sid}")
+        require(s["rights"]["redistribution_status"] == "not_generally_cleared", f"Unreviewed rights promotion: {sid}")
+
+    for cid, c in collections.items():
+        require(len(c["artifact_ids"]) == len(set(c["artifact_ids"])), f"Repeated collection artifact: {cid}")
+        require(all(aid in arts for aid in c["artifact_ids"]), f"Unknown collection artifact: {cid}")
+
+    families = []
+    for p in ("families-01-07.json", "families-08-14.json"):
+        families.extend(load(root / "knowledge/register" / p)["families"])
+    family_ids = {f["id"] for f in families}
+    parent_ids = {p["id"] for f in families for p in f["parents"]}
+    type_ids = {x["type_id"] for x in load(root / "knowledge/register/record-type-profile-status.json")["records"]}
+    predicates = {x["id"] for x in load(root / "knowledge/register/relations.json")["relations"]}
+
+    for lid, x in locators.items():
+        require(x["source_id"] in sources, f"Unknown historical source: {lid}")
+        require(isinstance(x["selector"], str) and x["selector"], f"Missing source locator: {lid}")
+        require(x["provenance"]["locator_artifact_id"] in arts, f"Missing locator provenance: {lid}")
+        require(set(x["family_ids"]) <= family_ids and set(x["taxonomy_parent_ids"]) <= parent_ids and set(x["candidate_type_ids"]) <= type_ids, f"Unknown taxonomy route: {lid}")
+        require(x["production_admitted"] is False, f"Historical source incorrectly admitted: {lid}")
+
+    aliases = {}
+    for x in reg["aliases"]:
+        key = (x["batch_artifact_id"], x["alias"])
+        require(key not in aliases and x["source_id"] in sources and key[0] in arts, f"Invalid scoped source alias: {key}")
+        s = sources[x["source_id"]]
+        require(x["source_blob_sha"] == s["provenance"]["blob_sha"], f"Wrong alias source hash: {key}")
+        direct = (x["source_repository_as_recorded"], x["source_path_as_recorded"]) == (s["provenance"]["repository"], s["provenance"]["path"])
+        artifact = arts.get(s["snapshot_artifact_id"])
+        via_snapshot = artifact and x["source_repository_as_recorded"] == reg["source_snapshot"]["repository"] and x["source_path_as_recorded"] == artifact["provenance"]["path"]
+        require(direct or via_snapshot, f"Wrong alias origin: {key}")
+        aliases[key] = x
+
+    records = []
+    relations = []
+    inputs = reg["inputs"]
+    links = read_artifact(inputs["curriculum_links_artifact_id"])
+    for x in links["records"]:
+        aid = by_old_path(x["record_path"])
+        raw = pointer(read_artifact(aid), x["pointer"])
+        require(raw["id"] == x["id"], f"Wrong curriculum record pointer: {x['id']}")
+        require(x["source_id"] in old_sources and x["type_id"] in type_ids, f"Unknown curriculum source/type: {x['id']}")
+        require(raw.get("edition", x["edition"]) == x["edition"], f"Wrong curriculum edition: {x['id']}")
+        require(x["profile_admission"] == "not_admitted", f"Unexpected curriculum admission: {x['id']}")
+        records.append(dict(id=x["id"], kind="curriculum_record", artifact_id=aid, pointer=x["pointer"], source_ids=[old_sources[x["source_id"]]], type_id=x["type_id"], edition=x["edition"], status=x["status"], production_admitted=False))
+    for x in links["relations"]:
+        aid = by_old_path(x["record_path"])
+        raw = pointer(read_artifact(aid), x["pointer"])
+        require(raw["id"] == x["id"] and raw["source_goal_id"] == x["subject_id"] and raw["target_goal_id"] == x["object_id"], f"Wrong curriculum comparison pointer: {x['id']}")
+        require(raw["relation_type"] == x["source_relation_type"], f"Wrong curriculum comparison meaning: {x['id']}")
+        relations.append(dict(id=x["id"], kind="curriculum_comparison", artifact_id=aid, pointer=x["pointer"], subject_id=x["subject_id"], object_id=x["object_id"], predicate=x.get("master_predicate_candidate"), source_relation_type=x["source_relation_type"], status=x["status"], production_admitted=False))
+
+    for mid in inputs["section_manifest_artifact_ids"]:
+        m = read_artifact(mid)
+        sid = old_sources[m["source_id"]]
+        require(sources[sid]["manifest_artifact_id"] == mid, f"Wrong source manifest: {sid}")
+        parent = str(Path(arts[mid]["provenance"]["path"]).parent)
+        for n, x in enumerate(m["records"]):
+            aid = by_old_path(parent + "/" + x["path"])
+            raw = read_artifact(aid)
+            require(raw["id"] == x["id"] and raw["source_id"] == m["source_id"], f"Wrong source section: {x['id']}")
+            records.append(dict(id=f"SEC:{sid}:{x['id']}", kind="source_section", artifact_id=aid, pointer="", source_ids=[sid], type_id=None, edition=sources[sid]["source_version"], status="preserved_source_section", manifest_artifact_id=mid, manifest_pointer=f"/records/{n}", source_section_id=x["id"], production_admitted=False))
+
+    seen_aliases = set()
+    source_ref_status = Counter()
+    for aid in inputs["candidate_batch_artifact_ids"]:
+        batch = read_artifact(aid)
+        require(batch["status"] == "candidate", f"Unexpected candidate status: {aid}")
+        b_sources = unique(batch["sources"], "id", "batch source aliases")
+        b_records = unique(batch["records"], "id", "batch records")
+        for alias, x in b_sources.items():
+            key = (aid, alias)
+            require(key in aliases, f"Unregistered batch source alias: {key}")
+            y = aliases[key]
+            require((x["blob_sha"], x["repository"], x["path"], x.get("version")) == (y["source_blob_sha"], y["source_repository_as_recorded"], y["source_path_as_recorded"], y["source_version_as_recorded"]), f"Batch alias metadata mismatch: {key}")
+            seen_aliases.add(key)
+        for n, x in enumerate(batch["records"]):
+            require(x["type_id"] in type_ids, f"Unknown candidate type: {x['id']}")
+            ss = []
+            for ref in x["provenance"]["source_refs"]:
+                key = (aid, ref["source_id"])
+                require(key in aliases, f"Unknown candidate source alias: {x['id']}")
+                sid = aliases[key]["source_id"]
+                if sid not in ss:
+                    ss.append(sid)
+                source = sources[sid]
+                snap = source["snapshot_artifact_id"]
+                selector = ref["selector"]
+                if snap and source["availability"] == "local" and selector.startswith("/"):
+                    pointer(read_artifact(snap), selector)
+                    source_ref_status["local_pointer_resolved"] += 1
+                else:
+                    source_ref_status["not_locally_resolved"] += 1
+            require(ss, f"Missing candidate source provenance: {x['id']}")
+            records.append(dict(id=x["id"], kind="candidate_record", artifact_id=aid, pointer=f"/records/{n}", source_ids=ss, type_id=x["type_id"], edition=None, status="candidate_not_admitted", production_admitted=False))
+        for n, x in enumerate(batch["relations"]):
+            require(x["subject_id"] in b_records and x["object_id"] in b_records and x["predicate"] in predicates, f"Invalid batch relation: {x['id']}")
+            relations.append(dict(id=x["id"], kind="candidate_relation", artifact_id=aid, pointer=f"/relations/{n}", subject_id=x["subject_id"], object_id=x["object_id"], predicate=x["predicate"], source_relation_type=None, status=x["review_status"], production_admitted=False))
+    require(seen_aliases == set(aliases), "Unused or unregistered batch aliases")
+
+    known = unique(records, "id", "combined records")
+    unique(relations, "id", "combined relations")
+    for e in relations:
+        require(e["subject_id"] in known and e["object_id"] in known, f"Unresolved combined relation: {e['id']}")
+        require(e["predicate"] is None or e["predicate"] in predicates, f"Unknown predicate: {e['id']}")
+    catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections))
+    return catalogue, dict(source_ref_status)
+
+
+def verify(reg, archive, stored, root=ROOT, check_hashes=True):
+    expected, ref_status = build(reg, archive, root, check_hashes)
+    require(expected == stored, "Derived catalogue differs from registered inputs; regenerate it")
+    return expected, ref_status
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument("--write", action="store_true")
+    mode.add_argument("--lookup", metavar="ID")
+    mode.add_argument("--family", metavar="F01")
+    args = parser.parse_args()
+    reg, archive = load(INDEX / "registry.json"), load(INDEX / "archive-locators.json")
+    if args.write:
+        cat, _ = build(reg, archive)
+        (INDEX / "catalog.json").write_text(json.dumps(cat, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        return
+    cat, status = verify(reg, archive, load(INDEX / "catalog.json"))
+    if args.lookup:
+        for rows in (cat["records"], cat["relations"], reg["sources"], reg["artifacts"], reg["collections"], archive["locators"]):
+            for row in rows:
+                if row["id"] == args.lookup:
+                    print(json.dumps(row, ensure_ascii=False, indent=2))
+                    return
+        raise SystemExit("Unknown ID")
+    if args.family:
+        require(re.fullmatch(r"F(0[1-9]|1[0-4])", args.family) is not None, "Unknown family")
+        rows = [r for r in cat["records"] if (r["type_id"] or "").startswith(args.family + ".")]
+        rows += [r for r in archive["locators"] if args.family in r["family_ids"]]
+        print(json.dumps(rows, ensure_ascii=False, indent=2))
+        return
+    print(json.dumps(dict(records=Counter(r["kind"] for r in cat["records"]), relations=Counter(r["kind"] for r in cat["relations"]), sources=len(reg["sources"]), artifacts=len(reg["artifacts"]), locators=len(archive["locators"]), candidate_source_references=status), indent=2))
+
+
+if __name__ == "__main__":
+    main()

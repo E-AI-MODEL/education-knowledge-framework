@@ -1,25 +1,22 @@
 # Publicatiestatus
 
-Versie 0.1.1-candidate. Deze repository bevat een afzonderlijke publicatieversie van een bestaand ontwikkelregister. De eerdere ontwikkelgeschiedenis is niet geïmporteerd.
-
-## Afbakening
+De publicatieversie heeft een eigen Git-geschiedenis. Zij is afgeleid van één vastgelegde ontwikkelversie; er is geen tweede, zelfstandig onderhouden taxonomie.
 
 | Onderdeel | Opgenomen in deze versie |
 | --- | --- |
-| Definities en contracten | Alle 18 canonieke frameworkbestanden. 12 zijn byte-identiek met de bron; zes hebben redactionele aanpassingen of gewijzigde hashverwijzingen. |
-| Frameworkdocumentatie en export | De vijf frameworkbestanden en de bestaande exporttests. |
-| Curriculum en broncollecties | Nog niet opgenomen. |
-| Kandidaatkennis en productieproeven | Nog niet opgenomen. |
-| Technische onderzoeksdocumentatie en resultaten | Nog niet opgenomen. |
+| Framework 0.1.1-candidate | Alle 18 canonieke frameworkbestanden. 12 byte-identiek met de bron, zes redactioneel herzien of met bijgewerkte hashverwijzingen. |
+| Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen; één leesroute is redactioneel aangepast. |
+| Kennisproeven | Vijf oorspronkelijke kandidaatbatches (164 records, 173 relaties), manifesten, vergelijking en voorbeeldillustratie. |
+| Productiemethode | Vulplan, productie-instructies, bronbehoud en referentiekandidaten. Historische implementatienotities blijven afzonderlijk in het oorspronkelijke archief. |
+| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden geïnventariseerd, 91 bronregistraties en 1.695 historische vindplaatsen. De index vermeldt per bestand de werkelijke beschikbaarheid. |
+| Overige historische broncollecties en technisch assistentonderzoek | Nog niet volledig lokaal opgenomen. |
 
-De [manifestversie](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. De oorspronkelijke categorie-ID's, profielmappings, relatiedefinities en kandidaatstatussen zijn behouden. De gewijzigde publicatiebestanden hebben een eigen revisie. Historische reviewbestanden bevatten bronhashes uit hun oorspronkelijke beoordelingscontext; niet iedere historische bron is met het definitiepakket alleen raadpleegbaar.
+Het [frameworkmanifest](../knowledge/framework/manifest.json) bevat per canoniek bestand de oorspronkelijke en actuele blobhash. De [gezamenlijke index](../knowledge/index/README.md) legt vast waar alle geïmporteerde en nog niet overgedragen bestanden staan of geregistreerd zijn. Oude brontermen staan alleen waar zij nodig zijn voor oorspronkelijke broninhoud, bronverantwoording of scoped aliassen.
 
-Het masterregister wordt niet onafhankelijk in twee repositories onderhouden. Een wijziging van betekenis vraagt om een nieuwe registerversie en een gecontroleerde overdracht. De publicatieversie is niet de volledige kennisbank.
+## Controle
 
-## Technische controle
+De automatische controles omvatten de frameworkexport, registerstructuur, kandidaatcontracten, onderbouwselectie, versiegebonden curriculumvergelijking en de gezamenlijke index. De resultaten staan bij de betreffende workflowuitvoering. Een geslaagde controle bewijst geen vakinhoudelijke of didactische validiteit, juridische cohorttoepassing, onafhankelijke review of algemene hergebruikrechten.
 
-De [frameworkexport](../knowledge/framework/README.md) kan lokaal worden gemaakt en gecontroleerd. De automatische controles op GitHub toetsen bestandsintegriteit, registerstructuur, contracten en de zelfstandige export. De resultaten staan bij de betreffende workflowuitvoering; de tests bewijzen geen vakinhoudelijke of didactische validiteit.
-
-De broncollecties en kennisbundels worden afzonderlijk gecontroleerd op volledigheid, herkomst, relaties, rechten en publicatiegeschiktheid. Onderzoeksresultaten behouden hun eigen versies en bewijsgrenzen. Openbare inzage is geen algemene hergebruiklicentie.
+Het ontbreken van een lokaal historisch bronbestand blijft zichtbaar. Kandidaten met dergelijke bronnen zijn niet volledig lokaal herleidbaar. Alle oorspronkelijke bestanden blijven in de bewaarde ontwikkelversie beschikbaar. De verdere publicatie en normalisatie worden per bron beoordeeld.
 
 [Projectoverzicht](../README.md)

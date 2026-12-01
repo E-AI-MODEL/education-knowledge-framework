@@ -2,12 +2,23 @@
 
 De beoogde kennisbank omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, leerwegen, vakken, profielen, beroepsgerichte programma's en afzonderlijke curriculumversies. De [visie](VISION.md) beschrijft de inhoudelijke opdracht.
 
-Het [masterregister](register/MASTER.md) bevat de gemeenschappelijke definities. De [frameworkexport](framework/README.md) bevat die definities zonder concrete kennisrecords of bronarchieven.
+## Inhoud en vindroute
 
-## Publicatiestatus
+| Onderdeel | Beschikbare inhoud |
+| --- | --- |
+| [Masterregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
+| [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties. |
+| [Kandidaatkennis](candidates/README.md) | 164 kandidaat-records, 173 relaties en een vergelijking van overlappende onderwerpen. |
+| [Gezamenlijke index](index/README.md) | Neutrale bron- en bestandidentiteiten, 91 bronregistraties en 1.695 historische vindplaatsen. |
+| [Productiemethode](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
+| [Vulplan](PLAN-VAN-AANPAK.md) | Werkwijze voor verdere landelijke dekking, kwaliteit en onderhoud. |
 
-In deze repository zijn de definitiebestanden opgenomen. Curriculum- en broncollecties, concrete kennisbundels, bronindexen, de productiemethode en inhoudelijke vergelijkingen worden afzonderlijk overgedragen. Er zijn hier nog geen kandidaatbatches of definitief toegelaten kennisrecords.
+Een bronsectie is geen afzonderlijk leerdoel. Een kandidaat is geen toegelaten kennisrecord. De aantallen beschrijven verschillende soorten gegevens en worden niet opgeteld als kennisomvang. Er zijn nog geen definitief toegelaten records.
 
-De oorspronkelijke ontwikkelbestanden blijven behouden. Bronrecords, kandidaatkennis en beoordeelde kennis worden afzonderlijk geregistreerd. De verschillende curriculumversies en hun toepassingsvoorwaarden worden niet stilzwijgend samengevoegd.
+De [frameworkexport](framework/README.md) bevat de definities zonder concrete kennisrecords of bronarchieven. De gezamenlijke index verwijst naar de gegevensbestanden, niet naar een tweede versie van de definities. De [technische hulpmiddelen](engineering/README.md) werken zonder een applicatieruntime.
 
-[Projectoverzicht](../README.md) · [Publicatiestatus](../docs/PUBLICATION.md)
+## Resterende bronopbouw
+
+De oorspronkelijke ontwikkelbestanden blijven behouden. De historische broncollecties zijn nog niet allemaal lokaal opgenomen; hun vindplaatsen blijven beschikbaar in de index. Publicatie, inhoudelijke normalisatie en beoordeling zijn afzonderlijke stappen. Zie [bronbehoud](research/SOURCE-PRESERVATION.md) en de [publicatiestatus](../docs/PUBLICATION.md).
+
+[Projectoverzicht](../README.md)

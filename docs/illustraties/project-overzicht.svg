@@ -1,23 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-labelledby="title description">
-<title id="title">Samenhang tussen framework, kennisbank en digitaal assistentonderzoek</title><desc id="description">Het framework is beschikbaar als kandidaatversie. De kennisbank gebruikt hetzelfde register en het assistentonderzoek kan later gegevens gebruiken. Beide laatste onderdelen zijn nog niet opgenomen.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" role="img" aria-labelledby="title description">
+<title id="title">Samenhang tussen framework, kennisbank en digitaal assistentonderzoek</title><desc id="description">Het framework en de kennisbank delen hetzelfde register en de gezamenlijke index. Het assistentonderzoek is afzonderlijk en nog niet gekoppeld.</desc>
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6Z" fill="#52657b"/></marker></defs>
-<rect width="960" height="348" fill="#f5f7fa"/>
+<rect width="960" height="386" fill="#f5f7fa"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#18283c">
-<text x="24" y="34" fill="#37678e" font-size="14" font-weight="700">PUBLICATIEVERSIE 0.1.1-CANDIDATE</text>
+<text x="24" y="34" fill="#37678e" font-size="14" font-weight="700">ONDERWIJSKENNIS EN DIGITALE ONDERSTEUNING</text>
 <rect x="24" y="54" width="512" height="104" rx="8" fill="#e6eff6" stroke="#37678e" stroke-width="1.5"/>
 <text x="44" y="86" font-size="24" font-weight="700">Onafhankelijk Didactisch Framework</text>
 <text x="44" y="114" font-size="17">14 families · 337 recordtypen · 66 relatietypen</text>
-<text x="44" y="139" font-size="15" fill="#52657b">Beschikbaar als kandidaatdefinities en export</text>
+<text x="44" y="139" font-size="15" fill="#52657b">Versiegebonden definities en contracten</text>
 <path d="M280 158V208" fill="none" stroke="#52657b" stroke-width="1.5" marker-end="url(#arrow)"/>
 <text x="296" y="187" font-size="14" fill="#52657b">hetzelfde register</text>
-<rect x="24" y="212" width="512" height="104" rx="8" fill="#fff" stroke="#c6d2df"/>
-<text x="44" y="245" font-size="24" font-weight="700">Landelijke VO-kennisbank</text>
-<text x="44" y="272" font-size="17">Curriculum, bronnen en kennisrecords</text>
-<text x="44" y="295" font-size="15" fill="#52657b">Nog niet opgenomen in deze publicatieversie</text>
-<path d="M536 264H608" fill="none" stroke="#52657b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<text x="572" y="250" text-anchor="middle" font-size="13" fill="#52657b">later?</text>
-<rect x="608" y="212" width="328" height="104" rx="8" fill="#fff" stroke="#c6d2df"/>
+<rect x="24" y="212" width="512" height="148" rx="8" fill="#fff" stroke="#c6d2df"/>
+<text x="44" y="244" font-size="24" font-weight="700">VO-kennisbank</text>
+<text x="44" y="270" font-size="17">238 curriculumrecords · 364 bronsecties</text>
+<text x="44" y="296" font-size="17">164 kandidaat-records (deels overlappend)</text>
+<rect x="44" y="314" width="472" height="29" rx="4" fill="#e6eff6"/>
+<text x="56" y="334" font-size="15" fill="#37678e" font-weight="700">Gezamenlijke index: bronnen, bestanden, relaties</text>
+<path d="M536 276H608" fill="none" stroke="#52657b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="572" y="262" text-anchor="middle" font-size="13" fill="#52657b">later?</text>
+<rect x="608" y="212" width="328" height="148" rx="8" fill="#fff" stroke="#c6d2df"/>
 <text x="628" y="245" font-size="22" font-weight="700">Digitaal assistentonderzoek</text>
-<text x="628" y="272" font-size="16">Afzonderlijk technisch onderzoek</text>
-<text x="628" y="295" font-size="14" fill="#52657b">Nog niet opgenomen; geen koppeling</text>
+<text x="628" y="273" font-size="16">Afzonderlijk technisch onderzoek</text>
+<text x="628" y="299" font-size="14" fill="#52657b">Nog niet opgenomen in deze publicatie</text>
+<text x="628" y="327" font-size="14" fill="#52657b">Geen runtimekoppeling</text>
 </g></svg>
