@@ -28,13 +28,8 @@ jobs:
         run: python3 index/build_catalog.py --check
       - name: Run structural and export tests
         run: python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
-      - name: Validate five candidate batches
-        run: |
-          python3 engineering/validation/validate.py candidates/pilot-general-001.json
-          python3 engineering/validation/validate.py candidates/production-001/production-001-wi.json --extended
-          python3 engineering/validation/validate.py candidates/production-001/production-001-nl.json --extended
-          python3 engineering/validation/validate.py candidates/production-pilot-002/wi.json --extended
-          python3 engineering/validation/validate.py candidates/production-pilot-002/nl.json --extended
+      - name: Validate all registered candidate batches
+        run: python3 engineering/validation/validate_registered.py
       - name: Verify curriculum selection and version lock
         run: |
           node engineering/curriculum/test-selection.mjs

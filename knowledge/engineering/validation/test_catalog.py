@@ -20,10 +20,10 @@ class IndexTests(unittest.TestCase):
 
     def test_exact_inputs_and_reproducibility(self):
         actual, status = catalog.verify(self.reg, self.archive, self.stored)
-        self.assertEqual(len([r for r in actual["records"] if r["kind"] == "candidate_record"]), 164)
+        self.assertEqual(len([r for r in actual["records"] if r["kind"] == "candidate_record"]), 211)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "curriculum_record"]), 238)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "source_section"]), 364)
-        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 173)
+        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 186)
         self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "curriculum_comparison"]), 42)
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)

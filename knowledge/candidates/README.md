@@ -7,8 +7,9 @@ De kenniscollecties bevatten algemene didactische kennis en vakinhoudelijke uitw
 | Algemene didactiek | Tien records over kennis ophalen, feedback, herstel en ondersteuningsafbouw; acht relaties. | [Records](pilot-general-001.json) · [Manifest](pilot-general-001.manifest.json) |
 | Vakinhoudelijke kennisbundels 001 | 61 records en 56 relaties over rekenen en schrijven, inclusief bronverwerking. | [Bundels en bronnotities](production-001/README.md) |
 | Vakinhoudelijke kennisbundels 002 | 93 records en 109 relaties over breuken, procenten en verhoudingen, en doelgericht schrijven en reviseren. | [Uitleg, gegevens en controle](production-pilot-002/README.md) |
+| Algemene formatieve werkvormen | 47 nieuwe records, 13 relaties; twee bestaande werkvormen hergebruikt en 64 bronroutes geregistreerd. | [Werkvormen en bronroutes](workforms-001/README.md) |
 
-De eerste collectie gebruikt negen oorspronkelijke profielmappings. De twee vakinhoudelijke collecties gebruiken het uitgebreide register. De vijf gegevensbestanden bevatten samen 164 verschillende record-ID's en 173 verschillende relatie-ID's. De aantallen geven het aantal geregistreerde records en relaties weer. De twee vakinhoudelijke collecties werken vier dezelfde curriculumdoelen uit, met behoud van hun oorspronkelijke doelidentiteit. De [identiteitsregistratie](../index/NORMALIZATION.md) maakt de gedeelde brondoelen en inhoudelijke vergelijkingen vindbaar. De 164 records zijn verdeeld over 55 vergelijkingsgroepen. Vier gedeelde curriculumidentiteiten zijn aan hun bestaande bronrecords gekoppeld. Zes inhoudelijke identiteitsvoorstellen beschrijven een afgebakende gedeelde betekenis; de verschillende uitwerkingen blijven afzonderlijk beschikbaar. Het [oorspronkelijke vergelijkingsdocument](COMPARISON.md) blijft als ontwikkelgeschiedenis beschikbaar. De status van deze records is `candidate`; inhoud, herkomst en afzonderlijke kwaliteitsstatussen staan in elk gegevensbestand. Formele toelating is nog niet geregistreerd.
+De eerste collectie gebruikt negen oorspronkelijke profielmappings. De twee vakinhoudelijke collecties gebruiken het uitgebreide register. De zes gegevensbestanden bevatten samen 211 verschillende record-ID's en 186 verschillende relatie-ID's. De aantallen geven het aantal geregistreerde records en relaties weer. De twee vakinhoudelijke collecties werken vier dezelfde curriculumdoelen uit, met behoud van hun oorspronkelijke doelidentiteit. De [identiteitsregistratie](../index/NORMALIZATION.md) maakt de gedeelde brondoelen en inhoudelijke vergelijkingen vindbaar. De 211 records zijn verdeeld over 71 vergelijkingsgroepen. Vier gedeelde curriculumidentiteiten zijn aan hun bestaande bronrecords gekoppeld. Zes inhoudelijke identiteitsvoorstellen beschrijven een afgebakende gedeelde betekenis; de verschillende uitwerkingen blijven afzonderlijk beschikbaar. Het [oorspronkelijke vergelijkingsdocument](COMPARISON.md) blijft als ontwikkelgeschiedenis beschikbaar. De status van deze records is `candidate`; inhoud, herkomst en afzonderlijke kwaliteitsstatussen staan in elk gegevensbestand. Formele toelating is nog niet geregistreerd.
 
 ## Gegevens controleren
 
@@ -20,6 +21,7 @@ python3 engineering/validation/validate.py candidates/production-001/production-
 python3 engineering/validation/validate.py candidates/production-001/production-001-nl.json --extended
 python3 engineering/validation/validate.py candidates/production-pilot-002/wi.json --extended
 python3 engineering/validation/validate.py candidates/production-pilot-002/nl.json --extended
+python3 engineering/validation/validate_registered.py
 python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
 ```
 

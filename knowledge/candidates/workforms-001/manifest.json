@@ -1,0 +1,131 @@
+{
+  "batch_id": "workforms-001",
+  "scope_and_work_inventory": {
+    "scope": "Algemene didactische kennis voor VO, vakoverstijgend; concrete taak, doelgroep, hulpvoorwaarden en criteria worden gekozen bij toepassing. Geen voorgeschreven instructiemodel of AI-rol.",
+    "source_collection": "SRC-000005",
+    "source_locator_count": 64,
+    "source_workforms": 49,
+    "historical_prompt_categories": 15,
+    "expected_candidate_records": 47,
+    "expected_relations": 13,
+    "reused_record_ids": [
+      "DK-000003",
+      "DK-000008"
+    ],
+    "scope_status": "complete_registered_source_scope"
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Algemene didactische werkvormen; geen landelijke curriculumdekking afgeleid."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "F07.P03.C04": "workform"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": {
+    "required_content": 376,
+    "conditional_values": 141,
+    "conditional_not_applicable": 47
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "workforms-source",
+      "path": "modules/ssot.formative_workforms.17.0.0.json",
+      "blob_sha": "e38248063df381f398524d8e82fdf3c3e5b26e8b"
+    }
+  ],
+  "generation_or_extraction_method_version": "Auteursuitwerking per bronactiviteit volgens PRODUCTION-METHOD.md v1 en het bestaande werkvormprofiel. Geen automatische normovername.",
+  "reference_set_version": {
+    "status": "candidate_not_independently_reviewed",
+    "references": [
+      "DK-000003",
+      "DK-000008"
+    ]
+  },
+  "review_plan": "Structurele validatie van alle records, relaties en bronroutes; inhoudelijke vak- en didactische review afzonderlijk.",
+  "rights_status": "Eigen kandidaatuitwerkingen; brongebonden rechten en externe hergebruiklicentie afzonderlijk beoordelen.",
+  "expected_deliverables": [
+    "records.json",
+    "source-routes.json",
+    "README.md",
+    "manifest.json"
+  ],
+  "created_record_ids": [
+    "WF-000001",
+    "WF-000002",
+    "WF-000003",
+    "WF-000004",
+    "WF-000005",
+    "WF-000006",
+    "WF-000007",
+    "WF-000008",
+    "WF-000009",
+    "WF-000010",
+    "WF-000011",
+    "WF-000012",
+    "WF-000013",
+    "WF-000014",
+    "WF-000015",
+    "WF-000016",
+    "WF-000017",
+    "WF-000018",
+    "WF-000019",
+    "WF-000020",
+    "WF-000021",
+    "WF-000022",
+    "WF-000023",
+    "WF-000024",
+    "WF-000025",
+    "WF-000026",
+    "WF-000027",
+    "WF-000028",
+    "WF-000029",
+    "WF-000030",
+    "WF-000031",
+    "WF-000032",
+    "WF-000033",
+    "WF-000034",
+    "WF-000035",
+    "WF-000036",
+    "WF-000037",
+    "WF-000038",
+    "WF-000039",
+    "WF-000040",
+    "WF-000041",
+    "WF-000042",
+    "WF-000043",
+    "WF-000044",
+    "WF-000045",
+    "WF-000046",
+    "WF-000047"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "author_prepared_ci_pending",
+    "record_blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad",
+    "source_routes_count": 64,
+    "semantic_review": "author_comparison_not_independently_reviewed",
+    "release_admission": false,
+    "actual_performance_records": 0
+  },
+  "coverage_delta": {
+    "candidate_records": 47,
+    "relations": 13,
+    "admitted_records": 0,
+    "complete_curriculum_goals": 0,
+    "historical_locator_routes": 64
+  },
+  "revision_log": [
+    {
+      "date": "2026-12-01",
+      "change": "Eerste zelfstandige uitwerking van deze broncollectie; 47 nieuwe werkvormen, twee bestaande werkvormen met bronroute, vijftien historische promptcategorieën met activiteitverwijzing."
+    }
+  ]
+}

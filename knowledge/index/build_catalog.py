@@ -178,6 +178,92 @@ def normalize_index(decisions, known, read_artifact, arts, sources, declared_bat
     return memberships, anchors
 
 
+def build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact):
+    """Validate scoped source derivations without promoting archived source rows."""
+    result = []
+    used = set()
+    declared = reg["inputs"].get("source_route_artifact_ids", [])
+    require(len(declared) == len(set(declared)), "Duplicate source-route input")
+    actual = {aid for aid, artifact in arts.items()
+              if (artifact["publication_path"] or "").startswith("knowledge/candidates/")
+              and artifact["publication_path"].endswith("/source-routes.json")}
+    require(set(declared) == actual, "Undeclared or missing source-route input")
+    for aid in declared:
+        doc = read_artifact(aid)
+        require(doc["schema_version"] == "1.0", "Unsupported source-route schema")
+        sid = doc["source_id"]
+        require(sid in sources, f"Unknown route source: {sid}")
+        source = sources[sid]
+        snap = source["snapshot_artifact_id"]
+        require(snap == doc["source_artifact_id"] and source["availability"] == "local"
+                and doc["source_blob_sha"] == source["provenance"]["blob_sha"]
+                and arts[snap]["publication_blob_sha"] == doc["source_blob_sha"],
+                f"Stale source-route snapshot: {sid}")
+        versions = unique(doc["target_batch_versions"], "artifact_id", "route target batches")
+        require(set(versions) <= set(reg["inputs"]["candidate_batch_artifact_ids"]),
+                "Undeclared route target batch")
+        for bid, version in versions.items():
+            require(version["blob_sha"] == arts[bid]["publication_blob_sha"],
+                    f"Stale route target batch: {bid}")
+        rows = unique(doc["routes"], "locator_id", "source routes")
+        expected = {lid for lid, row in locators.items() if row["source_id"] == sid}
+        require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
+        raw_source = read_artifact(snap)
+        for index, route in enumerate(doc["routes"]):
+            lid, rid = route["locator_id"], route["target_record_id"]
+            loc = locators[lid]
+            require(lid not in used, f"Repeated source route: {lid}")
+            used.add(lid)
+            require(route["source_id"] == sid and route["selector"] == loc["selector"]
+                    and route["source_blob_sha"] == doc["source_blob_sha"]
+                    and route["production_admitted"] is False
+                    and isinstance(route["basis"], str) and route["basis"].strip(),
+                    f"Source-route provenance or status mismatch: {lid}")
+            require(rid in known and known[rid]["kind"] == "candidate_record",
+                    f"Unknown route target: {lid}")
+            member = known[rid]
+            require(member["artifact_id"] in versions
+                    and member["type_id"] == "F07.P03.C04"
+                    and "F07" in loc["family_ids"]
+                    and member["production_admitted"] is False,
+                    f"Incompatible route target: {lid}")
+            raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
+            original = pointer(raw_source, route["selector"])
+            kind = route["disposition"]
+            refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
+                    for ref in raw["provenance"]["source_refs"]]
+            if kind == "new_candidate_derivation":
+                require(loc["source_kind"] == "workform"
+                        and (sid, loc["selector"]) in refs,
+                        f"Unresolved derivation: {lid}")
+            elif kind == "existing_source_derivation":
+                require(loc["source_kind"] == "workform"
+                        and ((sid, loc["selector"]) in refs
+                             or (sid, "workforms[id=" + original["id"] + "]") in refs),
+                        f"Unresolved existing derivation: {lid}")
+            elif kind == "related_existing_variant":
+                require(loc["source_kind"] == "workform"
+                        and all(ref_sid != sid for ref_sid, _ in refs),
+                        f"Invalid related variant: {lid}")
+            elif kind == "historical_category_route":
+                activity_id = route["activity_locator_id"]
+                require(loc["source_kind"] == "prompt_category"
+                        and activity_id in rows and activity_id != lid,
+                        f"Invalid historical category route: {lid}")
+                activity = rows[activity_id]
+                require(activity["disposition"] != "historical_category_route"
+                        and locators[activity_id]["source_kind"] == "workform"
+                        and activity["target_record_id"] == rid
+                        and original["name"] == pointer(raw_source, activity["selector"])["name"],
+                        f"Historical category does not match activity: {lid}")
+            else:
+                raise ValueError(f"Unknown source-route disposition: {lid}")
+            result.append(dict(locator_id=lid, target_record_id=rid, disposition=kind,
+                               artifact_id=aid, pointer=f"/routes/{index}"))
+            member.setdefault("historical_locator_ids", []).append(lid)
+    return result
+
+
 def build(reg, archive, root=ROOT, check_hashes=True):
     require(reg["schema_version"] == "1.0-candidate", "Unsupported registry schema")
     arts = unique(reg["artifacts"], "id", "artifacts")
@@ -385,8 +471,10 @@ def build(reg, archive, root=ROOT, check_hashes=True):
         known[rid]["normalization"] = membership
     for rid, nid in anchors.items():
         known[rid]["normalization"] = {"identity_id": nid, "role": "canonical_curriculum_record"}
+    source_routes = build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact)
     catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections),
-                     normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]))
+                     normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]),
+                     source_routes=source_routes)
     return catalogue, {**source_ref_status, **archive_ref_status}
 
 
@@ -416,6 +504,10 @@ def main():
         for rows in (cat["records"], cat["relations"], reg["sources"], reg["artifacts"], reg["collections"], archive["locators"], decisions["comparisons"], decisions["identities"]):
             for row in rows:
                 if row["id"] == args.lookup:
+                    if row["id"].startswith("LOC-"):
+                        route = next((r for r in cat["source_routes"] if r["locator_id"] == row["id"]), None)
+                        if route is not None:
+                            row = {**row, "source_route": route}
                     print(json.dumps(row, ensure_ascii=False, indent=2))
                     return
         raise SystemExit("Unknown ID")

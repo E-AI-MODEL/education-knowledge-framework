@@ -92,8 +92,10 @@ class ProductionPilotTests(unittest.TestCase):
         overview_text = ' '.join(overview.itertext())
         general = load(ROOT / 'candidates/pilot-general-001.json')
         first = ROOT / 'candidates' / 'production-001'
-        batches = [general] + [load(PILOT / f'{t}.json') for t in ('wi', 'nl')]
-        batches += [load(first / f'production-001-{t}.json') for t in ('wi', 'nl')]
+        registry = load(ROOT / 'index/registry.json')
+        artifacts = {a['id']: a for a in registry['artifacts']}
+        batches = [load(REPO / artifacts[aid]['publication_path'])
+                   for aid in registry['inputs']['candidate_batch_artifact_ids']]
         record_ids = [r['id'] for b in batches for r in b['records']]
         relation_ids = [r['id'] for b in batches for r in b['relations']]
         self.assertEqual(len(record_ids), len(set(record_ids)))
