@@ -2,16 +2,22 @@
 
 Een onafhankelijk project voor het voortgezet onderwijs. Het beschrijft onderwijskennis, didactische begrippen, leerdoelen, menselijke handelingen, opdrachten, diagnostiek en beoordeling in een samenhangende structuur.
 
-## Onderdelen
+![Projectoverzicht: framework beschikbaar; kennisbank en assistentonderzoek worden afzonderlijk toegevoegd.](docs/illustraties/project-overzicht.svg)
 
-| Onderdeel | Doel |
+## Leesroute
+
+| Onderdeel | Wat is er beschikbaar? |
 | --- | --- |
-| Didactisch framework | Gemeenschappelijke definities en relaties, onafhankelijk van vak, lesmethode, software of AI. |
-| VO-kennisbank | Vakinhoud, curriculumversies en didactische kennis, met expliciete bronverwijzingen en toepassingsvoorwaarden. |
-| Digitaal assistentonderzoek | Onderzoek naar technische mogelijkheden en de grenzen van digitale ondersteuning. |
+| [Onafhankelijk Didactisch Framework](knowledge/framework/README.md) | Kandidaatdefinities, indelingen, relaties, inhoudelijke contracten en een zelfstandige export. |
+| [VO-kennisbank](knowledge/README.md) | Reikwijdte en status van de nog over te dragen kennisbank. |
+| Digitaal assistentonderzoek | Technische onderzoeksdocumentatie en resultaten zijn nog niet in deze repository opgenomen. |
 
-De kennisbank gebruikt de definities van het framework. Software kan die gegevens later gebruiken, maar is geen voorwaarde om het framework of de kennisbank toe te passen.
+Het framework en de kennisbank gebruiken één [masterregister](knowledge/register/MASTER.md). Het framework is ook zonder concrete vakinhoud of AI te gebruiken. Software kan die gegevens later gebruiken; er is nog geen runtimekoppeling.
 
-## Status
+## Stand van zaken
 
-Deze repository wordt ingericht als afzonderlijke publicatieversie. De definitiebestanden, kennisbundels, onderzoeksdocumentatie en controles zijn hier nog niet opgenomen. Er is nog geen vrijgegeven product, volledige landelijke kennisbank of aangetoonde leerwinst. De documentatie zal het onderscheid tussen ontwerp, kandidaatkennis, uitgevoerde controles en onafhankelijk beoordeelde resultaten zichtbaar houden.
+De eerste publicatieversie (0.1.1-candidate) bevat 14 families, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. Dit zijn ontwerpdefinities, geen aantallen toegelaten kennisrecords. De inhoudelijke broncollecties, curriculumversies en kennisproeven staan nog niet in deze repository.
+
+De [gebruiksafspraken](knowledge/framework/USAGE.md) beschrijven wat met de definities kan worden vastgelegd. Het [validatieplan](knowledge/framework/VALIDATION.md) maakt onderscheid tussen technische controle, inhoudelijke beoordeling en praktische toepassing. De [publicatiestatus](docs/PUBLICATION.md) legt de bronversie, revisie en resterende overdracht vast.
+
+De definities zijn nog niet onafhankelijk inhoudelijk beoordeeld. Er is geen aangetoonde leerwinst, volledige landelijke dekking of productievrijgave. Openbare inzage is geen algemene hergebruiklicentie.

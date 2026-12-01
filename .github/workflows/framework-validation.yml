@@ -1,0 +1,30 @@
+name: Framework validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  framework:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: knowledge
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check contract registry
+        run: python3 engineering/validation/contract_registry.py
+      - name: Check framework integrity
+        run: python3 framework/export.py --check
+      - name: Run structural and export tests
+        run: python3 -m unittest discover -s engineering/validation -p 'test_*.py' -v
+      - name: Verify standalone export
+        run: |
+          python3 framework/export.py --output "$RUNNER_TEMP/framework-export"
+          python3 "$RUNNER_TEMP/framework-export/framework/export.py" --verify-export
+          python3 "$RUNNER_TEMP/framework-export/engineering/validation/contract_registry.py"
