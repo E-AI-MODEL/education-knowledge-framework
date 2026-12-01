@@ -1,0 +1,50 @@
+# Inhoudelijke identiteitsregistratie
+
+De identiteitsregistratie maakt kennis die in verschillende collecties voorkomt gezamenlijk vindbaar. De oorspronkelijke records beschrijven de volledige uitwerking, met eigen type, context, bronnen, voorbeelden en relaties. Een gedeelde identiteit beschrijft precies wat zij gemeenschappelijk hebben. De taxonomie blijft ongewijzigd.
+
+## Huidige inhoud
+
+| Registratie | Aantal | Betekenis |
+| --- | ---: | --- |
+| Kennisrecords | 164 | Alle records uit de vijf kennisbestanden behouden hun identiteit. |
+| Relaties | 173 | Alle oorspronkelijke relatie-ID's, richtingen en voorwaarden blijven behouden. |
+| Vergelijkingsgroepen | 55 | Alle 164 records zijn eenmaal ingedeeld voor vergelijking van naam, definitie, type en onderwerp. |
+| Gedeelde curriculumidentiteiten | 4 | Acht doelrecords verwijzen naar vier bestaande bronrecords; bronversie, selector en oorspronkelijke tekst worden gecontroleerd. |
+| Voorstellen voor gedeelde betekenis | 6 | Twaalf records delen per paar een afgebakende betekenis. De inhoudelijke velden, scope en verschillen zijn vergeleken. |
+
+De zes inhoudelijke identiteitsvoorstellen betreffen de breuk als quotiënt, het kortingsvoorbeeld met €80 en 25%, de onjuiste opvatting dat percentages boven 100% niet bestaan, communicatiedoel, functionele tekststructuur en de opvatting dat sterke schrijvers geen revisie nodig hebben. Dit zijn auteursvergelijkingen, geen onafhankelijke vakbeoordelingen.
+
+## Hoe de registratie werkt
+
+- De bestaande record-ID verwijst naar één volledig record.
+- Een CMP-ID verwijst naar de inhoudelijke vergelijking, inclusief de reden om varianten of verschillende functies te behouden.
+- Een NID-ID verwijst naar een gedeelde bronidentiteit of begrensde betekenis. Bij een curriculumdoel blijft de bestaande curriculum-ID de gezaghebbende bronidentiteit.
+- Geen CMP- of NID-record wordt geteld als extra kennisrecord of als nieuwe didactische relatie.
+
+Een begrip, opgave, antwoordpatroon, diagnostische hypothese en interventie zijn verschillende soorten kennis. Ook identieke getallen in een opgave betekenen niet dat de gevraagde handeling, taakvoorwaarden of beoordelingscriteria gelijk zijn. Bij een gemeenschappelijke definitie blijven aanvullende voorbeelden en verschillende toepassingscontexten behouden.
+
+## Voorbeelden
+
+De records WI-ASIS en PP002-WI-B01 verwijzen naar NLVO-KD2006-22. Beide bevatten dezelfde oorspronkelijke doelzin. De uitwerkingen zijn afzonderlijke records met eigen toelichting; hun gedeelde bronidentiteit is NID-000001.
+
+WI-FRACTION en PP002-WI-K01 delen de betekenis van een breuk als quotiënt in de beschreven context van niet-negatieve rationale getallen. PP002-WI-K02 beschrijft het deel-geheelmodel en heeft een eigen type. Het blijft een afzonderlijk record in dezelfde vergelijkingsgroep CMP-000005.
+
+WI-APPLY en PP002-WI-T02 bevatten beide een recept voor vier personen met 300 gram rijst dat naar zes personen wordt omgerekend. WI-APPLY combineert die berekening met een kortingsopgave. T02 vraagt twee oplossingsroutes of controle door terugrekenen. De taken blijven apart.
+
+## Gebruik en onderhoud
+
+Vanaf de hoofdmap:
+
+```sh
+python3 knowledge/index/build_catalog.py --lookup WI-ASIS
+python3 knowledge/index/build_catalog.py --lookup NLVO-KD2006-22
+python3 knowledge/index/build_catalog.py --lookup NID-000001
+python3 knowledge/index/build_catalog.py --lookup CMP-000005
+python3 knowledge/index/build_catalog.py --check
+```
+
+[identity-decisions.json](identity-decisions.json) is de geregistreerde invoer van deze vergelijkingen. Elke beslissing is gekoppeld aan de exacte blobhash van de kennisbestanden. Nieuwe of gewijzigde records vragen een bijgewerkte vergelijking voordat de catalogus opnieuw kan worden gebouwd. Hergebruik een bestaande identiteit alleen binnen de vastgelegde betekenis en voorwaarden. Een gewijzigde betekenis of toepassingsgrens vraagt een expliciete revisiebeslissing.
+
+De structurele controle toetst volledigheid van de vergelijkingsregistratie, bronidentiteiten, recordtypes en profielidentiteit, versiegebondenheid, geldige groepslidmaatschappen en het behoud van kandidaatstatus. Zij beoordeelt niet automatisch de semantische gelijkwaardigheid of vakinhoudelijke kwaliteit. De vergelijking betreft de 164 bestaande kennisrecords; verdere inhoudelijke normalisatie van de 1.695 historische vindplaatsen en uitbreiding van de landelijke kennisbank volgen de bestaande kennisopbouwmethode.
+
+[Gegevensmodel](../../docs/DATA-MODEL.md) · [Gezamenlijke index](README.md) · [Kenniscollecties](../candidates/README.md)

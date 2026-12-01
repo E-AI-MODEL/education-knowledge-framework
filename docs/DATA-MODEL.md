@@ -15,8 +15,9 @@ Het centrale begrippen- en classificatieregister beschrijft welke soorten gegeve
 | Bronsectie | Samengestelde identiteit uit bronregistratie en oorspronkelijk sectienummer | [Catalogus](../knowledge/index/catalog.json) |
 | Inhoudelijke relatie | Bestaande relatie-ID | [Catalogus](../knowledge/index/catalog.json), onderliggend gegevensbestand |
 | Historische vindplaats | LOC-ID | [Vindplaatsen](../knowledge/index/archive-locators.json) |
+| Vergelijkingsgroep en gedeelde identiteit | CMP-ID, NID-ID | [Identiteitsregistratie](../knowledge/index/NORMALIZATION.md) |
 
-Een bronversie, bestand en inhoudelijk record zijn verschillende objecten. Een hash controleert of een bestand ongewijzigd is. Hij bewijst niet dat twee records dezelfde betekenis hebben. Een oude broncode kan bewaard blijven als herkomst zonder onderdeel te worden van de nieuwe classificatie.
+Een bronversie, bestand en inhoudelijk record zijn verschillende objecten. Een vergelijkingsgroep verzamelt records die inhoudelijk vergeleken zijn; een gedeelde identiteit benoemt een gemeenschappelijke bron of een expliciet begrensde betekenis. Geen van beide vervangt de record-ID of de oorspronkelijke relaties. Een hash controleert of een bestand ongewijzigd is. Hij bewijst niet dat twee records dezelfde betekenis hebben. Een oude broncode kan bewaard blijven als herkomst zonder onderdeel te worden van de nieuwe classificatie.
 
 ## Een kennisrecord lezen
 
@@ -61,6 +62,8 @@ for segment in entry["pointer"].split("/")[1:]:
 assert record["id"] == entry["id"]
 print(record["label"], record["definition_or_ref"])
 ```
+
+De catalogus bevat voor kennisrecords ook het veld `normalization`, met een `comparison_id` en eventueel een `identity_id`. De bijbehorende beslissingen staan in het geregistreerde bestand `identity-decisions.json`. Bij een bronidentiteit verwijst `canonical_curriculum_id` naar het bestaande curriculumrecord. Bewaar bij een gedeelde betekenis alle afzonderlijke contexten, bronverwijzingen en relatie-endpoints. Een identiteitsvoorstel geeft geen toestemming om records samen te voegen of automatisch als inhoudelijk goedgekeurd aan te merken.
 
 Voor een volledige import: bewaar de bronbestanden en hun hashes, lees alle gegevenssoorten met hun eigen betekenis, behoud IDs en lokale relaties, registreer ontbrekende externe bronbestanden, en controleer de passende contracten. Gebruik een nieuwe revisie bij gewijzigde inhoud; hernummer bestaande IDs niet. Bouw de afgeleide catalogus opnieuw op na wijzigingen aan geregistreerde invoer.
 

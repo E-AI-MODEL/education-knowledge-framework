@@ -74,6 +74,110 @@ def check_registered_payloads(root, registered):
                 require(path.resolve() in registered, f"Unregistered payload file: {path.relative_to(root)}")
 
 
+def normalize_index(decisions, known, read_artifact, arts, sources, declared_batches):
+    """Validate version-bound identity decisions, without merging records."""
+    require(decisions["schema_version"] == "1.0", "Unsupported identity decision schema")
+    require(decisions["status"] == "author_comparison_not_independently_reviewed",
+            "Unexpected identity review status")
+    require(type(decisions["revision"]) is int and decisions["revision"] > 0,
+            "Invalid identity decision revision")
+    require(isinstance(decisions["method"], str) and decisions["method"].strip(),
+            "Missing comparison method")
+    versions = unique(decisions["batch_versions"], "artifact_id", "normalization batches")
+    require(set(versions) == declared_batches, "Normalization batch coverage mismatch")
+    for aid, version in versions.items():
+        require(version["blob_sha"] == arts[aid]["publication_blob_sha"],
+                f"Stale normalization batch: {aid}")
+    candidates = {rid: r for rid, r in known.items() if r["kind"] == "candidate_record"}
+    comparisons = unique(decisions["comparisons"], "id", "comparison groups")
+    memberships = {}
+    valid_dispositions = {"shared_source_identity", "scoped_shared_meaning",
+                          "preserve_variants", "separate_roles", "distinct_content"}
+    for cid, c in comparisons.items():
+        require(re.fullmatch(r"CMP-[0-9]{6}", cid) is not None, f"Invalid comparison ID: {cid}")
+        require(c["disposition"] in valid_dispositions, f"Unknown comparison disposition: {cid}")
+        require(c["review_depth"] == "record_definition_and_type_comparison",
+                f"Unsupported comparison depth: {cid}")
+        require(all(isinstance(c[k], str) and c[k].strip() for k in ("label", "basis")),
+                f"Missing comparison rationale: {cid}")
+        require(isinstance(c["record_ids"], list) and c["record_ids"],
+                f"Empty comparison group: {cid}")
+        for rid in c["record_ids"]:
+            require(rid in candidates, f"Unknown comparison member: {rid}")
+            require(rid not in memberships, f"Duplicate comparison membership: {rid}")
+            memberships[rid] = {"comparison_id": cid, "identity_id": None}
+    require(set(memberships) == set(candidates), "Normalization record coverage mismatch")
+
+    identities = unique(decisions["identities"], "id", "shared identities")
+    anchors = {}
+    identity_comparisons = set()
+    for nid, identity in identities.items():
+        require(re.fullmatch(r"NID-[0-9]{6}", nid) is not None, f"Invalid identity ID: {nid}")
+        require(identity["record_merge"] is False and identity["production_admitted"] is False,
+                f"Unauthorized record merge or admission: {nid}")
+        require(all(isinstance(identity[k], str) and identity[k].strip()
+                    for k in ("label", "meaning_scope")), f"Missing identity scope: {nid}")
+        cid = identity["comparison_id"]
+        require(cid in comparisons, f"Unknown identity comparison: {nid}")
+        ids = identity["record_ids"]
+        require(isinstance(ids, list) and len(ids) >= 2 and len(ids) == len(set(ids)),
+                f"Invalid identity members: {nid}")
+        require(set(ids) <= set(comparisons[cid]["record_ids"]),
+                f"Identity crosses its comparison group: {nid}")
+        members = [candidates[rid] for rid in ids]
+        require(all(r["type_id"] == identity["type_id"] for r in members),
+                f"Identity type mismatch: {nid}")
+        raw_members = [pointer(read_artifact(r["artifact_id"]), r["pointer"]) for r in members]
+        require(len({r["profile_id"] for r in raw_members}) == 1,
+                f"Identity profile mismatch: {nid}")
+        anchor = identity["canonical_curriculum_id"]
+        if identity["kind"] == "curriculum_source_identity":
+            require(comparisons[cid]["disposition"] == "shared_source_identity"
+                    and identity["status"] == "source_identity_matched",
+                    f"Wrong source identity status: {nid}")
+            require(anchor in known and known[anchor]["kind"] == "curriculum_record",
+                    f"Unknown curriculum identity: {nid}")
+            require(anchor not in anchors, f"Duplicate curriculum identity: {anchor}")
+            source = known[anchor]
+            raw_source = pointer(read_artifact(source["artifact_id"]), source["pointer"])
+            for member, raw in zip(members, raw_members):
+                # The candidate cites the exact normalized curriculum dataset;
+                # the curriculum row retains the upstream statutory source.
+                derived = [sources[sid] for sid in member["source_ids"]]
+                require(len(derived) == 1
+                        and derived[0]["kind"] == "derived_dataset"
+                        and derived[0]["snapshot_artifact_id"] == source["artifact_id"]
+                        and derived[0]["source_version"] == source["edition"]
+                        and derived[0]["provenance"]["blob_sha"] == arts[source["artifact_id"]]["publication_blob_sha"]
+                        and member["type_id"] == source["type_id"]
+                        and raw["content"]["source_goal_ref"] == anchor
+                        and raw["content"]["original_statement"] == raw_source["original_statement"]
+                        and len(raw["provenance"]["source_refs"]) == 1
+                        and raw["provenance"]["source_refs"][0]["selector"] == source["pointer"],
+                        f"Curriculum identity evidence mismatch: {nid} {member['id']}")
+                if "source_edition" in raw["content"]:
+                    require(raw["content"]["source_edition"] == source["edition"],
+                            f"Curriculum identity edition mismatch: {nid}")
+            anchors[anchor] = nid
+        elif identity["kind"] == "scoped_shared_meaning":
+            require(comparisons[cid]["disposition"] == "scoped_shared_meaning"
+                    and identity["status"] == "author_scope_comparison" and anchor is None,
+                    f"Wrong scoped identity status: {nid}")
+            require(not identity["type_id"].startswith("F01."),
+                    f"Curriculum goal requires source identity: {nid}")
+        else:
+            raise ValueError(f"Unknown identity kind: {nid}")
+        for rid in ids:
+            require(memberships[rid]["identity_id"] is None,
+                    f"Duplicate shared identity membership: {rid}")
+            memberships[rid]["identity_id"] = nid
+        identity_comparisons.add(cid)
+    require(identity_comparisons == {cid for cid, c in comparisons.items()
+             if c["disposition"] in ("shared_source_identity", "scoped_shared_meaning")},
+            "Missing or unexpected identity decision")
+    return memberships, anchors
+
+
 def build(reg, archive, root=ROOT, check_hashes=True):
     require(reg["schema_version"] == "1.0-candidate", "Unsupported registry schema")
     arts = unique(reg["artifacts"], "id", "artifacts")
@@ -274,7 +378,15 @@ def build(reg, archive, root=ROOT, check_hashes=True):
     for e in relations:
         require(e["subject_id"] in known and e["object_id"] in known, f"Unresolved combined relation: {e['id']}")
         require(e["predicate"] is None or e["predicate"] in predicates, f"Unknown predicate: {e['id']}")
-    catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections))
+    decision_aid = inputs["identity_decisions_artifact_id"]
+    decisions = read_artifact(decision_aid)
+    memberships, anchors = normalize_index(decisions, known, read_artifact, arts, sources, declared_batches)
+    for rid, membership in memberships.items():
+        known[rid]["normalization"] = membership
+    for rid, nid in anchors.items():
+        known[rid]["normalization"] = {"identity_id": nid, "role": "canonical_curriculum_record"}
+    catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections),
+                     normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]))
     return catalogue, {**source_ref_status, **archive_ref_status}
 
 
@@ -299,7 +411,9 @@ def main():
         return
     cat, status = verify(reg, archive, load(INDEX / "catalog.json"))
     if args.lookup:
-        for rows in (cat["records"], cat["relations"], reg["sources"], reg["artifacts"], reg["collections"], archive["locators"]):
+        decision_art = next(a for a in reg["artifacts"] if a["id"] == cat["normalization"]["artifact_id"])
+        decisions = load(safe_path(ROOT, decision_art["publication_path"]))
+        for rows in (cat["records"], cat["relations"], reg["sources"], reg["artifacts"], reg["collections"], archive["locators"], decisions["comparisons"], decisions["identities"]):
             for row in rows:
                 if row["id"] == args.lookup:
                     print(json.dumps(row, ensure_ascii=False, indent=2))

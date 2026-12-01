@@ -13,7 +13,11 @@
       "type_id": "F01.P03.C01",
       "edition": "baseline_2006",
       "status": "source_record_taxonomy_link_candidate",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "identity_id": "NID-000003",
+        "role": "canonical_curriculum_record"
+      }
     },
     {
       "id": "NLVO-KD2006-02",
@@ -286,7 +290,11 @@
       "type_id": "F01.P03.C01",
       "edition": "baseline_2006",
       "status": "source_record_taxonomy_link_candidate",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "identity_id": "NID-000001",
+        "role": "canonical_curriculum_record"
+      }
     },
     {
       "id": "NLVO-KD2006-23",
@@ -871,7 +879,11 @@
       "type_id": "F01.P03.C03",
       "edition": "revised_2026",
       "status": "source_record_taxonomy_link_candidate",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "identity_id": "NID-000004",
+        "role": "canonical_curriculum_record"
+      }
     },
     {
       "id": "NLVO-KD2026-03-B",
@@ -1196,7 +1208,11 @@
       "type_id": "F01.P03.C03",
       "edition": "revised_2026",
       "status": "source_record_taxonomy_link_candidate",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "identity_id": "NID-000002",
+        "role": "canonical_curriculum_record"
+      }
     },
     {
       "id": "NLVO-KD2026-10-B",
@@ -8931,7 +8947,11 @@
       "type_id": "F10.P04.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000053",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000002",
@@ -8945,7 +8965,11 @@
       "type_id": "F10.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000053",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000003",
@@ -8958,7 +8982,11 @@
       "type_id": "F07.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000053",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000004",
@@ -8972,7 +9000,11 @@
       "type_id": "F09.P04.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000054",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000005",
@@ -8985,7 +9017,11 @@
       "type_id": "F09.P05.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000054",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000006",
@@ -8998,7 +9034,11 @@
       "type_id": "F10.P04.C07",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000054",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000007",
@@ -9013,7 +9053,11 @@
       "type_id": "F10.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000054",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000008",
@@ -9026,7 +9070,11 @@
       "type_id": "F07.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000054",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000009",
@@ -9039,7 +9087,11 @@
       "type_id": "F10.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000022",
+        "identity_id": null
+      }
     },
     {
       "id": "DK-000010",
@@ -9053,7 +9105,11 @@
       "type_id": "F14.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000055",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-ASIS",
@@ -9066,7 +9122,11 @@
       "type_id": "F01.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000001",
+        "identity_id": "NID-000001"
+      }
     },
     {
       "id": "WI-TOBE",
@@ -9079,7 +9139,11 @@
       "type_id": "F01.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000002",
+        "identity_id": "NID-000002"
+      }
     },
     {
       "id": "WI-GOAL",
@@ -9093,7 +9157,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000009",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-FRACTION",
@@ -9107,7 +9175,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000005",
+        "identity_id": "NID-000005"
+      }
     },
     {
       "id": "WI-EQUIV",
@@ -9121,7 +9193,11 @@
       "type_id": "F02.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000006",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-PERCENT",
@@ -9135,7 +9211,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000007",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-RATIO",
@@ -9149,7 +9229,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000008",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-ACTION",
@@ -9163,7 +9247,11 @@
       "type_id": "F03.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000010",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-BASE",
@@ -9177,7 +9265,11 @@
       "type_id": "F03.P07.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000011",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-CONVERT",
@@ -9191,7 +9283,11 @@
       "type_id": "F03.P07.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000011",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-C1",
@@ -9205,7 +9301,11 @@
       "type_id": "F04.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000012",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-C2",
@@ -9219,7 +9319,11 @@
       "type_id": "F04.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000012",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-PRINCIPLE",
@@ -9233,7 +9337,11 @@
       "type_id": "F06.P04.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000013",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-EXAMPLE",
@@ -9247,7 +9355,11 @@
       "type_id": "F07.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000014",
+        "identity_id": "NID-000006"
+      }
     },
     {
       "id": "WI-DIAG",
@@ -9262,7 +9374,11 @@
       "type_id": "F08.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000015",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-APPLY",
@@ -9277,7 +9393,11 @@
       "type_id": "F08.P02.C06",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000016",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-CHECK",
@@ -9292,7 +9412,11 @@
       "type_id": "F08.P04.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000017",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-M1",
@@ -9306,7 +9430,11 @@
       "type_id": "F09.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-M2",
@@ -9320,7 +9448,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000019",
+        "identity_id": "NID-000007"
+      }
     },
     {
       "id": "WI-PATTERN",
@@ -9334,7 +9466,11 @@
       "type_id": "F09.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-FEEDBACK",
@@ -9348,7 +9484,11 @@
       "type_id": "F10.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000021",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-REPAIR",
@@ -9362,7 +9502,11 @@
       "type_id": "F10.P02.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000021",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-REPAIR2",
@@ -9376,7 +9520,11 @@
       "type_id": "F10.P02.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000019",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-FADE",
@@ -9390,7 +9538,11 @@
       "type_id": "F10.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000022",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-ASSESS",
@@ -9404,7 +9556,11 @@
       "type_id": "F11.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000023",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-EVIDENCE",
@@ -9418,7 +9574,11 @@
       "type_id": "F11.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000024",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-ROUTE",
@@ -9432,7 +9592,11 @@
       "type_id": "F05.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000025",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-MONITOR",
@@ -9446,7 +9610,11 @@
       "type_id": "F12.P01.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000026",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-CONFIG",
@@ -9460,7 +9628,11 @@
       "type_id": "F13.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000027",
+        "identity_id": null
+      }
     },
     {
       "id": "WI-LIMIT",
@@ -9473,7 +9645,11 @@
       "type_id": "F14.P03.C06",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000028",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-ASIS",
@@ -9486,7 +9662,11 @@
       "type_id": "F01.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000003",
+        "identity_id": "NID-000003"
+      }
     },
     {
       "id": "NL-TOBE",
@@ -9499,7 +9679,11 @@
       "type_id": "F01.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000004",
+        "identity_id": "NID-000004"
+      }
     },
     {
       "id": "NL-GOAL",
@@ -9513,7 +9697,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000034",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-PURPOSE",
@@ -9527,7 +9715,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000029",
+        "identity_id": "NID-000008"
+      }
     },
     {
       "id": "NL-AUDIENCE",
@@ -9541,7 +9733,11 @@
       "type_id": "F02.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000030",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-STRUCTURE",
@@ -9555,7 +9751,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000031",
+        "identity_id": "NID-000009"
+      }
     },
     {
       "id": "NL-SOURCE",
@@ -9569,7 +9769,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000032",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-REVISION",
@@ -9583,7 +9787,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000033",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-ACTION",
@@ -9597,7 +9805,11 @@
       "type_id": "F03.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000035",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-CHOOSE",
@@ -9611,7 +9823,11 @@
       "type_id": "F03.P07.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-REVISE",
@@ -9625,7 +9841,11 @@
       "type_id": "F03.P07.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-C1",
@@ -9639,7 +9859,11 @@
       "type_id": "F04.P03.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000037",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-C2",
@@ -9653,7 +9877,11 @@
       "type_id": "F04.P03.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000037",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-PRINCIPLE",
@@ -9667,7 +9895,11 @@
       "type_id": "F06.P04.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000038",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-EXAMPLE",
@@ -9681,7 +9913,11 @@
       "type_id": "F07.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000039",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-APPLY",
@@ -9696,7 +9932,11 @@
       "type_id": "F08.P02.C06",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000041",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-DIAG",
@@ -9711,7 +9951,11 @@
       "type_id": "F08.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000040",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-CHECK",
@@ -9726,7 +9970,11 @@
       "type_id": "F08.P04.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000042",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-M1",
@@ -9740,7 +9988,11 @@
       "type_id": "F09.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000043",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-M2",
@@ -9754,7 +10006,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000044",
+        "identity_id": "NID-000010"
+      }
     },
     {
       "id": "NL-PATTERN",
@@ -9768,7 +10024,11 @@
       "type_id": "F09.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000043",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-FEEDBACK",
@@ -9782,7 +10042,11 @@
       "type_id": "F10.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000043",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-REPAIR",
@@ -9796,7 +10060,11 @@
       "type_id": "F10.P02.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000043",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-REPAIR2",
@@ -9810,7 +10078,11 @@
       "type_id": "F10.P02.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000044",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-FADE",
@@ -9824,7 +10096,11 @@
       "type_id": "F10.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000022",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-ASSESS",
@@ -9838,7 +10114,11 @@
       "type_id": "F11.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000047",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-EVIDENCE",
@@ -9852,7 +10132,11 @@
       "type_id": "F11.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000048",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-ROUTE",
@@ -9866,7 +10150,11 @@
       "type_id": "F05.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000049",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-MONITOR",
@@ -9880,7 +10168,11 @@
       "type_id": "F12.P01.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000050",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-CONFIG",
@@ -9894,7 +10186,11 @@
       "type_id": "F13.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000051",
+        "identity_id": null
+      }
     },
     {
       "id": "NL-LIMIT",
@@ -9907,7 +10203,11 @@
       "type_id": "F14.P03.C06",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000052",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K01",
@@ -9922,7 +10222,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000005",
+        "identity_id": "NID-000005"
+      }
     },
     {
       "id": "PP002-WI-K02",
@@ -9937,7 +10241,11 @@
       "type_id": "F02.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000005",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K03",
@@ -9952,7 +10260,11 @@
       "type_id": "F02.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000006",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K04",
@@ -9967,7 +10279,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000006",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K05",
@@ -9982,7 +10298,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000007",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K06",
@@ -9997,7 +10317,11 @@
       "type_id": "F02.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000007",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-K07",
@@ -10012,7 +10336,11 @@
       "type_id": "F02.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000008",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-A01",
@@ -10027,7 +10355,11 @@
       "type_id": "F03.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000010",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-A02",
@@ -10042,7 +10374,11 @@
       "type_id": "F03.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000010",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-M01",
@@ -10057,7 +10393,11 @@
       "type_id": "F03.P07.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000011",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-M02",
@@ -10072,7 +10412,11 @@
       "type_id": "F03.P07.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000011",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-M03",
@@ -10087,7 +10431,11 @@
       "type_id": "F03.P07.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000011",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-M04",
@@ -10102,7 +10450,11 @@
       "type_id": "F03.P07.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000026",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-B01",
@@ -10115,7 +10467,11 @@
       "type_id": "F01.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000001",
+        "identity_id": "NID-000001"
+      }
     },
     {
       "id": "PP002-WI-B02",
@@ -10128,7 +10484,11 @@
       "type_id": "F01.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000002",
+        "identity_id": "NID-000002"
+      }
     },
     {
       "id": "PP002-WI-G01",
@@ -10143,7 +10503,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000009",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-G02",
@@ -10158,7 +10522,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000009",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-C01",
@@ -10173,7 +10541,11 @@
       "type_id": "F04.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000012",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-C02",
@@ -10188,7 +10560,11 @@
       "type_id": "F04.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000012",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-L01",
@@ -10203,7 +10579,11 @@
       "type_id": "F05.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000025",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-P01",
@@ -10218,7 +10598,11 @@
       "type_id": "F06.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000013",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-I01",
@@ -10233,7 +10617,11 @@
       "type_id": "F07.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000013",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-I02",
@@ -10248,7 +10636,11 @@
       "type_id": "F07.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000014",
+        "identity_id": "NID-000006"
+      }
     },
     {
       "id": "PP002-WI-D01",
@@ -10263,7 +10655,11 @@
       "type_id": "F08.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000015",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-D02",
@@ -10278,7 +10674,11 @@
       "type_id": "F08.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000015",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-T01",
@@ -10293,7 +10693,11 @@
       "type_id": "F08.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000016",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-T02",
@@ -10308,7 +10712,11 @@
       "type_id": "F08.P02.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000016",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-T03",
@@ -10323,7 +10731,11 @@
       "type_id": "F08.P04.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000017",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-T04",
@@ -10338,7 +10750,11 @@
       "type_id": "F08.P04.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000017",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-T05",
@@ -10353,7 +10769,11 @@
       "type_id": "F08.P04.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000017",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-X01",
@@ -10368,7 +10788,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-X02",
@@ -10383,7 +10807,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000019",
+        "identity_id": "NID-000007"
+      }
     },
     {
       "id": "PP002-WI-X03",
@@ -10398,7 +10826,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000020",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-R01",
@@ -10413,7 +10845,11 @@
       "type_id": "F09.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-R02",
@@ -10428,7 +10864,11 @@
       "type_id": "F09.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-R03",
@@ -10443,7 +10883,11 @@
       "type_id": "F09.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000020",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-Y01",
@@ -10458,7 +10902,11 @@
       "type_id": "F09.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-Y02",
@@ -10473,7 +10921,11 @@
       "type_id": "F09.P06.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000018",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-Y03",
@@ -10488,7 +10940,11 @@
       "type_id": "F09.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000020",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-H01",
@@ -10503,7 +10959,11 @@
       "type_id": "F10.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000021",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-H02",
@@ -10518,7 +10978,11 @@
       "type_id": "F10.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000020",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-S01",
@@ -10533,7 +10997,11 @@
       "type_id": "F10.P05.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000022",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-E01",
@@ -10548,7 +11016,11 @@
       "type_id": "F11.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000024",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-E02",
@@ -10563,7 +11035,11 @@
       "type_id": "F11.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000023",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-Z01",
@@ -10578,7 +11054,11 @@
       "type_id": "F12.P01.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000026",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-O01",
@@ -10593,7 +11073,11 @@
       "type_id": "F13.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000027",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-WI-U01",
@@ -10608,7 +11092,11 @@
       "type_id": "F14.P05.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000028",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-K01",
@@ -10623,7 +11111,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000029",
+        "identity_id": "NID-000008"
+      }
     },
     {
       "id": "PP002-NL-K02",
@@ -10638,7 +11130,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000030",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-K03",
@@ -10653,7 +11149,11 @@
       "type_id": "F02.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000030",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-K04",
@@ -10668,7 +11168,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000031",
+        "identity_id": "NID-000009"
+      }
     },
     {
       "id": "PP002-NL-K05",
@@ -10683,7 +11187,11 @@
       "type_id": "F02.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000033",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-A01",
@@ -10698,7 +11206,11 @@
       "type_id": "F03.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000035",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-A02",
@@ -10713,7 +11225,11 @@
       "type_id": "F03.P05.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000035",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-M01",
@@ -10728,7 +11244,11 @@
       "type_id": "F03.P07.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-M02",
@@ -10743,7 +11263,11 @@
       "type_id": "F03.P07.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-M03",
@@ -10758,7 +11282,11 @@
       "type_id": "F03.P07.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-M04",
@@ -10773,7 +11301,11 @@
       "type_id": "F03.P07.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000036",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-B01",
@@ -10786,7 +11318,11 @@
       "type_id": "F01.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000003",
+        "identity_id": "NID-000003"
+      }
     },
     {
       "id": "PP002-NL-B02",
@@ -10799,7 +11335,11 @@
       "type_id": "F01.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000004",
+        "identity_id": "NID-000004"
+      }
     },
     {
       "id": "PP002-NL-G01",
@@ -10814,7 +11354,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000034",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-G02",
@@ -10829,7 +11373,11 @@
       "type_id": "F04.P01.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000034",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-C01",
@@ -10844,7 +11392,11 @@
       "type_id": "F04.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000037",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-C02",
@@ -10859,7 +11411,11 @@
       "type_id": "F04.P03.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000037",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-C03",
@@ -10874,7 +11430,11 @@
       "type_id": "F04.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000037",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-L01",
@@ -10889,7 +11449,11 @@
       "type_id": "F05.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000049",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-P01",
@@ -10904,7 +11468,11 @@
       "type_id": "F06.P03.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000038",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-I01",
@@ -10919,7 +11487,11 @@
       "type_id": "F07.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000038",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-I02",
@@ -10934,7 +11506,11 @@
       "type_id": "F07.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000039",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-D01",
@@ -10949,7 +11525,11 @@
       "type_id": "F08.P01.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000040",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-T01",
@@ -10964,7 +11544,11 @@
       "type_id": "F08.P02.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000041",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-T02",
@@ -10979,7 +11563,11 @@
       "type_id": "F08.P02.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000041",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-T03",
@@ -10994,7 +11582,11 @@
       "type_id": "F08.P04.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000042",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-T04",
@@ -11009,7 +11601,11 @@
       "type_id": "F08.P04.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000042",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-T05",
@@ -11024,7 +11620,11 @@
       "type_id": "F08.P04.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000042",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-X01",
@@ -11039,7 +11639,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-X02",
@@ -11054,7 +11658,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000043",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-X03",
@@ -11069,7 +11677,11 @@
       "type_id": "F09.P01.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000044",
+        "identity_id": "NID-000010"
+      }
     },
     {
       "id": "PP002-NL-R01",
@@ -11084,7 +11696,11 @@
       "type_id": "F09.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-R02",
@@ -11099,7 +11715,11 @@
       "type_id": "F09.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-R03",
@@ -11114,7 +11734,11 @@
       "type_id": "F09.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000046",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-R04",
@@ -11129,7 +11753,11 @@
       "type_id": "F09.P03.C04",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000046",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-Y01",
@@ -11144,7 +11772,11 @@
       "type_id": "F09.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-Y02",
@@ -11159,7 +11791,11 @@
       "type_id": "F09.P06.C02",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-Y03",
@@ -11174,7 +11810,11 @@
       "type_id": "F09.P06.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000046",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-H01",
@@ -11189,7 +11829,11 @@
       "type_id": "F10.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000045",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-H02",
@@ -11204,7 +11848,11 @@
       "type_id": "F10.P03.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000044",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-S01",
@@ -11219,7 +11867,11 @@
       "type_id": "F10.P05.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000022",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-E01",
@@ -11234,7 +11886,11 @@
       "type_id": "F11.P03.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000048",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-E02",
@@ -11249,7 +11905,11 @@
       "type_id": "F11.P02.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000047",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-Z01",
@@ -11264,7 +11924,11 @@
       "type_id": "F12.P01.C03",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000050",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-O01",
@@ -11279,7 +11943,11 @@
       "type_id": "F13.P02.C01",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000051",
+        "identity_id": null
+      }
     },
     {
       "id": "PP002-NL-U01",
@@ -11294,7 +11962,11 @@
       "type_id": "F14.P05.C05",
       "edition": null,
       "status": "candidate_not_admitted",
-      "production_admitted": false
+      "production_admitted": false,
+      "normalization": {
+        "comparison_id": "CMP-000052",
+        "identity_id": null
+      }
     }
   ],
   "relations": [
@@ -15679,5 +16351,78 @@
     "COL-000007",
     "COL-000008",
     "COL-000009"
-  ]
+  ],
+  "normalization": {
+    "artifact_id": "ART-000616",
+    "revision": 1,
+    "comparison_ids": [
+      "CMP-000001",
+      "CMP-000002",
+      "CMP-000003",
+      "CMP-000004",
+      "CMP-000005",
+      "CMP-000006",
+      "CMP-000007",
+      "CMP-000008",
+      "CMP-000009",
+      "CMP-000010",
+      "CMP-000011",
+      "CMP-000012",
+      "CMP-000013",
+      "CMP-000014",
+      "CMP-000015",
+      "CMP-000016",
+      "CMP-000017",
+      "CMP-000018",
+      "CMP-000019",
+      "CMP-000020",
+      "CMP-000021",
+      "CMP-000022",
+      "CMP-000023",
+      "CMP-000024",
+      "CMP-000025",
+      "CMP-000026",
+      "CMP-000027",
+      "CMP-000028",
+      "CMP-000029",
+      "CMP-000030",
+      "CMP-000031",
+      "CMP-000032",
+      "CMP-000033",
+      "CMP-000034",
+      "CMP-000035",
+      "CMP-000036",
+      "CMP-000037",
+      "CMP-000038",
+      "CMP-000039",
+      "CMP-000040",
+      "CMP-000041",
+      "CMP-000042",
+      "CMP-000043",
+      "CMP-000044",
+      "CMP-000045",
+      "CMP-000046",
+      "CMP-000047",
+      "CMP-000048",
+      "CMP-000049",
+      "CMP-000050",
+      "CMP-000051",
+      "CMP-000052",
+      "CMP-000053",
+      "CMP-000054",
+      "CMP-000055"
+    ],
+    "identity_ids": [
+      "NID-000001",
+      "NID-000002",
+      "NID-000003",
+      "NID-000004",
+      "NID-000005",
+      "NID-000006",
+      "NID-000007",
+      "NID-000008",
+      "NID-000009",
+      "NID-000010"
+    ]
+  }
 }
