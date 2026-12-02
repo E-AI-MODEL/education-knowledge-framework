@@ -6939,7 +6939,7 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "b2376a0649894019cbdd9825a8f790ffdfe10130",
+      "publication_blob_sha": "87cea4d42e3cdc83de01953d88bc9d51a710ffa9",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
@@ -6963,7 +6963,7 @@
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "beb482cc17e9fd264ad1a22eebee661eb25d85a0",
+      "publication_blob_sha": "fa1e42cacce1d1083458cbab53da5911583ac17c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
@@ -7446,7 +7446,7 @@
       "id": "ART-000614",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_identity_decisions.py",
-      "publication_blob_sha": "723f37b21f5cd84342a12afebb3fab2819398d27",
+      "publication_blob_sha": "e8d7c446a6b65fc1a905199fad972f356fd8f4bd",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_identity_decisions.py",
@@ -7470,7 +7470,7 @@
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "94c96695c05794b3b8c8f2f719e8e7d3b1734916",
+      "publication_blob_sha": "daf826abaa525d9eff29720e3947cdde8a23fc2d",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
@@ -7542,7 +7542,7 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "3ed394a2a254e0b28b3d9250b4ced32ec28c9606",
+      "publication_blob_sha": "84608439a8dbea15fc57b98e8ce2104610fc7084",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
@@ -7692,6 +7692,102 @@
         "path": "knowledge/candidates/didactic-responses-001/README.md",
         "blob_sha": "fe85ec311483869329d7d6b6bef743e1cda63f55",
         "byte_size": 2702
+      }
+    },
+    {
+      "id": "ART-000635",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/records.json",
+      "publication_blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/records.json",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea",
+        "byte_size": 547642
+      }
+    },
+    {
+      "id": "ART-000636",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/actions-01/source-routes.json",
+      "publication_blob_sha": "ec06b8dd80a29333d4050a138992f301fc920418",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/actions-01/source-routes.json",
+        "blob_sha": "ec06b8dd80a29333d4050a138992f301fc920418",
+        "byte_size": 13327
+      }
+    },
+    {
+      "id": "ART-000637",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/actions-02/source-routes.json",
+      "publication_blob_sha": "ed9c6827c589a8794bffec447206e149a397d801",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/actions-02/source-routes.json",
+        "blob_sha": "ed9c6827c589a8794bffec447206e149a397d801",
+        "byte_size": 13272
+      }
+    },
+    {
+      "id": "ART-000638",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/actions-03/source-routes.json",
+      "publication_blob_sha": "8ecac7d374937435a7e07936473af447b29655f3",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/actions-03/source-routes.json",
+        "blob_sha": "8ecac7d374937435a7e07936473af447b29655f3",
+        "byte_size": 13286
+      }
+    },
+    {
+      "id": "ART-000639",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/actions-04/source-routes.json",
+      "publication_blob_sha": "625e12e5aafcf12bbdaa14b1c64167ff58abcd2c",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/actions-04/source-routes.json",
+        "blob_sha": "625e12e5aafcf12bbdaa14b1c64167ff58abcd2c",
+        "byte_size": 12828
+      }
+    },
+    {
+      "id": "ART-000640",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/manifest.json",
+      "publication_blob_sha": "094656a53535088da27a66adb2492842fdb2e756",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/manifest.json",
+        "blob_sha": "094656a53535088da27a66adb2492842fdb2e756",
+        "byte_size": 7720
+      }
+    },
+    {
+      "id": "ART-000641",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/README.md",
+      "publication_blob_sha": "c1bda9b54fa1353d1bc69dca61ced1e430f6ab89",
+      "availability": "local_revised",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/README.md",
+        "blob_sha": "56862b71f3538511607bff34c5e4230e42bb315f",
+        "byte_size": 1298
+      }
+    },
+    {
+      "id": "ART-000642",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-750-001/scope.json",
+      "publication_blob_sha": "2acd7ab6191d72fd3942d0dc7eef5a71858ee057",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-750-001/scope.json",
+        "blob_sha": "2acd7ab6191d72fd3942d0dc7eef5a71858ee057",
+        "byte_size": 26661
       }
     }
   ],
@@ -10015,6 +10111,42 @@
       "source_version_as_recorded": "17.0.0",
       "source_repository_as_recorded": "E-AI-MODEL/SSOT_17",
       "source_path_as_recorded": "modules/ssot.micro_observations.17.0.0.json"
+    },
+    {
+      "batch_artifact_id": "ART-000635",
+      "alias": "human-actions-1",
+      "source_id": "SRC-000070",
+      "source_blob_sha": "8901fad1aba9e252104a54d85a60525bbfec986a",
+      "source_version_as_recorded": "candidate-part-1",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/human-actions/nl/part-01.json"
+    },
+    {
+      "batch_artifact_id": "ART-000635",
+      "alias": "human-actions-2",
+      "source_id": "SRC-000071",
+      "source_blob_sha": "97dfc428a8cb988cfcc25031492f01a92286c8b7",
+      "source_version_as_recorded": "candidate-part-2",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/human-actions/nl/part-02.json"
+    },
+    {
+      "batch_artifact_id": "ART-000635",
+      "alias": "human-actions-3",
+      "source_id": "SRC-000072",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "source_version_as_recorded": "candidate-part-3",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/human-actions/nl/part-03.json"
+    },
+    {
+      "batch_artifact_id": "ART-000635",
+      "alias": "human-actions-4",
+      "source_id": "SRC-000073",
+      "source_blob_sha": "e058c45eec08eeb41306d622db7f9677f3c69e00",
+      "source_version_as_recorded": "candidate-part-4",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/human-actions/nl/part-04.json"
     }
   ],
   "collections": [
@@ -10327,6 +10459,26 @@
         "relations": 103,
         "source_routes": 157
       }
+    },
+    {
+      "id": "COL-000013",
+      "label": "Menselijke handelingen",
+      "status": "candidate_not_released",
+      "artifact_ids": [
+        "ART-000635",
+        "ART-000636",
+        "ART-000637",
+        "ART-000638",
+        "ART-000639",
+        "ART-000640",
+        "ART-000641",
+        "ART-000642"
+      ],
+      "original_counts": {
+        "records": 103,
+        "relations": 187,
+        "source_routes": 103
+      }
     }
   ],
   "inputs": {
@@ -10344,7 +10496,8 @@
       "ART-000055",
       "ART-000617",
       "ART-000624",
-      "ART-000628"
+      "ART-000628",
+      "ART-000635"
     ],
     "archive_locators_path": "knowledge/index/archive-locators.json",
     "identity_decisions_artifact_id": "ART-000616",
@@ -10354,7 +10507,11 @@
       "ART-000629",
       "ART-000630",
       "ART-000631",
-      "ART-000632"
+      "ART-000632",
+      "ART-000636",
+      "ART-000637",
+      "ART-000638",
+      "ART-000639"
     ]
   }
 }

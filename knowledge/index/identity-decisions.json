@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 4,
+  "revision": 5,
   "as_of": "2026-12-02",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -36,6 +36,10 @@
     {
       "artifact_id": "ART-000628",
       "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    },
+    {
+      "artifact_id": "ART-000635",
+      "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
     }
   ],
   "comparisons": [
@@ -149,9 +153,11 @@
       "record_ids": [
         "WI-ACTION",
         "PP002-WI-A01",
-        "PP002-WI-A02"
+        "PP002-WI-A02",
+        "HA-000068",
+        "HA-000090"
       ],
-      "basis": "Eerste record combineert groottevergelijking en redeneren; A01 onderscheidt representaties en omzetting, A02 referentiekeuze en evenredigheid.",
+      "basis": "Eerste record combineert groottevergelijking en redeneren; A01 onderscheidt representaties en omzetting, A02 referentiekeuze en evenredigheid. De algemene kandidaat 'Redeneren' onderscheidt zich van de contextgebonden eerdere uitvoering; Iedere gevolgtrekking moet aansluiten op de gronden en voorwaarden. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Vergelijken' onderscheidt zich van de contextgebonden eerdere uitvoering; Gebruik gelijke eenheden en relevante criteria; verschillen in meetwijze blijven herkenbaar. Geen gedeelde identiteit vastgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -348,9 +354,12 @@
       "record_ids": [
         "WI-MONITOR",
         "PP002-WI-M04",
-        "PP002-WI-Z01"
+        "PP002-WI-Z01",
+        "HA-000022",
+        "HA-000047",
+        "HA-000073"
       ],
-      "basis": "Vooraf schatten en achteraf toetsen, concrete microcontrole en zelfregulatie zijn verschillende omvang en classificatie; behoud de condities.",
+      "basis": "Vooraf schatten en achteraf toetsen, concrete microcontrole en zelfregulatie zijn verschillende omvang en classificatie; behoud de condities. De algemene kandidaat 'Controleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een redelijke grootte bewijst niet op zichzelf de exacte uitkomst. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Monitoren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een signaal leidt niet automatisch tot dezelfde herstelactie. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Schatten' onderscheidt zich van de contextgebonden eerdere uitvoering; Een schatting is geen exacte meting of berekening. Geen gedeelde identiteit vastgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -449,9 +458,12 @@
       "record_ids": [
         "NL-ACTION",
         "PP002-NL-A01",
-        "PP002-NL-A02"
+        "PP002-NL-A02",
+        "HA-000030",
+        "HA-000033",
+        "HA-000036"
       ],
-      "basis": "NL-ACTION combineert schrijven, informatiecontrole en aanpassen. A01 en A02 onderscheiden formuleren en reviseren; type, taak en eigen keuzes blijven apart.",
+      "basis": "NL-ACTION combineert schrijven, informatiecontrole en aanpassen. A01 en A02 onderscheiden formuleren en reviseren; type, taak en eigen keuzes blijven apart. De algemene kandidaat 'Schriftelijk formuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; De bedoelde vraag mag niet ongemerkt veranderen. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Een tekst herformuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Controleer of betekenisbehoud bedoeld is of juist inhoudelijke wijziging. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Herzien' onderscheidt zich van de contextgebonden eerdere uitvoering; Een inhoudelijke wijziging heeft een onderbouwde reden nodig. Geen gedeelde identiteit vastgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -464,9 +476,10 @@
         "PP002-NL-M01",
         "PP002-NL-M02",
         "PP002-NL-M03",
-        "PP002-NL-M04"
+        "PP002-NL-M04",
+        "HA-000074"
       ],
-      "basis": "Doel/lezer concretiseren, feiten selecteren, volgorde en formulering kiezen en tekst controleren zijn afzonderlijke operaties. Gemotiveerd behoud en broncontrole blijven herkenbaar.",
+      "basis": "Doel/lezer concretiseren, feiten selecteren, volgorde en formulering kiezen en tekst controleren zijn afzonderlijke operaties. Gemotiveerd behoud en broncontrole blijven herkenbaar. De algemene kandidaat 'Selecteren' onderscheidt zich van de contextgebonden eerdere uitvoering; Selectie bewijst niet dat weggelaten informatie onjuist is. Geen gedeelde identiteit vastgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1133,6 +1146,946 @@
         "FIX-000003"
       ],
       "basis": "Een interventie bij een concreet vermoedelijk begripsverschil is te onderscheiden van een algemene vergelijkingsopdracht; bestaande vaktoepassingen blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Twee begrippen langs hetzelfde criterium vergelijken (command); Een onbegrepen concept met een begrensde analogie opnieuw uitleggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000083",
+      "label": "Aanpassen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000001"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Los de nieuwe eis op zonder essentiële informatie weg te laten. Brononderscheid: bijstellen: is meestal een gerichte correctie binnen een bestaande aanpak. herzien: kan ook het onderliggende idee of uitgangspunt veranderen. itereren: herhaalt cyclisch maken, beoordelen en aanpassen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000084",
+      "label": "Een onderzoeksvraag afbakenen bij het plannen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000002"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Benoem wat buiten het onderzoek valt en waarom. Brononderscheid: begrenzen: kan ook een praktische of formele grens stellen. definiëren: legt vast wat een begrip of probleem inhoudt. selecteren: kiest elementen binnen een al bepaalde ruimte. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000085",
+      "label": "Afleiden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000003"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een verwachting op basis van een patroon is nog geen gemeten waarde. Brononderscheid: ophalen: informatie die al beschikbaar is uit geheugen terughalen. interpreteren: betekenis geven aan informatie. concluderen: een gevolgtrekking als uitkomst van een redenering formuleren. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000086",
+      "label": "Afwegen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000004"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De keuze moet de relatieve betekenis van de criteria laten zien, niet alleen een voorkeur. Brononderscheid: wegen: hoeft niet tot een keuze te leiden. kiezen: legt de beslissing vast. beoordelen: legt iets langs criteria, zonder dat meerdere overwegingen tegenover elkaar hoeven te staan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000087",
+      "label": "Analyseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000005"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een opsomming zonder relaties is nog geen analyse. Brononderscheid: ontleden: vooral onderdelen uit elkaar halen. interpreteren: betekenis geven. beoordelen: kwaliteit of geldigheid bepalen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000088",
+      "label": "Anticiperen bij het plannen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000006"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De voorzorg past bij een plausibel risico; het risico is geen zekerheid. Brononderscheid: voorspellen: formuleert een verwachte uitkomst. plannen: legt stappen en middelen vast. voorbereiden: zorgt dat uitvoering mogelijk wordt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000089",
+      "label": "Beargumenteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000007"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Bewijs en redenen moeten de stelling werkelijk ondersteunen; een bezwaar mag niet worden genegeerd. Brononderscheid: onderbouwen: geeft steun aan één uitspraak. redeneren: is breder en hoeft niet rond een standpunt te zijn georganiseerd. verdedigen: richt zich op het overeind houden van een positie tegenover bezwaren. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000090",
+      "label": "Bekritiseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000008"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Kritiek betreft de grafiek en gevolgtrekking, niet de persoon. Brononderscheid: beoordelen: kan zowel positief als negatief zijn en gebruikt criteria. bevragen: onderzoekt eerst de gronden zonder al te beoordelen. weerleggen: laat zien dat een claim niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000091",
+      "label": "Benoemen van een herkend element",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000009"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een aangeleerd label zonder juiste aanwijzing van het element volstaat niet. Brononderscheid: identificeren: stelt vast wat iets is. beschrijven: geeft kenmerken of eigenschappen weer. definiëren: legt kenmerken en grenzen van een begrip vast. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000092",
+      "label": "Beoordelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000010"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een voorkeur zonder toetsing aan criteria is geen beoordeling. Brononderscheid: wegen: draait om het relatieve gewicht van meerdere elementen. oordelen: is breder en kan het uiteindelijke standpunt of de conclusie zijn. controleren: kan beperkt blijven tot nagaan of iets klopt of voldoet. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000093",
+      "label": "Bepalen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000011"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De uitkomst moet volgen uit de gegeven voorwaarden. Brononderscheid: kiezen: veronderstelt alternatieven. vaststellen: legt sterker de nadruk op constateren. beslissen: heeft meestal een handelingsgevolg. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000094",
+      "label": "Beschrijven in een schriftelijke taak",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000012"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Verklaring of waardeoordeel moet herkenbaar apart blijven. Brononderscheid: verklaren: geeft aan waardoor of waarom iets gebeurt. interpreteren: geeft betekenis vanuit context of perspectief. karakteriseren: brengt typerende kenmerken samen tot een profiel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000095",
+      "label": "Beslissen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000013"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De reden moet navolgbaar zijn. Brononderscheid: kiezen: kan een voorkeur uitdrukken zonder sterk gevolg. oordelen: komt tot een inhoudelijke conclusie. afwegen: gaat over het vergelijken van redenen vóór de beslissing. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000096",
+      "label": "Bevragen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000014"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De vragen onderzoeken de gronden; ze vormen nog geen weerlegging. Brononderscheid: vragen stellen: kan ook puur informatief zijn. bekritiseren: bevat al een beoordeling. weerleggen: laat zien dat iets niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000097",
+      "label": "Bijstellen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000015"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De wijziging moet gericht zijn op het geconstateerde probleem. Brononderscheid: aanpassen: is breder en hoeft niet uit een fout of nieuwe informatie voort te komen. herzien: kan fundamenteler zijn. nuanceren: verandert vooral stelligheid of reikwijdte. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000098",
+      "label": "Brainstormen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000016"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De ideefase levert mogelijkheden op; ze bewijst niet dat die uitvoerbaar zijn. Brononderscheid: genereren: is de onderliggende handeling en kan ook zonder brainstormvorm. bedenken: kan één idee opleveren. evalueren: beoordeelt ideeën en hoort bij een andere stap. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000099",
+      "label": "Categoriseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000017"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een andere groepering kan geldig zijn bij een ander doel; criteria zijn zichtbaar. Brononderscheid: classificeren: gebruikt vaak een bestaand categorieënsysteem. indelen: is algemener en kan praktisch zijn. onderscheiden: stelt verschillen vast zonder groepen te vormen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000100",
+      "label": "Classificeren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000018"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Volg de regels van de gekozen sleutel. Brononderscheid: categoriseren: kan de groepen ook zelf vormen. labelen: geeft alleen een naam of code. identificeren: stelt vast wat iets specifiek is. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000101",
+      "label": "Combineren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000019"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De onderdelen moeten samen een functie hebben. Brononderscheid: integreren: maakt elementen onderdeel van één samenhangend geheel. samenvoegen: kan puur technisch zijn. synthetiseren: bouwt uit verschillende informatiebronnen of ideeën een inhoudelijk nieuw geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000102",
+      "label": "Mondeling communiceren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000020"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Zenden alleen garandeert geen betekenisoverdracht. Brononderscheid: verwoorden: maakt eigen inhoud expliciet in taal. uitleggen: probeert iets begrijpelijk te maken. samenwerken: coördineert gezamenlijk handelen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000103",
+      "label": "Concluderen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000021"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een gevolgtrekking over alle planten volgt niet uit deze ene proef. Brononderscheid: afleiden: is het proces van tot nieuwe informatie komen. samenvatten: geeft bestaande informatie verkort weer. oordelen: kan ook waarderend of normatief zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000104",
+      "label": "Creëren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000023"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Nieuwheid is taakgebonden; het resultaat moet ook inhoudelijk kloppen. Brononderscheid: maken: vereist geen nieuwheid. genereren: levert mogelijkheden op maar nog geen uitgewerkt resultaat. ontwerpen: is doel- en eisgericht. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000105",
+      "label": "Een begrip schriftelijk definiëren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000024"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Voorbeelden alleen vormen geen afgebakende definitie. Brononderscheid: benoemen: geeft alleen een naam. afbakenen: bepaalt vooral de reikwijdte. beschrijven: geeft kenmerken weer zonder noodzakelijk grenzen vast te leggen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000106",
+      "label": "Demonstreren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000025"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Het tonen van een al gemaakte uitkomst is geen demonstratie van eigen uitvoering. Brononderscheid: uitleggen: maakt begrijpelijk hoe iets werkt. tonen: kan ook alleen een product of voorbeeld laten zien. uitvoeren: hoeft niet bedoeld te zijn als zichtbaar bewijs van beheersing. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000107",
+      "label": "Evalueren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000026"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ervaren gemak is geen bewijs van beheersing. Brononderscheid: beoordelen: kan een enkel oordeel betreffen. reflecteren: richt zich op het opnieuw onderzoeken van eigen denken of handelen. meten: levert gegevens op, maar nog geen waardering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000108",
+      "label": "Experimenteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000027"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ongecontroleerde variatie blijft een alternatieve verklaring. Brononderscheid: uitproberen: kan informeel en zonder systematische variatie gebeuren. toetsen: kan ook zonder experiment. onderzoeken: is breder. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000109",
+      "label": "Een aanname schriftelijk expliciteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000028"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De relevante aanname moet duidelijk zijn. Brononderscheid: formuleren: kan ook iets nieuws verwoorden. uitleggen: maakt iets begrijpelijk. onderbouwen: geeft redenen of bewijs. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000110",
+      "label": "Extrapoleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000029"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Extrapolatie is geen waarneming; het patroon kan veranderen. Brononderscheid: voorspellen: kan ook op andere soorten informatie steunen. generaliseren: formuleert een bredere regel. schatten: bepaalt een benaderde waarde. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000111",
+      "label": "Generaliseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000031"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Voorbeelden alleen bewijzen geen algemene regel. Brononderscheid: samenvatten: blijft bij de gegeven informatie. afleiden: kan ook een specifieke gevolgtrekking zijn. extrapoleren: trekt een patroon buiten het waargenomen bereik door. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000112",
+      "label": "Genereren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000032"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Varianten moeten werkelijk verschillen; presenteer ze nog niet als werkzaam. Brononderscheid: bedenken: kan één idee opleveren. ontwerpen: werkt een oplossing uit onder eisen en doelen. brainstormen: is een werkvorm om ideeën te genereren. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000113",
+      "label": "Herkaderen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000034"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een nieuw kader is geen vastgestelde oorzaak. Brononderscheid: herzien: verandert een eerdere positie. interpreteren: geeft betekenis vanuit een kader. nuanceren: maakt een uitspraak minder absoluut. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000114",
+      "label": "Herkennen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000035"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Toets relevante kenmerken, niet alleen oppervlakkige overeenkomst. Brononderscheid: opmerken: iets kan opvallen zonder dat je weet wat het is. identificeren: stelt specifieker vast wat iets is. benoemen: geeft er een naam aan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000115",
+      "label": "Identificeren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000037"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De identiteit moet bij de kenmerken passen. Brononderscheid: herkennen: iets als bekend terugzien. benoemen: een naam geven. signaleren: iets als aandachtspunt markeren. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000116",
+      "label": "Integreren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000038"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Losse citaten volstaan niet. Brononderscheid: combineren: kan elementen alleen bijeenbrengen. synthetiseren: leidt sterker tot een nieuwe overkoepelende representatie of conclusie. verbinden: legt één of meer relaties. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000117",
+      "label": "Interpreteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000039"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Onderscheid interpretatie, gegeven cijfers en andere verklaringen. Brononderscheid: beschrijven: zegt wat zichtbaar of gegeven is. afleiden: komt tot nieuwe informatie. beoordelen: bepaalt kwaliteit, juistheid of bruikbaarheid. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000118",
+      "label": "Itereren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000040"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herhalen zonder vergelijking en gerichte wijziging is geen iteratie. Brononderscheid: herhalen: doet hetzelfde opnieuw. bijstellen: is één aanpassing. ontwikkelen: kan iteratief zijn maar hoeft dat niet. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000119",
+      "label": "Karakteriseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000041"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De kenmerken moeten onderscheidend zijn voor de vraag. Brononderscheid: beschrijven: kan ook niet-onderscheidende kenmerken opsommen. identificeren: stelt vast wat iets is. classificeren: plaatst iets in een categorie. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000120",
+      "label": "Kiezen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000042"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De keuze blijft contextgebonden. Brononderscheid: selecteren: kan meerdere relevante elementen uit een groter geheel halen zonder definitieve voorkeur. bepalen: kan vaststellen wat geldt zonder keuze tussen alternatieven. afwegen: onderzoekt de redenen vóór de keuze. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000121",
+      "label": "Koppelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000043"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De koppeling moet inhoudelijk navolgbaar zijn. Brononderscheid: associëren: kan ook op losse nabijheid of ervaring berusten. relateren: maakt de aard van de relatie explicieter. verbinden: is breder en kan meerdere elementen omvatten. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000122",
+      "label": "Lokaliseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000044"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Vindplaats en identiteit moeten worden onderscheiden. Brononderscheid: zoeken: is het proces van proberen iets te vinden. identificeren: stelt vast wat iets is. selecteren: bepaalt wat relevant genoeg is om mee te nemen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000123",
+      "label": "Meten",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000045"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Noteer eenheid en passende meetonzekerheid; extra decimalen vergroten precisie niet. Brononderscheid: schatten: geeft een benadering zonder volledige meting. scoren: kent volgens een schaal een waarde toe aan prestatie of kenmerk. beoordelen: voegt een kwaliteits- of waarderingsoordeel toe. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000124",
+      "label": "Modelleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000046"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een model geeft geselecteerde eigenschappen weer en is niet het verschijnsel zelf. Brononderscheid: representeren: is breder en hoeft geen verklarende structuur te bevatten. illustreren: verduidelijkt iets met een voorbeeld of beeld. verklaren: kan een model gebruiken maar is niet hetzelfde als het model bouwen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000125",
+      "label": "Een geschreven uitspraak nuanceren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000048"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De beperktere uitspraak moet door de informatie gedragen worden. Brononderscheid: herzien: kan de inhoudelijke positie veranderen. twijfelen: is onzekerheid ervaren. weerleggen: laat zien dat een claim niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000126",
+      "label": "Oefenen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000049"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Veel herhalingen of ondersteund resultaat bewijzen geen zelfstandige beheersing. Brononderscheid: herhalen: kan hetzelfde nogmaals doen zonder gericht leerdoel. ophalen: brengt kennis actief uit het geheugen terug. uitvoeren: zegt alleen dat de handeling wordt gedaan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000127",
+      "label": "Onderbouwen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000050"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een bron noemen is onvoldoende zonder aansluiting op de uitspraak. Brononderscheid: uitleggen: maakt iets begrijpelijk, maar hoeft geen bewijs te geven. rechtvaardigen: laat zien waarom een keuze of oordeel gerechtvaardigd is. beargumenteren: organiseert redenen in een bredere redenering rond een standpunt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000128",
+      "label": "Onderhandelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000051"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Overeenstemming mag niet uit stilte worden afgeleid. Brononderscheid: debatteren: hoeft niet tot overeenstemming te leiden. afwegen: kan individueel plaatsvinden. samenwerken: hoeft geen tegenstelling van belangen te bevatten. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000129",
+      "label": "Onderscheiden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000052"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een verschil zonder relatie met de vraag is geen inhoudelijke afbakening. Brononderscheid: vergelijken: zoekt zowel overeenkomsten als verschillen. classificeren: plaatst elementen in categorieën. scheiden: kan puur praktisch of fysiek zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000130",
+      "label": "Onderzoeken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000053"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Gegevens verzamelen zonder verwerking of antwoord is geen afgerond onderzoek. Brononderscheid: zoeken: kan beperkt blijven tot informatie vinden. bevragen: richt zich op de gronden of aannames van een claim. experimenteren: onderzoekt door doelgerichte variatie of ingreep. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000131",
+      "label": "Ontleden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000054"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De onderdelen moeten daadwerkelijk uit het geheel volgen. Brononderscheid: analyseren: onderzoekt ook relaties, functies en patronen. onderverdelen: kan puur structureel zijn. onderscheiden: stelt relevante verschillen vast. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000132",
+      "label": "Ontwerpen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000055"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een aantrekkelijk ontwerp is niet voldoende zonder toetsing aan eisen. Brononderscheid: maken: zegt alleen dat iets wordt voortgebracht. ontwikkelen: beschrijft het verder vormen over tijd. construeren: legt nadruk op het opbouwen uit onderdelen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000133",
+      "label": "Ontwikkelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000056"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ontwikkeling is herkenbaar in opeenvolgende uitwerkingen; groter is niet automatisch beter. Brononderscheid: maken: kan in één keer een product voortbrengen. ontwerpen: werkt vanuit doelen en eisen. verfijnen: verbetert vooral een al bestaande vorm. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000134",
+      "label": "Oordelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000057"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Het oordeel heeft grond en reikwijdte nodig. Brononderscheid: beoordelen: legt iets expliciet langs criteria. wegen: bepaalt het relatieve gewicht van verschillende gronden. kiezen: bepaalt welke optie wordt genomen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000135",
+      "label": "Ophalen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000058"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herkennen van een gegeven antwoord is niet hetzelfde als ophalen. Brononderscheid: herkennen: koppelt aangeboden informatie aan iets bekends. herhalen: reproduceert iets opnieuw. herinneren: is breder en kan ook persoonlijke of episodische informatie betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000136",
+      "label": "Oplossen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000059"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Het antwoord moet aan de oorspronkelijke voorwaarden voldoen. Brononderscheid: uitvoeren: volgt een al gekozen route. beslissen: legt een keuze vast. onderzoeken: heeft primair een kennisvraag als doel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000137",
+      "label": "Een opvallend kenmerk tijdens docentobservatie opmerken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000060"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Opmerken is nog geen diagnose of beoordeling. Brononderscheid: waarnemen: informatie registreren. signaleren: iets ook als relevant aandachtspunt markeren. herkennen: iets koppelen aan een bekend patroon. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000138",
+      "label": "Ordenen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000061"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Chronologie alleen bewijst geen causaliteit. Brononderscheid: rangschikken: legt vooral een volgorde aan. categoriseren: groepeert op kenmerken. structureren: maakt de onderlinge opbouw of samenhang expliciet. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000139",
+      "label": "Overwegen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000062"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een meegenomen mogelijkheid is nog niet de beste optie. Brononderscheid: afwegen: zet meerdere overwegingen expliciet tegen elkaar. twijfelen: drukt onzekerheid uit. heroverwegen: neemt een eerder genomen positie opnieuw in beschouwing. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000140",
+      "label": "Plannen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000063"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een activiteitenlijst zonder aansluiting op doel en tijd is geen bruikbaar plan. Brononderscheid: voorbereiden: zorgt dat voorwaarden voor uitvoering aanwezig zijn. inplannen: legt activiteiten in tijd vast. reguleren: stuurt het proces tijdens uitvoering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000141",
+      "label": "Prioriteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000064"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Urgentie en inhoudelijk belang kunnen verschillen; motiveer de volgorde. Brononderscheid: rangschikken: kan op ieder criterium ordenen. selecteren: kiest welke elementen meegaan. kiezen: legt één of meer opties vast. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000142",
+      "label": "Rangschikken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000065"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Het gekozen criterium moet consequent worden toegepast. Brononderscheid: ordenen: kan ook een structuur zonder rangorde aanbrengen. prioriteren: rangschikt op belang of urgentie. classificeren: plaatst elementen in categorieën. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000143",
+      "label": "Rechtvaardigen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000066"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een reden die de keuze verklaart is niet vanzelf een goede rechtvaardiging. Brononderscheid: onderbouwen: levert redenen of bewijs. verklaren: maakt duidelijk waarom of waardoor iets gebeurt. verdedigen: reageert op mogelijke bezwaren tegen een positie. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000144",
+      "label": "Reconstrueren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000067"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ontbrekende onderdelen mogen niet stilzwijgend als feiten ingevuld worden. Brononderscheid: reproduceren: geeft iets opnieuw weer. herinneren: haalt informatie uit geheugen. verklaren: maakt duidelijk waarom iets gebeurde. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000145",
+      "label": "Reflecteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000069"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Terugkijken zonder concrete analyse van de eigen keuze is onvoldoende. Brononderscheid: evalueren: kan ook een product of proces van iemand anders beoordelen. herzien: verandert daadwerkelijk iets. terugkijken: kan beschrijvend blijven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000146",
+      "label": "Reguleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000070"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Bijsturing moet aansluiten op het probleem en het doel. Brononderscheid: monitoren: volgt wat er gebeurt. bijstellen: is één concrete wijziging. plannen: bepaalt vooraf de route. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000147",
+      "label": "Een bron schriftelijk samenvatten",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000071"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Behoud hoofdgedachte en wezenlijke relaties; voeg geen nieuwe conclusie toe. Brononderscheid: parafraseren: herformuleert zonder noodzakelijk te verkorten. concluderen: voegt een gevolgtrekking toe. synthetiseren: verbindt informatie uit meerdere elementen tot een nieuw geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000148",
+      "label": "Samenwerken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000072"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een gezamenlijk product bewijst niet dat ieder dezelfde handeling uitvoerde. Brononderscheid: communiceren: wisselt betekenis of informatie uit. bijdragen: levert een eigen deel. onderhandelen: richt zich op verschillen in belangen, posities of keuzes. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000149",
+      "label": "Een waarneming als didactisch aandachtspunt signaleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000075"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een signaal is geen vastgestelde oorzaak of automatische interventiekeuze. Brononderscheid: opmerken: hoeft nog geen relevantie toe te kennen. identificeren: stelt vast wat iets precies is. beoordelen: bepaalt kwaliteit of waarde. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000150",
+      "label": "Structureren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000076"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een nette indeling zonder inhoudelijke samenhang is onvoldoende. Brononderscheid: ordenen: kan alleen een volgorde aanbrengen. organiseren: is breder en kan ook praktisch zijn. synthetiseren: maakt van meerdere bronnen of ideeën een inhoudelijk nieuw geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000151",
+      "label": "Synthetiseren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000077"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Geef bronnen correct weer en maak eigen gevolgtrekkingen herkenbaar. Brononderscheid: samenvatten: verkort bestaande informatie. integreren: maakt verschillende elementen tot één geheel. combineren: hoeft geen nieuw inhoudelijk geheel op te leveren. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000152",
+      "label": "Toepassen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000078"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een correct nagevolgd voorbeeld bewijst niet dat de keuze van de regel zelfstandig is gemaakt. Brononderscheid: uitvoeren: kan een al gekozen procedure volgen zonder zelf de koppeling met de situatie te maken. gebruiken: zegt niet waarom iets passend is. transfereren: benadrukt toepassing in een betekenisvol andere context. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000153",
+      "label": "Bronherkomst schriftelijk toeschrijven",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000079"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Toeschrijving bewijst niet de betrouwbaarheid van de bron; verifieer de verwijzing. Brononderscheid: citeren: verwijst formeel naar een bron. traceren: volgt de herkomst of route terug. beoordelen: bepaalt de betrouwbaarheid of bruikbaarheid van de bron. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000154",
+      "label": "Toetsen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000080"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een enkele uitkomst geldt alleen binnen de proefvoorwaarden. Brononderscheid: controleren: kan een eenvoudige check zijn. verifiëren: zoekt bevestiging met onafhankelijke gronden. weerleggen: toont aan dat iets niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000155",
+      "label": "Traceren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000081"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een tussenbron is niet automatisch de oorspronkelijke bron. Brononderscheid: toeschrijven: legt vast van welke bron iets afkomstig is. zoeken: probeert informatie te vinden. reconstrueren: bouwt een eerdere toestand of redenering opnieuw op. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000156",
+      "label": "Twijfel over een eigen conclusie expliciteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000082"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Twijfel is een toestand; het benoemen van grond en vervolgbehoefte is de handeling. Brononderscheid: bevragen: zet onzekerheid om in gericht onderzoek. oordeel opschorten: besluit bewust nog niet te concluderen. nuanceren: past de stelligheid van een uitspraak aan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000157",
+      "label": "Een werkwijze mondeling uitleggen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000083"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een begrijpelijke uitleg moet inhoudelijk kloppen en voorwaarden bewaren. Brononderscheid: verklaren: richt zich op waardoor of waarom iets gebeurt. beschrijven: geeft kenmerken weer. onderbouwen: geeft bewijs of redenen voor een claim. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000158",
+      "label": "Uitvoeren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000084"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Onderscheid uitvoering van het kiezen of ontwerpen van de route. Brononderscheid: kiezen: bepaalt welke handeling of procedure wordt genomen. toepassen: vraagt dat kennis of een procedure passend in een situatie wordt ingezet. oefenen: voert uit met het doel de eigen beheersing te ontwikkelen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000159",
+      "label": "Valideren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000085"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Betrouwbare registratie van leestijd is niet vanzelf een geldige maat voor leesbegrip. Brononderscheid: verifiëren: richt zich sterker op de vraag of iets klopt. controleren: kan beperkt blijven tot voorwaarden of fouten. beoordelen: is breder en kan ook waarde of kwaliteit betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000160",
+      "label": "Vaststellen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000086"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De vaststelling moet uit informatie volgen; ontbrekende informatie blijft onzeker. Brononderscheid: bepalen: is breder en kan ook richting geven aan wat moet gebeuren. concluderen: formuleert een gevolgtrekking uit een redenering. identificeren: stelt vast wat een specifiek element is. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000161",
+      "label": "Verbinden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000087"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een associatie zonder verklaarde relatie is onvoldoende. Brononderscheid: koppelen: legt vaak een lokale één-op-éénrelatie. relateren: maakt expliciet hoe zaken samenhangen. integreren: maakt meerdere elementen onderdeel van één geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000162",
+      "label": "Verdedigen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000088"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een reactie moet het bezwaar behandelen; herhaling van de stelling volstaat niet. Brononderscheid: beargumenteren: bouwt het volledige standpunt op. rechtvaardigen: laat zien waarom iets gerechtvaardigd is. weerleggen: richt zich op het ontkrachten van een tegenclaim. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000163",
+      "label": "Verfijnen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000089"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De verfijning moet het bedoelde kenmerk verbeteren zonder onbedoelde inhoudsverandering. Brononderscheid: nuanceren: richt zich vooral op stelligheid en reikwijdte. herzien: kan fundamenteler veranderen. ontwikkelen: is breder en kan ook uitbreiden. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000164",
+      "label": "Verifiëren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000091"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een tweede tekst die dezelfde eerste bron herhaalt is geen onafhankelijke bevestiging. Brononderscheid: controleren: kan binnen dezelfde bron of procedure blijven. toetsen: kan ook bedoeld zijn om een claim onder druk te zetten. valideren: gaat om geldigheid voor een bepaald doel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000165",
+      "label": "Verkennen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000092"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een verkenning levert mogelijke vragen op en nog geen bewezen conclusie. Brononderscheid: onderzoeken: is doorgaans systematischer en sterker vraaggestuurd. zoeken: richt zich op iets vinden. experimenteren: verandert doelgericht omstandigheden. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000166",
+      "label": "Verklaren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000093"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herhalen wat zichtbaar is, of alleen een samenloop, is geen verklaring. Brononderscheid: uitleggen: kan ook een procedure, betekenis of werkwijze begrijpelijk maken. interpreteren: geeft betekenis. beschrijven: zegt wat er gebeurt zonder noodzakelijk het waarom te geven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000167",
+      "label": "Een waarneming schriftelijk verwoorden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000094"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een fraaie zin garandeert geen inhoudelijke juistheid. Brononderscheid: formuleren: legt meer nadruk op precieze vorm. expliciteren: maakt vooral iets impliciets zichtbaar. uitleggen: maakt iets begrijpelijk. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000168",
+      "label": "Verzamelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000095"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Gegevens moeten herleidbaar en relevant zijn; verzamelen is nog geen analyse. Brononderscheid: zoeken: gaat om het vinden. selecteren: bepaalt wat relevant genoeg is om mee te nemen. onderzoeken: omvat ook analyse en interpretatie. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000169",
+      "label": "Eigen inspanning doelgericht reguleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000096"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Volhouden is geen verplicht doorgaan met een onwerkzame aanpak. Brononderscheid: herhalen: voert dezelfde handeling opnieuw uit. reguleren: stuurt breder aandacht, strategie en gedrag. voltooien: zegt alleen dat het einde wordt bereikt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000170",
+      "label": "Voorspellen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000097"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een voorspelling is nog geen waarneming en moet met nieuwe informatie worden getoetst. Brononderscheid: extrapoleren: trekt specifiek een bestaand patroon door buiten het waargenomen gebied. anticiperen: past het huidige handelen aan op mogelijke toekomst. schatten: geeft een benaderde waarde of kans. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000171",
+      "label": "Voorstellen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000098"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Het voorstel blijft voorlopig totdat het aan de eisen is getoetst. Brononderscheid: genereren: kan meerdere kandidaten voortbrengen. kiezen: legt een voorkeur vast. aanbevelen: spreekt op basis van een oordeel een voorkeur uit. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000172",
+      "label": "Waarderen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000099"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Maak duidelijk welke waarde en gronden beoordeeld worden. Brononderscheid: beoordelen: kan ook juistheid of bruikbaarheid betreffen. oordelen: is breder en kan tot een conclusie komen. evalueren: is systematischer en vaak gericht op werking of vervolg. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000173",
+      "label": "Een leerlinghandeling als docent waarnemen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000100"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Waarneembare handeling en interpretatie over denken blijven gescheiden. Brononderscheid: opmerken: selecteert iets uit wat wordt waargenomen. herkennen: koppelt het aan eerder beschikbare kennis. interpreteren: geeft er betekenis aan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000174",
+      "label": "Weerleggen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000101"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een geldig tegenvoorbeeld weerlegt de algemene uitspraak, niet automatisch verwante beweringen. Brononderscheid: bekritiseren: kan zwakke punten aanwijzen zonder de claim te ontkrachten. bevragen: onderzoekt de gronden. nuanceren: beperkt de stelligheid maar laat de hoofdlijn bestaan. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000175",
+      "label": "Wegen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000102"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Gewicht hangt af van vraag en kwaliteit van informatie, niet alleen aantal bronnen. Brononderscheid: afwegen: zet overwegingen expliciet tegenover elkaar met het oog op een keuze of oordeel. beoordelen: legt iets langs criteria. oordelen: komt tot de conclusie of waardering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000176",
+      "label": "Zoeken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HA-000103"
+      ],
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een vindresultaat is nog geen betrouwbaar bewijs. Brononderscheid: onderzoeken: omvat ook verwerken en beoordelen. verzamelen: brengt gevonden materiaal bijeen. selecteren: bepaalt welke gevonden informatie relevant is. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

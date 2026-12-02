@@ -229,6 +229,9 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             source_kind = loc.get("source_kind")
             target_type = member["type_id"]
             compatible = False
+            human_action_source = (sid in {"SRC-000070", "SRC-000071", "SRC-000072", "SRC-000073"}
+                                   and source_kind is None and loc["family_ids"] == ["F03"]
+                                   and re.fullmatch(r"/entries/[0-9]+", loc["selector"]) is not None)
             if source_kind == "workform":
                 compatible = ("F07" in loc["family_ids"] and target_type == "F07.P03.C04"
                               and kind in {"new_candidate_derivation", "existing_source_derivation",
@@ -276,15 +279,23 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                 compatible = ("F09" in loc["family_ids"] and "F09.P04" in loc["taxonomy_parent_ids"]
                               and target_type in {"F09.P04.C01", "F09.P04.C03"}
                               and kind == "new_candidate_derivation")
+            elif human_action_source:
+                compatible = (kind == "new_candidate_derivation"
+                              and re.fullmatch(r"F03\.P0[1-6]\.C0[1-7]", target_type or "") is not None)
             require(member["artifact_id"] in versions and compatible
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
             original = pointer(raw_source, route["selector"])
+            if human_action_source:
+                require(isinstance(original, dict) and isinstance(original.get("word"), str)
+                        and isinstance(original.get("definition"), str)
+                        and raw.get("profile_id") == "human_action",
+                        f"Invalid human-action source or target: {lid}")
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
-                require(source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"}
+                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source)
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
