@@ -212,7 +212,7 @@
   "failed_or_unfinished_record_ids": [],
   "quality_results": {
     "status": "author_prepared_ci_pending",
-    "record_blob_sha": "27b4f41a785a30613acf4e4a52ce5ad2c1c714d3",
+    "record_blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1",
     "source_routes_count": 153,
     "semantic_review": "author_comparison_not_independently_reviewed",
     "release_admission": false,
