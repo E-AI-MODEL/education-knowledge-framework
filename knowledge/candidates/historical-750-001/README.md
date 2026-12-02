@@ -6,6 +6,6 @@ De exacte bronversies en vindplaatsen zijn opgenomen in de [bronroutebestanden](
 
 ## Werkvoorraad voor deze PR
 
-De [afgebakende inventaris](scope.json) bevat 750 nog niet eerder gekoppelde vindplaatsen. Van die inventaris zijn 103 vindplaatsen daadwerkelijk aan kandidaatkennis gekoppeld; 647 staan nog open. Deze tussenstand is geen afgeronde levering van 750 vindplaatsen. De classificatie en uitwerking van de overige bronnen moeten nog inhoudelijk worden verricht; bronmetadata telt niet automatisch als onderwijskennis.
+De [afgebakende inventaris](scope.json) bevat 750 nog niet eerder gekoppelde vindplaatsen. Van die inventaris zijn 256 vindplaatsen daadwerkelijk aan kandidaatkennis gekoppeld: 103 menselijke handelingen en 153 vindplaatsen in de [vaardigheidscollectie](../historical-skills-001/README.md). Er staan nog 494 vindplaatsen open. Deze tussenstand is geen afgeronde levering van 750 vindplaatsen. De classificatie en uitwerking van de overige bronnen moeten nog inhoudelijk worden verricht; bronmetadata telt niet automatisch als onderwijskennis.
 
 Onafhankelijke beoordeling, effectonderzoek en externe hergebruikvrijgave blijven open. Geen kandidaat is formeel toegelaten.
