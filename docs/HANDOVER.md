@@ -8,7 +8,7 @@ Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke 
 | --- | --- | --- |
 | Definities | [Framework](../knowledge/framework/README.md), centraal register, profielen, relatiebetekenissen en kwaliteitsafspraken | 18 canonieke bestanden en de frameworkexport aanwezig |
 | Curriculum | [Curriculumregistratie](../knowledge/curriculum/README.md), bronversies, toepassingsvoorwaarden, dekkingsregister en vergelijkingen | 238 curriculumrecords, 364 bronsecties aanwezig |
-| Onderwijskennis | [Kenniscollecties](../knowledge/candidates/README.md), tien gegevensbestanden, manifesten, bronnotities en vergelijking | 595 records, 688 relaties aanwezig; beoordelingsstatus per record |
+| Onderwijskennis | [Kenniscollecties](../knowledge/candidates/README.md), tien gegevensbestanden, manifesten, bronnotities en vergelijking | 595 records, 728 relaties aanwezig; beoordelingsstatus per record |
 | Bronregistratie en vindbaarheid | [Index](../knowledge/index/README.md), bestandidentiteiten, bronversies, herkomst, vindplaatsen en afgeleide catalogus | Alle 573 oorspronkelijke bestandidentiteiten lokaal beschikbaar |
 | Gegevensgebruik en onderhoud | [Handleiding](USE.md), [gegevensmodel](DATA-MODEL.md), [kennisopbouw](../knowledge/research/PRODUCTION-METHOD.md), [vulplan](../knowledge/PLAN-VAN-AANPAK.md) | Aanwezig |
 | Controles en publicatie | [Technische hulpmiddelen](../knowledge/engineering/README.md), [validatieafspraken](../knowledge/framework/VALIDATION.md), [publicatiegegevens](PUBLICATION.md) | Structurele controles en alle vier oorspronkelijke aanvullende testbestanden aanwezig; actuele tests in de CI |

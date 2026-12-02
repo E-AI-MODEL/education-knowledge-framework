@@ -205,6 +205,48 @@ def historical_skill_entry(text, selector):
         require("observable_examples" in entry, f"Missing skill source examples: {selector}")
     return entry
 
+def build_cross_batch_relations(reg, arts, known, predicates, relations, read_artifact):
+    """Index explicit, version-bound edges without rewriting either record batch."""
+    aid = reg["inputs"].get("cross_batch_relation_artifact_id")
+    if aid is None:
+        return []
+    require(aid in arts and arts[aid]["publication_path"] == "knowledge/index/cross-batch-relations.json",
+            "Invalid cross-batch relation input")
+    doc = read_artifact(aid)
+    require(doc["schema_version"] == "1.0" and doc["status"] == "candidate_not_independently_reviewed",
+            "Invalid cross-batch relation status")
+    rows = unique(doc["relations"], "id", "cross-batch relations")
+    used = {(e["subject_id"], e["predicate"], e["object_id"]) for e in relations}
+    output = []
+    for n, (rid, edge) in enumerate(rows.items()):
+        s, o, predicate = edge["subject_id"], edge["object_id"], edge["predicate"]
+        require(s != o and s in known and o in known
+                and all(known[x]["kind"] == "candidate_record" for x in (s, o)),
+                f"Unresolved cross-batch endpoint: {rid}")
+        require(known[s]["artifact_id"] != known[o]["artifact_id"],
+                f"Cross-batch relation has local endpoints: {rid}")
+        require(predicate in predicates and (s, predicate, o) not in used,
+                f"Invalid or duplicate cross-batch predicate: {rid}")
+        used.add((s, predicate, o))
+        for key, endpoint in (("subject_version", s), ("object_version", o)):
+            expected = known[endpoint]["artifact_id"]
+            require(edge[key] == {"artifact_id": expected, "blob_sha": arts[expected]["publication_blob_sha"]},
+                    f"Stale cross-batch endpoint: {rid}")
+        require(edge["production_admitted"] is False and edge["review_status"] == "not_checked",
+                f"Unauthorized cross-batch admission: {rid}")
+        for key in ("rationale", "conditions", "context"):
+            require(isinstance(edge[key], str) and edge[key].strip(), f"Missing cross-batch {key}: {rid}")
+        require(edge["provenance"]["origin"] == "derived"
+                and isinstance(edge["provenance"]["basis"], str)
+                and edge["provenance"]["basis"].strip(), f"Missing cross-batch provenance: {rid}")
+        for endpoint in (s, o):
+            known[endpoint].setdefault("cross_batch_relation_ids", []).append(rid)
+        output.append(dict(id=rid, kind="candidate_relation", artifact_id=aid,
+                           pointer=f"/relations/{n}", subject_id=s, object_id=o, predicate=predicate,
+                           source_relation_type=None, status=edge["review_status"], production_admitted=False))
+    return output
+
+
 def build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact, read_text_artifact=None):
     """Validate scoped source derivations without promoting archived source rows."""
     result = []
@@ -618,6 +660,7 @@ def build(reg, archive, root=ROOT, check_hashes=True):
     require(seen_aliases == set(aliases), "Unused or unregistered batch aliases")
 
     known = unique(records, "id", "combined records")
+    relations.extend(build_cross_batch_relations(reg, arts, known, predicates, relations, read_artifact))
     unique(relations, "id", "combined relations")
     for e in relations:
         require(e["subject_id"] in known and e["object_id"] in known, f"Unresolved combined relation: {e['id']}")

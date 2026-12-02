@@ -1,0 +1,926 @@
+{
+  "schema_version": "1.0",
+  "status": "candidate_not_independently_reviewed",
+  "relations": [
+    {
+      "id": "CBR-000001",
+      "subject_id": "WF-000011",
+      "predicate": "targets_action",
+      "object_id": "HA-000052",
+      "rationale": "De werkvorm laat feitelijke beweringen en waardeoordelen onderscheiden aan de hand van de controleerbaarheid van de uitspraak.",
+      "conditions": "Een uitspraak met mogelijk verschillende soorten beweringen is beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000002",
+      "subject_id": "WF-000017",
+      "predicate": "targets_action",
+      "object_id": "HA-000033",
+      "rationale": "Het herformuleren bewaakt de oorspronkelijke betekenis, zoals de algemene handeling onderscheidt van inhoudelijk herzien.",
+      "conditions": "De oorspronkelijke formulering en de bedoelde betekenis zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000003",
+      "subject_id": "WF-000018",
+      "predicate": "targets_action",
+      "object_id": "HA-000090",
+      "rationale": "De leerling vergelijkt een eigen antwoord en een modelantwoord langs dezelfde relevante criteria.",
+      "conditions": "Een eigen eerste antwoord is vastgelegd voordat het model wordt gebruikt.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000004",
+      "subject_id": "WF-000022",
+      "predicate": "targets_action",
+      "object_id": "SK-000021",
+      "rationale": "De leerling lokaliseert een vastlooppunt, maakt de gewenste hulp concreet en kan daarna verder werken.",
+      "conditions": "Er is een herkenbare impasse; het gevraagde antwoord wordt niet vooraf geleverd.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000005",
+      "subject_id": "WF-000026",
+      "predicate": "targets_action",
+      "object_id": "SK-000027",
+      "rationale": "De ontvanger weegt criteriumgebonden peerfeedback en neemt zelf de revisiebeslissing.",
+      "conditions": "De oorspronkelijke uitwerking, criteria en feedback zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000006",
+      "subject_id": "WF-000028",
+      "predicate": "targets_action",
+      "object_id": "HA-000005",
+      "rationale": "De leerling ontleedt een fout antwoord, lokaliseert een onjuiste stap en onderzoekt waarom die niet klopt.",
+      "conditions": "Een fout antwoord in de oorspronkelijke vraagcontext is beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000007",
+      "subject_id": "WF-000031",
+      "predicate": "targets_action",
+      "object_id": "HA-000022",
+      "rationale": "De leerling controleert eigen werk aan expliciete criteria en wijst concrete afwijkingen aan.",
+      "conditions": "De criteria zijn vooraf bekend en het eigen werk is beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000008",
+      "subject_id": "WF-000035",
+      "predicate": "targets_action",
+      "object_id": "SK-000030",
+      "rationale": "De leerling kiest relevante broninformatie bij een specifieke bewering en begrenst de conclusie op basis van die bron.",
+      "conditions": "Een concrete bewering en controleerbare bronplaatsen zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000009",
+      "subject_id": "WF-000056",
+      "predicate": "targets_action",
+      "object_id": "SK-000035",
+      "rationale": "De leerling reconstrueert eigen bepalende beslissingen en redenen in plaats van alleen het ondersteunde eindproduct te herhalen.",
+      "conditions": "Het eerdere proces bevat herkenbare beslismomenten; bijdragen van anderen blijven herkenbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000010",
+      "subject_id": "WF-000058",
+      "predicate": "targets_action",
+      "object_id": "HA-000083",
+      "rationale": "De leerling verwoordt de eigen keuze, regel of gevolgde werkwijze voordat inhoudelijke hulp hervat wordt.",
+      "conditions": "De voorafgaande stap is relevant voor het doel; mondelinge of schriftelijke eigen uitleg kan worden verzameld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000011",
+      "subject_id": "WF-000059",
+      "predicate": "targets_action",
+      "object_id": "SK-000036",
+      "rationale": "Een nieuw item laat dezelfde handeling opnieuw zien onder een expliciet begrensde hulpvoorwaarde.",
+      "conditions": "Het nieuwe item vraagt dezelfde operatie en beperkt het kopiëren van het vorige antwoord.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000012",
+      "subject_id": "WF-000062",
+      "predicate": "targets_action",
+      "object_id": "SK-000037",
+      "rationale": "De werkvorm vraagt een nieuwe uitvoering na een vastgelegd interval om behoud te onderzoeken.",
+      "conditions": "Interval, eventuele tussentijdse hulp en de omstandigheden van de latere poging worden geregistreerd.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000013",
+      "subject_id": "WF-000063",
+      "predicate": "targets_action",
+      "object_id": "SK-000038",
+      "rationale": "De leerling herkent en gebruikt een eerdere aanpak in een inhoudelijk veranderde context.",
+      "conditions": "De doelhandeling blijft gelijk; de contextverandering vraagt een eigen keuze.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000014",
+      "subject_id": "WF-000072",
+      "predicate": "targets_action",
+      "object_id": "SK-000017",
+      "rationale": "De leerling benoemt het eigen leerdoel afzonderlijk van het te leveren product.",
+      "conditions": "Het leerdoel is bespreekbaar en de producteisen zijn bekend.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000015",
+      "subject_id": "WF-000073",
+      "predicate": "targets_action",
+      "object_id": "HA-000063",
+      "rationale": "De leerling stelt zelf een haalbare volgorde, middelen en controlemomenten vast.",
+      "conditions": "Een eerder aangereikt plan is niet als invulantwoord beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000016",
+      "subject_id": "WF-000074",
+      "predicate": "targets_action",
+      "object_id": "SK-000019",
+      "rationale": "De leerling kiest een relevant criterium en controleert het eigen begrip of de voortgang vóór externe feedback.",
+      "conditions": "Het werk biedt controleerbare aanwijzingen en de externe feedback wordt pas daarna getoond.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000017",
+      "subject_id": "WF-000075",
+      "predicate": "targets_action",
+      "object_id": "SK-000020",
+      "rationale": "De leerling wijst het eigen vastlooppunt aan en onderscheidt geslaagde stappen van de onduidelijkheid.",
+      "conditions": "De uitvoering bevat een waarneembare impasse.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000018",
+      "subject_id": "WF-000076",
+      "predicate": "targets_action",
+      "object_id": "SK-000018",
+      "rationale": "De leerling onderzoekt op basis van het eigen werk of een strategie moet worden behouden of aangepast.",
+      "conditions": "Aanwijzingen uit het werk en ten minste een bespreekbaar alternatief zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000019",
+      "subject_id": "WF-000078",
+      "predicate": "targets_action",
+      "object_id": "HA-000028",
+      "rationale": "De leerling maakt een impliciete aanname expliciet en onderzoekt de functie ervan in de redenering.",
+      "conditions": "De redenering bevat een betekenisvolle onuitgesproken premisse.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000020",
+      "subject_id": "WF-000079",
+      "predicate": "targets_action",
+      "object_id": "SK-000030",
+      "rationale": "De leerling weegt bronkwaliteit in relatie tot een specifieke claim en benoemt beperkingen.",
+      "conditions": "Ten minste twee bronmogelijkheden en een afgebakende claim zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000021",
+      "subject_id": "WF-000080",
+      "predicate": "targets_action",
+      "object_id": "HA-000050",
+      "rationale": "De leerling legt uit hoe een bepaald bewijs de conclusie ondersteunt en begrenst de gevolgtrekking.",
+      "conditions": "Een concreet bewijsstuk en een bewering worden afzonderlijk aangeboden.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000022",
+      "subject_id": "WF-000081",
+      "predicate": "targets_action",
+      "object_id": "HA-000007",
+      "rationale": "Het construeren en beoordelen van een serieus tegenargument is een afgebakende toepassing van beargumenteren.",
+      "conditions": "Een standpunt en inhoudelijke gronden zijn beschikbaar; tegenargumenten worden niet vooraf gegeven.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000023",
+      "subject_id": "WF-000082",
+      "predicate": "targets_action",
+      "object_id": "HA-000004",
+      "rationale": "De leerling weegt perspectieven en conflicterende prioriteiten aan relevante criteria.",
+      "conditions": "Er zijn inhoudelijk verschillende perspectieven en een keuzecriterium.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000024",
+      "subject_id": "WF-000083",
+      "predicate": "targets_action",
+      "object_id": "HA-000101",
+      "rationale": "De leerling formuleert een inhoudelijke weerlegging bij een nieuwe tegenwerping.",
+      "conditions": "De eerdere weerlegging is alleen contrastmateriaal en is bij de eigen poging niet zichtbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000025",
+      "subject_id": "WF-000084",
+      "predicate": "targets_action",
+      "object_id": "HA-000048",
+      "rationale": "De leerling nuanceert de reikwijdte en stelligheid van de geschreven conclusie op grond van het beschikbare bewijs.",
+      "conditions": "De oorspronkelijke conclusie en argumenten zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000026",
+      "subject_id": "WF-000085",
+      "predicate": "targets_action",
+      "object_id": "HA-000094",
+      "rationale": "De docent verwoordt een concrete waarneming afzonderlijk van de professionele interpretatie.",
+      "conditions": "Het oorspronkelijke leerlingfragment of de rechtstreeks waargenomen respons is beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000027",
+      "subject_id": "WF-000086",
+      "predicate": "targets_action",
+      "object_id": "SK-000056",
+      "rationale": "Een onderscheidende vervolgvraag lokt informatie uit waarmee plausibele verklaringen kunnen worden vergeleken.",
+      "conditions": "Er zijn minstens twee plausibele verklaringen en een verwacht verschil in respons.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000028",
+      "subject_id": "WF-000087",
+      "predicate": "targets_action",
+      "object_id": "SK-000057",
+      "rationale": "De docent lokaliseert het eerste relevante breekpunt in de leerlingroute voordat ondersteuning wordt gekozen.",
+      "conditions": "Een inspecteerbare uitwerking of uitvoeringsroute is beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000029",
+      "subject_id": "WF-000088",
+      "predicate": "targets_action",
+      "object_id": "SK-000059",
+      "rationale": "De docent toetst diagnostische hypotheses met informatie die tussen verklaringen onderscheid kan maken.",
+      "conditions": "Meerdere plausibele verklaringen zijn vooraf geformuleerd.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000030",
+      "subject_id": "WF-000093",
+      "predicate": "targets_action",
+      "object_id": "SK-000080",
+      "rationale": "De docent onderzoekt het leerlingperspectief door een eigen interpretatie rechtstreeks en neutraal te toetsen.",
+      "conditions": "De leerling kan zelf reageren; interpretatie en eigen woorden blijven onderscheiden.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000031",
+      "subject_id": "WF-000095",
+      "predicate": "related_to",
+      "object_id": "SK-000043",
+      "rationale": "Beide records verbinden de keuze van een activiteit of ondersteuning expliciet met de beoogde eigen handeling; de werkvorm beperkt dit tot hulpselectie.",
+      "conditions": "Een onderwijsdoel, beoogde handeling en relevante leerlinginformatie zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000032",
+      "subject_id": "WF-000096",
+      "predicate": "targets_action",
+      "object_id": "SK-000063",
+      "rationale": "De werkvorm maakt de professionele keuze van de kleinst passende aanwijzing zichtbaar en laat meer hulp afhangen van respons.",
+      "conditions": "Het vastlooppunt en de bedoelde handeling zijn afgebakend.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000033",
+      "subject_id": "WF-000097",
+      "predicate": "targets_action",
+      "object_id": "SK-000054",
+      "rationale": "De docent formuleert een vraag die de ontbrekende relatie of beslissing uitlokt zonder die voor te zeggen.",
+      "conditions": "De ontbrekende stap is bekend en de leerling krijgt gelegenheid zelf te antwoorden.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000034",
+      "subject_id": "WF-000098",
+      "predicate": "targets_action",
+      "object_id": "SK-000062",
+      "rationale": "De docent kiest concrete feedback voor een afgebakend verbeterpunt zonder de revisie van de leerling over te nemen.",
+      "conditions": "Het werk en een relevant criterium zijn beschikbaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000035",
+      "subject_id": "WF-000100",
+      "predicate": "targets_action",
+      "object_id": "SK-000065",
+      "rationale": "De docent vermindert één ondersteuningslaag en beoordeelt een nieuwe poging voordat meer hulp wordt afgebouwd.",
+      "conditions": "De bestaande hulp en aanwijzingen voor stabiele uitvoering zijn vastgelegd.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000036",
+      "subject_id": "WF-000102",
+      "predicate": "targets_action",
+      "object_id": "SK-000066",
+      "rationale": "De docent gebruikt het vastlooppunt en een verklarende controle om tussen oefening en herinstructie te kiezen.",
+      "conditions": "Er is informatie over zowel begrip als uitvoering; de keuze blijft voorlopig bij onvoldoende informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000037",
+      "subject_id": "INT-000007",
+      "predicate": "related_to",
+      "object_id": "SK-000067",
+      "rationale": "De interventie concretiseert herstel van een instabiele deelhandeling met gevarieerde korte eigen pogingen.",
+      "conditions": "De vereiste kennis lijkt beschikbaar; de te herstellen stap is afgebakend.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000038",
+      "subject_id": "FIX-000007",
+      "predicate": "related_to",
+      "object_id": "SK-000110",
+      "rationale": "Het herstelpatroon geeft een uitvoerbare reactie op te ver doorgeschoven inhoudelijke uitvoering, met een verse eigen poging.",
+      "conditions": "Een ander of hulpmiddel heeft de voor het doel bedoelde handeling overgenomen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000039",
+      "subject_id": "INS-000005",
+      "predicate": "related_to",
+      "object_id": "HA-000066",
+      "rationale": "De instructie vraagt de uitvoerder de reden van een keuze of aanname zichtbaar te maken, een concrete toepassing van rechtvaardigen.",
+      "conditions": "De keuze en de beschikbare redenen zijn benoembaar.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000040",
+      "subject_id": "OBS-000002",
+      "predicate": "related_to",
+      "object_id": "HA-000048",
+      "rationale": "Een onbegrensde kwantificering kan aanleiding geven de reikwijdte van een geschreven bewering te onderzoeken, niet automatisch te beperken.",
+      "conditions": "De geldigheidsvoorwaarden en het beschikbare bewijs worden eerst nagegaan.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, uitvoering en toepassingsvoorwaarden van de twee versiegebonden kandidaat-records."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    }
+  ]
+}

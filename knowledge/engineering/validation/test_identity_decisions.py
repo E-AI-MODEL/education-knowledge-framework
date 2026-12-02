@@ -45,7 +45,7 @@ class IdentityDecisionTests(unittest.TestCase):
         rows = [r for r in self.stored["records"] if r["kind"] == "candidate_record"]
         edges = [r for r in self.stored["relations"] if r["kind"] == "candidate_relation"]
         self.assertEqual(len(rows), 595)
-        self.assertEqual(len(edges), 688)
+        self.assertEqual(len(edges), 728)
         for aid in self.batches:
             batch = self.read_artifact(aid)
             self.assertEqual({r["id"] for r in batch["records"]},

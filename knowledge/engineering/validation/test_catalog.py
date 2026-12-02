@@ -23,7 +23,7 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "candidate_record"]), 595)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "curriculum_record"]), 238)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "source_section"]), 364)
-        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 688)
+        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 728)
         self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "curriculum_comparison"]), 42)
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)
@@ -32,6 +32,41 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(status["archive_json_pointer_resolved"], 1288)
         self.assertEqual(status["archive_line_resolved"], 407)
         self.assertEqual(status.get("archive_unresolved", 0), 0)
+
+    def test_cross_batch_relations_are_version_bound_and_bidirectional(self):
+        aid = self.reg["inputs"]["cross_batch_relation_artifact_id"]
+        doc = catalog.load(ROOT / "knowledge/index/cross-batch-relations.json")
+        arts = {a["id"]: a for a in self.reg["artifacts"]}
+        known = {r["id"]: copy.deepcopy(r) for r in self.stored["records"]}
+        for row in known.values():
+            row.pop("cross_batch_relation_ids", None)
+        existing = [e for e in self.stored["relations"] if e["artifact_id"] != aid]
+        predicates = {r["id"] for r in catalog.load(ROOT / "knowledge/register/relations.json")["relations"]}
+        def run(value):
+            return catalog.build_cross_batch_relations(self.reg, arts, known, predicates, existing,
+                                                       lambda _: value)
+        expected = [e for e in self.stored["relations"] if e["artifact_id"] == aid]
+        self.assertEqual(len(expected), 40)
+        self.assertEqual(run(doc), expected)
+        for e in expected:
+            for endpoint in (e["subject_id"], e["object_id"]):
+                self.assertIn(e["id"], known[endpoint]["cross_batch_relation_ids"])
+        wrong = copy.deepcopy(doc)
+        wrong["relations"][0]["subject_version"]["blob_sha"] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "Stale cross-batch endpoint"):
+            run(wrong)
+        wrong = copy.deepcopy(doc)
+        wrong["relations"][0]["object_id"] = "missing-record"
+        with self.assertRaisesRegex(ValueError, "Unresolved cross-batch endpoint"):
+            run(wrong)
+        wrong = copy.deepcopy(doc)
+        wrong["relations"][0]["production_admitted"] = True
+        with self.assertRaisesRegex(ValueError, "Unauthorized cross-batch admission"):
+            run(wrong)
+        wrong = copy.deepcopy(doc)
+        wrong["relations"].append({**wrong["relations"][0], "id": "CBR-999999"})
+        with self.assertRaisesRegex(ValueError, "duplicate cross-batch predicate"):
+            run(wrong)
 
     def test_bad_archive_pointer_rejected(self):
         a = copy.deepcopy(self.archive)
