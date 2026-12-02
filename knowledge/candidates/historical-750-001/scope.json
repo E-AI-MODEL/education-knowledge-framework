@@ -537,7 +537,7 @@
             "LOC-001542"
           ],
           "planned_count": 11,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -659,7 +659,7 @@
             "LOC-000386"
           ],
           "planned_count": 108,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -966,8 +966,8 @@
       ]
     }
   ],
-  "completed_locator_count": 375,
-  "pending_locator_count": 375,
+  "completed_locator_count": 494,
+  "pending_locator_count": 256,
   "notes": [
     "Deze inventaris is een afgebakende werkvoorraad, geen claim van voltooide verwerking. Alleen werkelijk gekoppelde bronroutes tellen in de catalogus.",
     "Historische score-, systeem- en classificatiegegevens krijgen geen algemene onderwijsstatus op grond van hun aanwezigheid. Brongegevens blijven ongewijzigd en herleidbaar.",

@@ -20,14 +20,14 @@ class IndexTests(unittest.TestCase):
 
     def test_exact_inputs_and_reproducibility(self):
         actual, status = catalog.verify(self.reg, self.archive, self.stored)
-        self.assertEqual(len([r for r in actual["records"] if r["kind"] == "candidate_record"]), 720)
+        self.assertEqual(len([r for r in actual["records"] if r["kind"] == "candidate_record"]), 830)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "curriculum_record"]), 238)
         self.assertEqual(len([r for r in actual["records"] if r["kind"] == "source_section"]), 364)
-        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 1010)
+        self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "candidate_relation"]), 1198)
         self.assertEqual(len([r for r in actual["relations"] if r["kind"] == "curriculum_comparison"]), 42)
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)
-        self.assertEqual(status["local_line_resolved"], 279)
+        self.assertEqual(status["local_line_resolved"], 281)
         self.assertGreater(status["not_locally_resolved"], 0)
         self.assertEqual(status["archive_json_pointer_resolved"], 1288)
         self.assertEqual(status["archive_line_resolved"], 407)
@@ -46,7 +46,7 @@ class IndexTests(unittest.TestCase):
             return catalog.build_cross_batch_relations(self.reg, arts, known, predicates, existing,
                                                        lambda _: value)
         expected = [e for e in self.stored["relations"] if e["artifact_id"] == aid]
-        self.assertEqual(len(expected), 121)
+        self.assertEqual(len(expected), 235)
         self.assertEqual(run(doc), expected)
         for e in expected:
             for endpoint in (e["subject_id"], e["object_id"]):

@@ -236,6 +236,42 @@ def historical_microstructure_entry(text, selector, sid):
             "group": group.group(1) if group else None, "raw_text": raw}
 
 
+# Author-reviewed, version-bound routes to already registered implementations.
+# These are related variants, not assertions of semantic identity.
+REMEDIATION_VARIANT_TARGETS = {
+    "REM-01": ("FIX-000007", "F10.P03.C05"),
+    "REM-02": ("WF-000057", "F07.P03.C04"),
+    "REM-04": ("WF-000060", "F07.P03.C04"),
+    "REM-05": ("WF-000058", "F07.P03.C04"),
+    "REM-06": ("WF-000059", "F07.P03.C04"),
+    "REM-07": ("WF-000062", "F07.P03.C04"),
+    "REM-08": ("WF-000063", "F07.P03.C04"),
+    "REM-09": ("WF-000092", "F07.P03.C04"),
+    "REM-11": ("WF-000068", "F07.P03.C04"),
+}
+REMEDIATION_NEW_TARGETS = {
+    "REM-03": ("HRP-000001", "F10.P03.C01"),
+    "REM-10": ("HRP-000002", "F10.P02.C01"),
+}
+
+def historical_remediation_entry(text, selector):
+    """Read an exact intervention entry from the pinned remediation registry."""
+    require(re.fullmatch(r"L[1-9][0-9]*", selector), f"Invalid remediation selector: {selector}")
+    lines = text.splitlines()
+    n = int(selector[1:]) - 1
+    require(n < len(lines), f"Unresolved remediation line: {selector}")
+    match = re.fullmatch(r"  - id: (REM-[0-9]{2})", lines[n])
+    require(match is not None, f"Remediation selector does not identify a source entry: {selector}")
+    end = n + 1
+    while end < len(lines) and not lines[end].startswith("  - id:") and not (lines[end] and not lines[end][0].isspace()):
+        end += 1
+    raw = "\n".join(lines[n:end]).rstrip()
+    label = re.search(r"^    label: (.+)$", raw, re.MULTILINE)
+    require(label is not None and "    purpose: " in raw and "    pattern:" in raw,
+            f"Incomplete remediation entry: {selector}")
+    return {"id": match.group(1), "label": label.group(1), "raw_text": raw}
+
+
 def build_cross_batch_relations(reg, arts, known, predicates, relations, read_artifact):
     """Index explicit, version-bound edges without rewriting either record batch."""
     aid = reg["inputs"].get("cross_batch_relation_artifact_id")
@@ -311,7 +347,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
         micro_source = sid in MICROSTRUCTURE_SOURCES
-        if skill_source or micro_source:
+        remediation_source = sid == "SRC-000085"
+        if skill_source or micro_source or remediation_source:
             require(read_text_artifact is not None, f"Missing text reader: {sid}")
             raw_source = read_text_artifact(snap)
         else:
@@ -340,7 +377,23 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                    and re.fullmatch(r"/entries/[0-9]+", loc["selector"]) is not None)
             skill_entry = historical_skill_entry(raw_source, loc["selector"]) if skill_source else None
             micro_entry = historical_microstructure_entry(raw_source, loc["selector"], sid) if micro_source else None
-            if micro_source:
+            remediation_entry = historical_remediation_entry(raw_source, loc["selector"]) if remediation_source else None
+            if remediation_source:
+                targets = (REMEDIATION_NEW_TARGETS if kind == "new_candidate_derivation"
+                           else REMEDIATION_VARIANT_TARGETS if kind == "related_existing_variant" else {})
+                compatible = (source_kind is None and loc["family_ids"] == ["F10"]
+                              and loc["taxonomy_parent_ids"] == ["F10.P02"]
+                              and route.get("source_entry") == remediation_entry
+                              and targets.get(remediation_entry["id"]) == (rid, target_type))
+            elif sid == "SRC-000007" and source_kind == "microdescriptor":
+                entry = pointer(raw_source, loc["selector"])
+                compatible = (loc["family_ids"] == ["F09"] and loc["taxonomy_parent_ids"] == ["F09.P04"]
+                              and route.get("source_entry") == entry
+                              and entry.get("role") == "band_evidence_descriptor"
+                              and entry.get("may_directly_set_band") is False
+                              and target_type == "F09.P04.C03"
+                              and kind == "new_candidate_derivation")
+            elif micro_source:
                 compatible = (source_kind is None and loc["family_ids"] == ["F03"]
                               and loc["taxonomy_parent_ids"] == ["F03.P07"]
                               and route.get("source_entry") == micro_entry
@@ -413,7 +466,17 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
-            original = micro_entry if micro_source else (skill_entry if skill_source else pointer(raw_source, route["selector"]))
+            original = (remediation_entry if remediation_source else
+                        micro_entry if micro_source else
+                        skill_entry if skill_source else pointer(raw_source, route["selector"]))
+            if remediation_source:
+                expected_profile = {"F10.P03.C05": "fix", "F10.P03.C01": "fix",
+                                    "F10.P02.C01": "intervention", "F07.P03.C04": "workform"}[target_type]
+                require(raw.get("profile_id") == expected_profile, f"Wrong remediation target profile: {lid}")
+            if sid == "SRC-000007" and source_kind == "microdescriptor":
+                require(raw.get("profile_id") == "observation_pattern"
+                        and not raw.get("classification_refs"),
+                        f"Historical descriptor must remain an observation pattern: {lid}")
             if micro_source:
                 expected_profile = "definition" if micro_entry["group"] is None else "microstructure"
                 require(raw.get("profile_id") == expected_profile, f"Wrong microstructure target profile: {lid}")
@@ -428,7 +491,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
-                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source)
+                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source or remediation_source
+                         or (sid == "SRC-000007" and source_kind == "microdescriptor"))
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
@@ -467,7 +531,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                 require(any((sid, selector) in refs for selector in selectors),
                         f"Unresolved existing derivation: {lid}")
             elif kind == "related_existing_variant":
-                require((source_kind in {"workform", "intervention_mode", "command", "fix"} or skill_source)
+                require((source_kind in {"workform", "intervention_mode", "command", "fix"} or skill_source or remediation_source)
                         and all(ref_sid != sid for ref_sid, _ in refs),
                         f"Invalid related variant: {lid}")
             elif kind == "historical_category_route":
@@ -695,6 +759,9 @@ def build(reg, archive, root=ROOT, check_hashes=True):
                     source_ref_status["local_line_resolved"] += 1
                 elif snap and source["availability"] == "local" and sid in MICROSTRUCTURE_SOURCES:
                     historical_microstructure_entry(local_artifact(snap).read_text(encoding="utf-8"), selector, sid)
+                    source_ref_status["local_line_resolved"] += 1
+                elif snap and source["availability"] == "local" and sid == "SRC-000085":
+                    historical_remediation_entry(local_artifact(snap).read_text(encoding="utf-8"), selector)
                     source_ref_status["local_line_resolved"] += 1
                 else:
                     source_ref_status["not_locally_resolved"] += 1

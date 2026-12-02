@@ -2784,6 +2784,2628 @@
         "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
       },
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000122",
+      "subject_id": "HOB-000001",
+      "predicate": "related_to",
+      "object_id": "SK-000095",
+      "rationale": "Geen rechtstreeks leerlinggebruik bij logistiek: Controleer waar de uitvoer van het hulpmiddel terechtkomt en of zij deel van een leeractiviteit wordt.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000095."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000123",
+      "subject_id": "HOB-000002",
+      "predicate": "related_to",
+      "object_id": "SK-000041",
+      "rationale": "Indirect gebruik via lesmateriaal: Vergelijk bron, gegenereerd voorstel en uiteindelijke versie op juistheid, doel en taalniveau.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000041."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000124",
+      "subject_id": "HOB-000003",
+      "predicate": "related_to",
+      "object_id": "SK-000004",
+      "rationale": "Onderwerp verkennen met een eigen vraag: Vraag de leerling welk probleem de vraag onderzoekt en laat een tweede vraag formuleren zonder voorbeeld.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000004."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000125",
+      "subject_id": "HOB-000004",
+      "predicate": "related_to",
+      "object_id": "SK-000009",
+      "rationale": "Uitleg ontvangen en vervolgvragen stellen: Laat de leerling een relevante relatie in eigen woorden uitleggen of op een nieuw voorbeeld toepassen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000009."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000126",
+      "subject_id": "HOB-000005",
+      "predicate": "related_to",
+      "object_id": "MS-000088",
+      "rationale": "Oefenen met hulp en feedback: Vergelijk een nieuwe poging met dezelfde handeling onder beschreven, zo nodig beperktere hulp.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000088."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000127",
+      "subject_id": "HOB-000006",
+      "predicate": "related_to",
+      "object_id": "SK-000113",
+      "rationale": "Hulpmiddelbijdrage bij beoordeling met gevolgen: Volg een concrete beslissing van leerlingwerk via advies en criteria naar bevoegd besluit; controleer correctiemogelijkheden vóór gevolgen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_P5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000113."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000128",
+      "subject_id": "HOB-000007",
+      "predicate": "related_to",
+      "object_id": "SK-000103",
+      "rationale": "Eigen uitvoering naast technische ondersteuning: Vraag om een eigen verklaring of vergelijkbare nieuwe uitvoering en leg de beschikbare hulp vast.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000103."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000129",
+      "subject_id": "HOB-000008",
+      "predicate": "related_to",
+      "object_id": "SK-000114",
+      "rationale": "Perifere hulp zonder inhoudelijke overname: Bepaal de doelhandeling en vergelijk concrete wijzigingen op betekenis en uitvoerder.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000114."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000130",
+      "subject_id": "HOB-000009",
+      "predicate": "related_to",
+      "object_id": "WF-000067",
+      "rationale": "Suggestie afwegen met eigen reden: Laat bij een nieuw voorstel eerst zelf een criterium en oordeel formuleren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000067."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000131",
+      "subject_id": "HOB-000010",
+      "predicate": "related_to",
+      "object_id": "WF-000053",
+      "rationale": "Bewerking van aangeleverde argumentatie: Laat de leerling zonder eerdere structuur een nieuwe, vergelijkbare argumentatie opbouwen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000053."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000132",
+      "subject_id": "HOB-000011",
+      "predicate": "related_to",
+      "object_id": "FIX-000007",
+      "rationale": "Overgenomen uitwerking met onverklaarde keuzes: Onderzoek één relevante beslissing met een nieuwe taak en aangepaste taalsteun indien nodig.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record FIX-000007."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000133",
+      "subject_id": "HOB-000012",
+      "predicate": "related_to",
+      "object_id": "SK-000101",
+      "rationale": "Alleen een opdracht geven en antwoord ontvangen: Scheid de gedelegeerde producttaak van een eventuele leeruitspraak en vraag gericht om eigen uitvoering.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_TD5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000101."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000134",
+      "subject_id": "HOB-000013",
+      "predicate": "related_to",
+      "object_id": "MS-000041",
+      "rationale": "Geen zichtbare richting of controle tijdens uitvoering: Vraag wat het huidige doel, de volgende stap en een controlecriterium zijn.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000041."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000135",
+      "subject_id": "HOB-000014",
+      "predicate": "related_to",
+      "object_id": "WF-000068",
+      "rationale": "Volgen van extern gekozen route: Pauzeer routeadvies en laat een volgende stap met eigen controlecriterium kiezen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000068."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000136",
+      "subject_id": "HOB-000015",
+      "predicate": "related_to",
+      "object_id": "MS-000042",
+      "rationale": "Eigen planning met informatiehulp: Laat de leerling een onverwachte wijziging in tijd of taak gemotiveerd verwerken.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000042."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000137",
+      "subject_id": "HOB-000016",
+      "predicate": "related_to",
+      "object_id": "MS-000045",
+      "rationale": "Afwisselende regulatiebijdragen: Leg bij een controlepunt vast welk voorstel is gevolgd en welke reden van de leerling komt.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000045."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000138",
+      "subject_id": "HOB-000017",
+      "predicate": "related_to",
+      "object_id": "SK-000068",
+      "rationale": "Leerling en docent bepalen aanpak in gesprek: Vraag de leerling de gekozen route en een eigen bijstelling te verantwoorden; vergelijk met afspraken.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000068."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000139",
+      "subject_id": "HOB-000018",
+      "predicate": "related_to",
+      "object_id": "MS-000050",
+      "rationale": "Zelf bijsturen met beschikbare docentsteun: Vergelijk een concreet plan vóór en na hulp en noteer wie de wijziging koos en motiveerde.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_C5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000050."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000140",
+      "subject_id": "HOB-000019",
+      "predicate": "related_to",
+      "object_id": "WF-000065",
+      "rationale": "Ongecontroleerde bewering overnemen: Laat één betekenisvolle bewering met een geschikte primaire bron of andere controle onderzoeken.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000065."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000141",
+      "subject_id": "HOB-000020",
+      "predicate": "related_to",
+      "object_id": "INS-000010",
+      "rationale": "Autoriteitssuggestie zonder vindbare herkomst: Volg een specifieke verwijzing tot de bronpassage en vergelijk wat die werkelijk zegt.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000142",
+      "subject_id": "HOB-000021",
+      "predicate": "related_to",
+      "object_id": "SK-000099",
+      "rationale": "Ononderscheiden gecontroleerde en ongecontroleerde claims: Kies twee claims, leg hun afzonderlijke controleerbaarheid vast en vraag de leerling het verschil uit te leggen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000099."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000143",
+      "subject_id": "HOB-000022",
+      "predicate": "related_to",
+      "object_id": "MS-000022",
+      "rationale": "Onzekerheid expliciet gemarkeerd: Vraag welk gegeven ontbreekt of welke bron de aangegeven onzekerheid rechtvaardigt.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000022."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000144",
+      "subject_id": "HOB-000023",
+      "predicate": "related_to",
+      "object_id": "INS-000003",
+      "rationale": "Controlepad bij een bewering: Open de bron of herhaal de berekening onafhankelijk en vergelijk de uitkomst met de claim.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000003."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000145",
+      "subject_id": "HOB-000024",
+      "predicate": "related_to",
+      "object_id": "SK-000034",
+      "rationale": "Eigen kennisonzekerheid en vervolgonderzoek: Laat de leerling zelf een controle kiezen en uitvoeren bij een nieuwe betwiste bewering.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_E5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000034."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000146",
+      "subject_id": "HOB-000025",
+      "predicate": "related_to",
+      "object_id": "SIG-000014",
+      "rationale": "Uitvoering blijft beperkt tot eerdere taak: Vergelijk vereiste kennis, taakmoeilijkheid en hulp; kies een gelijkwaardig nieuw item.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000014."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000147",
+      "subject_id": "HOB-000026",
+      "predicate": "related_to",
+      "object_id": "SK-000008",
+      "rationale": "Verwijzen zonder toepassen: Vraag de leerling de relatie zelf te benoemen en te gebruiken bij een passend voorbeeld.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000008."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000148",
+      "subject_id": "HOB-000027",
+      "predicate": "related_to",
+      "object_id": "MS-000029",
+      "rationale": "Aansluiting op eerdere lessen verwoorden: Bied een tweede taak zonder expliciete verwijzing en vraag welke eerdere kennis bruikbaar is.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000029."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000149",
+      "subject_id": "HOB-000028",
+      "predicate": "related_to",
+      "object_id": "SK-000008",
+      "rationale": "Relaties tussen verschillende onderwerpen leggen: Laat de leerling een grensgeval noemen waar de vergelijking niet meer opgaat.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000008."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000150",
+      "subject_id": "HOB-000029",
+      "predicate": "related_to",
+      "object_id": "WF-000063",
+      "rationale": "Nieuwe toepassing zonder het eerdere antwoord: Vraag welke aanpak gelijk bleef, wat aangepast moest worden en controleer de eigen uitvoering.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000063."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000151",
+      "subject_id": "HOB-000030",
+      "predicate": "related_to",
+      "object_id": "MS-000055",
+      "rationale": "Leerling kiest vervolg binnen een leerreeks: Vergelijk eerdere resultaten met het gekozen doel en laat de leerling een alternatief verantwoorden.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_L5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000055."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000152",
+      "subject_id": "HOB-000031",
+      "predicate": "related_to",
+      "object_id": "HA-000072",
+      "rationale": "Individueel werken met een digitaal hulpmiddel: Controleer het taakdoel en eventuele geplande uitwisseling met klasgenoten of docent.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record HA-000072."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000153",
+      "subject_id": "HOB-000032",
+      "predicate": "related_to",
+      "object_id": "SK-000024",
+      "rationale": "Opbrengst van een individuele activiteit delen: Vraag welke bijdrage de uitwisseling heeft veranderd aan een volgende eigen of gezamenlijke keuze.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000024."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000154",
+      "subject_id": "HOB-000033",
+      "predicate": "related_to",
+      "object_id": "WF-000033",
+      "rationale": "Uitwerkingen naast elkaar bespreken: Laat elk een verschil met een criterium toelichten en een gezamenlijke of eigen herziening motiveren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000033."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000155",
+      "subject_id": "HOB-000034",
+      "predicate": "related_to",
+      "object_id": "SIG-000012",
+      "rationale": "Taakverdeling en gezamenlijk product: Laat groepsleden hun eigen en gezamenlijke beslissingen toelichten aan de hand van versies of een nieuwe kleine taak.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000012."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000156",
+      "subject_id": "HOB-000035",
+      "predicate": "related_to",
+      "object_id": "INT-000003",
+      "rationale": "Samenwerken binnen afgesproken docentkaders: Observeer een beslismoment en controleer welke afspraken daadwerkelijk worden gevolgd en aangepast.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INT-000003."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000157",
+      "subject_id": "HOB-000036",
+      "predicate": "related_to",
+      "object_id": "SK-000107",
+      "rationale": "Bijdrage van een hulpmiddel in groepsdialoog afwegen: Laat de groep een voorstel inhoudelijk verifiëren en een eigen keuze zonder het voorstel verantwoorden.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_S5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000107."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000158",
+      "subject_id": "HOB-000037",
+      "predicate": "related_to",
+      "object_id": "FIX-000013",
+      "rationale": "Mogelijk ongelijke behandeling in materiaal of beoordeling: Bewaar concrete voorbeelden, vergelijk gelijkwaardige gevallen op relevante criteria en bespreek gevolgen met betrokkenen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record FIX-000013."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000159",
+      "subject_id": "HOB-000038",
+      "predicate": "related_to",
+      "object_id": "INS-000009",
+      "rationale": "Verschillen tussen vergelijkbare subgroepen: Onderzoek selectie, groepsdefinitie, onzekerheid, taakcriteria en alternatieve verklaringen vóór een conclusie.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000009."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000160",
+      "subject_id": "HOB-000039",
+      "predicate": "related_to",
+      "object_id": "SK-000104",
+      "rationale": "Toelichting op beperkingen van het hulpmiddel: Onderzoek relevante voorbeelden en beslissingen apart en vraag hoe de waarschuwing het gebruik beïnvloedde.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000104."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000161",
+      "subject_id": "HOB-000040",
+      "predicate": "related_to",
+      "object_id": "FIX-000010",
+      "rationale": "Representatie in materiaal controleren vóór gebruik: Vergelijk oorspronkelijke en gewijzigde voorbeelden op vooraf bepaalde criteria en onderzoek resterende verschillen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record FIX-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000162",
+      "subject_id": "HOB-000041",
+      "predicate": "related_to",
+      "object_id": "INS-000016",
+      "rationale": "Herkenbare perspectieven in materiaal: Vraag ook naar ontbrekende of verkeerd weergegeven perspectieven en controleer het materiaal onafhankelijk.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000016."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000163",
+      "subject_id": "HOB-000042",
+      "predicate": "related_to",
+      "object_id": "MS-000074",
+      "rationale": "Aangepaste representatie op grond van context: Vergelijk de gebruikte informatie en alternatieve versies; geef de leerling gelegenheid de aanpassing te corrigeren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_B5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000074."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000164",
+      "subject_id": "HOB-000043",
+      "predicate": "related_to",
+      "object_id": "SK-000095",
+      "rationale": "Hulpmiddel reageert op expliciete verzoeken: Controleer verzoeken, zichtbare acties, beschikbare stopmogelijkheden en eventuele andere uitvoerkanalen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000095."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000165",
+      "subject_id": "HOB-000044",
+      "predicate": "related_to",
+      "object_id": "SK-000096",
+      "rationale": "Een vraag met een direct antwoord: Bepaal welke operatie door de vraagsteller of door het antwoord is uitgevoerd.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000096."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000166",
+      "subject_id": "HOB-000045",
+      "predicate": "related_to",
+      "object_id": "SK-000100",
+      "rationale": "Ongevraagde uitbreiding van antwoord: Vergelijk verzoek en uitvoer; vraag welke toevoeging hielp en welke de doelhandeling invulde.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000100."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000167",
+      "subject_id": "HOB-000046",
+      "predicate": "related_to",
+      "object_id": "MS-000043",
+      "rationale": "Vervolgroute door suggesties beïnvloed: Laat de leerling bij een volgende keuze eerst een eigen alternatief en criterium geven.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000043."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000168",
+      "subject_id": "HOB-000047",
+      "predicate": "related_to",
+      "object_id": "SK-000106",
+      "rationale": "Voortzetting over meerdere sessies: Controleer welke gegevens werkelijk beschikbaar waren, hoe de route tot stand kwam en of de leerling kon bijstellen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000106."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000169",
+      "subject_id": "HOB-000048",
+      "predicate": "related_to",
+      "object_id": "SK-000101",
+      "rationale": "Gedelegeerde taak met uitgevoerde deelacties: Vergelijk verzoek, uitgevoerde acties, resultaten, toegestane grenzen en beschikbare tussenkomst.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_A5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000101."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000170",
+      "subject_id": "HOB-000049",
+      "predicate": "related_to",
+      "object_id": "INS-000002",
+      "rationale": "Antwoord zonder inhoudelijke onderbouwing: Vraag om een voor de taak relevante controleerbare onderbouwing en beoordeel die.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000002."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000171",
+      "subject_id": "HOB-000050",
+      "predicate": "related_to",
+      "object_id": "MS-000014",
+      "rationale": "Beknopte premisse en conclusie: Vraag welke aanname of tussenrelatie de conclusie draagt en controleer die afzonderlijk.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000014."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000172",
+      "subject_id": "HOB-000051",
+      "predicate": "related_to",
+      "object_id": "MS-000030",
+      "rationale": "Uitgeschreven tussenstappen beschikbaar: Controleer de tussenstappen inhoudelijk en laat een vergelijkbare operatie zonder model reconstrueren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000030."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000173",
+      "subject_id": "HOB-000052",
+      "predicate": "related_to",
+      "object_id": "SK-000103",
+      "rationale": "Uitvoer zonder zichtbaar totstandkomingsproces: Controleer relevante feiten, berekeningen of bronpassages onafhankelijk en registreer de zichtbare bijdragen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000103."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000174",
+      "subject_id": "HOB-000053",
+      "predicate": "related_to",
+      "object_id": "SK-000104",
+      "rationale": "Keuze om toelichting zichtbaar te maken: Vergelijk twee concrete antwoorden met hetzelfde criterium en verifieer de gegeven stappen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000104."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000175",
+      "subject_id": "HOB-000054",
+      "predicate": "related_to",
+      "object_id": "SK-000098",
+      "rationale": "Uitleg met beoordeling van de eigen uitwerking: Toets een genoemd kritiekpunt tegen een onafhankelijke bron of berekening en controleer of een wijziging terecht is.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DA5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000098."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000176",
+      "subject_id": "HOB-000055",
+      "predicate": "related_to",
+      "object_id": "SK-000074",
+      "rationale": "Uitkomst zonder vastgelegde menselijke beoordeling: Volg de concrete uitkomst naar eventuele beoordeling en bevoegdheden en bepaal de gevolgen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000074."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000177",
+      "subject_id": "HOB-000056",
+      "predicate": "related_to",
+      "object_id": "SK-000089",
+      "rationale": "Registratie achteraf bij een al gebruikte uitkomst: Controleer het moment van gebruik, feitelijke correctiemogelijkheden en een concreet herstelpad.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000089."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000178",
+      "subject_id": "HOB-000057",
+      "predicate": "related_to",
+      "object_id": "SK-000076",
+      "rationale": "Steekproefsgewijze inspectie van interacties: Leg selectiegrond, beoordelingshandeling, uitkomst en dekking vast; onderzoek relevante gemiste gevallen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000076."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000179",
+      "subject_id": "HOB-000058",
+      "predicate": "related_to",
+      "object_id": "SK-000075",
+      "rationale": "Doorverwijzing naar mens bij een vastgesteld criterium: Volg één melding van criterium naar ontvangst, afweging en feitelijke actie vóór eventuele gevolgen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000075."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000180",
+      "subject_id": "HOB-000059",
+      "predicate": "related_to",
+      "object_id": "MS-000067",
+      "rationale": "Docentdashboard en meldingen beschikbaar: Onderzoek een concrete melding, interpretatie, beslissing en mogelijkheid tot corrigeren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000067."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000181",
+      "subject_id": "HOB-000060",
+      "predicate": "related_to",
+      "object_id": "WF-000092",
+      "rationale": "Voorstel vóór menselijke beslissing aanpassen of goedkeuren: Vergelijk broninformatie, voorstel, eigen afweging en definitief besluit in een concrete casus.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_DBc5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000092."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000182",
+      "subject_id": "HOB-000062",
+      "predicate": "related_to",
+      "object_id": "SK-000106",
+      "rationale": "Uitvoer handmatig overbrengen: Vergelijk het oorspronkelijke resultaat en de geïmporteerde versie op volledigheid, bron en betekenis.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_T1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000106."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000183",
+      "subject_id": "HOB-000063",
+      "predicate": "related_to",
+      "object_id": "SK-000105",
+      "rationale": "Gedocumenteerde gegevensuitwisseling: Vergelijk verzonden en ontvangen velden, toegangsvoorwaarden en foutafhandeling in een concrete transactie.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_T2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000105."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000184",
+      "subject_id": "HOB-000064",
+      "predicate": "related_to",
+      "object_id": "SK-000105",
+      "rationale": "Contextgegevens in een digitale leeromgeving: Controleer welke bronvelden relevant waren, hun actualiteit, toegangsgrens en invloed op de taak.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_T3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000105."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000185",
+      "subject_id": "HOB-000066",
+      "predicate": "related_to",
+      "object_id": "SK-000106",
+      "rationale": "Herleidbare rolverdeling tussen digitale toepassingen: Vergelijk de beschreven rollen met een uitgevoerde taak, toegangsrechten en mogelijke afwijkingen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_T5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000106."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000186",
+      "subject_id": "HOB-000067",
+      "predicate": "related_to",
+      "object_id": "MS-000082",
+      "rationale": "Eindantwoord zonder zichtbare leeraanwijzing: Bepaal welk deel voor het leerdoel eigen moet zijn en controleer of dit nog wordt uitgevoerd.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000082."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000187",
+      "subject_id": "HOB-000068",
+      "predicate": "related_to",
+      "object_id": "MS-000029",
+      "rationale": "Feitelijke informatie op verzoek: Controleer de feitelijke inhoud en bepaal of de leerling die moest ophalen of gebruiken.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000029."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000188",
+      "subject_id": "HOB-000069",
+      "predicate": "related_to",
+      "object_id": "SK-000100",
+      "rationale": "Bewerkte informatie als hulp: Vergelijk bron en bewerking op betekenis en vraag een eigen relevante verwerking indien dat het doel is.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000100."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000189",
+      "subject_id": "HOB-000070",
+      "predicate": "related_to",
+      "object_id": "WF-000100",
+      "rationale": "Stapsgewijze begeleiding met controlepunten: Verwijder gericht één dragende aanwijzing en observeer een gelijkwaardige nieuwe poging.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000100."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000190",
+      "subject_id": "HOB-000071",
+      "predicate": "related_to",
+      "object_id": "MS-000085",
+      "rationale": "Een vraag of kleine hint in plaats van de oplossing: Controleer welke inhoud de aanwijzing al levert en wat de leerling zelf aan de uitkomst toevoegt.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000085."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000191",
+      "subject_id": "HOB-000072",
+      "predicate": "related_to",
+      "object_id": "MS-000088",
+      "rationale": "Hulpniveau gewijzigd op grond van uitvoering: Controleer de respons die aanleiding gaf tot de wijziging en test de volgende eigen uitvoering.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VC5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000088."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000192",
+      "subject_id": "HOB-000073",
+      "predicate": "related_to",
+      "object_id": "MS-000044",
+      "rationale": "Geen aangeboden procesvragen bij de taak: Vraag de leerling doel, volgende stap en een controlepunt te benoemen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000044."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000193",
+      "subject_id": "HOB-000074",
+      "predicate": "related_to",
+      "object_id": "MS-000053",
+      "rationale": "Incidentele reflectievraag: Vraag welke concrete keuze door het antwoord verandert en laat die keuze uitvoeren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000053."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000194",
+      "subject_id": "HOB-000075",
+      "predicate": "related_to",
+      "object_id": "WF-000074",
+      "rationale": "Terugkerende controlemomenten: Vergelijk één eigen inschatting vóór externe beoordeling met de daaropvolgende actie.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000074."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000195",
+      "subject_id": "HOB-000076",
+      "predicate": "related_to",
+      "object_id": "MS-000054",
+      "rationale": "Ondersteunde planning, uitvoering en terugblik: Leg voor een concrete keuze vast wie het doel stelde, de voortgang controleerde en de aanpak wijzigde.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000054."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000196",
+      "subject_id": "HOB-000077",
+      "predicate": "related_to",
+      "object_id": "MS-000050",
+      "rationale": "Vragen die eigen regulatiebesluit uitlokken: Laat de leerling eerst zonder suggestie een beslissing verantwoorden en de vervolgstap uitvoeren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000050."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000197",
+      "subject_id": "HOB-000078",
+      "predicate": "related_to",
+      "object_id": "MS-000051",
+      "rationale": "Aangepaste procesvragen met eigen keuzes: Onderzoek de grond voor de aangepaste vraag en vergelijk de volgende eigen keuze met het leerdoel.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VM5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000051."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000198",
+      "subject_id": "HOB-000079",
+      "predicate": "related_to",
+      "object_id": "HA-000072",
+      "rationale": "Individuele taak in een ééngebruikersomgeving: Controleer het taakdoel en eventuele andere betrokkenen voordat een sociaal oordeel wordt gegeven.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record HA-000072."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000199",
+      "subject_id": "HOB-000080",
+      "predicate": "related_to",
+      "object_id": "SK-000024",
+      "rationale": "Communicatiemogelijkheid met klasgenoten: Observeer of een concrete gedeelde bijdrage leidt tot een relevante vraag, reactie of beslissing.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000024."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000200",
+      "subject_id": "HOB-000081",
+      "predicate": "related_to",
+      "object_id": "SIG-000011",
+      "rationale": "Opdracht vraagt om bijdragen van meerdere leerlingen: Observeer het gezamenlijke beslismoment en vraag afzonderlijk welke bijdrage ieder leverde.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000011."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000201",
+      "subject_id": "HOB-000082",
+      "predicate": "related_to",
+      "object_id": "SIG-000012",
+      "rationale": "Gedeeld materiaal en zichtbare bijdragen: Vergelijk wijzigingen en gesprek met het gedeelde doel en laat leden de integratie verklaren.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000012."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000202",
+      "subject_id": "HOB-000083",
+      "predicate": "related_to",
+      "object_id": "SIG-000019",
+      "rationale": "Gezamenlijke planning en voortgangscontrole: Vraag welke afspraak door welk lid is voorgesteld en hoe de groep een aanpassing koos.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000019."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000203",
+      "subject_id": "HOB-000084",
+      "predicate": "related_to",
+      "object_id": "WF-000013",
+      "rationale": "Wisselen tussen individuele en gezamenlijke uitvoering: Onderzoek welke handeling in elke vorm eigen of gezamenlijk is en of de overgang inhoudelijk passend was.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VS5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000013."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000204",
+      "subject_id": "HOB-000085",
+      "predicate": "related_to",
+      "object_id": "SK-000078",
+      "rationale": "Zakelijke inhoudelijke reactie: Vraag wat de leerling in deze situatie nodig had en observeer het verdere taakverloop.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000078."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000205",
+      "subject_id": "HOB-000086",
+      "predicate": "related_to",
+      "object_id": "SK-000079",
+      "rationale": "Bevestiging van concrete inspanning: Vraag welke concrete poging is bedoeld en of de leerling de relevante stap kan voortzetten.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000079."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000206",
+      "subject_id": "HOB-000087",
+      "predicate": "related_to",
+      "object_id": "SK-000081",
+      "rationale": "Bemoedigende taal gericht op keuze en volhouden: Vraag hoe de leerling de uitnodiging opvatte en welke eigen vervolgstap is gekozen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000081."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000207",
+      "subject_id": "HOB-000088",
+      "predicate": "related_to",
+      "object_id": "MS-000072",
+      "rationale": "Andere hulp na een geuite moeilijkheid: Vraag de leerling welke moeilijkheid speelde en controleer of de nieuwe hulp daarop aansluit.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000072."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000208",
+      "subject_id": "HOB-000089",
+      "predicate": "related_to",
+      "object_id": "MS-000052",
+      "rationale": "Omgang met taakspanning oefenen: Bespreek welke aanpak de leerling koos, wat veranderde in taakuitvoering en welke steun nog nodig is.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000052."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000209",
+      "subject_id": "HOB-000090",
+      "predicate": "related_to",
+      "object_id": "MS-000074",
+      "rationale": "Aanpassing van toon, tempo of stijl na expliciete feedback: Vraag naar het eigen leerlingperspectief en controleer de feitelijke wijziging en het vervolg.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_VA5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000074."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000210",
+      "subject_id": "HOB-000091",
+      "predicate": "related_to",
+      "object_id": "SIG-000009",
+      "rationale": "Technische hulp zonder vakinhoud: Bepaal welke kennis of handeling de taak vraagt en welke bijdrage feitelijk is geleverd.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SIG-000009."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000211",
+      "subject_id": "HOB-000092",
+      "predicate": "related_to",
+      "object_id": "SK-000099",
+      "rationale": "Feitelijke beweringen aangeboden: Controleer een relevante bewering tegen een passende bron en toets eigen gebruik of ophalen indien relevant.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000099."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000212",
+      "subject_id": "HOB-000093",
+      "predicate": "related_to",
+      "object_id": "MS-000030",
+      "rationale": "Procedure of werkwijze aangeboden: Laat de procedure op een passend nieuw geval uitvoeren en controleer de geldigheidsvoorwaarden.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000030."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000213",
+      "subject_id": "HOB-000094",
+      "predicate": "related_to",
+      "object_id": "SK-000008",
+      "rationale": "Relaties tussen begrippen weergegeven: Controleer de relatie inhoudelijk en laat de leerling een eigen voorbeeld of tegenvoorbeeld geven.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000008."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000214",
+      "subject_id": "HOB-000095",
+      "predicate": "related_to",
+      "object_id": "MS-000043",
+      "rationale": "Informatie over aanpak van het eigen leren: Vraag waarom de strategie bij het doel past en laat de leerling de voortgang zelf beoordelen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000043."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000215",
+      "subject_id": "HOB-000096",
+      "predicate": "related_to",
+      "object_id": "FIX-000001",
+      "rationale": "Verschillende soorten informatie bij verschillende leervragen: Vergelijk de gestelde vraag, beoogde handeling en aangeboden inhoud voor meerdere gevallen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_K5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record FIX-000001."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000216",
+      "subject_id": "HOB-000097",
+      "predicate": "related_to",
+      "object_id": "SK-000106",
+      "rationale": "Geen relevante inspectie-informatie bij een uitkomst: Vraag welk controleerbaar gegeven voor de specifieke bewering of beslissing nodig is en probeer dat te verkrijgen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000106."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000217",
+      "subject_id": "HOB-000098",
+      "predicate": "related_to",
+      "object_id": "SK-000098",
+      "rationale": "Toelichting achteraf op een uitkomst: Vergelijk de toelichting met beschikbare oorspronkelijke gegevens, toolresultaten en een onafhankelijke controle.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000098."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000218",
+      "subject_id": "HOB-000099",
+      "predicate": "related_to",
+      "object_id": "INS-000006",
+      "rationale": "Zichtbare stapmarkeringen in de uitvoer: Controleer een dragende stap onafhankelijk en vergelijk die met de feitelijke gegevens.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record INS-000006."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000219",
+      "subject_id": "HOB-000100",
+      "predicate": "related_to",
+      "object_id": "SK-000106",
+      "rationale": "Uitgevoerde handelingen met een controleerbare registratie: Vergelijk geregistreerde toolresultaten en einduitvoer met de feitelijke bron of toestandswijziging.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000106."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000220",
+      "subject_id": "HOB-000101",
+      "predicate": "related_to",
+      "object_id": "SK-000117",
+      "rationale": "Gerichte inspectievraag over een specifieke stap: Vraag naar de primaire gegevens of voer de betreffende berekening onafhankelijk uit.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000117."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000221",
+      "subject_id": "HOB-000102",
+      "predicate": "related_to",
+      "object_id": "SK-000089",
+      "rationale": "Correctie leidt aantoonbaar tot heroverweging: Vergelijk vóór- en natoestand, gevolg van de correctie en mogelijkheid om een onjuiste actie te stoppen.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_X5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000089."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000222",
+      "subject_id": "HOB-000103",
+      "predicate": "related_to",
+      "object_id": "SK-000104",
+      "rationale": "Vergelijkbare antwoordvorm bij uiteenlopende taken: Vergelijk inhoudelijke eisen en geldigheid van antwoorden met een passend criterium, niet alleen lengte.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad0, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000104."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000223",
+      "subject_id": "HOB-000104",
+      "predicate": "related_to",
+      "object_id": "SK-000097",
+      "rationale": "Gebruiker kiest een uitvoerings- of uitlegmodus: Vergelijk de uitkomsten van de modi bij dezelfde taak op het relevante inhoudelijke criterium.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad1, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000097."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000224",
+      "subject_id": "HOB-000105",
+      "predicate": "related_to",
+      "object_id": "WF-000051",
+      "rationale": "Reactie varieert bij verschillende vraagcomplexiteit: Vergelijk vooraf bepaalde taakvereisten en feitelijke antwoordkwaliteit op meerdere varianten.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad2, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record WF-000051."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000225",
+      "subject_id": "HOB-000106",
+      "predicate": "related_to",
+      "object_id": "SK-000111",
+      "rationale": "Reactie varieert met expliciete leercontext: Controleer welke contextinformatie de wijziging verklaart en of de steun bij de beoogde eigen handeling past.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad3, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record SK-000111."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000226",
+      "subject_id": "HOB-000107",
+      "predicate": "related_to",
+      "object_id": "MS-000063",
+      "rationale": "Ondersteuning verandert na individuele uitvoering: Controleer de gebruikte leerlinginformatie, mogelijke alternatieve verklaringen en nieuwe uitvoering.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad4, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000063."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000227",
+      "subject_id": "HOB-000108",
+      "predicate": "related_to",
+      "object_id": "MS-000084",
+      "rationale": "Minder inhoudelijke hulp ondanks beschikbare volledige oplossing: Vergelijk de hulpgrens met het doel en onderzoek of de leerling de stap kan uitvoeren of gerichte uitleg nodig heeft.",
+      "conditions": "De verwante handeling, activiteit of het signaal is relevant voor de concrete taak; deze koppeling is geen automatische diagnose, toewijzing of bewijs van effect.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Inhoudelijke vergelijking van MD_Ad5, de afzonderlijke uitvoerders, de beschreven vervolgcontrole en het geregistreerde record MS-000084."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000228",
+      "subject_id": "HRP-000001",
+      "predicate": "targets_action",
+      "object_id": "SK-000067",
+      "rationale": "Het patroon organiseert gericht herstel van de ontbrekende deelhandeling en koppelt de nieuwe uitvoering terug aan het grotere handelen.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000229",
+      "subject_id": "HRP-000001",
+      "predicate": "related_to",
+      "object_id": "MS-000060",
+      "rationale": "Het lokaliseren van het eerste betekenisvolle tekort levert informatie om het te herstellen onderdeel te kiezen.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000230",
+      "subject_id": "HRP-000001",
+      "predicate": "related_to",
+      "object_id": "MS-000091",
+      "rationale": "Bij overname kan de relevante deelhandeling worden teruggegeven; de herstelroute controleert ook de grotere uitvoering.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000231",
+      "subject_id": "HRP-000001",
+      "predicate": "related_to",
+      "object_id": "FIX-000004",
+      "rationale": "Beide richten zich op een uitvoeringsstap; dit patroon legt nadruk op de relatie met een grotere handeling na geïsoleerd herstel.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000232",
+      "subject_id": "HRP-000002",
+      "predicate": "targets_action",
+      "object_id": "MS-000069",
+      "rationale": "De interventie begint met herstel van direct contact waarin de leerling eigen betekenis kan uiten.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000233",
+      "subject_id": "HRP-000002",
+      "predicate": "targets_action",
+      "object_id": "MS-000072",
+      "rationale": "De neutrale terugvraag toetst de interpretatie rechtstreeks bij de leerling.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000234",
+      "subject_id": "HRP-000002",
+      "predicate": "targets_action",
+      "object_id": "MS-000081",
+      "rationale": "Vervolgonderzoek betreft verandering in relevante deelname na de pedagogische reactie.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000235",
+      "subject_id": "HRP-000002",
+      "predicate": "related_to",
+      "object_id": "WF-000093",
+      "rationale": "De werkvorm ondersteunt het specifieke onderdeel interpretatiecontrole; deze interventie omvat ook contactherstel en een vervolgafweging.",
+      "conditions": "Alleen bij een relevante afgebakende doelhandeling of pedagogische behoefte; toepassing blijft afhankelijk van beschikbare informatie.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, automatische classificatie of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van bronpatroon, concrete uitvoering en doel van het bestaande record."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
     }
   ]
 }

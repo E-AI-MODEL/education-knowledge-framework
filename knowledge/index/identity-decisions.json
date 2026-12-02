@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 7,
+  "revision": 8,
   "as_of": "2026-12-02",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -48,6 +48,10 @@
     {
       "artifact_id": "ART-000650",
       "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    },
+    {
+      "artifact_id": "ART-000659",
+      "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
     }
   ],
   "comparisons": [
@@ -2830,6 +2834,296 @@
         "MS-000093"
       ],
       "basis": "De operatie teruggeven, opnieuw uitvoeren onder passende hulpgrenzen en oefening van herinstructie onderscheiden. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000230",
+      "label": "Gebruik en plaats van ondersteuning",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000001",
+        "HOB-000002",
+        "HOB-000003",
+        "HOB-000004",
+        "HOB-000005",
+        "HOB-000006"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond gebruik en plaats van ondersteuning. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000231",
+      "label": "Eigen uitvoering en taakverdeling",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000007",
+        "HOB-000008",
+        "HOB-000009",
+        "HOB-000010",
+        "HOB-000011",
+        "HOB-000012"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond eigen uitvoering en taakverdeling. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000232",
+      "label": "Regie over planning en voortgang",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000013",
+        "HOB-000014",
+        "HOB-000015",
+        "HOB-000016",
+        "HOB-000017",
+        "HOB-000018"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond regie over planning en voortgang. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000233",
+      "label": "Herkomst, onderbouwing en onzekerheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000019",
+        "HOB-000020",
+        "HOB-000021",
+        "HOB-000022",
+        "HOB-000023",
+        "HOB-000024"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond herkomst, onderbouwing en onzekerheid. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000234",
+      "label": "Verbinding tussen taken en toepassing",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000025",
+        "HOB-000026",
+        "HOB-000027",
+        "HOB-000028",
+        "HOB-000029",
+        "HOB-000030"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond verbinding tussen taken en toepassing. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000235",
+      "label": "Sociale inrichting van uitvoering",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000031",
+        "HOB-000032",
+        "HOB-000033",
+        "HOB-000034",
+        "HOB-000035",
+        "HOB-000036"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond sociale inrichting van uitvoering. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000236",
+      "label": "Representatie, behandeling en ervaren gevolgen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000037",
+        "HOB-000038",
+        "HOB-000039",
+        "HOB-000040",
+        "HOB-000041",
+        "HOB-000042"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond representatie, behandeling en ervaren gevolgen. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000237",
+      "label": "Initiatief en delegatie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000043",
+        "HOB-000044",
+        "HOB-000045",
+        "HOB-000046",
+        "HOB-000047",
+        "HOB-000048"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond initiatief en delegatie. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000238",
+      "label": "Toegankelijke uitleg en procesinformatie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000049",
+        "HOB-000050",
+        "HOB-000051",
+        "HOB-000052",
+        "HOB-000053",
+        "HOB-000054"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond toegankelijke uitleg en procesinformatie. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000239",
+      "label": "Menselijke betrokkenheid bij uitkomsten",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000055",
+        "HOB-000056",
+        "HOB-000057",
+        "HOB-000058",
+        "HOB-000059",
+        "HOB-000060"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond menselijke betrokkenheid bij uitkomsten. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000240",
+      "label": "Samenhang tussen digitale hulpmiddelen en gegevens",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000061",
+        "HOB-000062",
+        "HOB-000063",
+        "HOB-000064",
+        "HOB-000065",
+        "HOB-000066"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond samenhang tussen digitale hulpmiddelen en gegevens. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000241",
+      "label": "Inhoudelijke ondersteuning tijdens leren",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000067",
+        "HOB-000068",
+        "HOB-000069",
+        "HOB-000070",
+        "HOB-000071",
+        "HOB-000072"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond inhoudelijke ondersteuning tijdens leren. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000242",
+      "label": "Ondersteuning van zelfregulatie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000073",
+        "HOB-000074",
+        "HOB-000075",
+        "HOB-000076",
+        "HOB-000077",
+        "HOB-000078"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond ondersteuning van zelfregulatie. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000243",
+      "label": "Digitale ondersteuning van samenwerking",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000079",
+        "HOB-000080",
+        "HOB-000081",
+        "HOB-000082",
+        "HOB-000083",
+        "HOB-000084"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond digitale ondersteuning van samenwerking. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000244",
+      "label": "Ervaren steun en omgang met taakspanning",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000085",
+        "HOB-000086",
+        "HOB-000087",
+        "HOB-000088",
+        "HOB-000089",
+        "HOB-000090"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond ervaren steun en omgang met taakspanning. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000245",
+      "label": "Aard van aangeboden kennis en ondersteuning",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000091",
+        "HOB-000092",
+        "HOB-000093",
+        "HOB-000094",
+        "HOB-000095",
+        "HOB-000096"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond aard van aangeboden kennis en ondersteuning. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000246",
+      "label": "Procesverantwoording en corrigeerbaarheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000097",
+        "HOB-000098",
+        "HOB-000099",
+        "HOB-000100",
+        "HOB-000101",
+        "HOB-000102"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond procesverantwoording en corrigeerbaarheid. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000247",
+      "label": "Variatie van digitale ondersteuning",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HOB-000103",
+        "HOB-000104",
+        "HOB-000105",
+        "HOB-000106",
+        "HOB-000107",
+        "HOB-000108"
+      ],
+      "basis": "De records beschrijven verschillende mogelijke patronen rond variatie van digitale ondersteuning. De uitvoerders, zichtbare informatie en controlevragen verschillen per geval. Historische rubricvolgorde is geen ordening naar kwaliteit, identiteit, leerwinst of verplichte ontwikkelingsroute.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000248",
+      "label": "Herstel van een deelhandeling en terugverbinding",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HRP-000001"
+      ],
+      "basis": "Dit herstelpatroon bevat de terugverbinding van een geïsoleerd geoefende deelhandeling met de grotere uitvoering en de vervolgcontrole. Het onderscheidt zich van een los vaardigheidsrecord, een algemene werkvorm of alleen een stapreparatie.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000249",
+      "label": "Rechtstreeks leerlingcontact en pedagogische herafweging",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HRP-000002"
+      ],
+      "basis": "Deze interventie omvat zowel het herstellen van het directe contact als de daaropvolgende professionele keuze en controle. Zij is breder dan alleen de vaardigheid om een interpretatie te toetsen.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],
