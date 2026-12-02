@@ -7542,7 +7542,7 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "2c90f9780407fda5bbbde9e43fa106478d309f2b",
+      "publication_blob_sha": "3ed394a2a254e0b28b3d9250b4ced32ec28c9606",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
@@ -7674,8 +7674,8 @@
       "id": "ART-000633",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/didactic-responses-001/manifest.json",
-      "publication_blob_sha": "2af4d81cdc69c4ed922d81338c81e989f149d842",
-      "availability": "local_exact",
+      "publication_blob_sha": "26b24423e7a55cfb9f2e0bafdf325545f2cb13c2",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/didactic-responses-001/manifest.json",
         "blob_sha": "2af4d81cdc69c4ed922d81338c81e989f149d842",

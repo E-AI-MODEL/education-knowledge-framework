@@ -121,6 +121,19 @@ class WorkformSourceTests(unittest.TestCase):
                           "related_existing_variant": 1, "historical_instruction_route": 40})
         self.assertEqual(len({r["locator_id"] for r in rows}), 278)
 
+    def test_didactic_manifest_deliverables_match_registered_files(self):
+        manifest_path = REPO / self.arts["ART-000633"]["publication_path"]
+        manifest = catalog.load(manifest_path)
+        base = manifest_path.parent
+        registered = {str((REPO / self.arts[aid]["publication_path"]).relative_to(base))
+                      for aid in ("ART-000628", "ART-000629", "ART-000630",
+                                  "ART-000631", "ART-000632", "ART-000633", "ART-000634")}
+        deliverables = manifest["expected_deliverables"]
+        self.assertEqual(len(deliverables), len(set(deliverables)))
+        self.assertEqual(set(deliverables), registered)
+        for path in deliverables:
+            self.assertTrue((base / path).is_file(), path)
+
     def test_historical_fix_must_match_exact_instruction_and_target(self):
         aid = "ART-000631"
         doc = self.read_artifact(aid)

@@ -148,7 +148,10 @@
   "rights_status": "Eigen kandidaatuitwerkingen; brongebonden rechten en externe hergebruiklicentie afzonderlijk beoordelen.",
   "expected_deliverables": [
     "records.json",
-    "source-routes.json",
+    "signals/source-routes.json",
+    "instructions/source-routes.json",
+    "fixes/source-routes.json",
+    "observations/source-routes.json",
     "README.md",
     "manifest.json"
   ],
