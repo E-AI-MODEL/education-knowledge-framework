@@ -1,0 +1,1091 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000087",
+  "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+  "source_artifact_id": "ART-000538",
+  "scope": "Alle 64 geregistreerde vindplaatsen; bronvaardigheid, bronindeling en hergebruik afzonderlijk herkenbaar.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000643",
+      "blob_sha": "27b4f41a785a30613acf4e4a52ce5ad2c1c714d3"
+    },
+    {
+      "artifact_id": "ART-000635",
+      "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001567",
+      "source_id": "SRC-000087",
+      "selector": "L14",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000001",
+      "source_entry": {
+        "id": "LSF-ORIENT",
+        "label": "orientation_and_task_representation",
+        "description": "Understanding what the task, issue or learning situation requires before substantive execution begins."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Oriëntatie op taak en probleem' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001568",
+      "source_id": "SRC-000087",
+      "selector": "L17",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000002",
+      "source_entry": {
+        "id": "LSF-KNOW",
+        "label": "knowledge_building_and_understanding",
+        "description": "Selecting, connecting, explaining and reorganising information and concepts."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Kennis opbouwen en begrijpen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001569",
+      "source_id": "SRC-000087",
+      "selector": "L20",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000003",
+      "source_entry": {
+        "id": "LSF-REASON",
+        "label": "reasoning_and_problem_solving",
+        "description": "Analysing, inferring, arguing, evaluating, deciding and solving problems."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Redeneren en problemen oplossen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001570",
+      "source_id": "SRC-000087",
+      "selector": "L23",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000004",
+      "source_entry": {
+        "id": "LSF-CREATE",
+        "label": "creation_and_production",
+        "description": "Generating, selecting, designing, formulating, revising and producing ideas or products."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Ideeën en uitwerkingen ontwikkelen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001571",
+      "source_id": "SRC-000087",
+      "selector": "L26",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000005",
+      "source_entry": {
+        "id": "LSF-SELFREG",
+        "label": "self_regulation_and_metacognition",
+        "description": "Planning, monitoring, regulating and evaluating one's own learning and action."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Eigen leren en aanpak reguleren' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001572",
+      "source_id": "SRC-000087",
+      "selector": "L29",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000006",
+      "source_entry": {
+        "id": "LSF-SOCIAL",
+        "label": "social_learning_and_communication",
+        "description": "Learning and acting through interaction, feedback, explanation and collaboration."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Leren en handelen in interactie' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001573",
+      "source_id": "SRC-000087",
+      "selector": "L32",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000007",
+      "source_entry": {
+        "id": "LSF-RESEARCH",
+        "label": "inquiry_and_research",
+        "description": "Framing questions, gathering evidence, analysing data and drawing warranted conclusions."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Onderzoekend handelen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001574",
+      "source_id": "SRC-000087",
+      "selector": "L35",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000008",
+      "source_entry": {
+        "id": "LSF-EVIDENCE",
+        "label": "demonstration_retention_and_transfer",
+        "description": "Making capability visible beyond supported task completion."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Eigen uitvoering, behoud en toepassing zichtbaar maken' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001575",
+      "source_id": "SRC-000087",
+      "selector": "L40",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000001",
+      "source_entry": {
+        "id": "LSK-001",
+        "label": "interpret_task",
+        "description": "Determine what a task asks, what constraints apply and what successful completion requires.",
+        "family": "LSF-ORIENT",
+        "observable_examples": "[restate_task, identify_constraints, identify_expected_output]"
+      },
+      "basis": "De bronvaardigheid 'interpret_task' is als 'Een opdracht interpreteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001576",
+      "source_id": "SRC-000087",
+      "selector": "L45",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000002",
+      "source_entry": {
+        "id": "LSK-002",
+        "label": "activate_prior_knowledge",
+        "description": "Retrieve relevant prior knowledge before or during a new task.",
+        "family": "LSF-ORIENT",
+        "observable_examples": "[recall_relevant_concept, connect_prior_example, identify_known_and_unknown]"
+      },
+      "basis": "De bronvaardigheid 'activate_prior_knowledge' is als 'Relevante voorkennis activeren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001577",
+      "source_id": "SRC-000087",
+      "selector": "L50",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000003",
+      "source_entry": {
+        "id": "LSK-003",
+        "label": "define_problem",
+        "description": "State and delimit the problem before attempting a solution.",
+        "family": "LSF-ORIENT",
+        "observable_examples": "[state_problem, delimit_scope, separate_problem_from_symptom]"
+      },
+      "basis": "De bronvaardigheid 'define_problem' is als 'Een probleem vóór oplossing afbakenen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001578",
+      "source_id": "SRC-000087",
+      "selector": "L55",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000004",
+      "source_entry": {
+        "id": "LSK-004",
+        "label": "formulate_initial_question",
+        "description": "Formulate a question that directs inquiry or learning.",
+        "family": "LSF-ORIENT",
+        "observable_examples": "[ask_relevant_question, refine_question, distinguish_broad_from_answerable_question]"
+      },
+      "basis": "De bronvaardigheid 'formulate_initial_question' is als 'Een eerste onderzoeksvraag formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001579",
+      "source_id": "SRC-000087",
+      "selector": "L60",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000005",
+      "source_entry": {
+        "id": "LSK-005",
+        "label": "formulate_initial_hypothesis",
+        "description": "Propose a provisional explanation or expectation that can be examined further.",
+        "family": "LSF-ORIENT",
+        "observable_examples": "[state_expectation, connect_expectation_to_prior_knowledge, identify_uncertainty]"
+      },
+      "basis": "De bronvaardigheid 'formulate_initial_hypothesis' is als 'Een voorlopige hypothese formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001580",
+      "source_id": "SRC-000087",
+      "selector": "L66",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000074",
+      "source_entry": {
+        "id": "LSK-010",
+        "label": "select_relevant_information",
+        "description": "Distinguish information that materially contributes to the current task from information that does not.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[identify_relevant_detail, discard_irrelevant_detail, justify_selection]"
+      },
+      "basis": "De algemene handeling Selecteren omvat relevantie voor de vraag, het uitsluiten van niet-relevante informatie en een motiveerbare keuze; de bron voegt een leerlinggerichte formulering toe. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001581",
+      "source_id": "SRC-000087",
+      "selector": "L71",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000006",
+      "source_entry": {
+        "id": "LSK-011",
+        "label": "distinguish_main_and_secondary_information",
+        "description": "Separate central ideas from supporting or peripheral information.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[identify_main_idea, classify_supporting_detail, preserve_red_thread]"
+      },
+      "basis": "De bronvaardigheid 'distinguish_main_and_secondary_information' is als 'Hoofdzaken en bijzaken onderscheiden' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001582",
+      "source_id": "SRC-000087",
+      "selector": "L76",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000007",
+      "source_entry": {
+        "id": "LSK-012",
+        "label": "form_concept",
+        "description": "Build a meaningful representation of a concept from examples, explanations or evidence.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[define_in_own_words, identify_example_and_nonexample, distinguish_related_concepts]"
+      },
+      "basis": "De bronvaardigheid 'form_concept' is als 'Een begrip vormen uit voorbeelden' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001583",
+      "source_id": "SRC-000087",
+      "selector": "L81",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000008",
+      "source_entry": {
+        "id": "LSK-013",
+        "label": "connect_concepts",
+        "description": "Identify and explain meaningful relations among concepts or pieces of information.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[state_relation, explain_connection, build_concept_map]"
+      },
+      "basis": "De bronvaardigheid 'connect_concepts' is als 'Samenhang tussen begrippen verklaren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001584",
+      "source_id": "SRC-000087",
+      "selector": "L86",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000009",
+      "source_entry": {
+        "id": "LSK-014",
+        "label": "explain_in_own_words",
+        "description": "Reconstruct meaning without merely reproducing source wording.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[paraphrase_accurately, explain_example, answer_why_or_how]"
+      },
+      "basis": "De bronvaardigheid 'explain_in_own_words' is als 'In eigen woorden uitleggen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001585",
+      "source_id": "SRC-000087",
+      "selector": "L91",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000090",
+      "source_entry": {
+        "id": "LSK-015",
+        "label": "compare_and_contrast",
+        "description": "Identify relevant similarities and differences using explicit criteria.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[name_similarity, name_difference, use_comparison_criterion]"
+      },
+      "basis": "Vergelijken beschrijft overeenkomsten en verschillen langs gelijke criteria, met expliciete voorwaarden voor vergelijkbaarheid; de bron benoemt dezelfde operatie voor leerlingen. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001586",
+      "source_id": "SRC-000087",
+      "selector": "L96",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000078",
+      "source_entry": {
+        "id": "LSK-016",
+        "label": "apply_knowledge",
+        "description": "Use knowledge or a learned procedure in a task where it is relevant.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[choose_relevant_concept, execute_application, explain_fit]"
+      },
+      "basis": "Toepassen vraagt selectie van relevante kennis voor een situatie en uitvoering met uitleg van de passendheid; het bestaande record onderscheidt volgen van een voorbeeld van eigen keuze. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001587",
+      "source_id": "SRC-000087",
+      "selector": "L101",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000076",
+      "source_entry": {
+        "id": "LSK-017",
+        "label": "organise_information",
+        "description": "Restructure information into a form that makes relations, sequence or hierarchy visible.",
+        "family": "LSF-KNOW",
+        "observable_examples": "[categorise, sequence, summarise, map_relations]"
+      },
+      "basis": "Structureren omvat het reorganiseren van informatie zodat relaties en opbouw zichtbaar zijn; ordening, samenvatten en categoriseren zijn mogelijke afzonderlijke routes en blijven bronvoorbeelden. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001588",
+      "source_id": "SRC-000087",
+      "selector": "L107",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000005",
+      "source_entry": {
+        "id": "LSK-020",
+        "label": "analyse",
+        "description": "Decompose a question, object, text, situation or problem into relevant parts and relations.",
+        "family": "LSF-REASON",
+        "observable_examples": "[identify_components, identify_relation, distinguish_cause_from_symptom]"
+      },
+      "basis": "Analyseren beschrijft relevante onderdelen én hun onderlinge samenhang; de bron geeft het onderscheiden van oorzaak en symptoom als aanvullend voorbeeld, niet als verplichte stap. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001589",
+      "source_id": "SRC-000087",
+      "selector": "L112",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000003",
+      "source_entry": {
+        "id": "LSK-021",
+        "label": "infer",
+        "description": "Derive a warranted conclusion from available information.",
+        "family": "LSF-REASON",
+        "observable_examples": "[state_inference, identify_support, distinguish_inference_from_given_fact]"
+      },
+      "basis": "Afleiden omvat een gevolgtrekking op basis van informatie en expliciete aannames; het bestaande record houdt gegeven feiten en afgeleide uitkomsten gescheiden. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001590",
+      "source_id": "SRC-000087",
+      "selector": "L117",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000010",
+      "source_entry": {
+        "id": "LSK-022",
+        "label": "reason_causally",
+        "description": "Identify, test and explain relevant cause-effect relations.",
+        "family": "LSF-REASON",
+        "observable_examples": "[state_causal_link, distinguish_correlation, test_alternative_cause]"
+      },
+      "basis": "De bronvaardigheid 'reason_causally' is als 'Causaal redeneren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001591",
+      "source_id": "SRC-000087",
+      "selector": "L122",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000011",
+      "source_entry": {
+        "id": "LSK-023",
+        "label": "think_critically",
+        "description": "Examine claims, assumptions, evidence and alternatives before accepting a conclusion.",
+        "family": "LSF-REASON",
+        "observable_examples": "[question_assumption, test_claim, compare_perspectives, revise_judgement]"
+      },
+      "basis": "De bronvaardigheid 'think_critically' is als 'Een claim kritisch onderzoeken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001592",
+      "source_id": "SRC-000087",
+      "selector": "L127",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000059",
+      "source_entry": {
+        "id": "LSK-024",
+        "label": "solve_problem",
+        "description": "Define, analyse and address a problem through a reasoned solution process.",
+        "family": "LSF-REASON",
+        "observable_examples": "[generate_options, choose_strategy, test_solution, evaluate_result]"
+      },
+      "basis": "Oplossen beschrijft een werkbare route naar een niet direct gegeven uitkomst, selectie, beproeving en controle aan oorspronkelijke eisen; de bron beschrijft die vaardigheid vanuit de leerling. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001593",
+      "source_id": "SRC-000087",
+      "selector": "L132",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000007",
+      "source_entry": {
+        "id": "LSK-025",
+        "label": "argue",
+        "description": "Build, test, structure and justify a reasoned position.",
+        "family": "LSF-REASON",
+        "observable_examples": "[formulate_thesis, generate_argument, respond_to_counterargument, draw_conclusion]"
+      },
+      "basis": "Beargumenteren omvat een standpunt, samenhangende redenen en bewijs en reactie op relevante bezwaren; de bron noemt deze onderdelen als observeerbare voorbeelden. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001594",
+      "source_id": "SRC-000087",
+      "selector": "L138",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000010",
+      "source_entry": {
+        "id": "LSK-026",
+        "label": "evaluate",
+        "description": "Judge quality, validity, relevance or suitability using explicit or defensible criteria.",
+        "family": "LSF-REASON",
+        "observable_examples": "[state_criteria, compare_against_criteria, justify_judgement]"
+      },
+      "basis": "Beoordelen vraagt een kwaliteitsoordeel aan de hand van relevante criteria en een motiveerbare keuze; validiteit en bruikbaarheid zijn mogelijke criteriumsoorten. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001595",
+      "source_id": "SRC-000087",
+      "selector": "L143",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000013",
+      "source_entry": {
+        "id": "LSK-027",
+        "label": "decide",
+        "description": "Make and justify a choice among alternatives under the available conditions.",
+        "family": "LSF-REASON",
+        "observable_examples": "[identify_options, weigh_criteria, choose, justify_choice]"
+      },
+      "basis": "Beslissen omvat opties overwegen, een keuze vastleggen en gevolgen en redenen zichtbaar maken; de bron maakt keuzeverantwoording expliciet. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001596",
+      "source_id": "SRC-000087",
+      "selector": "L148",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000012",
+      "source_entry": {
+        "id": "LSK-028",
+        "label": "reason_ethically",
+        "description": "Recognise ethical dimensions, examine consequences and perspectives, and justify a value-sensitive judgement.",
+        "family": "LSF-REASON",
+        "observable_examples": "[identify_ethical_issue, compare_values, reason_about_consequences, justify_principle]"
+      },
+      "basis": "De bronvaardigheid 'reason_ethically' is als 'Ethisch redeneren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001597",
+      "source_id": "SRC-000087",
+      "selector": "L153",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000013",
+      "source_entry": {
+        "id": "LSK-029",
+        "label": "think_creatively",
+        "description": "Generate and develop multiple or novel possibilities while remaining responsive to the problem and constraints.",
+        "family": "LSF-REASON",
+        "observable_examples": "[generate_multiple_ideas, reframe_problem, combine_ideas, elaborate_option]"
+      },
+      "basis": "De bronvaardigheid 'think_creatively' is als 'Creatief oplossingen ontwikkelen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001598",
+      "source_id": "SRC-000087",
+      "selector": "L159",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000032",
+      "source_entry": {
+        "id": "LSK-030",
+        "label": "generate_ideas",
+        "description": "Produce candidate ideas, approaches or representations before selection.",
+        "family": "LSF-CREATE",
+        "observable_examples": "[produce_multiple_options, vary_approach, defer_premature_selection]"
+      },
+      "basis": "Genereren is het voortbrengen van verschillende mogelijke ideeën of oplossingen vóór selectie; de bron benadrukt uitstel van voortijdige beoordeling. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001599",
+      "source_id": "SRC-000087",
+      "selector": "L164",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000014",
+      "source_entry": {
+        "id": "LSK-031",
+        "label": "select_and_develop_idea",
+        "description": "Select an idea using relevant criteria and develop it beyond its initial form.",
+        "family": "LSF-CREATE",
+        "observable_examples": "[state_selection_criterion, choose_option, elaborate_selected_option]"
+      },
+      "basis": "De bronvaardigheid 'select_and_develop_idea' is als 'Een idee kiezen en verder ontwikkelen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001600",
+      "source_id": "SRC-000087",
+      "selector": "L169",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000055",
+      "source_entry": {
+        "id": "LSK-032",
+        "label": "design",
+        "description": "Construct a solution, product, model or plan that responds to goals and constraints.",
+        "family": "LSF-CREATE",
+        "observable_examples": "[identify_requirements, construct_design, test_against_requirements]"
+      },
+      "basis": "Ontwerpen omvat een oplossing uitwerken aan de hand van doel, eisen en beperkingen en een toets op het resultaat; de bron bevestigt die concrete handeling. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001601",
+      "source_id": "SRC-000087",
+      "selector": "L174",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000015",
+      "source_entry": {
+        "id": "LSK-033",
+        "label": "formulate",
+        "description": "Express an idea, explanation, argument or response in a form suited to purpose and audience.",
+        "family": "LSF-CREATE",
+        "observable_examples": "[choose_wording, organise_expression, adjust_to_audience]"
+      },
+      "basis": "De bronvaardigheid 'formulate' is als 'Een boodschap formuleren voor doel en publiek' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001602",
+      "source_id": "SRC-000087",
+      "selector": "L179",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000016",
+      "source_entry": {
+        "id": "LSK-034",
+        "label": "revise",
+        "description": "Improve a product or line of thought using evidence, criteria or feedback.",
+        "family": "LSF-CREATE",
+        "observable_examples": "[identify_weakness, make_targeted_change, explain_revision]"
+      },
+      "basis": "De bronvaardigheid 'revise' is als 'Een uitwerking reviseren op basis van informatie' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001603",
+      "source_id": "SRC-000087",
+      "selector": "L185",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000017",
+      "source_entry": {
+        "id": "LSK-040",
+        "label": "set_learning_goal",
+        "description": "Formulate what one intends to learn, improve or complete.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[state_goal, distinguish_learning_from_performance_goal, refine_goal]"
+      },
+      "basis": "De bronvaardigheid 'set_learning_goal' is als 'Een eigen leerdoel bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001604",
+      "source_id": "SRC-000087",
+      "selector": "L190",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000063",
+      "source_entry": {
+        "id": "LSK-041",
+        "label": "plan",
+        "description": "Determine steps, resources, timing and priorities before or during execution.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[sequence_steps, estimate_time, identify_resources, prioritise]"
+      },
+      "basis": "Plannen omvat doelen, stappen, middelen, tijd en controlemomenten; de bron maakt prioritering expliciet zonder een vaste volgorde te eisen. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001605",
+      "source_id": "SRC-000087",
+      "selector": "L195",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000018",
+      "source_entry": {
+        "id": "LSK-042",
+        "label": "choose_learning_strategy",
+        "description": "Select a learning approach suited to the task and intended learning.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[name_strategy, explain_fit, switch_strategy_when_needed]"
+      },
+      "basis": "De bronvaardigheid 'choose_learning_strategy' is als 'Een passende leerstrategie kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001606",
+      "source_id": "SRC-000087",
+      "selector": "L200",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000019",
+      "source_entry": {
+        "id": "LSK-043",
+        "label": "monitor_understanding",
+        "description": "Check during learning or task performance whether understanding and progress remain adequate.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[self_question, detect_confusion, compare_progress_to_goal]"
+      },
+      "basis": "De bronvaardigheid 'monitor_understanding' is als 'Eigen begrip tijdens het leren controleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001607",
+      "source_id": "SRC-000087",
+      "selector": "L205",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000020",
+      "source_entry": {
+        "id": "LSK-044",
+        "label": "recognise_impasse",
+        "description": "Detect that current understanding or strategy is insufficient.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[name_where_stuck, distinguish_knowledge_gap_from_execution_error, request_targeted_help]"
+      },
+      "basis": "De bronvaardigheid 'recognise_impasse' is als 'Een eigen vastlooppunt herkennen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001608",
+      "source_id": "SRC-000087",
+      "selector": "L210",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000021",
+      "source_entry": {
+        "id": "LSK-045",
+        "label": "seek_help",
+        "description": "Formulate and direct a useful help request without unnecessarily outsourcing the target action.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[state_problem, ask_targeted_question, use_help_then_resume]"
+      },
+      "basis": "De bronvaardigheid 'seek_help' is als 'Gericht hulp vragen en het werk hervatten' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001609",
+      "source_id": "SRC-000087",
+      "selector": "L215",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000022",
+      "source_entry": {
+        "id": "LSK-046",
+        "label": "regulate_effort_and_attention",
+        "description": "Sustain or redirect effort and attention in relation to the task and goal.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[resume_after_distraction, persist, change_environment]"
+      },
+      "basis": "De bronvaardigheid 'regulate_effort_and_attention' is als 'Inspanning en aandacht doelgericht reguleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001610",
+      "source_id": "SRC-000087",
+      "selector": "L220",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000023",
+      "source_entry": {
+        "id": "LSK-047",
+        "label": "evaluate_own_performance",
+        "description": "Judge one's own result and process using relevant evidence and criteria.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[identify_strength, identify_error, compare_to_goal, propose_next_step]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_own_performance' is als 'Eigen resultaat en aanpak beoordelen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001611",
+      "source_id": "SRC-000087",
+      "selector": "L225",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000069",
+      "source_entry": {
+        "id": "LSK-048",
+        "label": "reflect_on_process",
+        "description": "Reconstruct and examine one's approach, decisions, difficulties and changes.",
+        "family": "LSF-SELFREG",
+        "observable_examples": "[name_difficult_step, explain_change, identify_future_adjustment]"
+      },
+      "basis": "Reflecteren onderzoekt een concrete eigen aanpak, gekozen route en redenen voor een toekomstige wijziging; de bron beschrijft dezelfde activiteit. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001612",
+      "source_id": "SRC-000087",
+      "selector": "L231",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000024",
+      "source_entry": {
+        "id": "LSK-050",
+        "label": "listen_and_interpret",
+        "description": "Attend to another person's contribution and construct an accurate understanding before responding.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[paraphrase_other, ask_clarifying_question, respond_to_actual_point]"
+      },
+      "basis": "De bronvaardigheid 'listen_and_interpret' is als 'Luisteren en de bijdrage van een ander interpreteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001613",
+      "source_id": "SRC-000087",
+      "selector": "L236",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000025",
+      "source_entry": {
+        "id": "LSK-051",
+        "label": "explain_to_other",
+        "description": "Make one's understanding or reasoning accessible to another person.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[adapt_explanation, provide_example, respond_to_question]"
+      },
+      "basis": "De bronvaardigheid 'explain_to_other' is als 'Een uitleg aanpassen aan een ander' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001614",
+      "source_id": "SRC-000087",
+      "selector": "L241",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000026",
+      "source_entry": {
+        "id": "LSK-052",
+        "label": "give_feedback",
+        "description": "Provide relevant, usable feedback tied to a goal, criterion or observed work.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[identify_specific_point, connect_to_criterion, suggest_next_step]"
+      },
+      "basis": "De bronvaardigheid 'give_feedback' is als 'Bruikbare feedback aan een ander geven' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001615",
+      "source_id": "SRC-000087",
+      "selector": "L246",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000027",
+      "source_entry": {
+        "id": "LSK-053",
+        "label": "process_feedback",
+        "description": "Interpret feedback, decide what is useful and revise action or product accordingly.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[restate_feedback, accept_or_reject_with_reason, implement_change]"
+      },
+      "basis": "De bronvaardigheid 'process_feedback' is als 'Feedback afwegen en zelf verwerken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001616",
+      "source_id": "SRC-000087",
+      "selector": "L251",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000072",
+      "source_entry": {
+        "id": "LSK-054",
+        "label": "collaborate",
+        "description": "Coordinate goals, roles, contributions and responsibility with others.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[agree_roles, contribute, coordinate, address_problem]"
+      },
+      "basis": "Samenwerken omvat afstemmen van gezamenlijke doelen, rollen en eigen bijdragen; het bestaande record voorkomt gelijkstelling van groepsproduct en individuele uitvoering. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001617",
+      "source_id": "SRC-000087",
+      "selector": "L256",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000028",
+      "source_entry": {
+        "id": "LSK-055",
+        "label": "perspective_taking",
+        "description": "Represent another perspective sufficiently accurately to reason with or about it.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[state_other_view, distinguish_from_own_view, use_other_view_in_judgement]"
+      },
+      "basis": "De bronvaardigheid 'perspective_taking' is als 'Een ander perspectief onderzoeken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001618",
+      "source_id": "SRC-000087",
+      "selector": "L261",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000051",
+      "source_entry": {
+        "id": "LSK-056",
+        "label": "negotiate_and_reach_joint_decision",
+        "description": "Compare interests or positions and work toward a defensible shared decision.",
+        "family": "LSF-SOCIAL",
+        "observable_examples": "[state_interest, compare_options, make_tradeoff, document_joint_choice]"
+      },
+      "basis": "Onderhandelen beschrijft verschillende belangen expliciet maken, bespreken en via afweging een werkbare afspraak vormen; de bron benadrukt documentatie van de gezamenlijke keuze. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001619",
+      "source_id": "SRC-000087",
+      "selector": "L267",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000029",
+      "source_entry": {
+        "id": "LSK-060",
+        "label": "formulate_research_question",
+        "description": "Formulate a sufficiently clear and investigable question for the intended inquiry.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[define_scope, identify_variables_or_focus, test_feasibility]"
+      },
+      "basis": "De bronvaardigheid 'formulate_research_question' is als 'Een onderzoeksvraag toetsbaar formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001620",
+      "source_id": "SRC-000087",
+      "selector": "L272",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000103",
+      "source_entry": {
+        "id": "LSK-061",
+        "label": "search_for_information",
+        "description": "Search purposefully and iteratively for information relevant to a question.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[choose_search_terms, vary_search_strategy, document_source_path]"
+      },
+      "basis": "Zoeken omvat een concrete vraag, geschikte zoekruimte en selectiecriteria en vastlegging van zoektermen; iteratieve zoekaanpassing blijft als bronvoorbeeld beschikbaar. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001621",
+      "source_id": "SRC-000087",
+      "selector": "L277",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000030",
+      "source_entry": {
+        "id": "LSK-062",
+        "label": "evaluate_source",
+        "description": "Judge source relevance, reliability, context and suitability for the claim or question at hand.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[identify_source_type, check_origin, compare_sources, justify_use]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_source' is als 'Een bron beoordelen voor een specifieke claim' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001622",
+      "source_id": "SRC-000087",
+      "selector": "L282",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000031",
+      "source_entry": {
+        "id": "LSK-063",
+        "label": "choose_method",
+        "description": "Select and justify an inquiry or research method suited to the question and constraints.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[compare_methods, justify_fit, identify_limitation]"
+      },
+      "basis": "De bronvaardigheid 'choose_method' is als 'Een onderzoeksmethode kiezen en verantwoorden' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001623",
+      "source_id": "SRC-000087",
+      "selector": "L287",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000095",
+      "source_entry": {
+        "id": "LSK-064",
+        "label": "collect_data_or_evidence",
+        "description": "Gather relevant data or evidence systematically enough for the intended inquiry.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[follow_collection_plan, record_data, maintain_traceability]"
+      },
+      "basis": "Verzamelen omvat systematisch bijeenbrengen van relevante gegevens met herleidbare tijdstippen, eenheden en locaties; de bron legt nadruk op het volgen van een verzamelplan. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001624",
+      "source_id": "SRC-000087",
+      "selector": "L292",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000032",
+      "source_entry": {
+        "id": "LSK-065",
+        "label": "analyse_data_or_evidence",
+        "description": "Examine collected information to identify patterns, relations, differences or findings.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[organise_data, identify_pattern, compare_results, connect_to_question]"
+      },
+      "basis": "De bronvaardigheid 'analyse_data_or_evidence' is als 'Verzamelde gegevens analyseren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001625",
+      "source_id": "SRC-000087",
+      "selector": "L297",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000033",
+      "source_entry": {
+        "id": "LSK-066",
+        "label": "draw_research_conclusion",
+        "description": "Formulate a conclusion warranted by the collected evidence and bounded by the method.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[answer_question, link_to_evidence, state_limitation]"
+      },
+      "basis": "De bronvaardigheid 'draw_research_conclusion' is als 'Een onderzoeksconclusie begrenzen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001626",
+      "source_id": "SRC-000087",
+      "selector": "L302",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000034",
+      "source_entry": {
+        "id": "LSK-067",
+        "label": "evaluate_inquiry",
+        "description": "Examine strengths, limitations, errors and possible improvements in an inquiry process.",
+        "family": "LSF-RESEARCH",
+        "observable_examples": "[identify_limitation, assess_method, propose_follow_up]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_inquiry' is als 'Een onderzoek en zijn beperkingen evalueren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001627",
+      "source_id": "SRC-000087",
+      "selector": "L308",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000035",
+      "source_entry": {
+        "id": "LSK-070",
+        "label": "explain_own_reasoning",
+        "description": "Make the reasoning behind a human response or decision visible without relying on an AI-generated explanation.",
+        "family": "LSF-EVIDENCE",
+        "observable_examples": "[reconstruct_steps, justify_choice, answer_probe]"
+      },
+      "basis": "De bronvaardigheid 'explain_own_reasoning' is als 'De eigen redenering reconstrueren en toelichten' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001628",
+      "source_id": "SRC-000087",
+      "selector": "L313",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000036",
+      "source_entry": {
+        "id": "LSK-071",
+        "label": "independently_reperform",
+        "description": "Perform the relevant action again with support reduced to the level required by the claim.",
+        "family": "LSF-EVIDENCE",
+        "observable_examples": "[fresh_attempt, no_answer_access, complete_target_action]"
+      },
+      "basis": "De bronvaardigheid 'independently_reperform' is als 'Een doelhandeling opnieuw uitvoeren met afgesproken hulpgrens' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001629",
+      "source_id": "SRC-000087",
+      "selector": "L318",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000037",
+      "source_entry": {
+        "id": "LSK-072",
+        "label": "demonstrate_retention",
+        "description": "Reperform the relevant action after a meaningful delay.",
+        "family": "LSF-EVIDENCE",
+        "observable_examples": "[delayed_attempt, reconstruct_without_prior_output, maintain_quality]"
+      },
+      "basis": "De bronvaardigheid 'demonstrate_retention' is als 'Een eerder geoefende handeling na een interval uitvoeren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001630",
+      "source_id": "SRC-000087",
+      "selector": "L323",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000038",
+      "source_entry": {
+        "id": "LSK-073",
+        "label": "demonstrate_transfer",
+        "description": "Perform the relevant action in a meaningfully different context, task or representation.",
+        "family": "LSF-EVIDENCE",
+        "observable_examples": "[new_context, preserve_underlying_operation, explain_adaptation]"
+      },
+      "basis": "De bronvaardigheid 'demonstrate_transfer' is als 'Een vaardigheid in gewijzigde omstandigheden toepassen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    }
+  ]
+}

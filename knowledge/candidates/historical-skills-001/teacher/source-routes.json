@@ -1,0 +1,1108 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000088",
+  "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+  "source_artifact_id": "ART-000539",
+  "scope": "Alle 65 geregistreerde vindplaatsen; bronvaardigheid, bronindeling en hergebruik afzonderlijk herkenbaar.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000643",
+      "blob_sha": "27b4f41a785a30613acf4e4a52ce5ad2c1c714d3"
+    },
+    {
+      "artifact_id": "ART-000635",
+      "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001631",
+      "source_id": "SRC-000088",
+      "selector": "L14",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000009",
+      "source_entry": {
+        "id": "TSF-DESIGN",
+        "label": "educational_design",
+        "description": "Designing goals, tasks, support, sequences and learning conditions."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Onderwijs ontwerpen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001632",
+      "source_id": "SRC-000088",
+      "selector": "L17",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000010",
+      "source_entry": {
+        "id": "TSF-INSTRUCT",
+        "label": "instruction_and_modelling",
+        "description": "Making knowledge, strategies and processes accessible through explanation, modelling and examples."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Instrueren en voordoen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001633",
+      "source_id": "SRC-000088",
+      "selector": "L20",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000011",
+      "source_entry": {
+        "id": "TSF-DIAG",
+        "label": "observation_and_diagnosis",
+        "description": "Gathering and interpreting information about learner understanding, performance and needs."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Observeren en diagnosticeren' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001634",
+      "source_id": "SRC-000088",
+      "selector": "L23",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000012",
+      "source_entry": {
+        "id": "TSF-GUIDE",
+        "label": "guidance_feedback_and_remediation",
+        "description": "Selecting and adjusting questions, feedback, scaffolds and corrective action."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Begeleiden, feedback en herstel' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001635",
+      "source_id": "SRC-000088",
+      "selector": "L26",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000013",
+      "source_entry": {
+        "id": "TSF-ASSESS",
+        "label": "assessment_and_professional_decision",
+        "description": "Weighing evidence and making accountable judgements or decisions."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Beoordelen en professioneel beslissen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001636",
+      "source_id": "SRC-000088",
+      "selector": "L29",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000014",
+      "source_entry": {
+        "id": "TSF-PED",
+        "label": "pedagogical_and_relational_action",
+        "description": "Acting responsively in relation to learner wellbeing, autonomy, safety, trust and context."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Pedagogisch en relationeel handelen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001637",
+      "source_id": "SRC-000088",
+      "selector": "L32",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000015",
+      "source_entry": {
+        "id": "TSF-COLLAB",
+        "label": "professional_communication_and_collaboration",
+        "description": "Coordinating professional action, communicating decisions and working with colleagues, learners and other stakeholders."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Professioneel communiceren en afstemmen' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001638",
+      "source_id": "SRC-000088",
+      "selector": "L35",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SC-000016",
+      "source_entry": {
+        "id": "TSF-EVAL",
+        "label": "professional_self_regulation_and_improvement",
+        "description": "Monitoring, evaluating and improving one's own professional action."
+      },
+      "basis": "De historische groepsdefinitie is als brongebonden handelingstype 'Eigen professioneel handelen evalueren en verbeteren' afgebakend, met voorbeelden en onderscheid. Geen uitbreiding van de taxonomie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001639",
+      "source_id": "SRC-000088",
+      "selector": "L40",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000039",
+      "source_entry": {
+        "id": "TSK-001",
+        "label": "define_educational_goal",
+        "description": "Formulate the intended learning, pedagogical or professional outcome in a way that can guide design decisions.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[state_goal, distinguish_goal_from_activity, identify_required_human_action]"
+      },
+      "basis": "De bronvaardigheid 'define_educational_goal' is als 'Een onderwijsdoel formuleren dat ontwerpkeuzes stuurt' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001640",
+      "source_id": "SRC-000088",
+      "selector": "L45",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000040",
+      "source_entry": {
+        "id": "TSK-002",
+        "label": "interpret_starting_point",
+        "description": "Build a warranted picture of relevant prior knowledge, readiness, needs and contextual constraints.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[identify_prior_knowledge, identify_constraint, distinguish_evidence_from_assumption]"
+      },
+      "basis": "De bronvaardigheid 'interpret_starting_point' is als 'Beginsituatie onderbouwd interpreteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001641",
+      "source_id": "SRC-000088",
+      "selector": "L50",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000041",
+      "source_entry": {
+        "id": "TSK-003",
+        "label": "select_content",
+        "description": "Select content that is relevant and appropriately bounded for the intended goal.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[identify_essential_content, exclude_distractor, justify_selection]"
+      },
+      "basis": "De bronvaardigheid 'select_content' is als 'Relevante lesinhoud selecteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001642",
+      "source_id": "SRC-000088",
+      "selector": "L55",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000042",
+      "source_entry": {
+        "id": "TSK-004",
+        "label": "sequence_learning",
+        "description": "Arrange content and learner activity in a defensible order while preserving dependencies among steps.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[identify_prerequisite, order_steps, justify_transition]"
+      },
+      "basis": "De bronvaardigheid 'sequence_learning' is als 'Een onderbouwde leervolgorde ontwerpen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001643",
+      "source_id": "SRC-000088",
+      "selector": "L60",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000043",
+      "source_entry": {
+        "id": "TSK-005",
+        "label": "select_learning_activity",
+        "description": "Choose an activity because of the human action or learning it is intended to elicit, not merely because of format or novelty.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[connect_activity_to_goal, identify_target_action, justify_fit]"
+      },
+      "basis": "De bronvaardigheid 'select_learning_activity' is als 'Een leeractiviteit kiezen vanuit de beoogde handeling' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001644",
+      "source_id": "SRC-000088",
+      "selector": "L65",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000044",
+      "source_entry": {
+        "id": "TSK-006",
+        "label": "design_practice",
+        "description": "Design practice that gives the learner sufficient opportunity to perform and refine the intended action.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[create_practice_item, vary_item, plan_feedback_point]"
+      },
+      "basis": "De bronvaardigheid 'design_practice' is als 'Gevarieerde oefening ontwerpen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001645",
+      "source_id": "SRC-000088",
+      "selector": "L70",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000045",
+      "source_entry": {
+        "id": "TSK-007",
+        "label": "design_support",
+        "description": "Design temporary support that enables progress without unnecessarily displacing the target human action.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[select_scaffold, identify_what_remains_human, plan_fading]"
+      },
+      "basis": "De bronvaardigheid 'design_support' is als 'Tijdelijke ondersteuning ontwerpen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001646",
+      "source_id": "SRC-000088",
+      "selector": "L75",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000046",
+      "source_entry": {
+        "id": "TSK-008",
+        "label": "design_for_independence",
+        "description": "Plan how responsibility for relevant actions will shift toward the learner or professional over time.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[define_handback_point, reduce_support, include_independent_reperformance]"
+      },
+      "basis": "De bronvaardigheid 'design_for_independence' is als 'Zelfstandigheid in het lesontwerp inbouwen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001647",
+      "source_id": "SRC-000088",
+      "selector": "L80",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000047",
+      "source_entry": {
+        "id": "TSK-009",
+        "label": "anticipate_misconception_or_error",
+        "description": "Anticipate plausible misunderstandings or execution errors that matter for the intended learning.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[name_misconception, connect_to_task, plan_detection]"
+      },
+      "basis": "De bronvaardigheid 'anticipate_misconception_or_error' is als 'Mogelijke misconcepties en fouten voorzien' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001648",
+      "source_id": "SRC-000088",
+      "selector": "L85",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000048",
+      "source_entry": {
+        "id": "TSK-010",
+        "label": "design_evidence_opportunity",
+        "description": "Build opportunities that can produce evidence relevant to the claim that may later be made about learning or performance.",
+        "family": "TSF-DESIGN",
+        "observable_examples": "[align_evidence_to_claim, separate_supported_from_independent_attempt, plan_probe]"
+      },
+      "basis": "De bronvaardigheid 'design_evidence_opportunity' is als 'Een taak ontwerpen die passend bewijs kan uitlokken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001649",
+      "source_id": "SRC-000088",
+      "selector": "L91",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000049",
+      "source_entry": {
+        "id": "TSK-020",
+        "label": "explain",
+        "description": "Present an accurate, relevant explanation suited to the learner and the intended goal.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[state_explanation, connect_to_prior_knowledge, adapt_language]"
+      },
+      "basis": "De bronvaardigheid 'explain' is als 'Een passende vakinhoudelijke uitleg geven' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001650",
+      "source_id": "SRC-000088",
+      "selector": "L96",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000050",
+      "source_entry": {
+        "id": "TSK-021",
+        "label": "model_process",
+        "description": "Demonstrate a procedure, strategy or reasoning process while making relevant steps visible.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[show_step, verbalise_decision, identify_reason_for_step]"
+      },
+      "basis": "De bronvaardigheid 'model_process' is als 'Een denk- of uitvoeringsproces voordoen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001651",
+      "source_id": "SRC-000088",
+      "selector": "L101",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000051",
+      "source_entry": {
+        "id": "TSK-022",
+        "label": "choose_example",
+        "description": "Select an example because it reveals or practises a relevant feature of the target knowledge or action.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[state_feature, choose_example, explain_fit]"
+      },
+      "basis": "De bronvaardigheid 'choose_example' is als 'Een instructievoorbeeld kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001652",
+      "source_id": "SRC-000088",
+      "selector": "L106",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000052",
+      "source_entry": {
+        "id": "TSK-023",
+        "label": "choose_nonexample",
+        "description": "Select a contrasting case that clarifies the boundary of a concept, rule or quality criterion.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[select_contrast, identify_boundary, explain_difference]"
+      },
+      "basis": "De bronvaardigheid 'choose_nonexample' is als 'Een tegenvoorbeeld kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001653",
+      "source_id": "SRC-000088",
+      "selector": "L111",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000053",
+      "source_entry": {
+        "id": "TSK-024",
+        "label": "regulate_complexity",
+        "description": "Control the amount and complexity of new information or task demands in relation to the learner and goal.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[chunk_content, remove_distraction, increase_complexity_deliberately]"
+      },
+      "basis": "De bronvaardigheid 'regulate_complexity' is als 'Complexiteit van instructie en taak doseren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001654",
+      "source_id": "SRC-000088",
+      "selector": "L116",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000054",
+      "source_entry": {
+        "id": "TSK-025",
+        "label": "ask_instructional_question",
+        "description": "Ask a question that elicits relevant learner thinking or information rather than merely requesting a guess or reproduction.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[target_relevant_action, wait_for_response, follow_up_on_reasoning]"
+      },
+      "basis": "De bronvaardigheid 'ask_instructional_question' is als 'Een instructievraag stellen die relevante uitvoering uitlokt' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001655",
+      "source_id": "SRC-000088",
+      "selector": "L121",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000055",
+      "source_entry": {
+        "id": "TSK-026",
+        "label": "check_understanding_during_instruction",
+        "description": "Gather interpretable information about understanding before moving forward.",
+        "family": "TSF-INSTRUCT",
+        "observable_examples": "[sample_response, inspect_reasoning, adapt_next_step]"
+      },
+      "basis": "De bronvaardigheid 'check_understanding_during_instruction' is als 'Begrip tijdens instructie controleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001656",
+      "source_id": "SRC-000088",
+      "selector": "L127",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "related_existing_variant",
+      "target_record_id": "HA-000075",
+      "source_entry": {
+        "id": "TSK-030",
+        "label": "observe_relevant_signal",
+        "description": "Notice learner behaviour, response or work that is relevant to the current goal or question.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[identify_signal, separate_signal_from_noise, record_observation]"
+      },
+      "basis": "Het bestaande docentrecord Signaleren vraagt een zichtbare waarneming, lesdoel, markering als relevant aandachtspunt en vervolgonderzoek; de bron noemt registratie en onderscheid tussen ruis en signaal. Historische definitie, observatievoorbeelden en eventuele bronfamilie blijven afzonderlijk in de bronroute en bronversie beschikbaar; geen automatische equivalentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001657",
+      "source_id": "SRC-000088",
+      "selector": "L132",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000056",
+      "source_entry": {
+        "id": "TSK-031",
+        "label": "elicit_diagnostic_evidence",
+        "description": "Create or select a prompt, task or interaction that helps distinguish among plausible learner states.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[ask_discriminating_question, select_probe, collect_response]"
+      },
+      "basis": "De bronvaardigheid 'elicit_diagnostic_evidence' is als 'Onderscheidende diagnostische informatie uitlokken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001658",
+      "source_id": "SRC-000088",
+      "selector": "L137",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000057",
+      "source_entry": {
+        "id": "TSK-032",
+        "label": "locate_error_or_breakdown",
+        "description": "Identify where a learner's action, reasoning or understanding first becomes insufficient for the intended task.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[trace_steps, identify_breakpoint, distinguish_upstream_from_downstream_error]"
+      },
+      "basis": "De bronvaardigheid 'locate_error_or_breakdown' is als 'Het eerste relevante vastlooppunt lokaliseren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001659",
+      "source_id": "SRC-000088",
+      "selector": "L142",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000058",
+      "source_entry": {
+        "id": "TSK-033",
+        "label": "generate_possible_explanations",
+        "description": "Form multiple plausible explanations for an observed learner response before selecting one.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[name_alternative_explanations, connect_to_evidence, avoid_single-cause_assumption]"
+      },
+      "basis": "De bronvaardigheid 'generate_possible_explanations' is als 'Meerdere verklaringen voor een leerlingrespons formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001660",
+      "source_id": "SRC-000088",
+      "selector": "L147",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000059",
+      "source_entry": {
+        "id": "TSK-034",
+        "label": "test_diagnostic_explanation",
+        "description": "Seek additional evidence that can support, weaken or distinguish a proposed explanation.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[design_follow_up, compare_prediction_to_response, revise_explanation]"
+      },
+      "basis": "De bronvaardigheid 'test_diagnostic_explanation' is als 'Een diagnostische hypothese toetsen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001661",
+      "source_id": "SRC-000088",
+      "selector": "L152",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000060",
+      "source_entry": {
+        "id": "TSK-035",
+        "label": "interpret_learning_state",
+        "description": "Form a bounded professional interpretation of what the available evidence does and does not show about current understanding or performance.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[state_interpretation, state_uncertainty, separate_observation_from_inference]"
+      },
+      "basis": "De bronvaardigheid 'interpret_learning_state' is als 'Een leerstatus voorzichtig interpreteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001662",
+      "source_id": "SRC-000088",
+      "selector": "L157",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000061",
+      "source_entry": {
+        "id": "TSK-036",
+        "label": "identify_missing_evidence",
+        "description": "Recognise when the available learner evidence is insufficient for the intended judgement.",
+        "family": "TSF-DIAG",
+        "observable_examples": "[name_gap, avoid_overclaim, request_new_evidence]"
+      },
+      "basis": "De bronvaardigheid 'identify_missing_evidence' is als 'Ontbrekende diagnostische informatie aanwijzen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001663",
+      "source_id": "SRC-000088",
+      "selector": "L163",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000062",
+      "source_entry": {
+        "id": "TSK-040",
+        "label": "select_feedback",
+        "description": "Select feedback that addresses the relevant gap while preserving the learner action that should remain theirs.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[identify_feedback_target, choose_specific_feedback, avoid_unnecessary_solution]"
+      },
+      "basis": "De bronvaardigheid 'select_feedback' is als 'Feedback kiezen voor een afgebakend leerprobleem' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001664",
+      "source_id": "SRC-000088",
+      "selector": "L168",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000063",
+      "source_entry": {
+        "id": "TSK-041",
+        "label": "select_hint",
+        "description": "Provide the least intrusive cue that can help the learner resume the intended action.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[locate_impasse, choose_hint_level, observe_resume]"
+      },
+      "basis": "De bronvaardigheid 'select_hint' is als 'Een zo beperkt mogelijke passende hint kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001665",
+      "source_id": "SRC-000088",
+      "selector": "L173",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000064",
+      "source_entry": {
+        "id": "TSK-042",
+        "label": "scaffold",
+        "description": "Provide temporary structure, cueing or modelling that supports performance while keeping the intended learning trajectory visible.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[add_support, define_target_action, plan_removal]"
+      },
+      "basis": "De bronvaardigheid 'scaffold' is als 'Tijdelijke structuur bieden en de eigen uitvoering bewaken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001666",
+      "source_id": "SRC-000088",
+      "selector": "L178",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000065",
+      "source_entry": {
+        "id": "TSK-043",
+        "label": "fade_support",
+        "description": "Reduce support in response to evidence of increasing capability.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[identify_support_layer, remove_support, inspect_reperformance]"
+      },
+      "basis": "De bronvaardigheid 'fade_support' is als 'Ondersteuning afbouwen op grond van uitvoering' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001667",
+      "source_id": "SRC-000088",
+      "selector": "L183",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000066",
+      "source_entry": {
+        "id": "TSK-044",
+        "label": "decide_on_reinstruction",
+        "description": "Decide whether the observed gap requires renewed or alternative instruction rather than further practice alone.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[identify_underlying_gap, compare_options, justify_reinstruction]"
+      },
+      "basis": "De bronvaardigheid 'decide_on_reinstruction' is als 'Beslissen of herinstructie nodig is' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001668",
+      "source_id": "SRC-000088",
+      "selector": "L188",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000067",
+      "source_entry": {
+        "id": "TSK-045",
+        "label": "remediate_target_action",
+        "description": "Rebuild a missing, displaced or insufficient human action through targeted practice and renewed evidence.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[identify_target_microstructure, isolate_practice, reconnect_to_parent_action, collect_new_evidence]"
+      },
+      "basis": "De bronvaardigheid 'remediate_target_action' is als 'Een ontbrekende deelhandeling gericht herstellen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001669",
+      "source_id": "SRC-000088",
+      "selector": "L193",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000068",
+      "source_entry": {
+        "id": "TSK-046",
+        "label": "support_self_regulation",
+        "description": "Help the learner plan, monitor or evaluate without taking over those regulatory actions unnecessarily.",
+        "family": "TSF-GUIDE",
+        "observable_examples": "[prompt_plan, ask_monitoring_question, return_choice_to_learner]"
+      },
+      "basis": "De bronvaardigheid 'support_self_regulation' is als 'Zelfregulatie begeleiden zonder de keuzes over te nemen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001670",
+      "source_id": "SRC-000088",
+      "selector": "L199",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000069",
+      "source_entry": {
+        "id": "TSK-050",
+        "label": "define_assessment_claim",
+        "description": "State what a judgement or assessment is intended to claim about the learner or professional action.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[state_claim, identify_required_evidence, define_scope]"
+      },
+      "basis": "De bronvaardigheid 'define_assessment_claim' is als 'Een beoordelingsuitspraak vooraf afbakenen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001671",
+      "source_id": "SRC-000088",
+      "selector": "L204",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000070",
+      "source_entry": {
+        "id": "TSK-051",
+        "label": "interpret_evidence",
+        "description": "Determine what a piece of evidence warrants in relation to an assessment claim.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[connect_evidence_to_claim, identify_limitation, avoid_product-only_inference]"
+      },
+      "basis": "De bronvaardigheid 'interpret_evidence' is als 'Bewijs interpreteren in relatie tot een beoordelingsuitspraak' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001672",
+      "source_id": "SRC-000088",
+      "selector": "L209",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000071",
+      "source_entry": {
+        "id": "TSK-052",
+        "label": "weigh_multiple_sources",
+        "description": "Combine multiple relevant pieces of evidence without treating all sources as equally informative.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[compare_sources, weight_relevance, reconcile_difference]"
+      },
+      "basis": "De bronvaardigheid 'weigh_multiple_sources' is als 'Meerdere bewijsbronnen wegen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001673",
+      "source_id": "SRC-000088",
+      "selector": "L214",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000072",
+      "source_entry": {
+        "id": "TSK-053",
+        "label": "judge_quality",
+        "description": "Judge quality using relevant criteria and evidence.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[apply_criterion, cite_evidence, justify_judgement]"
+      },
+      "basis": "De bronvaardigheid 'judge_quality' is als 'Kwaliteit beoordelen met criteria en bewijs' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001674",
+      "source_id": "SRC-000088",
+      "selector": "L219",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000073",
+      "source_entry": {
+        "id": "TSK-054",
+        "label": "determine_mastery",
+        "description": "Decide whether available human evidence supports a bounded claim of mastery at the required level of independence.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[separate_supported_from_independent, identify_evidence_threshold, state_uncertainty]"
+      },
+      "basis": "De bronvaardigheid 'determine_mastery' is als 'Een begrensd beheersingsoordeel vormen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001675",
+      "source_id": "SRC-000088",
+      "selector": "L224",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000074",
+      "source_entry": {
+        "id": "TSK-055",
+        "label": "make_professional_decision",
+        "description": "Make an accountable decision in which relevant educational, pedagogical or procedural information is weighed.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[identify_options, weigh_information, choose, record_reason]"
+      },
+      "basis": "De bronvaardigheid 'make_professional_decision' is als 'Een verantwoorde professionele beslissing nemen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001676",
+      "source_id": "SRC-000088",
+      "selector": "L229",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000075",
+      "source_entry": {
+        "id": "TSK-056",
+        "label": "justify_professional_decision",
+        "description": "Explain the evidence, considerations and professional reasoning behind a decision.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[state_evidence, state_considerations, explain_tradeoff]"
+      },
+      "basis": "De bronvaardigheid 'justify_professional_decision' is als 'Een professionele beslissing verantwoorden' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001677",
+      "source_id": "SRC-000088",
+      "selector": "L234",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000076",
+      "source_entry": {
+        "id": "TSK-057",
+        "label": "preserve_uncertainty",
+        "description": "Keep uncertainty visible when evidence does not support a stronger conclusion.",
+        "family": "TSF-ASSESS",
+        "observable_examples": "[use_unknown, state_limit, request_follow_up]"
+      },
+      "basis": "De bronvaardigheid 'preserve_uncertainty' is als 'Onzekerheid bij beoordeling zichtbaar houden' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001678",
+      "source_id": "SRC-000088",
+      "selector": "L240",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000077",
+      "source_entry": {
+        "id": "TSK-060",
+        "label": "establish_and_maintain_contact",
+        "description": "Create and maintain sufficiently safe, attentive human contact for the educational or pedagogical situation.",
+        "family": "TSF-PED",
+        "observable_examples": "[invite_response, attend_to_reaction, adjust_interaction]"
+      },
+      "basis": "De bronvaardigheid 'establish_and_maintain_contact' is als 'Veilig en aandachtig pedagogisch contact opbouwen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001679",
+      "source_id": "SRC-000088",
+      "selector": "L245",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000078",
+      "source_entry": {
+        "id": "TSK-061",
+        "label": "listen_for_meaning",
+        "description": "Attend to what a learner communicates before interpreting or solving the situation.",
+        "family": "TSF-PED",
+        "observable_examples": "[paraphrase, clarify, distinguish_statement_from_interpretation]"
+      },
+      "basis": "De bronvaardigheid 'listen_for_meaning' is als 'Luisteren naar de betekenis van een leerlingbijdrage' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001680",
+      "source_id": "SRC-000088",
+      "selector": "L250",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000079",
+      "source_entry": {
+        "id": "TSK-062",
+        "label": "recognise_vulnerability_or_tension",
+        "description": "Notice signs that the learner's wellbeing, safety, autonomy or ability to participate may require attention.",
+        "family": "TSF-PED",
+        "observable_examples": "[identify_signal, check_with_learner, avoid_unsupported_diagnosis]"
+      },
+      "basis": "De bronvaardigheid 'recognise_vulnerability_or_tension' is als 'Mogelijke kwetsbaarheid of spanning opmerken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001681",
+      "source_id": "SRC-000088",
+      "selector": "L255",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000080",
+      "source_entry": {
+        "id": "TSK-063",
+        "label": "perspective_taking",
+        "description": "Represent the learner's perspective sufficiently accurately to inform professional action without replacing it with one's own assumptions.",
+        "family": "TSF-PED",
+        "observable_examples": "[state_learner_view, check_understanding, distinguish_own_view]"
+      },
+      "basis": "De bronvaardigheid 'perspective_taking' is als 'Het perspectief van een leerling onderzoeken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001682",
+      "source_id": "SRC-000088",
+      "selector": "L260",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000081",
+      "source_entry": {
+        "id": "TSK-064",
+        "label": "support_autonomy",
+        "description": "Preserve meaningful learner agency where the situation permits it.",
+        "family": "TSF-PED",
+        "observable_examples": "[offer_choice, explain_boundary, return_decision]"
+      },
+      "basis": "De bronvaardigheid 'support_autonomy' is als 'Betekenisvolle keuzevrijheid ondersteunen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001683",
+      "source_id": "SRC-000088",
+      "selector": "L265",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000082",
+      "source_entry": {
+        "id": "TSK-065",
+        "label": "set_professional_boundary",
+        "description": "Set and explain a boundary required by safety, role, ethics or educational responsibility.",
+        "family": "TSF-PED",
+        "observable_examples": "[state_boundary, explain_reason, define_follow_up]"
+      },
+      "basis": "De bronvaardigheid 'set_professional_boundary' is als 'Een professionele grens stellen en uitleggen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001684",
+      "source_id": "SRC-000088",
+      "selector": "L270",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000083",
+      "source_entry": {
+        "id": "TSK-066",
+        "label": "interpret_behaviour_in_context",
+        "description": "Interpret learner behaviour in relation to available contextual information without reducing it to a single unsupported cause.",
+        "family": "TSF-PED",
+        "observable_examples": "[consider_context, generate_alternatives, test_interpretation]"
+      },
+      "basis": "De bronvaardigheid 'interpret_behaviour_in_context' is als 'Gedrag in context interpreteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001685",
+      "source_id": "SRC-000088",
+      "selector": "L275",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000084",
+      "source_entry": {
+        "id": "TSK-067",
+        "label": "make_pedagogical_judgement",
+        "description": "Weigh relational, developmental, educational and situational considerations in a bounded professional judgement.",
+        "family": "TSF-PED",
+        "observable_examples": "[state_considerations, identify_uncertainty, justify_action]"
+      },
+      "basis": "De bronvaardigheid 'make_pedagogical_judgement' is als 'Een pedagogisch oordeel vormen met zichtbare afweging' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001686",
+      "source_id": "SRC-000088",
+      "selector": "L280",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000085",
+      "source_entry": {
+        "id": "TSK-068",
+        "label": "determine_pedagogical_follow_up",
+        "description": "Decide what human or organisational action should follow a pedagogical judgement.",
+        "family": "TSF-PED",
+        "observable_examples": "[identify_options, choose_follow_up, define_responsibility]"
+      },
+      "basis": "De bronvaardigheid 'determine_pedagogical_follow_up' is als 'Een pedagogische vervolgstap bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001687",
+      "source_id": "SRC-000088",
+      "selector": "L286",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000086",
+      "source_entry": {
+        "id": "TSK-070",
+        "label": "communicate_goal_and_expectation",
+        "description": "Make goals, roles, boundaries and expected actions clear to relevant participants.",
+        "family": "TSF-COLLAB",
+        "observable_examples": "[state_expectation, check_understanding, adjust_message]"
+      },
+      "basis": "De bronvaardigheid 'communicate_goal_and_expectation' is als 'Doelen, rollen en verwachtingen communiceren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001688",
+      "source_id": "SRC-000088",
+      "selector": "L291",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000087",
+      "source_entry": {
+        "id": "TSK-071",
+        "label": "discuss_evidence_with_learner",
+        "description": "Use evidence as the basis for a dialogue in which the learner can respond, clarify and contribute meaning.",
+        "family": "TSF-COLLAB",
+        "observable_examples": "[show_evidence, invite_interpretation, check_difference]"
+      },
+      "basis": "De bronvaardigheid 'discuss_evidence_with_learner' is als 'Beoordelingsinformatie met een leerling bespreken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001689",
+      "source_id": "SRC-000088",
+      "selector": "L296",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000088",
+      "source_entry": {
+        "id": "TSK-072",
+        "label": "coordinate_professional_action",
+        "description": "Align roles, information and follow-up with other professionals where responsibility is shared.",
+        "family": "TSF-COLLAB",
+        "observable_examples": "[assign_owner, share_relevant_information, agree_follow_up]"
+      },
+      "basis": "De bronvaardigheid 'coordinate_professional_action' is als 'Professioneel handelen met collega's afstemmen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001690",
+      "source_id": "SRC-000088",
+      "selector": "L301",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000089",
+      "source_entry": {
+        "id": "TSK-073",
+        "label": "document_professional_reasoning",
+        "description": "Record enough of the evidence and reasoning behind a decision to make it reviewable without exposing unnecessary data.",
+        "family": "TSF-COLLAB",
+        "observable_examples": "[record_evidence, record_decision, record_uncertainty]"
+      },
+      "basis": "De bronvaardigheid 'document_professional_reasoning' is als 'Professionele afwegingen navolgbaar vastleggen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001691",
+      "source_id": "SRC-000088",
+      "selector": "L307",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000090",
+      "source_entry": {
+        "id": "TSK-080",
+        "label": "monitor_effect_of_action",
+        "description": "Gather information about whether a professional intervention or design choice has the intended effect.",
+        "family": "TSF-EVAL",
+        "observable_examples": "[define_expected_effect, observe_result, compare_to_expectation]"
+      },
+      "basis": "De bronvaardigheid 'monitor_effect_of_action' is als 'De werking van het eigen professioneel handelen volgen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001692",
+      "source_id": "SRC-000088",
+      "selector": "L312",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000091",
+      "source_entry": {
+        "id": "TSK-081",
+        "label": "examine_assumption",
+        "description": "Identify and test assumptions underlying one's own professional interpretation or design.",
+        "family": "TSF-EVAL",
+        "observable_examples": "[state_assumption, seek_disconfirming_information, revise_if_needed]"
+      },
+      "basis": "De bronvaardigheid 'examine_assumption' is als 'Een eigen professionele aanname onderzoeken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001693",
+      "source_id": "SRC-000088",
+      "selector": "L317",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000092",
+      "source_entry": {
+        "id": "TSK-082",
+        "label": "compare_alternatives",
+        "description": "Compare plausible professional options before or after action using relevant criteria.",
+        "family": "TSF-EVAL",
+        "observable_examples": "[generate_alternatives, compare_tradeoffs, justify_selection]"
+      },
+      "basis": "De bronvaardigheid 'compare_alternatives' is als 'Professionele alternatieven vergelijken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001694",
+      "source_id": "SRC-000088",
+      "selector": "L322",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000093",
+      "source_entry": {
+        "id": "TSK-083",
+        "label": "reflect_on_professional_process",
+        "description": "Reconstruct and examine one's own reasoning, action, uncertainty and adjustment.",
+        "family": "TSF-EVAL",
+        "observable_examples": "[identify_decision_point, explain_revision, state_learning]"
+      },
+      "basis": "De bronvaardigheid 'reflect_on_professional_process' is als 'Op het eigen professionele proces reflecteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001695",
+      "source_id": "SRC-000088",
+      "selector": "L327",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000094",
+      "source_entry": {
+        "id": "TSK-084",
+        "label": "adapt_future_practice",
+        "description": "Use evaluated experience to change later professional action in a relevant way.",
+        "family": "TSF-EVAL",
+        "observable_examples": "[identify_change, connect_to_evidence, apply_in_new_case]"
+      },
+      "basis": "De bronvaardigheid 'adapt_future_practice' is als 'Toekomstig professioneel handelen gericht aanpassen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    }
+  ]
+}
