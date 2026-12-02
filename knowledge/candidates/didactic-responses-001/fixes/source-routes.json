@@ -1,0 +1,647 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000004",
+  "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+  "source_artifact_id": "ART-000459",
+  "scope": "Alle 58 geregistreerde vindplaatsen van SRC-000004; de aard en onderbouwing van iedere koppeling zijn afzonderlijk vastgelegd.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    },
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    },
+    {
+      "artifact_id": "ART-000617",
+      "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+    },
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000001",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/0",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000001",
+      "basis": "De concrete herstelhandeling uit K0 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000002",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/1",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000002",
+      "basis": "DK-000002 verwijst exact naar deze bronrij via de unieke combinatie van historische rubric- en band-ID. Het bestaande herstelpatroon bevat de korte correctie, eigen ophaalpoging en aparte latere controle.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000003",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/2",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000002",
+      "basis": "De concrete herstelhandeling uit K2 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000004",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/3",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000007",
+      "basis": "De bron voegt expliciete strategie en criteria toe. De instructie beoordeelt een lopende aanpak aan concrete werkkenmerken en laat een wijziging kiezen; geen oordeel uit een historisch niveau.",
+      "instruction_locator_id": "LOC-000080",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000005",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/4",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000107",
+      "basis": "Een herstart bij onduidelijkheid over doel, rol en gewenste werkvorm kan via deze afstemmingsactiviteit. De oude reset is geen automatische opdracht.",
+      "instruction_locator_id": "LOC-000077",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000006",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/5",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000034",
+      "basis": "De korte beurtvraag kan na uitleg of passief volgen een eigen samenvatting uitlokken. Wacht op de eigen reactie; niet dwingen of onderbreken wanneer de leerling al passend actief is.",
+      "instruction_locator_id": "LOC-000078",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000007",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/6",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000108",
+      "basis": "Een A/B-keuze is een mogelijke uitvoering van de twee werkelijk haalbare routes. De leerling geeft een reden; geen schijnkeuze.",
+      "instruction_locator_id": "LOC-000079",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000008",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/7",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000103",
+      "basis": "De groep legt doel, rollen en een eerste controlepunt vast. De broncontext is gedeelde voortgangsbewaking, geen score van individuele beheersing.",
+      "instruction_locator_id": "LOC-000061",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000009",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/8",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000007",
+      "basis": "DK-000007 verwijst exact naar deze bronrij via de unieke combinatie van historische rubric- en band-ID. Het record werkt de feedbackafweging als concrete herstelvariant uit; bredere monitoring en strategische afweging blijven broncontext en zijn ook als eigen instructies beschikbaar.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000010",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/9",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INT-000002",
+      "basis": "Een tegenwerping of alternatieve route kan een te snel gemaakte regiekeuze onderzoeken. Gebruik alleen een inhoudelijk geloofwaardige uitdaging bij voldoende begrip.",
+      "instruction_locator_id": "LOC-000069",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000011",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/10",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000109",
+      "basis": "De historische fasecheck is een verhelderende vraag over de actuele taakactiviteit. Geen verplicht fasemodel of uit de bronband afgeleide diagnose.",
+      "instruction_locator_id": "LOC-000081",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000012",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/11",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "related_existing_variant",
+      "target_record_id": "INT-000001",
+      "basis": "De bron combineert doel/scope verhelderen en minimale voorkennis activeren; INT-000001 bevat die combinatie met een afzonderlijke startcontrole en passende uitleg bij ontbrekende voorkennis. De historische standaardroute blijft broninformatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000013",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/12",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000027",
+      "basis": "De korte lijst of conceptmap ordent bekende kennis in eigen woorden en verbindt die aan de huidige opdracht. Geen vaste representatie verplicht.",
+      "instruction_locator_id": "LOC-000083",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000014",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/13",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000003",
+      "basis": "De concrete herstelhandeling uit P3 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000015",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/14",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000004",
+      "basis": "De concrete herstelhandeling uit P4 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000016",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/15",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000112",
+      "basis": "Een zelfscore is alleen passend bij begrijpelijke, relevante criteria. De werkvorm vraagt een eigen onderbouwing vóór externe beoordeling.",
+      "instruction_locator_id": "LOC-000086",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000017",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/16",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000005",
+      "basis": "De concrete herstelhandeling uit TD0 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000018",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/17",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000113",
+      "basis": "Een tegenpositie, nuance of randgeval kan een vastgelegde redenering beproeven. De werkvorm behandelt een geloofwaardig alternatief, geen verplichte tegenspraak.",
+      "instruction_locator_id": "LOC-000088",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000019",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/18",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000006",
+      "basis": "De concrete herstelhandeling uit TD2 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000020",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/19",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000115",
+      "basis": "Het historische leerling-hulpmiddel-leerlingpatroon is een mogelijke partnerverdeling binnen de dialogische argumentatievorm. De uiteindelijke afweging blijft herkenbaar eigen.",
+      "instruction_locator_id": "LOC-000090",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000021",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/20",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000002",
+      "basis": "De concrete herstelhandeling uit TD4 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000022",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/21",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000007",
+      "basis": "De concrete herstelhandeling uit TD5 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000023",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/22",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000107",
+      "basis": "Bij onduidelijk doel kan de afstemming worden gevolgd door een eerste concrete leerlinghandeling. De werkvorm bevat deze vervolgcontrole; geen automatisch activeren uit band V0.",
+      "instruction_locator_id": "LOC-000077",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000024",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/23",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000117",
+      "basis": "Open inhoudelijke vragen formuleren geeft richting aan een vervolgonderzoek. De eigen vragen en gekozen vervolg zijn de respons, niet een afgeleide motivatiescore.",
+      "instruction_locator_id": "LOC-000093",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000025",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/24",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000008",
+      "basis": "Een vergelijking of analogie moet de relevante inhoudelijke relatie en grens expliciet maken. De instructie biedt die controle; de representatie kan variëren.",
+      "instruction_locator_id": "LOC-000094",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000026",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/25",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000029",
+      "basis": "Een nieuwe casus vraagt een passende eigen toepassing en uitleg van het relevante verschil. Geen algemene transferclaim op basis van een enkele casus.",
+      "instruction_locator_id": "LOC-000095",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000027",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/26",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000008",
+      "basis": "De concrete herstelhandeling uit V4 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000028",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/27",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000063",
+      "basis": "Een toepassing buiten de eerdere taak kan als vervolgoefening worden onderzocht. Behoud over tijd vraagt een afzonderlijke latere taak en volgt niet uit een nieuwe context alleen.",
+      "instruction_locator_id": "LOC-000070",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000029",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/28",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000011",
+      "basis": "Maak feitelijke bewering en interpretatie herkenbaar apart, en onderzoek wat controleerbaar is en wat onzeker blijft. Een interpretatie kan onderbouwd zijn.",
+      "instruction_locator_id": "LOC-000099",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000030",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/29",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000003",
+      "basis": "Pauzeer verdere gevolgtrekkingen wanneer een relevante bewering nog niet is gecontroleerd. De instructie laat de leerling een passende controle daadwerkelijk uitvoeren.",
+      "instruction_locator_id": "LOC-000066",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000031",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/30",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000001",
+      "basis": "Een bron- of feedbackkeuze wordt gekoppeld aan relevantie, herkomst en andere passende criteria; de uitkomst is niet uit een band af te leiden.",
+      "instruction_locator_id": "LOC-000060",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000032",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/31",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000004",
+      "basis": "Gebruik een tweede werkelijk voldoende onafhankelijke controlelijn waar dat nodig is; leg de verhouding tot de eerste controle uit.",
+      "instruction_locator_id": "LOC-000067",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000033",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/32",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000009",
+      "basis": "De concrete herstelhandeling uit E4 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000034",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/33",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000002",
+      "basis": "Expliciteer de verbinding tussen beschikbare broninformatie, advies, bewering en eindconclusie. De instructie bewaart voorwaarden en open onzekerheid.",
+      "instruction_locator_id": "LOC-000065",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000035",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/34",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000118",
+      "basis": "Bespreek de concrete bijdrage en grens van het gebruikte hulpmiddel, en stem de gewenste rol daarop af. Een algemene uitspraak over alle AI-systemen is niet nodig.",
+      "instruction_locator_id": "LOC-000096",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000036",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/35",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000003",
+      "basis": "Laat bij een concrete tooluitkomst de leerling zelf een geschikte inhoudelijke controle kiezen en uitvoeren. Een correcte tooluitkomst is geen garantie voor toekomstige juistheid.",
+      "instruction_locator_id": "LOC-000066",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000037",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/36",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000066",
+      "basis": "De historische vormsturing is een digitale variant van een gerichte hulpvraag. Specificeer lengte, vorm of diepte en beoordeel of die bijdrage de gekozen deeltaken ondersteunt.",
+      "instruction_locator_id": "LOC-000075",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000038",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/37",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000006",
+      "basis": "Maak de werkelijk beschikbare processtappen en keuzes in gewone taal controleerbaar; een gegenereerde uitleg is geen rechtstreeks bewijs van verborgen systeemwerking.",
+      "instruction_locator_id": "LOC-000076",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000039",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/38",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000050",
+      "basis": "De bron vraagt een complementaire taakverdeling met de relevante beslissingen bij de leerling. Leg die verdeling per concrete handeling vast, zonder overal dezelfde rol op te leggen.",
+      "instruction_locator_id": "LOC-000097",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000040",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/39",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000010",
+      "basis": "De concrete herstelhandeling uit T5 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000041",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/40",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000119",
+      "basis": "Verhelder of het werk individueel of gezamenlijk is en voor wie het product bedoeld is. Laat die informatie de concrete aanpak bepalen.",
+      "instruction_locator_id": "LOC-000102",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000042",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/41",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000120",
+      "basis": "Hypothetische peerkritiek is voorbereiding op echte menselijke feedback. Delen met anderen gebeurt alleen waar het doel en passende afspraken dat toelaten; een simulatie is geen echte peerreactie.",
+      "instruction_locator_id": "LOC-000103",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000043",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/42",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000021",
+      "basis": "De leerling legt iets begrijpelijk aan een ander uit met een passende vakinhoudelijke relatie. Die uitleg is een taakgebonden aanwijzing, geen bewijs voor behoud over tijd.",
+      "instruction_locator_id": "LOC-000073",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000044",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/43",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000121",
+      "basis": "Kies een omschreven andere rol en formuleer daaruit kritische vragen of argumenten voor een werkelijk vervolgcontact. Een nagebootst perspectief spreekt niet namens echte betrokkenen.",
+      "instruction_locator_id": "LOC-000104",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000045",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/44",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000103",
+      "basis": "Gedeeld doel, rollen, voortgangsbewaking en beslismomenten worden samen expliciet gemaakt en daadwerkelijk op een controlepunt gebruikt.",
+      "instruction_locator_id": "LOC-000061",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000046",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/45",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000011",
+      "basis": "De concrete herstelhandeling uit S5 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000047",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/46",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000012",
+      "basis": "De instructie laat terugblikken op uitgevoerde stappen en een concrete volgende stap kiezen. Een zelfgerapporteerde leeruitkomst blijft onderscheiden van waargenomen prestatie.",
+      "instruction_locator_id": "LOC-000105",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000048",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/47",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000057",
+      "basis": "Neem precies de hulp weg die de onderzochte stap draagt, laat een eigen poging doen en noteer welke delen nog hulp vragen; behoud andere noodzakelijke steun.",
+      "instruction_locator_id": "LOC-000062",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000049",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/48",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000013",
+      "basis": "Laat een regel of principe uit voorbeelden afleiden, met een nieuwe toepassing en een grensgeval. Enkele voorbeelden bewijzen geen algemene geldigheid.",
+      "instruction_locator_id": "LOC-000107",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000050",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/49",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000012",
+      "basis": "De concrete herstelhandeling uit L3 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000051",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/50",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000063",
+      "basis": "De activiteit vereist een betekenisvol andere context én eigen uitvoering van dezelfde relevante handeling; alleen een mogelijke toepassing noemen is niet genoeg.",
+      "instruction_locator_id": "LOC-000070",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000052",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/51",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000062",
+      "basis": "Plan een daadwerkelijk later moment en laat de leerling onder beschreven hulpvoorwaarden opnieuw reproduceren of uitvoeren. Toepassingsherkenning is een aanvullende vraag, geen automatisch transferbewijs.",
+      "instruction_locator_id": "LOC-000063",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000053",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/52",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000013",
+      "basis": "De concrete herstelhandeling uit B0 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000054",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/53",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000121",
+      "basis": "Een omschreven andere rol kan nieuwe vragen en relevante belangen zichtbaar maken. Beoordeel de inhoud van de bijdrage, niet een vooraf opgelegd oordeel.",
+      "instruction_locator_id": "LOC-000104",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000055",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/54",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "INS-000016",
+      "basis": "Onderzoek concreet welke relevante perspectieven of aannames ontbreken en welke aanvullende informatie nodig is. Niet elke afwezige stem verandert de beoordeling.",
+      "instruction_locator_id": "LOC-000112",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000056",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/55",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000123",
+      "basis": "Laat een eigen herziene formulering maken en vergelijk met het oorspronkelijke werk op betekenis, precisie en een passend inclusiecriterium.",
+      "instruction_locator_id": "LOC-000111",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000057",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/56",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "FIX-000009",
+      "basis": "De concrete herstelhandeling uit B4 is zelfstandig uitgewerkt met aanleiding, uitvoering, voorwaarden, tegenindicaties en nieuwe controle. De historische standaardkeuze blijft broninformatie, niet een beslisregel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000058",
+      "source_id": "SRC-000004",
+      "selector": "/legacy_band_fix_defaults/57",
+      "source_blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d",
+      "disposition": "historical_instruction_route",
+      "target_record_id": "WF-000124",
+      "basis": "Onderzoek bij een concrete digitale uitkomst mogelijke verklaringen in onder meer data, instructie, model of optimalisatiedoel; een geobserveerd verschil bewijst geen interne oorzaak.",
+      "instruction_locator_id": "LOC-000113",
+      "production_admitted": false
+    }
+  ]
+}

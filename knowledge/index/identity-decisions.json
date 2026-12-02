@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "revision": 3,
-  "as_of": "2026-12-01",
+  "revision": 4,
+  "as_of": "2026-12-02",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
   "batch_versions": [
@@ -32,6 +32,10 @@
     {
       "artifact_id": "ART-000624",
       "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    },
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
     }
   ],
   "comparisons": [
@@ -687,9 +691,13 @@
         "WF-000031",
         "WF-000054",
         "WF-000067",
-        "WF-000098"
+        "WF-000098",
+        "SIG-000017",
+        "INT-000006",
+        "WF-000120",
+        "FIX-000008"
       ],
-      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies.",
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies. Een positief signaal van criteriumgebonden beoordeling en een gerichte interventie bij oppervlakkig beoordelen hebben andere functies dan feedback ontvangen, verwerken of zelf reviseren. Aanvullende afzonderlijke uitwerkingen: Eigen werk vanuit een denkbeeldige medelezer bekritiseren (workform); Een benoemd verbeterpunt omzetten in eigen revisie (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -700,27 +708,39 @@
         "DK-000010",
         "WF-000057",
         "WF-000100",
-        "WF-000101"
+        "WF-000101",
+        "SIG-000001",
+        "SIG-000002",
+        "SIG-000018",
+        "SIG-000016",
+        "FIX-000005",
+        "FIX-000007"
       ],
-      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype.",
+      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype. Zeggenschap, passende hulpverdeling, mogelijke afhankelijkheid en niet-passende steun zijn onderscheiden signalen; zij vervangen geen bewijs over zelfstandigheid en schrijven geen hulpconditie voor. Aanvullende afzonderlijke uitwerkingen: Een onduidelijk eigen aandeel in de opdracht afbakenen (fix); Een overgenomen inhoudelijke handeling opnieuw bij de leerling leggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000056",
       "label": "Lesdoel en eigen bewijs",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000002",
         "WF-000042",
-        "WF-000072"
+        "WF-000072",
+        "SIG-000009",
+        "INT-000001",
+        "INS-000014",
+        "WF-000122",
+        "FIX-000001",
+        "FIX-000012"
       ],
-      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart. Het afzonderlijk benoemen van taakproduct en leerdoel is verwant aan doelparafrase en eigen bewijs, maar richt zich op zelfregulatie tijdens taakuitvoering.",
+      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart. Het afzonderlijk benoemen van taakproduct en leerdoel is verwant aan doelparafrase en eigen bewijs, maar richt zich op zelfregulatie tijdens taakuitvoering. Aard van de vereiste kennis is een toestand; het verhelderen van doel en voorkennis is een concrete reactie, geen doelrecord of bewijs van beheersing. Aanvullende afzonderlijke uitwerkingen: Een uitgevoerde stap met het leerdoel verbinden (command); De betekenis van leerinhoud voor een concrete situatie onderzoeken (workform); Verhelderen welke kennis of handeling werkelijk gevraagd wordt (fix); Een abstracte doelrelatie met een eigen voorbeeld onderzoeken (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000057",
       "label": "Beweringscontrole en argumentatie",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000003",
         "WF-000011",
@@ -733,9 +753,23 @@
         "WF-000081",
         "WF-000082",
         "WF-000083",
-        "WF-000084"
+        "WF-000084",
+        "SIG-000005",
+        "SIG-000006",
+        "INT-000002",
+        "INT-000013",
+        "INT-000011",
+        "INS-000001",
+        "INS-000002",
+        "INS-000003",
+        "INS-000004",
+        "WF-000113",
+        "INS-000011",
+        "FIX-000009",
+        "OBS-000001",
+        "OBS-000002"
       ],
-      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen.",
+      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen. Kennisoordelen en signalen over onderbouwing verschillen van concrete broncontrole, tegenproef en synthese. Geen onafhankelijke beoordeling of verplichte volgorde. Aanvullende afzonderlijke uitwerkingen: Bronnen naar geschiktheid wegen (command); De bewijsverbinding expliciet controleren (command); Een passende controleactie aanwijzen en uitvoeren (command); Een tweede onafhankelijke controlelijn gebruiken (command); Vanuit een geloofwaardig ander standpunt redeneren (workform); Een mogelijke ontkrachtende bevinding formuleren (command); Een te snel gekozen verklaring met tegenbewijs en alternatieven onderzoeken (fix); Een conclusie wordt in haar eigen onderbouwing herhaald (observation_pattern); Een uitspraak gebruikt een onbeperkte kwantificering (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -751,15 +785,18 @@
     {
       "id": "CMP-000059",
       "label": "Eigen vraag en onzekerheid lokaliseren",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000005",
         "WF-000022",
         "WF-000041",
         "WF-000066",
-        "WF-000075"
+        "WF-000075",
+        "INT-000005",
+        "WF-000117",
+        "OBS-000005"
       ],
-      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel. Een gerichte vraag, het lokaliseren van een vastlooppunt en het kiezen van voldoende hulp zijn afzonderlijke regulerende beslissingen; een startvraag en een onduidelijk punt blijven onderscheiden.",
+      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel. Een gerichte vraag, het lokaliseren van een vastlooppunt en het kiezen van voldoende hulp zijn afzonderlijke regulerende beslissingen; een startvraag en een onduidelijk punt blijven onderscheiden. Een professionele verhelderende interventie onderzoekt de onduidelijkheid; zij is niet identiek aan een door de leerling geformuleerde hulpvraag. Aanvullende afzonderlijke uitwerkingen: Open inhoudelijke vragen na verwerking formuleren (workform); Doel, fase of kennisvereiste is nog niet duidelijk genoeg voor een vervolgstap (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -788,30 +825,34 @@
     {
       "id": "CMP-000062",
       "label": "Begrippen ordenen en relateren",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000009",
-        "WF-000027"
+        "WF-000027",
+        "WF-000110",
+        "WF-000114"
       ],
-      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip.",
+      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip. Aanvullende afzonderlijke uitwerkingen: Een eigen analogie of visualisatie maken en begrenzen (workform); Vakbegrippen in een eigen inhoudelijke formulering gebruiken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000063",
       "label": "Eigen en gezamenlijke redenering",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000010",
         "WF-000013",
-        "WF-000032"
+        "WF-000032",
+        "WF-000106",
+        "WF-000115"
       ],
-      "basis": "Trio, denken-delen en schrijf-duo onderscheiden individuele voorbereiding, gezamenlijke afweging en afwisselende tekstbijdragen. Geen gezamenlijke uitkomst als individuele beheersing registreren.",
+      "basis": "Trio, denken-delen en schrijf-duo onderscheiden individuele voorbereiding, gezamenlijke afweging en afwisselende tekstbijdragen. Geen gezamenlijke uitkomst als individuele beheersing registreren. Aanvullende afzonderlijke uitwerkingen: Informatie verzamelen, zelf kiezen en presenteren (workform); Een argument in afwisselende bijdragen opbouwen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000064",
       "label": "Individuele respons en foutanalyse",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000012",
         "WF-000016",
@@ -819,24 +860,29 @@
         "WF-000038",
         "WF-000086",
         "WF-000087",
-        "WF-000088"
+        "WF-000088",
+        "INT-000009",
+        "WF-000111",
+        "OBS-000003"
       ],
-      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen.",
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000065",
       "label": "Zelfinschatting en controle",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000015",
         "WF-000023",
         "WF-000036",
         "WF-000046",
         "WF-000064",
-        "WF-000074"
+        "WF-000074",
+        "WF-000112",
+        "WF-000116"
       ],
-      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage.",
+      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage. Aanvullende afzonderlijke uitwerkingen: Per criterium een eigen kwaliteitsoordeel met reden geven (workform); Een passend moeilijkheidsniveau kiezen en toetsen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -856,28 +902,37 @@
     {
       "id": "CMP-000067",
       "label": "Procedure en verwoorde uitvoering",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000019",
         "WF-000024",
-        "WF-000058"
+        "WF-000058",
+        "INS-000006",
+        "WF-000125",
+        "OBS-000004"
       ],
-      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden. Het pauzeren van hulp voor een eigen verklaring is een specifieke variant van verwoorde uitvoering; het is geen volledige procedurebeschrijving of hardopdenkprotocol.",
+      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden. Het pauzeren van hulp voor een eigen verklaring is een specifieke variant van verwoorde uitvoering; het is geen volledige procedurebeschrijving of hardopdenkprotocol. Aanvullende afzonderlijke uitwerkingen: Een beschreven werkwijze aan de uitvoering toetsen (command); Een procedure met genummerde stappen en controles uitvoeren (workform); Twee beschreven taakstappen lijken inhoudelijk niet samen te hangen (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000068",
       "label": "Eigen voorbeeld en veranderde context",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000020",
         "WF-000029",
         "WF-000059",
         "WF-000062",
         "WF-000063",
-        "WF-000099"
+        "WF-000099",
+        "SIG-000014",
+        "SIG-000015",
+        "INT-000012",
+        "INS-000013",
+        "INS-000017",
+        "FIX-000002"
       ],
-      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim. Nieuwe inhoud met dezelfde handeling, uitgestelde uitvoering, betekenisvol andere context en uitvoering na demonstratie hebben afzonderlijke bewijscondities. Het maken van een eigen voorbeeld blijft een andere activiteit.",
+      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim. Nieuwe inhoud met dezelfde handeling, uitgestelde uitvoering, betekenisvol andere context en uitvoering na demonstratie hebben afzonderlijke bewijscondities. Het maken van een eigen voorbeeld blijft een andere activiteit. Onvoldoende bewijs is onzekerheid, een nieuwe zelfstandige toepassing is een begrensde positieve aanwijzing en de transferinterventie is een onderwijsreactie. Deze functies zijn niet gelijk aan elkaar of aan retentie. Aanvullende afzonderlijke uitwerkingen: Uit voorbeelden een regel met voorwaarden afleiden (command); Een doelhandeling voordoen en opnieuw laten uitvoeren (command); Na voordoen de relevante stap gericht teruggeven (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -893,65 +948,77 @@
     {
       "id": "CMP-000070",
       "label": "Tijdens uitvoering heroriënteren en vervolgen",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000037",
         "WF-000047",
         "WF-000068",
         "WF-000073",
-        "WF-000076"
+        "WF-000076",
+        "SIG-000010",
+        "INT-000008",
+        "INT-000010",
+        "INS-000005",
+        "WF-000108",
+        "INS-000007",
+        "WF-000109"
       ],
-      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen.",
+      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen. Eigen keuzes zijn een positieve aanwijzing; reflectie en heroriëntatie zijn voorwaardelijke interventies. De werkvormen voor eigen planning en bijsturing blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Een eigen keuze of aanname verantwoorden (command); Twee haalbare uitvoeringsroutes wegen (workform); De bruikbaarheid van een lopende aanpak beoordelen (command); De huidige taakfase benoemen en de aanpak daarop afstemmen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000071",
       "label": "Reflectie en uitgestelde voornemens",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000040",
         "WF-000044",
         "WF-000045",
         "WF-000056",
-        "WF-000077"
+        "WF-000077",
+        "INS-000012",
+        "INS-000015"
       ],
-      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast. Terugblikken op concrete keuzes na hulp en procesreconstructie verschillen van een algemene inhoudsreflectie of toekomstig voornemen; er zijn specifieke beslismomenten nodig.",
+      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast. Terugblikken op concrete keuzes na hulp en procesreconstructie verschillen van een algemene inhoudsreflectie of toekomstig voornemen; er zijn specifieke beslismomenten nodig. Aanvullende afzonderlijke uitwerkingen: Terugblikken op uitvoering en een volgende stap kiezen (command); Een concreet veranderd inzicht benoemen (command). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000072",
       "label": "Leerdoel, taakstappen en taakontwerp",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000048",
         "WF-000049",
         "WF-000050",
         "WF-000069",
-        "WF-000070"
+        "WF-000070",
+        "WF-000107"
       ],
-      "basis": "Een brede taakanalyse, een doelhandeling kiezen, taakverdeling inventariseren, de opdracht herontwerpen en ondersteuning plus eigen vervolg plannen hebben verschillende producten en beslismomenten.",
+      "basis": "Een brede taakanalyse, een doelhandeling kiezen, taakverdeling inventariseren, de opdracht herontwerpen en ondersteuning plus eigen vervolg plannen hebben verschillende producten en beslismomenten. Aanvullende afzonderlijke uitwerkingen: Doel en gewenste ondersteuning vóór de taak afspreken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000073",
       "label": "AI-gedrag onder verschillende condities",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000051",
-        "WF-000052"
+        "WF-000052",
+        "WF-000124"
       ],
-      "basis": "Herhaalde antwoorden en promptvariatie onderzoeken verschillen binnen een omgeving; vergelijking van omgevingen onderzoekt bron- en systeemcondities. Geen van beide bewijst onderwijseffect.",
+      "basis": "Herhaalde antwoorden en promptvariatie onderzoeken verschillen binnen een omgeving; vergelijking van omgevingen onderzoekt bron- en systeemcondities. Geen van beide bewijst onderwijseffect. Aanvullende afzonderlijke uitwerkingen: Een mogelijk vertekeningsmechanisme in AI-uitvoer onderzoeken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000074",
       "label": "Versies en herleidbare keuzes",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000053",
-        "WF-000055"
+        "WF-000055",
+        "WF-000104"
       ],
-      "basis": "De eerste poging bewaren en versies vergelijken maakt wijzigingen zichtbaar; terugvolgen van één keuze vraagt een afzonderlijke reconstructie van herkomst en reden.",
+      "basis": "De eerste poging bewaren en versies vergelijken maakt wijzigingen zichtbaar; terugvolgen van één keuze vraagt een afzonderlijke reconstructie van herkomst en reden. Aanvullende afzonderlijke uitwerkingen: Bijdragen aan eigen en ondersteund werk markeren (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -968,39 +1035,104 @@
     {
       "id": "CMP-000076",
       "label": "Professioneel oordeel op grond van waarneming",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000085",
         "WF-000089",
         "WF-000090",
         "WF-000092",
-        "WF-000093"
+        "WF-000093",
+        "OBS-000006"
       ],
-      "basis": "Waarneming scheiden van interpretatie, de claim begrenzen, onzekerheid vastleggen, zelfstandig oordelen vóór advies en de leerlingpositie toetsen hebben afzonderlijke professionele functies.",
+      "basis": "Waarneming scheiden van interpretatie, de claim begrenzen, onzekerheid vastleggen, zelfstandig oordelen vóór advies en de leerlingpositie toetsen hebben afzonderlijke professionele functies. Aanvullende afzonderlijke uitwerkingen: Een geldende taak- of beoordelingsvoorwaarde beperkt inhoudelijke hulp (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000077",
       "label": "Proportionele onderwijsreactie",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000091",
         "WF-000094",
-        "WF-000102"
+        "WF-000102",
+        "INT-000007",
+        "FIX-000004"
       ],
-      "basis": "Vervolg kiezen op grond van leerlingwerk, de omvang van een maatregel afwegen en oefenen tegenover herinstructie kiezen hebben andere besliscriteria en toepassingsgrenzen.",
+      "basis": "Vervolg kiezen op grond van leerlingwerk, de omvang van een maatregel afwegen en oefenen tegenover herinstructie kiezen hebben andere besliscriteria en toepassingsgrenzen. Gerichte oefening van een instabiele uitvoeringsstap is een concrete interventie; de bestaande werkvorm voor de keuze tussen oefening en herinstructie blijft een voorafgaande afweging. Aanvullende afzonderlijke uitwerkingen: Een foutgevoelige uitvoeringsstap met gevarieerde oefening herstellen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000078",
       "label": "Ondersteuning ontwerpen en uitlokken",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000095",
         "WF-000096",
-        "WF-000097"
+        "WF-000097",
+        "SIG-000003",
+        "SUP-000001",
+        "FIX-000006"
       ],
-      "basis": "Een doelhandeling kiezen vóór hulp, steun doseren en een niet-voorzeggende vraag ontwerpen zijn verschillende activiteiten; de gekozen hulp is afhankelijk van de leerlingrespons.",
+      "basis": "Een doelhandeling kiezen vóór hulp, steun doseren en een niet-voorzeggende vraag ontwerpen zijn verschillende activiteiten; de gekozen hulp is afhankelijk van de leerlingrespons. Mogelijke taakoverbelasting is een signaal met alternatieve verklaringen; een tijdelijke tussenstap is een specifieke ondersteuningsvorm, niet automatisch de oplossing. Aanvullende afzonderlijke uitwerkingen: Taalsteun geven zonder de inhoudelijke formulering over te nemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000079",
+      "label": "Ethische afweging en ontbrekende gevolgen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "SIG-000007",
+        "SIG-000008",
+        "WF-000121",
+        "WF-000123",
+        "INS-000016",
+        "FIX-000013"
+      ],
+      "basis": "Een zichtbare ethische afweging en mogelijk onvoldoende onderzochte gevolgen zijn verschillende signalen; afwezigheid van een positief signaal bewijst geen risico. Aanvullende afzonderlijke uitwerkingen: Kritische vragen vanuit een omschreven andere rol stellen (workform); Een formulering herzien op onderbouwde inclusiecriteria (workform); Ontbrekende relevante perspectieven onderzoeken (command); De relevantie van een mogelijke uitsluiting of vertekening afbakenen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000080",
+      "label": "Samenwerking en gedeelde regulering",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "SIG-000011",
+        "SIG-000012",
+        "SIG-000019",
+        "INT-000003",
+        "WF-000103",
+        "WF-000105",
+        "WF-000119",
+        "FIX-000011"
+      ],
+      "basis": "Een signaal over participatie verschilt van samenwerking met zichtbare bijdragen, gezamenlijk plannen en bijsturen, en een concrete reactie op onduidelijke verantwoordelijkheden. Aanvullende afzonderlijke uitwerkingen: Een gedeeld doel, rollen en controlepunten afspreken (workform); Groepssynthese met overeenstemming en open punten (workform); Samenwerkingsvorm en publiek van de taak verduidelijken (workform); Een gezamenlijk ondersteunde conclusie door de groep laten bevestigen en hernemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000081",
+      "label": "Brongegevens en vertrouwen in hulpmiddelen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "SIG-000004",
+        "SIG-000013",
+        "WF-000118",
+        "INS-000009",
+        "INS-000010",
+        "FIX-000010"
+      ],
+      "basis": "De toereikendheid van informatie is een beschrijvende toestand; mogelijk onjuist vertrouwen in een hulpmiddel is een afzonderlijk waarschuwingssignaal. Aanvullende afzonderlijke uitwerkingen: Een digitaal hulpmiddel beschrijven en een noodzakelijke controle kiezen (workform); Een aanname of mogelijke vertekening onderzoeken (command); De specifieke herkomst van een bewering opvragen (command); Een mogelijk vertekenend hulpmiddelproces gericht aanpassen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000082",
+      "label": "Begripscontrast als gerichte reactie",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "INT-000004",
+        "INS-000008",
+        "FIX-000003"
+      ],
+      "basis": "Een interventie bij een concreet vermoedelijk begripsverschil is te onderscheiden van een algemene vergelijkingsopdracht; bestaande vaktoepassingen blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Twee begrippen langs hetzelfde criterium vergelijken (command); Een onbegrepen concept met een begrensde analogie opnieuw uitleggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

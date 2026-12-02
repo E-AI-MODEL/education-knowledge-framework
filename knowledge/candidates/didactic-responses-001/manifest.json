@@ -1,0 +1,271 @@
+{
+  "batch_id": "didactic-responses-001",
+  "scope_and_work_inventory": {
+    "scope": "Algemene didactische observaties, signalen, interventies, handelingsinstructies, werkvormen en herstelpatronen voor het voortgezet onderwijs. De vier historische bronnen zijn onafhankelijk van hun oorspronkelijke automatische route- en scorelogica uitgewerkt.",
+    "source_collections": [
+      "SRC-000003",
+      "SRC-000002",
+      "SRC-000004",
+      "SRC-000006"
+    ],
+    "source_locator_count": 157,
+    "source_signals": 20,
+    "source_intervention_modes": 15,
+    "source_instructions": 58,
+    "source_fix_defaults": 58,
+    "source_observations": 6,
+    "expected_candidate_records": 92,
+    "expected_relations": 103,
+    "route_counts": {
+      "signals": {
+        "source_id": "SRC-000003",
+        "total": 35,
+        "dispositions": {
+          "new_candidate_derivation": 33,
+          "existing_source_derivation": 1,
+          "related_existing_variant": 1
+        }
+      },
+      "instructions": {
+        "source_id": "SRC-000002",
+        "total": 58,
+        "dispositions": {
+          "existing_source_derivation": 3,
+          "new_candidate_derivation": 40,
+          "related_existing_variant": 15
+        }
+      },
+      "fixes": {
+        "source_id": "SRC-000004",
+        "total": 58,
+        "dispositions": {
+          "new_candidate_derivation": 15,
+          "existing_source_derivation": 2,
+          "historical_instruction_route": 40,
+          "related_existing_variant": 1
+        }
+      },
+      "observations": {
+        "source_id": "SRC-000006",
+        "total": 6,
+        "dispositions": {
+          "new_candidate_derivation": 6
+        }
+      }
+    },
+    "scope_status": "complete_registered_source_scope"
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Algemene didactische werkvormen; geen landelijke curriculumdekking afgeleid."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "active_type_profile_map": {
+    "F09.P05.C01": "flag",
+    "F09.P05.C02": "flag",
+    "F09.P05.C03": "flag",
+    "F09.P05.C04": "flag",
+    "F10.P02.C01": "intervention",
+    "F10.P02.C06": "intervention",
+    "F10.P02.C05": "intervention",
+    "F10.P02.C03": "intervention",
+    "F10.P02.C04": "intervention",
+    "F10.P05.C03": "support",
+    "F10.P04.C04": "command",
+    "F07.P03.C04": "workform",
+    "F10.P04.C06": "command",
+    "F10.P04.C03": "command",
+    "F10.P04.C05": "command",
+    "F10.P04.C02": "command",
+    "F10.P03.C02": "fix",
+    "F10.P03.C05": "fix",
+    "F10.P03.C03": "fix",
+    "F10.P03.C01": "fix",
+    "F10.P03.C04": "fix",
+    "F09.P04.C01": "observation_pattern",
+    "F09.P04.C03": "observation_pattern"
+  },
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "applicable_fields": {
+    "required_content": 655,
+    "conditional_values": 174,
+    "conditional_not_applicable": 125
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "signals-source",
+      "path": "modules/ssot.flags_interventions.17.0.0.json",
+      "blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a"
+    },
+    {
+      "id": "instructions-source",
+      "path": "modules/ssot.commands.17.0.0.json",
+      "blob_sha": "e95c62a902a6c089096af4db388e233369f50b10"
+    },
+    {
+      "id": "fixes-source",
+      "path": "modules/ssot.fix_routing.17.0.0.json",
+      "blob_sha": "75d39cbd70064efedb4876f36b41dc002ba9068d"
+    },
+    {
+      "id": "observations-source",
+      "path": "modules/ssot.micro_observations.17.0.0.json",
+      "blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583"
+    }
+  ],
+  "generation_or_extraction_method_version": "Auteursuitwerking per bronpassage volgens bestaande profielen en versiegebonden index. Inhoudelijke onderscheidingen en concrete relaties worden op recordniveau vastgelegd; oude standaardroutes niet als beslisregels overgenomen.",
+  "reference_set_version": {
+    "status": "candidate_not_independently_reviewed",
+    "references": [
+      "DK-000005",
+      "DK-000009",
+      "DK-000006",
+      "WF-000057",
+      "WF-000062",
+      "WF-000063",
+      "WF-000021",
+      "WF-000066",
+      "WF-000034",
+      "DK-000003",
+      "WF-000027",
+      "WF-000072",
+      "WF-000028",
+      "WF-000029",
+      "WF-000050",
+      "WF-000011",
+      "DK-000001",
+      "DK-000002",
+      "DK-000007"
+    ]
+  },
+  "review_plan": "Structurele validatie van alle records, relaties en bronroutes; inhoudelijke vak- en didactische review afzonderlijk.",
+  "rights_status": "Eigen kandidaatuitwerkingen; brongebonden rechten en externe hergebruiklicentie afzonderlijk beoordelen.",
+  "expected_deliverables": [
+    "records.json",
+    "source-routes.json",
+    "README.md",
+    "manifest.json"
+  ],
+  "created_record_ids": [
+    "SIG-000001",
+    "SIG-000002",
+    "SIG-000003",
+    "SIG-000004",
+    "SIG-000005",
+    "SIG-000006",
+    "SIG-000007",
+    "SIG-000008",
+    "SIG-000009",
+    "SIG-000010",
+    "SIG-000011",
+    "SIG-000012",
+    "SIG-000013",
+    "SIG-000014",
+    "SIG-000015",
+    "SIG-000016",
+    "SIG-000017",
+    "SIG-000018",
+    "SIG-000019",
+    "INT-000001",
+    "INT-000002",
+    "INT-000003",
+    "INT-000004",
+    "INT-000005",
+    "INT-000006",
+    "INT-000007",
+    "INT-000008",
+    "INT-000009",
+    "SUP-000001",
+    "INT-000010",
+    "INT-000011",
+    "INT-000012",
+    "INT-000013",
+    "INS-000001",
+    "WF-000103",
+    "WF-000104",
+    "INS-000002",
+    "INS-000003",
+    "INS-000004",
+    "INS-000005",
+    "WF-000105",
+    "WF-000106",
+    "INS-000006",
+    "WF-000107",
+    "WF-000108",
+    "INS-000007",
+    "WF-000109",
+    "WF-000110",
+    "WF-000111",
+    "WF-000112",
+    "WF-000113",
+    "WF-000114",
+    "WF-000115",
+    "WF-000116",
+    "WF-000117",
+    "INS-000008",
+    "WF-000118",
+    "INS-000009",
+    "INS-000010",
+    "INS-000011",
+    "WF-000119",
+    "WF-000120",
+    "WF-000121",
+    "INS-000012",
+    "INS-000013",
+    "INS-000014",
+    "INS-000015",
+    "WF-000122",
+    "WF-000123",
+    "INS-000016",
+    "WF-000124",
+    "INS-000017",
+    "WF-000125",
+    "FIX-000001",
+    "FIX-000002",
+    "FIX-000003",
+    "FIX-000004",
+    "FIX-000005",
+    "FIX-000006",
+    "FIX-000007",
+    "FIX-000008",
+    "FIX-000009",
+    "FIX-000010",
+    "FIX-000011",
+    "FIX-000012",
+    "FIX-000013",
+    "OBS-000001",
+    "OBS-000002",
+    "OBS-000003",
+    "OBS-000004",
+    "OBS-000005",
+    "OBS-000006"
+  ],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "author_prepared_ci_pending",
+    "record_blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37",
+    "source_routes_count": 157,
+    "semantic_review": "author_comparison_not_independently_reviewed",
+    "release_admission": false,
+    "actual_performance_records": 0
+  },
+  "coverage_delta": {
+    "candidate_records": 92,
+    "relations": 103,
+    "admitted_records": 0,
+    "complete_curriculum_goals": 0,
+    "historical_locator_routes": 157
+  },
+  "revision_log": [
+    {
+      "date": "2026-12-02",
+      "change": "Vier historische broncollecties gezamenlijk uitgewerkt; 157 bronvindplaatsen, 92 nieuwe records en 103 voorwaardelijke relaties binnen de gezamenlijke batch."
+    }
+  ]
+}

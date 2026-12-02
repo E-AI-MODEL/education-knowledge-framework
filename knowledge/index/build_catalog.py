@@ -182,6 +182,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
     """Validate scoped source derivations without promoting archived source rows."""
     result = []
     used = set()
+    registered_routes = {}
     declared = reg["inputs"].get("source_route_artifact_ids", [])
     require(len(declared) == len(set(declared)), "Duplicate source-route input")
     actual = {aid for aid, artifact in arts.items()
@@ -224,11 +225,58 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             member = known[rid]
             kind = route["disposition"]
             # The source classification belongs to the locator, not its target.
-            # An F10 prompt category refers to an F07 activity through a separate route.
-            expected_family = "F10" if kind == "historical_category_route" else "F07"
-            require(member["artifact_id"] in versions
-                    and member["type_id"] == "F07.P03.C04"
-                    and expected_family in loc["family_ids"]
+            # Each source kind has explicit allowed target types and dispositions.
+            source_kind = loc.get("source_kind")
+            target_type = member["type_id"]
+            compatible = False
+            if source_kind == "workform":
+                compatible = ("F07" in loc["family_ids"] and target_type == "F07.P03.C04"
+                              and kind in {"new_candidate_derivation", "existing_source_derivation",
+                                           "related_existing_variant"})
+            elif source_kind == "prompt_category":
+                compatible = ("F10" in loc["family_ids"] and target_type == "F07.P03.C04"
+                              and kind == "historical_category_route")
+            elif source_kind == "flag":
+                compatible = ("F09" in loc["family_ids"]
+                              and "F09.P05" in loc["taxonomy_parent_ids"]
+                              and target_type in {"F09.P05.C01", "F09.P05.C02",
+                                                  "F09.P05.C03", "F09.P05.C04"}
+                              and kind in {"new_candidate_derivation", "existing_source_derivation"})
+            elif source_kind == "intervention_mode":
+                compatible = ("F10" in loc["family_ids"]
+                              and "F10.P02" in loc["taxonomy_parent_ids"]
+                              and ((kind == "new_candidate_derivation"
+                                    and (target_type in {f"F10.P02.C0{n}" for n in range(1, 7)}
+                                         or (route["selector"] == "/intervention_model/mode_definitions/scaffold"
+                                             and target_type == "F10.P05.C03")))
+                                   or (kind == "related_existing_variant"
+                                       and route["selector"] == "/intervention_model/mode_definitions/fade"
+                                       and target_type == "F10.P06.C01")))
+            elif source_kind == "command":
+                instruction_types = {f"F10.P04.C0{n}" for n in range(1, 8)}
+                compatible = ("F10" in loc["family_ids"] and "F10.P04" in loc["taxonomy_parent_ids"]
+                              and ((kind == "new_candidate_derivation"
+                                    and target_type in instruction_types | {"F07.P03.C04"})
+                                   or (kind == "existing_source_derivation"
+                                       and target_type in instruction_types | {"F10.P06.C01"})
+                                   or (kind == "related_existing_variant"
+                                       and target_type in {"F07.P03.C04", "F10.P02.C06"})))
+            elif source_kind == "fix":
+                compatible = ("F10" in loc["family_ids"] and "F10.P03" in loc["taxonomy_parent_ids"]
+                              and ((kind in {"new_candidate_derivation", "existing_source_derivation"}
+                                    and target_type in {f"F10.P03.C0{n}" for n in range(1, 7)})
+                                   or (kind == "related_existing_variant"
+                                       and target_type == "F10.P02.C01"
+                                       and route["selector"] == "/legacy_band_fix_defaults/11")
+                                   or (kind == "historical_instruction_route"
+                                       and target_type in ({f"F10.P04.C0{n}" for n in range(1, 8)}
+                                                           | {"F07.P03.C04", "F10.P02.C06",
+                                                              "F10.P06.C01"}))))
+            elif source_kind == "observation":
+                compatible = ("F09" in loc["family_ids"] and "F09.P04" in loc["taxonomy_parent_ids"]
+                              and target_type in {"F09.P04.C01", "F09.P04.C03"}
+                              and kind == "new_candidate_derivation")
+            require(member["artifact_id"] in versions and compatible
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
@@ -236,25 +284,46 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
-                require(loc["source_kind"] == "workform"
+                require(source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"}
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
                 # Resolve legacy identifiers only when they uniquely identify
                 # this exact source activity; the canonical pointer is retained.
-                require(loc["source_kind"] == "workform" and isinstance(original, dict),
-                        f"Invalid existing workform derivation: {lid}")
+                require(source_kind in {"workform", "flag", "command", "fix"} and isinstance(original, dict),
+                        f"Invalid existing derivation: {lid}")
                 selectors = {loc["selector"]}
-                for key in ("id", "slug"):
-                    value = original.get(key)
-                    if isinstance(value, str) and value and sum(
-                            isinstance(item, dict) and item.get(key) == value
-                            for item in raw_source["workforms"]) == 1:
-                        selectors.add(f"workforms[{key}={value}]")
+                if source_kind == "workform":
+                    for key in ("id", "slug"):
+                        value = original.get(key)
+                        if isinstance(value, str) and value and sum(
+                                isinstance(item, dict) and item.get(key) == value
+                                for item in raw_source["workforms"]) == 1:
+                            selectors.add(f"workforms[{key}={value}]")
+                elif source_kind == "flag":
+                    # Exact nested key, not a fuzzy match on a label.
+                    parts = loc["selector"].split("/")
+                    if (len(parts) == 4 and parts[:3] == ["", "flag_model", "meta_flag_definitions"]
+                            and re.fullmatch(r"[A-Z][A-Z0-9_]*", parts[3])):
+                        selectors.add(".".join(parts[1:]))
+                elif source_kind == "command":
+                    parts = loc["selector"].split("/")
+                    if (len(parts) == 4 and parts[:3] == ["", "command_library", "command_profiles"]
+                            and re.fullmatch(r"~1[A-Za-z0-9_-]+", parts[3])):
+                        selectors.add("command_library.command_profiles./" + parts[3][2:])
+                elif source_kind == "fix":
+                    rubric, band = original.get("legacy_rubric_id"), original.get("legacy_band_id")
+                    if (isinstance(rubric, str) and isinstance(band, str)
+                            and re.fullmatch(r"[A-Za-z0-9_]+", rubric)
+                            and re.fullmatch(r"[A-Za-z0-9_]+", band)
+                            and sum(isinstance(item, dict)
+                                    and (item.get("legacy_rubric_id"), item.get("legacy_band_id")) == (rubric, band)
+                                    for item in raw_source["legacy_band_fix_defaults"]) == 1):
+                        selectors.add(f"legacy_band_fix_defaults[legacy_rubric_id={rubric},legacy_band_id={band}]")
                 require(any((sid, selector) in refs for selector in selectors),
                         f"Unresolved existing derivation: {lid}")
             elif kind == "related_existing_variant":
-                require(loc["source_kind"] == "workform"
+                require(source_kind in {"workform", "intervention_mode", "command", "fix"}
                         and all(ref_sid != sid for ref_sid, _ in refs),
                         f"Invalid related variant: {lid}")
             elif kind == "historical_category_route":
@@ -269,11 +338,25 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and activity["target_record_id"] == rid
                         and original["name"] == pointer(raw_source, activity["selector"])["name"],
                         f"Historical category does not match activity: {lid}")
+            elif kind == "historical_instruction_route":
+                instruction_id = route.get("instruction_locator_id")
+                instruction = registered_routes.get(instruction_id)
+                command = original.get("command")
+                require(sid == "SRC-000004" and source_kind == "fix"
+                        and isinstance(command, str) and re.fullmatch(r"/[A-Za-z0-9_-]+", command)
+                        and instruction is not None
+                        and instruction["source_id"] == "SRC-000002"
+                        and locators[instruction_id]["source_kind"] == "command"
+                        and source["source_version"] == sources[instruction["source_id"]]["source_version"]
+                        and instruction["selector"] == "/command_library/command_profiles/~1" + command[1:]
+                        and instruction["target_record_id"] == rid,
+                        f"Historical fix does not match registered instruction: {lid}")
             else:
                 raise ValueError(f"Unknown source-route disposition: {lid}")
             result.append(dict(locator_id=lid, target_record_id=rid, disposition=kind,
                                artifact_id=aid, pointer=f"/routes/{index}"))
             member.setdefault("historical_locator_ids", []).append(lid)
+            registered_routes[lid] = route
     return result
 
 

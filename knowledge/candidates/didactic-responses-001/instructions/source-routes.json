@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000002",
+  "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+  "source_artifact_id": "ART-000458",
+  "scope": "Alle 58 geregistreerde vindplaatsen van SRC-000002; de aard en onderbouwing van iedere koppeling zijn afzonderlijk vastgelegd.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    },
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    },
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    },
+    {
+      "artifact_id": "ART-000617",
+      "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000059",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1feedback_keuze",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000006",
+      "basis": "De bronverwijzing naar /feedback_keuze is exact. Het record bevat al het wegen van feedback per criterium en het motiveren van overnemen, aanpassen of afwijzen.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000060",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1bronweging",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000001",
+      "basis": "De broninstructie /bronweging is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000061",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1ssrl_check",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000103",
+      "basis": "De broninstructie /ssrl_check is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000062",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1zonder_ai",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000057",
+      "basis": "De werkvorm verwijdert gericht de steun die de onderzochte handeling draagt en laat een nieuwe eigen uitvoering of uitleg toe. De historische opdracht om AI weg te nemen is een specifieke toepassingsvariant; andere passende hulp kan beschikbaar blijven.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000063",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1vertraging",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000062",
+      "basis": "De bestaande werkvorm plant een daadwerkelijk later moment en onderzoekt dezelfde relevante handeling met beschreven hulpcondities. Gesimuleerde vertraging wordt niet gelijkgesteld aan feitelijk tijdsverloop; herkenning van een andere toepassingssituatie blijft onderscheiden van retentie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000064",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1auteurschap",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000104",
+      "basis": "De broninstructie /auteurschap is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000065",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1evidence_chain",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000002",
+      "basis": "De broninstructie /evidence_chain is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000066",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1verify",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000003",
+      "basis": "De broninstructie /verify is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000067",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1triangulatie",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000004",
+      "basis": "De broninstructie /triangulatie is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000068",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1ref",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000005",
+      "basis": "De broninstructie /ref is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000069",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1devil",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "INT-000002",
+      "basis": "De interventie gebruikt een geloofwaardige tegenwerping of grensgeval om een te snelle keuze of conclusie te beproeven. De oorspronkelijke korte vraag is een mogelijke uitvoering binnen dit patroon, geen uitdaging bij ontbrekend basisbegrip.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000070",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1transfeer",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000063",
+      "basis": "De werkvorm laat dezelfde vaardigheid in een betekenisvol veranderde context zelf herkennen en toepassen en vraagt naar overeenkomsten en verschillen. Alleen een mogelijke toepassing noemen uit de bron is een voorbereiding op, geen bewijs voor, eigen transferuitvoering.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000071",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1collectief",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000105",
+      "basis": "De broninstructie /collectief is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000072",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1co-teach",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000106",
+      "basis": "De broninstructie /co-teach is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000073",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1teach",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000021",
+      "basis": "De bestaande uitleg voor een nieuwe lezer vraagt begrijpelijke eigen formulering, juiste vakterm en relevante relatie of voorbeeld. De jongere leerling uit de bron is een mogelijke doelgroep; een uitleg alleen is geen bewijs voor duurzaam behoud.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000074",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1synthese",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "INT-000011",
+      "basis": "De interventie verbindt losse, gecontroleerde bevindingen of perspectieven tot een conclusie met voorwaarden en onzekerheden. De korte broninstructie is een passende vraag binnen dit patroon, geen universele eindstap.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000075",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1prompt_steer",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000066",
+      "basis": "De werkvorm laat de leerling de benodigde vorm van hulp gericht kiezen en aanvragen. De bronvariant gaat specifiek over formaat, precisie, lengte of diepte van een digitale bijdrage; bij gebruik wordt die beperking expliciet afgesproken in plaats van inhoudelijke regie over te nemen.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000076",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1chain",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000006",
+      "basis": "De broninstructie /chain is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000077",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1checkin",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000107",
+      "basis": "De broninstructie /checkin is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000078",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1beurtvraag",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000034",
+      "basis": "De bestaande werkvorm laat de leerling een inhoudelijk centrale uitspraak in één zin zelf formuleren. De historische variant gebruikt dit als korte onderbreking na uitleg of een dominante ondersteuningsbeurt, alleen wanneer deze onderbreking de verwerking dient.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000079",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1keuze",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000108",
+      "basis": "De broninstructie /keuze is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000080",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1meta",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000007",
+      "basis": "De broninstructie /meta is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000081",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1fase_check",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000109",
+      "basis": "De broninstructie /fase_check is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000082",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1intro",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "DK-000003",
+      "basis": "De bestaande voorkennisactiviteit laat bekende begrippen en associaties ophalen en ordenen. Drie begrippen bij taakstart noemen en hun associatie toelichten is een korte specifieke uitvoering, geen verplichte hoeveelheid of aparte kennisidentiteit.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000083",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1schema",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000027",
+      "basis": "De bestaande conceptmap beschrijft het zelf selecteren en inhoudelijk verbinden van voorkennis. Een korte lijst of schema uit de bron is een lichtere representatievariant waarbij de relevante ordening door de leerling wordt aangebracht.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000084",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1beeld",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000110",
+      "basis": "De broninstructie /beeld is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000085",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1quizgen",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000111",
+      "basis": "De broninstructie /quizgen is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000086",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1rubric",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000112",
+      "basis": "De broninstructie /rubric is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000087",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1leervraag",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000072",
+      "basis": "De werkvorm onderscheidt taakproduct van het beoogde kennen of kunnen en laat beide in eigen woorden beschrijven. De oorspronkelijke korte doelvraag kan deze activiteit openen; geformuleerd doel is geen bewijs van beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000088",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1twist",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000113",
+      "basis": "De broninstructie /twist is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000089",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1vocab",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000114",
+      "basis": "De broninstructie /vocab is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000090",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1co-construct",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000115",
+      "basis": "De broninstructie /co-construct is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000091",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1diff",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000116",
+      "basis": "De broninstructie /diff is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000092",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1misvatting",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000028",
+      "basis": "De bestaande foutanalyse vraagt het aanwijzen, verklaren en corrigeren van een onjuist voorbeeld met nieuwe toepassing. Een door de docent of hulpmiddel aangeboden fout antwoord is een bronvariant; herkenning in een voorbeeld bewijst geen eigen misconceptie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000093",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1nieuwsgierig",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000117",
+      "basis": "De broninstructie /nieuwsgierig is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000094",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1vergelijk",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000008",
+      "basis": "De broninstructie /vergelijk is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000095",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1contextualise",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000029",
+      "basis": "De werkvorm bevat een nieuwe korte casus, een betekenisvol contextverschil, keuze en uitvoering van een passende aanpak en uitleg. De broninstructie is een compacte inzet hiervan; de bewijsgrens blijft contextgebonden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000096",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1tool_aware",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000118",
+      "basis": "De broninstructie /tool_aware is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000097",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1mens_vs_ai",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000050",
+      "basis": "De bestaande activiteit maakt per stap de uitvoerder en relevante eigen handeling zichtbaar. De historische variant vraagt de leerling expliciet een beargumenteerde gewenste verdeling met AI af te spreken. Zo nodig worden ook werkelijke bijdragen afzonderlijk geregistreerd.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000098",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1bias_check",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000009",
+      "basis": "De broninstructie /bias_check is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000099",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1feit_mening",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000011",
+      "basis": "De werkvorm onderscheidt feitelijk controleerbare beweringen van interpretaties of meningen en laat de indeling uitleggen. De broninstructie is een korte uitvoering hiervan; controleerbaarheid is geen bewijs van waarheid en een interpretatie kan onderbouwd zijn.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000100",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1bron_vraag",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000010",
+      "basis": "De broninstructie /bron_vraag is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000101",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1falsificatie",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000011",
+      "basis": "De broninstructie /falsificatie is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000102",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1social_check",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000119",
+      "basis": "De broninstructie /social_check is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000103",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1peer",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000120",
+      "basis": "De broninstructie /peer is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000104",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1rolwissel",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000121",
+      "basis": "De broninstructie /rolwissel is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000105",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1proces_eval",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000012",
+      "basis": "De broninstructie /proces_eval is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000106",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1fading",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000009",
+      "basis": "De exacte bronverwijzing naar /fading is in DK-000009 aanwezig. Het record beschrijft gerichte afbouw van de eerder dragende steun, een nieuwe eigen poging en resterende hulpvoorwaarden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000107",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1generalise",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000013",
+      "basis": "De broninstructie /generalise is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000108",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1doel_link",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000014",
+      "basis": "De broninstructie /doel_link is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000109",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1afsluiter",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000015",
+      "basis": "De broninstructie /afsluiter is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000110",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1relevantie",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000122",
+      "basis": "De broninstructie /relevantie is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000111",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1inclusie",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000123",
+      "basis": "De broninstructie /inclusie is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000112",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1exclusie_check",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000016",
+      "basis": "De broninstructie /exclusie_check is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000113",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1algo_kritiek",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000124",
+      "basis": "De broninstructie /algo_kritiek is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000114",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1modelen",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INS-000017",
+      "basis": "De broninstructie /modelen is uitgewerkt als zelfstandige handelingsinstructie met concrete uitvoering, voorwaarden, tegenindicaties, hulpgrens en verwachte respons.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000115",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1flits",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000001",
+      "basis": "De exacte bronverwijzing naar /flits is aanwezig. Het bestaande record beschrijft actief ophalen met korte vragen en een controle; vijf vragen en tempo zijn toepassingsvarianten, geen algemene verplichting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000116",
+      "source_id": "SRC-000002",
+      "selector": "/command_library/command_profiles/~1stappenplan",
+      "source_blob_sha": "e95c62a902a6c089096af4db388e233369f50b10",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "WF-000125",
+      "basis": "De broninstructie /stappenplan is inhoudelijk uitgewerkt als zelfstandige activiteit onder F07.P03.C04. De historische F10-bronclassificatie blijft intact; doel, uitvoering, criteria en voorwaarden zijn expliciet.",
+      "production_admitted": false
+    }
+  ]
+}
