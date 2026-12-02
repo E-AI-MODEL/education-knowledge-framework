@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "796c0b00a8288d4b66b87a7abf53afd13ab488e1",
+      "publication_blob_sha": "7126ce87b6b2721af9116cc874e9fa2ea608327f",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "e9a0c7472ceefb837b0736154766fe0b6c924e6b",
+      "publication_blob_sha": "2a7de858a41e4b21ef48ad817596a25336ce1c2f",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "9ba1586d57582aabf60e785c696c0501c8623eae",
+      "publication_blob_sha": "b06130ca4a2298841643d193117c5ccb783d2ae5",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "621359d5899084f733b7f9e00f933388d7e77946",
+      "publication_blob_sha": "c595679e5d428332f8a7845638a93ac83d861eda",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6903,7 +6903,7 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "2368017b9b810ac6c4af38b98c2b48e8de6bda96",
+      "publication_blob_sha": "dbe1f8061935489e8b848159eb3e31bd6573833d",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/HANDOVER.md",
@@ -6915,7 +6915,7 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "9add450a186cdc1066888696be16307ab25207c2",
+      "publication_blob_sha": "5d0790f33d959555e1d98000e94c8d957dcd892d",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
@@ -6951,7 +6951,7 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "e8c65018bf6503317b2b06bb34eb1b0c33e73893",
+      "publication_blob_sha": "b745a03a9d78208b8ac1741a0cca468491c6aab0",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/README.md",
@@ -7458,7 +7458,7 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "71e86d9404493c327fe95886e3393faec8195e8d",
+      "publication_blob_sha": "e8214a68a5bb05b314cbb4fd83db5d77a82b4d57",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",

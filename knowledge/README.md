@@ -10,13 +10,13 @@ De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, 
 | --- | --- |
 | [Centraal begrippen- en classificatieregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
 | [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties, met versie- en toepassingsgegevens. |
-| [Kenniscollecties](candidates/README.md) | 358 kennisrecords en 343 relaties; algemene didactiek en uitgewerkte vakonderwerpen. |
+| [Kenniscollecties](candidates/README.md) | 461 kennisrecords en 530 relaties; algemene didactiek en uitgewerkte vakonderwerpen. |
 | [Historische broncollecties](sources/README.md) | 64 oorspronkelijke bestanden met 1.695 vindplaatsen voor onder meer werkvormen, feedback, begrippen, vaardigheden en handelingen. |
-| [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen; 278 gekoppeld aan kennisrecords. |
+| [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen; 381 gekoppeld aan kennisrecords. |
 | [Methode voor kennisopbouw en onderhoud](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
 | [Plan voor uitbreiding en beheer](PLAN-VAN-AANPAK.md) | Werkwijze voor landelijke dekking, kwaliteit en onderhoud. |
 
-Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De acht kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
+Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De negen kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
 
 ## Gebruik
 
