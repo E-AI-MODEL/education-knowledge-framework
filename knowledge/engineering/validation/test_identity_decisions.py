@@ -30,8 +30,8 @@ class IdentityDecisionTests(unittest.TestCase):
 
     def test_complete_comparison_and_exact_source_identities(self):
         members, anchors = self.normalize(self.decisions)
-        self.assertEqual(len(members), 461)
-        self.assertEqual(len(self.decisions["comparisons"]), 176)
+        self.assertEqual(len(members), 595)
+        self.assertEqual(len(self.decisions["comparisons"]), 197)
         self.assertEqual(len(self.decisions["identities"]), 10)
         self.assertEqual(len(anchors), 4)
         self.assertEqual(sum(m["identity_id"] is not None for m in members.values()), 20)
@@ -44,8 +44,8 @@ class IdentityDecisionTests(unittest.TestCase):
     def test_no_didactic_records_or_relations_replaced(self):
         rows = [r for r in self.stored["records"] if r["kind"] == "candidate_record"]
         edges = [r for r in self.stored["relations"] if r["kind"] == "candidate_relation"]
-        self.assertEqual(len(rows), 461)
-        self.assertEqual(len(edges), 530)
+        self.assertEqual(len(rows), 595)
+        self.assertEqual(len(edges), 688)
         for aid in self.batches:
             batch = self.read_artifact(aid)
             self.assertEqual({r["id"] for r in batch["records"]},

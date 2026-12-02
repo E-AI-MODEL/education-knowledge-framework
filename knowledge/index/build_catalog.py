@@ -178,7 +178,34 @@ def normalize_index(decisions, known, read_artifact, arts, sources, declared_bat
     return memberships, anchors
 
 
-def build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact):
+
+def historical_skill_entry(text, selector):
+    """Read an exact simple YAML list entry without adding a parser dependency.
+
+    Restricted to the three pinned skills registries: scalar fields and inline
+    lists are preserved verbatim. This is not a general YAML parser.
+    """
+    lines = text.splitlines()
+    require(re.fullmatch(r"L[1-9][0-9]*", selector) is not None,
+            f"Invalid skill line selector: {selector}")
+    n = int(selector[1:]) - 1
+    require(n < len(lines), f"Unresolved skill line: {selector}")
+    match = re.fullmatch(r"  - id: ((?:LSF|TSF|LSK|TSK|AIS)-[A-Z0-9]+)", lines[n])
+    require(match is not None, f"Skill selector does not identify a source entry: {selector}")
+    entry = {"id": match.group(1)}
+    for line in lines[n+1:]:
+        if line.startswith("  - id:") or (line and not line[0].isspace()):
+            break
+        field = re.fullmatch(r"    (label|description|family|applies_to|observable_examples): (.+)", line)
+        if field:
+            require(field.group(1) not in entry, f"Repeated skill source field: {selector}")
+            entry[field.group(1)] = field.group(2)
+    require({"label", "description"} <= set(entry), f"Incomplete skill source: {selector}")
+    if not entry["id"].startswith(("LSF-", "TSF-")):
+        require("observable_examples" in entry, f"Missing skill source examples: {selector}")
+    return entry
+
+def build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact, read_text_artifact=None):
     """Validate scoped source derivations without promoting archived source rows."""
     result = []
     used = set()
@@ -209,7 +236,12 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
         rows = unique(doc["routes"], "locator_id", "source routes")
         expected = {lid for lid, row in locators.items() if row["source_id"] == sid}
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
-        raw_source = read_artifact(snap)
+        skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
+        if skill_source:
+            require(read_text_artifact is not None, f"Missing text reader: {sid}")
+            raw_source = read_text_artifact(snap)
+        else:
+            raw_source = read_artifact(snap)
         for index, route in enumerate(doc["routes"]):
             lid, rid = route["locator_id"], route["target_record_id"]
             loc = locators[lid]
@@ -232,7 +264,20 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             human_action_source = (sid in {"SRC-000070", "SRC-000071", "SRC-000072", "SRC-000073"}
                                    and source_kind is None and loc["family_ids"] == ["F03"]
                                    and re.fullmatch(r"/entries/[0-9]+", loc["selector"]) is not None)
-            if source_kind == "workform":
+            skill_entry = historical_skill_entry(raw_source, loc["selector"]) if skill_source else None
+            if skill_source:
+                is_family = skill_entry["id"].startswith(("LSF-", "TSF-"))
+                correct_registry = (sid == "SRC-000087" and skill_entry["id"].startswith(("LSF-", "LSK-"))
+                                    or sid == "SRC-000088" and skill_entry["id"].startswith(("TSF-", "TSK-"))
+                                    or sid == "SRC-000086" and skill_entry["id"].startswith("AIS-"))
+                compatible = (correct_registry and source_kind is None and "F03" in loc["family_ids"]
+                              and route.get("source_entry") == skill_entry
+                              and ((is_family and target_type == "F14.P02.C02"
+                                    and kind == "new_candidate_derivation")
+                                   or (not is_family
+                                       and re.fullmatch(r"F03\.P0[1-6]\.C0[1-7]", target_type or "") is not None
+                                       and kind in {"new_candidate_derivation", "related_existing_variant"})))
+            elif source_kind == "workform":
                 compatible = ("F07" in loc["family_ids"] and target_type == "F07.P03.C04"
                               and kind in {"new_candidate_derivation", "existing_source_derivation",
                                            "related_existing_variant"})
@@ -286,7 +331,10 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
-            original = pointer(raw_source, route["selector"])
+            original = skill_entry if skill_source else pointer(raw_source, route["selector"])
+            if skill_source:
+                expected_profile = "definition" if skill_entry["id"].startswith(("LSF-", "TSF-")) else "human_action"
+                require(raw.get("profile_id") == expected_profile, f"Wrong skill target profile: {lid}")
             if human_action_source:
                 require(isinstance(original, dict) and isinstance(original.get("word"), str)
                         and isinstance(original.get("definition"), str)
@@ -295,7 +343,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
-                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source)
+                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source)
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
@@ -334,7 +382,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                 require(any((sid, selector) in refs for selector in selectors),
                         f"Unresolved existing derivation: {lid}")
             elif kind == "related_existing_variant":
-                require(source_kind in {"workform", "intervention_mode", "command", "fix"}
+                require((source_kind in {"workform", "intervention_mode", "command", "fix"} or skill_source)
                         and all(ref_sid != sid for ref_sid, _ in refs),
                         f"Invalid related variant: {lid}")
             elif kind == "historical_category_route":
@@ -557,6 +605,9 @@ def build(reg, archive, root=ROOT, check_hashes=True):
                 if snap and source["availability"] == "local" and selector.startswith("/"):
                     pointer(read_artifact(snap), selector)
                     source_ref_status["local_pointer_resolved"] += 1
+                elif snap and source["availability"] == "local" and sid in {"SRC-000086", "SRC-000087", "SRC-000088"}:
+                    historical_skill_entry(local_artifact(snap).read_text(encoding="utf-8"), selector)
+                    source_ref_status["local_line_resolved"] += 1
                 else:
                     source_ref_status["not_locally_resolved"] += 1
             require(ss, f"Missing candidate source provenance: {x['id']}")
@@ -578,7 +629,8 @@ def build(reg, archive, root=ROOT, check_hashes=True):
         known[rid]["normalization"] = membership
     for rid, nid in anchors.items():
         known[rid]["normalization"] = {"identity_id": nid, "role": "canonical_curriculum_record"}
-    source_routes = build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact)
+    source_routes = build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact,
+                                        lambda aid: local_artifact(aid).read_text(encoding="utf-8"))
     catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections),
                      normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]),
                      source_routes=source_routes)

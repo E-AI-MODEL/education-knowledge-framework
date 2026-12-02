@@ -6939,7 +6939,7 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "87cea4d42e3cdc83de01953d88bc9d51a710ffa9",
+      "publication_blob_sha": "a56b12913bd108265f83af4104f52b84850761c6",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
@@ -6963,7 +6963,7 @@
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "fa1e42cacce1d1083458cbab53da5911583ac17c",
+      "publication_blob_sha": "82b835e7c2b028eae2adbf69a58763d504d52464",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
@@ -7446,7 +7446,7 @@
       "id": "ART-000614",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_identity_decisions.py",
-      "publication_blob_sha": "e8d7c446a6b65fc1a905199fad972f356fd8f4bd",
+      "publication_blob_sha": "3fbe90e8a6d60b510a6d7e60e83a0f05860bd31f",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_identity_decisions.py",
@@ -7470,7 +7470,7 @@
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "daf826abaa525d9eff29720e3947cdde8a23fc2d",
+      "publication_blob_sha": "07e9899f90cdcec4ff56d1271bee089b59a7009c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
@@ -7542,7 +7542,7 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "84608439a8dbea15fc57b98e8ce2104610fc7084",
+      "publication_blob_sha": "f01163dcfb11f5ab49612e47dc25d49d59e7ab5b",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
@@ -7782,12 +7782,84 @@
       "id": "ART-000642",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-750-001/scope.json",
-      "publication_blob_sha": "2acd7ab6191d72fd3942d0dc7eef5a71858ee057",
-      "availability": "local_exact",
+      "publication_blob_sha": "48a4143d8cc9851231835985dda348ab0620e2b0",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/historical-750-001/scope.json",
         "blob_sha": "2acd7ab6191d72fd3942d0dc7eef5a71858ee057",
         "byte_size": 26661
+      }
+    },
+    {
+      "id": "ART-000643",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/records.json",
+      "publication_blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/records.json",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1",
+        "byte_size": 639323
+      }
+    },
+    {
+      "id": "ART-000644",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/learner/source-routes.json",
+      "publication_blob_sha": "fd87b21f1edd62af59984ec14afe52fc38b4e284",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/learner/source-routes.json",
+        "blob_sha": "fd87b21f1edd62af59984ec14afe52fc38b4e284",
+        "byte_size": 55040
+      }
+    },
+    {
+      "id": "ART-000645",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/teacher/source-routes.json",
+      "publication_blob_sha": "5a0673eb77412eb10296e09aeeeec07107963877",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/teacher/source-routes.json",
+        "blob_sha": "5a0673eb77412eb10296e09aeeeec07107963877",
+        "byte_size": 54754
+      }
+    },
+    {
+      "id": "ART-000646",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/ai-interaction/source-routes.json",
+      "publication_blob_sha": "6ff001686f4771eafb4c9fcf9d1ba2af416187d1",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/ai-interaction/source-routes.json",
+        "blob_sha": "6ff001686f4771eafb4c9fcf9d1ba2af416187d1",
+        "byte_size": 21755
+      }
+    },
+    {
+      "id": "ART-000647",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/manifest.json",
+      "publication_blob_sha": "7ac204c3ffb4a5cc3f9a506b2eb4fcb3c5fef8c7",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/manifest.json",
+        "blob_sha": "7ac204c3ffb4a5cc3f9a506b2eb4fcb3c5fef8c7",
+        "byte_size": 5592
+      }
+    },
+    {
+      "id": "ART-000648",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-skills-001/README.md",
+      "publication_blob_sha": "bd6e91a42499a8b28a589b5fc173690907ddbaa8",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-skills-001/README.md",
+        "blob_sha": "bd6e91a42499a8b28a589b5fc173690907ddbaa8",
+        "byte_size": 1216
       }
     }
   ],
@@ -10147,6 +10219,33 @@
       "source_version_as_recorded": "candidate-part-4",
       "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
       "source_path_as_recorded": "registries/human-actions/nl/part-04.json"
+    },
+    {
+      "batch_artifact_id": "ART-000643",
+      "alias": "learner-skills",
+      "source_id": "SRC-000087",
+      "source_blob_sha": "26fa0116e3f19e6175952489b0686c6458ad7735",
+      "source_version_as_recorded": "0.2.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/skills/learner.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000643",
+      "alias": "teacher-skills",
+      "source_id": "SRC-000088",
+      "source_blob_sha": "29cac9a18d66c6a4d7e6be35648929b181924f49",
+      "source_version_as_recorded": "0.2.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/skills/teacher.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000643",
+      "alias": "ai-interaction-skills",
+      "source_id": "SRC-000086",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "source_version_as_recorded": "0.2.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/skills/ai-interaction.yaml"
     }
   ],
   "collections": [
@@ -10479,6 +10578,24 @@
         "relations": 187,
         "source_routes": 103
       }
+    },
+    {
+      "id": "COL-000014",
+      "label": "Vaardigheden van leerlingen en onderwijsprofessionals",
+      "status": "candidate_not_released",
+      "artifact_ids": [
+        "ART-000643",
+        "ART-000644",
+        "ART-000645",
+        "ART-000646",
+        "ART-000647",
+        "ART-000648"
+      ],
+      "original_counts": {
+        "records": 134,
+        "relations": 158,
+        "source_routes": 153
+      }
     }
   ],
   "inputs": {
@@ -10497,7 +10614,8 @@
       "ART-000617",
       "ART-000624",
       "ART-000628",
-      "ART-000635"
+      "ART-000635",
+      "ART-000643"
     ],
     "archive_locators_path": "knowledge/index/archive-locators.json",
     "identity_decisions_artifact_id": "ART-000616",
@@ -10511,7 +10629,10 @@
       "ART-000636",
       "ART-000637",
       "ART-000638",
-      "ART-000639"
+      "ART-000639",
+      "ART-000644",
+      "ART-000645",
+      "ART-000646"
     ]
   }
 }

@@ -222,7 +222,7 @@
             "LOC-001630"
           ],
           "planned_count": 64,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000088",
@@ -296,7 +296,7 @@
             "LOC-001695"
           ],
           "planned_count": 65,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -334,7 +334,7 @@
             "LOC-001566"
           ],
           "planned_count": 24,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -966,8 +966,8 @@
       ]
     }
   ],
-  "completed_locator_count": 103,
-  "pending_locator_count": 647,
+  "completed_locator_count": 256,
+  "pending_locator_count": 494,
   "notes": [
     "Deze inventaris is een afgebakende werkvoorraad, geen claim van voltooide verwerking. Alleen werkelijk gekoppelde bronroutes tellen in de catalogus.",
     "Historische score-, systeem- en classificatiegegevens krijgen geen algemene onderwijsstatus op grond van hun aanwezigheid. Brongegevens blijven ongewijzigd en herleidbaar.",

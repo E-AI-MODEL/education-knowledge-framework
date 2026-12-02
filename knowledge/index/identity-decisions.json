@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 5,
+  "revision": 6,
   "as_of": "2026-12-02",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -40,6 +40,10 @@
     {
       "artifact_id": "ART-000635",
       "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+    },
+    {
+      "artifact_id": "ART-000643",
+      "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
     }
   ],
   "comparisons": [
@@ -149,15 +153,17 @@
     {
       "id": "CMP-000010",
       "label": "Rekenhandelingen",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WI-ACTION",
         "PP002-WI-A01",
         "PP002-WI-A02",
         "HA-000068",
-        "HA-000090"
+        "HA-000090",
+        "SK-000035",
+        "SK-000092"
       ],
-      "basis": "Eerste record combineert groottevergelijking en redeneren; A01 onderscheidt representaties en omzetting, A02 referentiekeuze en evenredigheid. De algemene kandidaat 'Redeneren' onderscheidt zich van de contextgebonden eerdere uitvoering; Iedere gevolgtrekking moet aansluiten op de gronden en voorwaarden. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Vergelijken' onderscheidt zich van de contextgebonden eerdere uitvoering; Gebruik gelijke eenheden en relevante criteria; verschillen in meetwijze blijven herkenbaar. Geen gedeelde identiteit vastgesteld.",
+      "basis": "Eerste record combineert groottevergelijking en redeneren; A01 onderscheidt representaties en omzetting, A02 referentiekeuze en evenredigheid. De algemene kandidaat 'Redeneren' onderscheidt zich van de contextgebonden eerdere uitvoering; Iedere gevolgtrekking moet aansluiten op de gronden en voorwaarden. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Vergelijken' onderscheidt zich van de contextgebonden eerdere uitvoering; Gebruik gelijke eenheden en relevante criteria; verschillen in meetwijze blijven herkenbaar. Geen gedeelde identiteit vastgesteld. De kandidaat 'De eigen redenering reconstrueren en toelichten' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De gevolgde eigen redenering reconstrueren, relevante keuzes en redenen verwoorden en vervolgvragen beantwoorden zonder een externe verklaring als eigen uitvoering te presenteren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Professionele alternatieven vergelijken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele professionele opties vergelijken op dezelfde relevante criteria, voorwaarden en mogelijke gevolgen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -357,9 +363,11 @@
         "PP002-WI-Z01",
         "HA-000022",
         "HA-000047",
-        "HA-000073"
+        "HA-000073",
+        "SK-000019",
+        "SK-000090"
       ],
-      "basis": "Vooraf schatten en achteraf toetsen, concrete microcontrole en zelfregulatie zijn verschillende omvang en classificatie; behoud de condities. De algemene kandidaat 'Controleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een redelijke grootte bewijst niet op zichzelf de exacte uitkomst. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Monitoren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een signaal leidt niet automatisch tot dezelfde herstelactie. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Schatten' onderscheidt zich van de contextgebonden eerdere uitvoering; Een schatting is geen exacte meting of berekening. Geen gedeelde identiteit vastgesteld.",
+      "basis": "Vooraf schatten en achteraf toetsen, concrete microcontrole en zelfregulatie zijn verschillende omvang en classificatie; behoud de condities. De algemene kandidaat 'Controleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een redelijke grootte bewijst niet op zichzelf de exacte uitkomst. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Monitoren' onderscheidt zich van de contextgebonden eerdere uitvoering; Een signaal leidt niet automatisch tot dezelfde herstelactie. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Schatten' onderscheidt zich van de contextgebonden eerdere uitvoering; Een schatting is geen exacte meting of berekening. Geen gedeelde identiteit vastgesteld. De kandidaat 'Eigen begrip tijdens het leren controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens leren of taakuitvoering eigen begrip onderzoeken aan de hand van controleerbare responsen en voortgangsinformatie. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De werking van het eigen professioneel handelen volgen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Informatie verzamelen over de uitvoering en mogelijke uitkomsten van een eigen professionele keuze en deze vergelijken met het beoogde resultaat. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -454,16 +462,18 @@
     {
       "id": "CMP-000035",
       "label": "Schrijven en reviseren als handelingen",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "NL-ACTION",
         "PP002-NL-A01",
         "PP002-NL-A02",
         "HA-000030",
         "HA-000033",
-        "HA-000036"
+        "HA-000036",
+        "SK-000015",
+        "SK-000016"
       ],
-      "basis": "NL-ACTION combineert schrijven, informatiecontrole en aanpassen. A01 en A02 onderscheiden formuleren en reviseren; type, taak en eigen keuzes blijven apart. De algemene kandidaat 'Schriftelijk formuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; De bedoelde vraag mag niet ongemerkt veranderen. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Een tekst herformuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Controleer of betekenisbehoud bedoeld is of juist inhoudelijke wijziging. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Herzien' onderscheidt zich van de contextgebonden eerdere uitvoering; Een inhoudelijke wijziging heeft een onderbouwde reden nodig. Geen gedeelde identiteit vastgesteld.",
+      "basis": "NL-ACTION combineert schrijven, informatiecontrole en aanpassen. A01 en A02 onderscheiden formuleren en reviseren; type, taak en eigen keuzes blijven apart. De algemene kandidaat 'Schriftelijk formuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; De bedoelde vraag mag niet ongemerkt veranderen. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Een tekst herformuleren' onderscheidt zich van de contextgebonden eerdere uitvoering; Controleer of betekenisbehoud bedoeld is of juist inhoudelijke wijziging. Geen gedeelde identiteit vastgesteld. De algemene kandidaat 'Herzien' onderscheidt zich van de contextgebonden eerdere uitvoering; Een inhoudelijke wijziging heeft een onderbouwde reden nodig. Geen gedeelde identiteit vastgesteld. De kandidaat 'Een boodschap formuleren voor doel en publiek' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een gedachte, uitleg of boodschap zo structureren en verwoorden dat deze past bij doel en beoogde ontvanger. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een uitwerking reviseren op basis van informatie' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een bestaand product of een bestaande redenering gericht verbeteren op basis van criteria, nieuwe informatie of feedback. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -477,9 +487,10 @@
         "PP002-NL-M02",
         "PP002-NL-M03",
         "PP002-NL-M04",
-        "HA-000074"
+        "HA-000074",
+        "SK-000041"
       ],
-      "basis": "Doel/lezer concretiseren, feiten selecteren, volgorde en formulering kiezen en tekst controleren zijn afzonderlijke operaties. Gemotiveerd behoud en broncontrole blijven herkenbaar. De algemene kandidaat 'Selecteren' onderscheidt zich van de contextgebonden eerdere uitvoering; Selectie bewijst niet dat weggelaten informatie onjuist is. Geen gedeelde identiteit vastgesteld.",
+      "basis": "Doel/lezer concretiseren, feiten selecteren, volgorde en formulering kiezen en tekst controleren zijn afzonderlijke operaties. Gemotiveerd behoud en broncontrole blijven herkenbaar. De algemene kandidaat 'Selecteren' onderscheidt zich van de contextgebonden eerdere uitvoering; Selectie bewijst niet dat weggelaten informatie onjuist is. Geen gedeelde identiteit vastgesteld. De kandidaat 'Relevante lesinhoud selecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Inhoud selecteren en begrenzen op grond van het beoogde doel, inhoudelijke afhankelijkheden en de beschikbare onderwijstijd. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -708,9 +719,13 @@
         "SIG-000017",
         "INT-000006",
         "WF-000120",
-        "FIX-000008"
+        "FIX-000008",
+        "SK-000026",
+        "SK-000027",
+        "SK-000062",
+        "SK-000115"
       ],
-      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies. Een positief signaal van criteriumgebonden beoordeling en een gerichte interventie bij oppervlakkig beoordelen hebben andere functies dan feedback ontvangen, verwerken of zelf reviseren. Aanvullende afzonderlijke uitwerkingen: Eigen werk vanuit een denkbeeldige medelezer bekritiseren (workform); Een benoemd verbeterpunt omzetten in eigen revisie (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies. Een positief signaal van criteriumgebonden beoordeling en een gerichte interventie bij oppervlakkig beoordelen hebben andere functies dan feedback ontvangen, verwerken of zelf reviseren. Aanvullende afzonderlijke uitwerkingen: Eigen werk vanuit een denkbeeldige medelezer bekritiseren (workform); Een benoemd verbeterpunt omzetten in eigen revisie (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Bruikbare feedback aan een ander geven' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete terugkoppeling geven over zichtbaar werk van een ander, verbonden met doel of criterium en een bruikbare vervolgmogelijkheid. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Ontvangen feedback interpreteren, aan relevante criteria toetsen, een keuze over verwerking maken en de gekozen wijziging zelf uitvoeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback kiezen voor een afgebakend leerprobleem' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Feedback selecteren die aansluit op een relevante moeilijkheid en de leerling ruimte laat de beoogde handeling zelf uit te voeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI-feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-feedback interpreteren, aan criteria toetsen en zelf bepalen en uitvoeren welke gerichte wijziging bij het doel past. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -727,9 +742,16 @@
         "SIG-000018",
         "SIG-000016",
         "FIX-000005",
-        "FIX-000007"
+        "FIX-000007",
+        "SK-000036",
+        "SK-000065",
+        "SK-000067",
+        "SK-000081",
+        "SK-000101",
+        "SK-000102",
+        "SK-000110"
       ],
-      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype. Zeggenschap, passende hulpverdeling, mogelijke afhankelijkheid en niet-passende steun zijn onderscheiden signalen; zij vervangen geen bewijs over zelfstandigheid en schrijven geen hulpconditie voor. Aanvullende afzonderlijke uitwerkingen: Een onduidelijk eigen aandeel in de opdracht afbakenen (fix); Een overgenomen inhoudelijke handeling opnieuw bij de leerling leggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype. Zeggenschap, passende hulpverdeling, mogelijke afhankelijkheid en niet-passende steun zijn onderscheiden signalen; zij vervangen geen bewijs over zelfstandigheid en schrijven geen hulpconditie voor. Aanvullende afzonderlijke uitwerkingen: Een onduidelijk eigen aandeel in de opdracht afbakenen (fix); Een overgenomen inhoudelijke handeling opnieuw bij de leerling leggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een doelhandeling opnieuw uitvoeren met afgesproken hulpgrens' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vergelijkbare nieuwe taak uitvoeren met ondersteuning beperkt tot het niveau dat voor de beoogde beoordelingsuitspraak is toegestaan. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Ondersteuning afbouwen op grond van uitvoering' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete ondersteuningslaag verminderen in reactie op relevante informatie over leerlinguitvoering en de nieuwe poging onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een ontbrekende deelhandeling gericht herstellen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een onvoldoende uitgevoerde of overgenomen deelhandeling gericht oefenen of reconstrueren en vervolgens weer verbinden met de grotere taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Betekenisvolle keuzevrijheid ondersteunen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling betekenisvolle keuzeruimte geven binnen passende onderwijs-, veiligheids- en professionele voorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Herkennen dat AI de beoogde eigen handeling overneemt' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vaststellen dat een AI-bijdrage een handeling uitvoert die gezien het doel bij de mens moet blijven, en de hulp passend verminderen of stoppen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een moment voor teruggave van een handeling bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een moment en nieuwe uitvoeringsmogelijkheid bepalen waarop AI-hulp wordt verminderd of verwijderd voor een relevante menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Eigen uitvoering herstellen na te veel AI-overname' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eerder door AI overgenomen menselijke handeling opnieuw bij de mens leggen en gelegenheid bieden tot nieuwe eigen uitvoering met passende beoordeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -745,9 +767,10 @@
         "INS-000014",
         "WF-000122",
         "FIX-000001",
-        "FIX-000012"
+        "FIX-000012",
+        "SK-000017"
       ],
-      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart. Het afzonderlijk benoemen van taakproduct en leerdoel is verwant aan doelparafrase en eigen bewijs, maar richt zich op zelfregulatie tijdens taakuitvoering. Aard van de vereiste kennis is een toestand; het verhelderen van doel en voorkennis is een concrete reactie, geen doelrecord of bewijs van beheersing. Aanvullende afzonderlijke uitwerkingen: Een uitgevoerde stap met het leerdoel verbinden (command); De betekenis van leerinhoud voor een concrete situatie onderzoeken (workform); Verhelderen welke kennis of handeling werkelijk gevraagd wordt (fix); Een abstracte doelrelatie met een eigen voorbeeld onderzoeken (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Bij de start concretiseert de leerling het doel en mogelijk bewijs; bij de afsluiting vergelijkt de leerling zijn eigen uitvoering met het doel. Voornemen en waargenomen prestatie blijven apart. Het afzonderlijk benoemen van taakproduct en leerdoel is verwant aan doelparafrase en eigen bewijs, maar richt zich op zelfregulatie tijdens taakuitvoering. Aard van de vereiste kennis is een toestand; het verhelderen van doel en voorkennis is een concrete reactie, geen doelrecord of bewijs van beheersing. Aanvullende afzonderlijke uitwerkingen: Een uitgevoerde stap met het leerdoel verbinden (command); De betekenis van leerinhoud voor een concrete situatie onderzoeken (workform); Verhelderen welke kennis of handeling werkelijk gevraagd wordt (fix); Een abstracte doelrelatie met een eigen voorbeeld onderzoeken (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een eigen leerdoel bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De te ontwikkelen kennis of vaardigheid als eigen leerdoel verwoorden en zo nodig nader specificeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -780,9 +803,13 @@
         "INS-000011",
         "FIX-000009",
         "OBS-000001",
-        "OBS-000002"
+        "OBS-000002",
+        "SK-000028",
+        "SK-000030",
+        "SK-000052",
+        "SK-000099"
       ],
-      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen. Kennisoordelen en signalen over onderbouwing verschillen van concrete broncontrole, tegenproef en synthese. Geen onafhankelijke beoordeling of verplichte volgorde. Aanvullende afzonderlijke uitwerkingen: Bronnen naar geschiktheid wegen (command); De bewijsverbinding expliciet controleren (command); Een passende controleactie aanwijzen en uitvoeren (command); Een tweede onafhankelijke controlelijn gebruiken (command); Vanuit een geloofwaardig ander standpunt redeneren (workform); Een mogelijke ontkrachtende bevinding formuleren (command); Een te snel gekozen verklaring met tegenbewijs en alternatieven onderzoeken (fix); Een conclusie wordt in haar eigen onderbouwing herhaald (observation_pattern); Een uitspraak gebruikt een onbeperkte kwantificering (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen. Kennisoordelen en signalen over onderbouwing verschillen van concrete broncontrole, tegenproef en synthese. Geen onafhankelijke beoordeling of verplichte volgorde. Aanvullende afzonderlijke uitwerkingen: Bronnen naar geschiktheid wegen (command); De bewijsverbinding expliciet controleren (command); Een passende controleactie aanwijzen en uitvoeren (command); Een tweede onafhankelijke controlelijn gebruiken (command); Vanuit een geloofwaardig ander standpunt redeneren (workform); Een mogelijke ontkrachtende bevinding formuleren (command); Een te snel gekozen verklaring met tegenbewijs en alternatieven onderzoeken (fix); Een conclusie wordt in haar eigen onderbouwing herhaald (observation_pattern); Een uitspraak gebruikt een onbeperkte kwantificering (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een ander perspectief onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een ander standpunt of perspectief zo nauwkeurig mogelijk reconstrueren en daarvanuit redeneren zonder het eigen perspectief ermee te verwarren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een bron beoordelen voor een specifieke claim' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De herkomst, betrouwbaarheid, context en relevantie van een bron beoordelen in relatie tot een specifieke vraag of bewering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een tegenvoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een contrasterend geval kiezen dat de grens van een begrip, regel of kwaliteitscriterium zichtbaar maakt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een relevante AI-bewering onafhankelijk verifiëren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een relevante door AI geformuleerde bewering toetsen aan geschikte onafhankelijke informatie of een geldige controlemethode. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -807,9 +834,13 @@
         "WF-000075",
         "INT-000005",
         "WF-000117",
-        "OBS-000005"
+        "OBS-000005",
+        "SK-000004",
+        "SK-000020",
+        "SK-000021",
+        "SK-000116"
       ],
-      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel. Een gerichte vraag, het lokaliseren van een vastlooppunt en het kiezen van voldoende hulp zijn afzonderlijke regulerende beslissingen; een startvraag en een onduidelijk punt blijven onderscheiden. Een professionele verhelderende interventie onderzoekt de onduidelijkheid; zij is niet identiek aan een door de leerling geformuleerde hulpvraag. Aanvullende afzonderlijke uitwerkingen: Open inhoudelijke vragen na verwerking formuleren (workform); Doel, fase of kennisvereiste is nog niet duidelijk genoeg voor een vervolgstap (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een eigen onderzoeksvraag bij de start, een gerichte hulpvraag tijdens de taak en het meest onduidelijke punt bij de terugblik verschillen in aanleiding en doel. Een gerichte vraag, het lokaliseren van een vastlooppunt en het kiezen van voldoende hulp zijn afzonderlijke regulerende beslissingen; een startvraag en een onduidelijk punt blijven onderscheiden. Een professionele verhelderende interventie onderzoekt de onduidelijkheid; zij is niet identiek aan een door de leerling geformuleerde hulpvraag. Aanvullende afzonderlijke uitwerkingen: Open inhoudelijke vragen na verwerking formuleren (workform); Doel, fase of kennisvereiste is nog niet duidelijk genoeg voor een vervolgstap (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een eerste onderzoeksvraag formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige vraag formuleren die richting geeft aan het verzamelen of onderzoeken van informatie. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een eigen vastlooppunt herkennen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een stap aanwijzen waarop de eigen kennis of werkwijze onvoldoende blijkt, en onderscheiden welke mogelijke belemmering daar optreedt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Gericht hulp vragen en het werk hervatten' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete hulpvraag formuleren op basis van een herkenbare moeilijkheid, passende hulp benutten en de beoogde eigen uitvoering hervatten. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een gerichte AI-hulpvraag bij een vastlooppunt formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete AI-hulpvraag formuleren die aansluit op een eigen vastlooppunt en een passende aanwijzing vraagt zonder de beoogde eigen handeling over te dragen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -843,9 +874,11 @@
         "WF-000009",
         "WF-000027",
         "WF-000110",
-        "WF-000114"
+        "WF-000114",
+        "SK-000007",
+        "SK-000051"
       ],
-      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip. Aanvullende afzonderlijke uitwerkingen: Een eigen analogie of visualisatie maken en begrenzen (workform); Vakbegrippen in een eigen inhoudelijke formulering gebruiken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip. Aanvullende afzonderlijke uitwerkingen: Een eigen analogie of visualisatie maken en begrenzen (workform); Vakbegrippen in een eigen inhoudelijke formulering gebruiken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een begrip vormen uit voorbeelden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit voorbeelden, tegenvoorbeelden en uitleg de onderscheidende kenmerken en relaties van een begrip opbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een instructievoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorbeeld selecteren omdat het een relevante eigenschap, relatie of uitvoering van de beoogde kennis zichtbaar kan maken of laten oefenen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -876,9 +909,16 @@
         "WF-000088",
         "INT-000009",
         "WF-000111",
-        "OBS-000003"
+        "OBS-000003",
+        "SK-000040",
+        "SK-000047",
+        "SK-000055",
+        "SK-000056",
+        "SK-000057",
+        "SK-000058",
+        "SK-000059"
       ],
-      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Beginsituatie onderbouwd interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare leerlingresponsen en contextinformatie een begrensde interpretatie vormen van relevante voorkennis, mogelijkheden en behoeften. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Mogelijke misconcepties en fouten voorzien' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele en doelrelevante misconcepties of uitvoeringsfouten vooraf benoemen en mogelijkheden plannen om deze te onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Begrip tijdens instructie controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens instructie bruikbare leerlingresponsen verzamelen en interpreteren voordat een vervolgstap wordt gekozen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onderscheidende diagnostische informatie uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag, taak of interactie kiezen die tussen concrete plausibele interpretaties van leerlinguitvoering helpt onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het eerste relevante vastlooppunt lokaliseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Terugvolgen waar in een leerlinguitvoering een eerste relevante stap, keuze of begripsrelatie onvoldoende blijkt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere verklaringen voor een leerlingrespons formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Meerdere bij de beschikbare leerlingrespons passende verklaringen formuleren en verbinden met relevante aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een diagnostische hypothese toetsen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige diagnostische verklaring confronteren met gerichte aanvullende informatie die haar kan ondersteunen, verzwakken of onderscheiden van alternatieven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -893,9 +933,10 @@
         "WF-000064",
         "WF-000074",
         "WF-000112",
-        "WF-000116"
+        "WF-000116",
+        "SK-000023"
       ],
-      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage. Aanvullende afzonderlijke uitwerkingen: Per criterium een eigen kwaliteitsoordeel met reden geven (workform); Een passend moeilijkheidsniveau kiezen en toetsen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage. Aanvullende afzonderlijke uitwerkingen: Per criterium een eigen kwaliteitsoordeel met reden geven (workform); Een passend moeilijkheidsniveau kiezen en toetsen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Eigen resultaat en aanpak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De kwaliteit van het eigen product én de gevolgde aanpak toetsen aan relevante criteria en concrete aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -943,9 +984,12 @@
         "INT-000012",
         "INS-000013",
         "INS-000017",
-        "FIX-000002"
+        "FIX-000002",
+        "SK-000037",
+        "SK-000038",
+        "SK-000050"
       ],
-      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim. Nieuwe inhoud met dezelfde handeling, uitgestelde uitvoering, betekenisvol andere context en uitvoering na demonstratie hebben afzonderlijke bewijscondities. Het maken van een eigen voorbeeld blijft een andere activiteit. Onvoldoende bewijs is onzekerheid, een nieuwe zelfstandige toepassing is een begrensde positieve aanwijzing en de transferinterventie is een onderwijsreactie. Deze functies zijn niet gelijk aan elkaar of aan retentie. Aanvullende afzonderlijke uitwerkingen: Uit voorbeelden een regel met voorwaarden afleiden (command); Een doelhandeling voordoen en opnieuw laten uitvoeren (command); Na voordoen de relevante stap gericht teruggeven (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een geldig voorbeeld construeren onderzoekt begripsgrenzen; een gewijzigde context vraagt passende toepassing. Geen algemene transferclaim. Nieuwe inhoud met dezelfde handeling, uitgestelde uitvoering, betekenisvol andere context en uitvoering na demonstratie hebben afzonderlijke bewijscondities. Het maken van een eigen voorbeeld blijft een andere activiteit. Onvoldoende bewijs is onzekerheid, een nieuwe zelfstandige toepassing is een begrensde positieve aanwijzing en de transferinterventie is een onderwijsreactie. Deze functies zijn niet gelijk aan elkaar of aan retentie. Aanvullende afzonderlijke uitwerkingen: Uit voorbeelden een regel met voorwaarden afleiden (command); Een doelhandeling voordoen en opnieuw laten uitvoeren (command); Na voordoen de relevante stap gericht teruggeven (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een eerder geoefende handeling na een interval uitvoeren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eerder geoefende kennisgerichte of praktische handeling na een relevant tijdsinterval opnieuw uitvoeren onder vastgelegde voorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een vaardigheid in gewijzigde omstandigheden toepassen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een bekende handeling zelfstandig selecteren, aanpassen en uitvoeren in een betekenisvol andere taak, context of representatie. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een denk- of uitvoeringsproces voordoen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een procedure, strategie of redenering daadwerkelijk voordoen en de relevante stappen en keuzes daarbij expliciteren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -974,9 +1018,11 @@
         "INS-000005",
         "WF-000108",
         "INS-000007",
-        "WF-000109"
+        "WF-000109",
+        "SK-000068",
+        "SK-000107"
       ],
-      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen. Eigen keuzes zijn een positieve aanwijzing; reflectie en heroriëntatie zijn voorwaardelijke interventies. De werkvormen voor eigen planning en bijsturing blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Een eigen keuze of aanname verantwoorden (command); Twee haalbare uitvoeringsroutes wegen (workform); De bruikbaarheid van een lopende aanpak beoordelen (command); De huidige taakfase benoemen en de aanpak daarop afstemmen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen. Eigen keuzes zijn een positieve aanwijzing; reflectie en heroriëntatie zijn voorwaardelijke interventies. De werkvormen voor eigen planning en bijsturing blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Een eigen keuze of aanname verantwoorden (command); Twee haalbare uitvoeringsroutes wegen (workform); De bruikbaarheid van een lopende aanpak beoordelen (command); De huidige taakfase benoemen en de aanpak daarop afstemmen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Zelfregulatie begeleiden zonder de keuzes over te nemen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling met vragen, aanwijzingen of tijdelijke structuur ondersteunen bij eigen planning, monitoring of evaluatie zonder die regelbeslissingen onnodig over te nemen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI- en menselijke alternatieven vergelijken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-voorstel en een menselijk voorstel op dezelfde taakrelevante criteria vergelijken en een eigen aanvaarding, aanpassing of afwijzing onderbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -990,9 +1036,10 @@
         "WF-000056",
         "WF-000077",
         "INS-000012",
-        "INS-000015"
+        "INS-000015",
+        "SK-000118"
       ],
-      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast. Terugblikken op concrete keuzes na hulp en procesreconstructie verschillen van een algemene inhoudsreflectie of toekomstig voornemen; er zijn specifieke beslismomenten nodig. Aanvullende afzonderlijke uitwerkingen: Terugblikken op uitvoering en een volgende stap kiezen (command); Een concreet veranderd inzicht benoemen (command). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "De 3-2-1-vorm verzamelt inhoud, toepassingen en vragen; sterk punt en verbeteractie vraagt een taakgebonden oordeel; brief aan jezelf legt kennis en een later voornemen vast. Terugblikken op concrete keuzes na hulp en procesreconstructie verschillen van een algemene inhoudsreflectie of toekomstig voornemen; er zijn specifieke beslismomenten nodig. Aanvullende afzonderlijke uitwerkingen: Terugblikken op uitvoering en een volgende stap kiezen (command); Een concreet veranderd inzicht benoemen (command). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een eigen handeling na AI-hulp opnieuw uitvoeren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eerder met AI ondersteunde handeling opnieuw uitvoeren of toelichten onder beschreven hulpvoorwaarden zodat de eigen bijdrage onderscheiden kan worden van de ondersteunde prestatie. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1005,9 +1052,17 @@
         "WF-000050",
         "WF-000069",
         "WF-000070",
-        "WF-000107"
+        "WF-000107",
+        "SK-000039",
+        "SK-000042",
+        "SK-000043",
+        "SK-000046",
+        "SK-000095",
+        "SK-000096",
+        "SK-000111",
+        "SK-000112"
       ],
-      "basis": "Een brede taakanalyse, een doelhandeling kiezen, taakverdeling inventariseren, de opdracht herontwerpen en ondersteuning plus eigen vervolg plannen hebben verschillende producten en beslismomenten. Aanvullende afzonderlijke uitwerkingen: Doel en gewenste ondersteuning vóór de taak afspreken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een brede taakanalyse, een doelhandeling kiezen, taakverdeling inventariseren, de opdracht herontwerpen en ondersteuning plus eigen vervolg plannen hebben verschillende producten en beslismomenten. Aanvullende afzonderlijke uitwerkingen: Doel en gewenste ondersteuning vóór de taak afspreken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een onderwijsdoel formuleren dat ontwerpkeuzes stuurt' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een beoogde leer-, pedagogische of professionele uitkomst zo formuleren dat de relevante menselijke handelingen en ontwerpcriteria herkenbaar worden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een onderbouwde leervolgorde ontwerpen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Inhoud, leerlinghandelingen en controlemomenten ordenen op basis van relevante afhankelijkheden en een passende overgang naar volgende taken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een leeractiviteit kiezen vanuit de beoogde handeling' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leeractiviteit selecteren omdat zij gelegenheid biedt tot een specifieke beoogde menselijke handeling, binnen de taakvoorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Zelfstandigheid in het lesontwerp inbouwen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. In een onderwijsontwerp expliciteren wanneer en onder welke omstandigheden relevante uitvoering en keuzes weer bij de leerling komen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De beoogde rol van AI bij een taak bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De gewenste en uitgesloten bijdragen van AI bepalen in relatie tot een concreet taakdoel en de beoogde menselijke handelingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een AI-verzoek passend bij doel en grenzen formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een verzoek aan AI formuleren met relevante context, intentie en grenzen aan hulp, passend bij de beoogde eigen uitvoering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI-ondersteuning voor een leerdoel ontwerpen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-interactie voor een leerdoel inrichten met afgebakende hulpvormen, momenten voor eigen pogingen, feedbackgrenzen en geplande afbouw. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Veranderingen in taakuitvoering door AI onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De uitvoering van een taak met en zonder AI vergelijken en benoemen welke menselijke handelingen veranderen, verborgen raken, worden overgenomen of nieuw mogelijk worden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1029,20 +1084,27 @@
       "record_ids": [
         "WF-000053",
         "WF-000055",
-        "WF-000104"
+        "WF-000104",
+        "SK-000089",
+        "SK-000103",
+        "SK-000106"
       ],
-      "basis": "De eerste poging bewaren en versies vergelijken maakt wijzigingen zichtbaar; terugvolgen van één keuze vraagt een afzonderlijke reconstructie van herkomst en reden. Aanvullende afzonderlijke uitwerkingen: Bijdragen aan eigen en ondersteund werk markeren (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "De eerste poging bewaren en versies vergelijken maakt wijzigingen zichtbaar; terugvolgen van één keuze vraagt een afzonderlijke reconstructie van herkomst en reden. Aanvullende afzonderlijke uitwerkingen: Bijdragen aan eigen en ondersteund werk markeren (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Professionele afwegingen navolgbaar vastleggen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De relevante gegevens, redenen, beslissing en onzekerheden bij professioneel handelen vastleggen met passende begrenzing van gegevens. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI-uitvoer onderscheiden van bewijs over menselijke uitvoering' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De feitelijke menselijke en AI-bijdragen aan een product onderscheiden en bepalen welke daarvan relevant zijn voor een uitspraak over menselijke uitvoering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een relevante AI-bijdrage navolgbaar vastleggen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een betekenisvolle AI-bijdrage aan een taak navolgbaar vastleggen waar transparantie, beoordeling of verantwoording dat vereist. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000075",
       "label": "Bewijs kiezen en beoordeling ontwerpen",
-      "disposition": "preserve_variants",
+      "disposition": "separate_roles",
       "record_ids": [
         "WF-000061",
-        "WF-000071"
+        "WF-000071",
+        "SK-000048",
+        "SK-000069",
+        "SK-000071",
+        "SK-000113"
       ],
-      "basis": "Het kiezen van bewijs bij een uitspraak is een afwegingsactiviteit; herontwerp van een beoordeling verandert de opdracht en bewijsroute zelf.",
+      "basis": "Het kiezen van bewijs bij een uitspraak is een afwegingsactiviteit; herontwerp van een beoordeling verandert de opdracht en bewijsroute zelf. De kandidaat 'Een taak ontwerpen die passend bewijs kan uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Taken of interacties ontwerpen die onder beschreven voorwaarden informatie kunnen opleveren voor een vooraf begrensde uitspraak over uitvoering of leren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een beoordelingsuitspraak vooraf afbakenen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vooraf formuleren welke kennis, handeling of prestatie een beoordeling beoogt vast te stellen, met relevante voorwaarden en reikwijdte. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere bewijsbronnen wegen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Relevante bewijsbronnen vergelijken op hun bijdrage aan de beoogde uitspraak, rekening houdend met kwaliteit, afhankelijkheid en verschillen in context. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De invloed van AI op beoordelingsbewijs bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Onderzoeken of de feitelijke AI-deelname aan een beoordeling verandert welke menselijke uitvoering het product of de respons geldig kan aantonen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1055,9 +1117,20 @@
         "WF-000090",
         "WF-000092",
         "WF-000093",
-        "OBS-000006"
+        "OBS-000006",
+        "SK-000060",
+        "SK-000061",
+        "SK-000070",
+        "SK-000072",
+        "SK-000073",
+        "SK-000074",
+        "SK-000075",
+        "SK-000076",
+        "SK-000080",
+        "SK-000083",
+        "SK-000087"
       ],
-      "basis": "Waarneming scheiden van interpretatie, de claim begrenzen, onzekerheid vastleggen, zelfstandig oordelen vóór advies en de leerlingpositie toetsen hebben afzonderlijke professionele functies. Aanvullende afzonderlijke uitwerkingen: Een geldende taak- of beoordelingsvoorwaarde beperkt inhoudelijke hulp (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Waarneming scheiden van interpretatie, de claim begrenzen, onzekerheid vastleggen, zelfstandig oordelen vóór advies en de leerlingpositie toetsen hebben afzonderlijke professionele functies. Aanvullende afzonderlijke uitwerkingen: Een geldende taak- of beoordelingsvoorwaarde beperkt inhoudelijke hulp (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een leerstatus voorzichtig interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Beschikbare leerlingresponsen en uitvoeringsvoorwaarden interpreteren en expliciet maken wat zij wel en niet laten zien over de actuele uitvoering of beheersing. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Ontbrekende diagnostische informatie aanwijzen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een ontbrekende voorwaarde of informatiebehoefte aanwijzen die verhindert dat de beschikbare leerlingrespons een beoogd oordeel draagt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Bewijs interpreteren in relatie tot een beoordelingsuitspraak' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De betekenis van een concrete respons of ander bewijs onderzoeken ten opzichte van een beoordelingsuitspraak en de uitvoeringsvoorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Kwaliteit beoordelen met criteria en bewijs' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete prestatie of product beoordelen aan de hand van passende criteria en daarbij de relevante aanwijzingen en redenen benoemen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een begrensd beheersingsoordeel vormen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Bepalen of de beschikbare eigen prestaties onder de afgesproken criteria en hulpvoorwaarden voldoende grond bieden voor een specifieke beheersingsuitspraak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een verantwoorde professionele beslissing nemen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een professionele onderwijs- of pedagogische keuze maken na afweging van relevante informatie, opties, verantwoordelijkheden en voorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een professionele beslissing verantwoorden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De feitelijk gebruikte gegevens, overwegingen, alternatieven en redenen bij een professioneel besluit navolgbaar weergeven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onzekerheid bij beoordeling zichtbaar houden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een onzekerheid of ontbrekende grond zichtbaar laten in een beoordeling wanneer de beschikbare informatie geen stelliger oordeel toelaat. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het perspectief van een leerling onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Het perspectief van een leerling reconstrueren, onderscheiden van eigen aannames en waar mogelijk bij de leerling controleren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Gedrag in context interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Leerlinggedrag verbinden met relevante contextinformatie en verschillende plausibele interpretaties onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Beoordelingsinformatie met een leerling bespreken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Concrete beoordelingsinformatie gebruiken in een gesprek waarin de leerling kan reageren, verduidelijken en eigen interpretatie bijdragen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1069,9 +1142,13 @@
         "WF-000094",
         "WF-000102",
         "INT-000007",
-        "FIX-000004"
+        "FIX-000004",
+        "SK-000044",
+        "SK-000066",
+        "SK-000084",
+        "SK-000085"
       ],
-      "basis": "Vervolg kiezen op grond van leerlingwerk, de omvang van een maatregel afwegen en oefenen tegenover herinstructie kiezen hebben andere besliscriteria en toepassingsgrenzen. Gerichte oefening van een instabiele uitvoeringsstap is een concrete interventie; de bestaande werkvorm voor de keuze tussen oefening en herinstructie blijft een voorafgaande afweging. Aanvullende afzonderlijke uitwerkingen: Een foutgevoelige uitvoeringsstap met gevarieerde oefening herstellen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Vervolg kiezen op grond van leerlingwerk, de omvang van een maatregel afwegen en oefenen tegenover herinstructie kiezen hebben andere besliscriteria en toepassingsgrenzen. Gerichte oefening van een instabiele uitvoeringsstap is een concrete interventie; de bestaande werkvorm voor de keuze tussen oefening en herinstructie blijft een voorafgaande afweging. Aanvullende afzonderlijke uitwerkingen: Een foutgevoelige uitvoeringsstap met gevarieerde oefening herstellen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Gevarieerde oefening ontwerpen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Oefentaken, relevante variatie en feedbackmomenten ontwerpen zodat de leerling de beoogde handeling kan herhalen en verfijnen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Beslissen of herinstructie nodig is' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Op basis van een afgebakend leerprobleem en beschikbare informatie bepalen of nieuwe of andere instructie passender is dan verdere oefening alleen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een pedagogisch oordeel vormen met zichtbare afweging' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Relationele, ontwikkelingsgerichte, onderwijskundige en situationele overwegingen verbinden in een begrensd professioneel oordeel. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een pedagogische vervolgstap bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Op basis van een pedagogisch oordeel een passende menselijke of organisatorische vervolgactie kiezen en verantwoordelijkheid en herbeoordeling vastleggen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1084,9 +1161,16 @@
         "WF-000097",
         "SIG-000003",
         "SUP-000001",
-        "FIX-000006"
+        "FIX-000006",
+        "SK-000045",
+        "SK-000053",
+        "SK-000054",
+        "SK-000063",
+        "SK-000064",
+        "SK-000097",
+        "SK-000114"
       ],
-      "basis": "Een doelhandeling kiezen vóór hulp, steun doseren en een niet-voorzeggende vraag ontwerpen zijn verschillende activiteiten; de gekozen hulp is afhankelijk van de leerlingrespons. Mogelijke taakoverbelasting is een signaal met alternatieve verklaringen; een tijdelijke tussenstap is een specifieke ondersteuningsvorm, niet automatisch de oplossing. Aanvullende afzonderlijke uitwerkingen: Taalsteun geven zonder de inhoudelijke formulering over te nemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een doelhandeling kiezen vóór hulp, steun doseren en een niet-voorzeggende vraag ontwerpen zijn verschillende activiteiten; de gekozen hulp is afhankelijk van de leerlingrespons. Mogelijke taakoverbelasting is een signaal met alternatieve verklaringen; een tijdelijke tussenstap is een specifieke ondersteuningsvorm, niet automatisch de oplossing. Aanvullende afzonderlijke uitwerkingen: Taalsteun geven zonder de inhoudelijke formulering over te nemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Tijdelijke ondersteuning ontwerpen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdelijke hulp ontwerpen die een concrete moeilijkheid vermindert zonder onnodig de beoogde menselijke handeling te vervangen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Complexiteit van instructie en taak doseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De hoeveelheid nieuwe informatie, complexiteit en bijkomende taakeisen aanpassen aan doel en huidige leerlinguitvoering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een instructievraag stellen die relevante uitvoering uitlokt' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag stellen die een relevante leerlinghandeling of redenering kan uitlokken, ruimte laten voor een respons en daarop gericht doorvragen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een zo beperkt mogelijke passende hint kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een doelgerichte, zo beperkt mogelijke aanwijzing geven die een leerling bij een herkenbaar vastlooppunt kan helpen verder te gaan. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Tijdelijke structuur bieden en de eigen uitvoering bewaken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdelijke structuur, aanwijzingen of modeling aanbieden die een doelhandeling toegankelijk maken en ruimte laten voor latere vermindering van hulp. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een passend type AI-ondersteuning kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vorm van AI-bijdrage kiezen, zoals een vraag, hint, voorbeeld, feedback of verificatie, op grond van de behoefte en het doel. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Omvang en aard van AI-hulp per handeling bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Per relevante handeling bepalen welke aard en omvang van AI-hulp passend zijn bij doel en omstandigheden, en hoe hulp zo nodig wordt verminderd. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1099,9 +1183,10 @@
         "WF-000121",
         "WF-000123",
         "INS-000016",
-        "FIX-000013"
+        "FIX-000013",
+        "SK-000012"
       ],
-      "basis": "Een zichtbare ethische afweging en mogelijk onvoldoende onderzochte gevolgen zijn verschillende signalen; afwezigheid van een positief signaal bewijst geen risico. Aanvullende afzonderlijke uitwerkingen: Kritische vragen vanuit een omschreven andere rol stellen (workform); Een formulering herzien op onderbouwde inclusiecriteria (workform); Ontbrekende relevante perspectieven onderzoeken (command); De relevantie van een mogelijke uitsluiting of vertekening afbakenen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een zichtbare ethische afweging en mogelijk onvoldoende onderzochte gevolgen zijn verschillende signalen; afwezigheid van een positief signaal bewijst geen risico. Aanvullende afzonderlijke uitwerkingen: Kritische vragen vanuit een omschreven andere rol stellen (workform); Een formulering herzien op onderbouwde inclusiecriteria (workform); Ontbrekende relevante perspectieven onderzoeken (command); De relevantie van een mogelijke uitsluiting of vertekening afbakenen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Ethisch redeneren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Moreel relevante belangen, waarden, gevolgen en perspectieven identificeren, afwegen en een oordeel beargumenteren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1116,9 +1201,10 @@
         "WF-000103",
         "WF-000105",
         "WF-000119",
-        "FIX-000011"
+        "FIX-000011",
+        "SK-000088"
       ],
-      "basis": "Een signaal over participatie verschilt van samenwerking met zichtbare bijdragen, gezamenlijk plannen en bijsturen, en een concrete reactie op onduidelijke verantwoordelijkheden. Aanvullende afzonderlijke uitwerkingen: Een gedeeld doel, rollen en controlepunten afspreken (workform); Groepssynthese met overeenstemming en open punten (workform); Samenwerkingsvorm en publiek van de taak verduidelijken (workform); Een gezamenlijk ondersteunde conclusie door de groep laten bevestigen en hernemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een signaal over participatie verschilt van samenwerking met zichtbare bijdragen, gezamenlijk plannen en bijsturen, en een concrete reactie op onduidelijke verantwoordelijkheden. Aanvullende afzonderlijke uitwerkingen: Een gedeeld doel, rollen en controlepunten afspreken (workform); Groepssynthese met overeenstemming en open punten (workform); Samenwerkingsvorm en publiek van de taak verduidelijken (workform); Een gezamenlijk ondersteunde conclusie door de groep laten bevestigen en hernemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Professioneel handelen met collega's afstemmen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Professionele bijdragen, benodigde informatie en vervolgverantwoordelijkheden met betrokken collega's afstemmen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1131,9 +1217,15 @@
         "WF-000118",
         "INS-000009",
         "INS-000010",
-        "FIX-000010"
+        "FIX-000010",
+        "SK-000098",
+        "SK-000100",
+        "SK-000104",
+        "SK-000108",
+        "SK-000109",
+        "SK-000117"
       ],
-      "basis": "De toereikendheid van informatie is een beschrijvende toestand; mogelijk onjuist vertrouwen in een hulpmiddel is een afzonderlijk waarschuwingssignaal. Aanvullende afzonderlijke uitwerkingen: Een digitaal hulpmiddel beschrijven en een noodzakelijke controle kiezen (workform); Een aanname of mogelijke vertekening onderzoeken (command); De specifieke herkomst van een bewering opvragen (command); Een mogelijk vertekenend hulpmiddelproces gericht aanpassen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "De toereikendheid van informatie is een beschrijvende toestand; mogelijk onjuist vertrouwen in een hulpmiddel is een afzonderlijk waarschuwingssignaal. Aanvullende afzonderlijke uitwerkingen: Een digitaal hulpmiddel beschrijven en een noodzakelijke controle kiezen (workform); Een aanname of mogelijke vertekening onderzoeken (command); De specifieke herkomst van een bewering opvragen (command); Een mogelijk vertekenend hulpmiddelproces gericht aanpassen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'AI-uitvoer inhoudelijk inspecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-uitvoer vóór gebruik onderzoeken op relevante inhoud, beweringen, ontbrekende informatie en onzekerheden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Geschiktheid van AI-uitvoer voor de taak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De inhoudelijke geschiktheid van AI-uitvoer beoordelen aan de hand van het concrete doel, de context en de benodigde menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Relevante beperkingen van een AI-model herkennen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voor de taak relevante onzekerheid, beperking, mogelijke fabricatie of vertekening van een AI-model herkennen en de consequentie voor gebruik onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Automatisch gezag aan AI-uitvoer tegengaan' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-suggestie niet alleen op grond van systeemgezag, rangschikking of formulering accepteren maar alternatieven en onafhankelijke aanwijzingen onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De mate van vertrouwen in AI passend kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De mate van afhankelijkheid van AI afstemmen op de gevolgen van fouten, beschikbare verificatiemogelijkheden en de betekenis van de menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een AI-antwoord inhoudelijk bevragen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-antwoord inhoudelijk bevragen door naar gronden te vragen, aannames te onderzoeken of een relevant tegenvoorbeeld te construeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1151,21 +1243,24 @@
     {
       "id": "CMP-000083",
       "label": "Aanpassen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000001"
+        "HA-000001",
+        "SK-000094"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Los de nieuwe eis op zonder essentiële informatie weg te laten. Brononderscheid: bijstellen: is meestal een gerichte correctie binnen een bestaande aanpak. herzien: kan ook het onderliggende idee of uitgangspunt veranderen. itereren: herhaalt cyclisch maken, beoordelen en aanpassen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Los de nieuwe eis op zonder essentiële informatie weg te laten. Brononderscheid: bijstellen: is meestal een gerichte correctie binnen een bestaande aanpak. herzien: kan ook het onderliggende idee of uitgangspunt veranderen. itereren: herhaalt cyclisch maken, beoordelen en aanpassen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Toekomstig professioneel handelen gericht aanpassen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Eerder beoordeelde professionele ervaringen benutten om een latere aanpak doelgericht te wijzigen en het vervolg te controleren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000084",
       "label": "Een onderzoeksvraag afbakenen bij het plannen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000002"
+        "HA-000002",
+        "SK-000003",
+        "SK-000029"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Benoem wat buiten het onderzoek valt en waarom. Brononderscheid: begrenzen: kan ook een praktische of formele grens stellen. definiëren: legt vast wat een begrip of probleem inhoudt. selecteren: kiest elementen binnen een al bepaalde ruimte. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Benoem wat buiten het onderzoek valt en waarom. Brononderscheid: begrenzen: kan ook een praktische of formele grens stellen. definiëren: legt vast wat een begrip of probleem inhoudt. selecteren: kiest elementen binnen een al bepaalde ruimte. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een probleem vóór oplossing afbakenen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vaststellen welke toestand of vraag moet worden opgelost, de reikwijdte afbakenen en symptomen onderscheiden van het probleem. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een onderzoeksvraag toetsbaar formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag zo afbakenen dat met een haalbare onderzoeksmethode relevante informatie voor een antwoord kan worden verzameld. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1191,11 +1286,12 @@
     {
       "id": "CMP-000087",
       "label": "Analyseren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000005"
+        "HA-000005",
+        "SK-000032"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een opsomming zonder relaties is nog geen analyse. Brononderscheid: ontleden: vooral onderdelen uit elkaar halen. interpreteren: betekenis geven. beoordelen: kwaliteit of geldigheid bepalen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een opsomming zonder relaties is nog geen analyse. Brononderscheid: ontleden: vooral onderdelen uit elkaar halen. interpreteren: betekenis geven. beoordelen: kwaliteit of geldigheid bepalen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Verzamelde gegevens analyseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Verzamelde gegevens systematisch onderzoeken op relevante patronen, relaties of verschillen in relatie tot de onderzoeksvraag. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1221,11 +1317,12 @@
     {
       "id": "CMP-000090",
       "label": "Bekritiseren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000008"
+        "HA-000008",
+        "SK-000011"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Kritiek betreft de grafiek en gevolgtrekking, niet de persoon. Brononderscheid: beoordelen: kan zowel positief als negatief zijn en gebruikt criteria. bevragen: onderzoekt eerst de gronden zonder al te beoordelen. weerleggen: laat zien dat een claim niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Kritiek betreft de grafiek en gevolgtrekking, niet de persoon. Brononderscheid: beoordelen: kan zowel positief als negatief zijn en gebruikt criteria. bevragen: onderzoekt eerst de gronden zonder al te beoordelen. weerleggen: laat zien dat een claim niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een claim kritisch onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Aannames, beweringen, bewijs en alternatieven onderzoeken voordat een inhoudelijk oordeel wordt aanvaard of herzien. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1281,11 +1378,12 @@
     {
       "id": "CMP-000096",
       "label": "Bevragen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000014"
+        "HA-000014",
+        "SK-000091"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De vragen onderzoeken de gronden; ze vormen nog geen weerlegging. Brononderscheid: vragen stellen: kan ook puur informatief zijn. bekritiseren: bevat al een beoordeling. weerleggen: laat zien dat iets niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. De vragen onderzoeken de gronden; ze vormen nog geen weerlegging. Brononderscheid: vragen stellen: kan ook puur informatief zijn. bekritiseren: bevat al een beoordeling. weerleggen: laat zien dat iets niet standhoudt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een eigen professionele aanname onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eigen aanname onder een interpretatie of ontwerpkeuze expliciteren en confronteren met relevante bevestigende of tegensprekende informatie. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1341,31 +1439,34 @@
     {
       "id": "CMP-000102",
       "label": "Mondeling communiceren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000020"
+        "HA-000020",
+        "SK-000086"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Zenden alleen garandeert geen betekenisoverdracht. Brononderscheid: verwoorden: maakt eigen inhoud expliciet in taal. uitleggen: probeert iets begrijpelijk te maken. samenwerken: coördineert gezamenlijk handelen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Zenden alleen garandeert geen betekenisoverdracht. Brononderscheid: verwoorden: maakt eigen inhoud expliciet in taal. uitleggen: probeert iets begrijpelijk te maken. samenwerken: coördineert gezamenlijk handelen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Doelen, rollen en verwachtingen communiceren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Doelen, rollen, grenzen en verwachte handelingen begrijpelijk communiceren aan betrokkenen en hun interpretatie waar nodig controleren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000103",
       "label": "Concluderen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000021"
+        "HA-000021",
+        "SK-000033"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een gevolgtrekking over alle planten volgt niet uit deze ene proef. Brononderscheid: afleiden: is het proces van tot nieuwe informatie komen. samenvatten: geeft bestaande informatie verkort weer. oordelen: kan ook waarderend of normatief zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een gevolgtrekking over alle planten volgt niet uit deze ene proef. Brononderscheid: afleiden: is het proces van tot nieuwe informatie komen. samenvatten: geeft bestaande informatie verkort weer. oordelen: kan ook waarderend of normatief zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een onderzoeksconclusie begrenzen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een antwoord op een onderzoeksvraag formuleren dat volgt uit de verzamelde gegevens en niet verder reikt dan de methode en het bewijs toelaten. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000104",
       "label": "Creëren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000023"
+        "HA-000023",
+        "SK-000013"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Nieuwheid is taakgebonden; het resultaat moet ook inhoudelijk kloppen. Brononderscheid: maken: vereist geen nieuwheid. genereren: levert mogelijkheden op maar nog geen uitgewerkt resultaat. ontwerpen: is doel- en eisgericht. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Nieuwheid is taakgebonden; het resultaat moet ook inhoudelijk kloppen. Brononderscheid: maken: vereist geen nieuwheid. genereren: levert mogelijkheden op maar nog geen uitgewerkt resultaat. ontwerpen: is doel- en eisgericht. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Creatief oplossingen ontwikkelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Verschillende of nieuwe mogelijkheden genereren, combineren en verder uitwerken onder de eisen van een probleem. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1391,11 +1492,12 @@
     {
       "id": "CMP-000107",
       "label": "Evalueren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000026"
+        "HA-000026",
+        "SK-000034"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ervaren gemak is geen bewijs van beheersing. Brononderscheid: beoordelen: kan een enkel oordeel betreffen. reflecteren: richt zich op het opnieuw onderzoeken van eigen denken of handelen. meten: levert gegevens op, maar nog geen waardering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ervaren gemak is geen bewijs van beheersing. Brononderscheid: beoordelen: kan een enkel oordeel betreffen. reflecteren: richt zich op het opnieuw onderzoeken van eigen denken of handelen. meten: levert gegevens op, maar nog geen waardering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een onderzoek en zijn beperkingen evalueren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De werkwijze, uitkomsten, fouten en beperkingen van een onderzoek beoordelen en een passende verbetering voorstellen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1491,11 +1593,12 @@
     {
       "id": "CMP-000117",
       "label": "Interpreteren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000039"
+        "HA-000039",
+        "SK-000001"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Onderscheid interpretatie, gegeven cijfers en andere verklaringen. Brononderscheid: beschrijven: zegt wat zichtbaar of gegeven is. afleiden: komt tot nieuwe informatie. beoordelen: bepaalt kwaliteit, juistheid of bruikbaarheid. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Onderscheid interpretatie, gegeven cijfers en andere verklaringen. Brononderscheid: beschrijven: zegt wat zichtbaar of gegeven is. afleiden: komt tot nieuwe informatie. beoordelen: bepaalt kwaliteit, juistheid of bruikbaarheid. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een opdracht interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De gevraagde taak, relevante beperkingen en kenmerken van een geslaagde uitvoering uit de opdracht afleiden en zo nodig verduidelijken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1611,21 +1714,23 @@
     {
       "id": "CMP-000129",
       "label": "Onderscheiden",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000052"
+        "HA-000052",
+        "SK-000006"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een verschil zonder relatie met de vraag is geen inhoudelijke afbakening. Brononderscheid: vergelijken: zoekt zowel overeenkomsten als verschillen. classificeren: plaatst elementen in categorieën. scheiden: kan puur praktisch of fysiek zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een verschil zonder relatie met de vraag is geen inhoudelijke afbakening. Brononderscheid: vergelijken: zoekt zowel overeenkomsten als verschillen. classificeren: plaatst elementen in categorieën. scheiden: kan puur praktisch of fysiek zijn. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Hoofdzaken en bijzaken onderscheiden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Centrale informatie onderscheiden van toelichting, voorbeelden en overige details op grond van betekenis voor de vraag of tekst. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000130",
       "label": "Onderzoeken",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000053"
+        "HA-000053",
+        "SK-000031"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Gegevens verzamelen zonder verwerking of antwoord is geen afgerond onderzoek. Brononderscheid: zoeken: kan beperkt blijven tot informatie vinden. bevragen: richt zich op de gronden of aannames van een claim. experimenteren: onderzoekt door doelgerichte variatie of ingreep. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Gegevens verzamelen zonder verwerking of antwoord is geen afgerond onderzoek. Brononderscheid: zoeken: kan beperkt blijven tot informatie vinden. bevragen: richt zich op de gronden of aannames van een claim. experimenteren: onderzoekt door doelgerichte variatie of ingreep. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een onderzoeksmethode kiezen en verantwoorden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare onderzoeksmethoden een passende methode kiezen, de keuze onderbouwen en haar beperkingen benoemen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1651,11 +1756,12 @@
     {
       "id": "CMP-000133",
       "label": "Ontwikkelen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000056"
+        "HA-000056",
+        "SK-000014"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ontwikkeling is herkenbaar in opeenvolgende uitwerkingen; groter is niet automatisch beter. Brononderscheid: maken: kan in één keer een product voortbrengen. ontwerpen: werkt vanuit doelen en eisen. verfijnen: verbetert vooral een al bestaande vorm. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Ontwikkeling is herkenbaar in opeenvolgende uitwerkingen; groter is niet automatisch beter. Brononderscheid: maken: kan in één keer een product voortbrengen. ontwerpen: werkt vanuit doelen en eisen. verfijnen: verbetert vooral een al bestaande vorm. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een idee kiezen en verder ontwikkelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een idee uit verschillende mogelijkheden selecteren aan de hand van relevante criteria en inhoudelijk verder uitwerken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1671,11 +1777,12 @@
     {
       "id": "CMP-000135",
       "label": "Ophalen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000058"
+        "HA-000058",
+        "SK-000002"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herkennen van een gegeven antwoord is niet hetzelfde als ophalen. Brononderscheid: herkennen: koppelt aangeboden informatie aan iets bekends. herhalen: reproduceert iets opnieuw. herinneren: is breder en kan ook persoonlijke of episodische informatie betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herkennen van een gegeven antwoord is niet hetzelfde als ophalen. Brononderscheid: herkennen: koppelt aangeboden informatie aan iets bekends. herhalen: reproduceert iets opnieuw. herinneren: is breder en kan ook persoonlijke of episodische informatie betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Relevante voorkennis activeren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Eerder verworven kennis zonder vooraf aangeboden antwoord ophalen en verbinden met de nieuwe taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1691,11 +1798,12 @@
     {
       "id": "CMP-000137",
       "label": "Een opvallend kenmerk tijdens docentobservatie opmerken",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000060"
+        "HA-000060",
+        "SK-000079"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Opmerken is nog geen diagnose of beoordeling. Brononderscheid: waarnemen: informatie registreren. signaleren: iets ook als relevant aandachtspunt markeren. herkennen: iets koppelen aan een bekend patroon. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Opmerken is nog geen diagnose of beoordeling. Brononderscheid: waarnemen: informatie registreren. signaleren: iets ook als relevant aandachtspunt markeren. herkennen: iets koppelen aan een bekend patroon. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Mogelijke kwetsbaarheid of spanning opmerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Waarneembare aanwijzingen voor mogelijke spanning, onveiligheid of belemmerde deelname herkennen en passend bij rol en context nader onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1721,11 +1829,12 @@
     {
       "id": "CMP-000140",
       "label": "Plannen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000063"
+        "HA-000063",
+        "SK-000018"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een activiteitenlijst zonder aansluiting op doel en tijd is geen bruikbaar plan. Brononderscheid: voorbereiden: zorgt dat voorwaarden voor uitvoering aanwezig zijn. inplannen: legt activiteiten in tijd vast. reguleren: stuurt het proces tijdens uitvoering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een activiteitenlijst zonder aansluiting op doel en tijd is geen bruikbaar plan. Brononderscheid: voorbereiden: zorgt dat voorwaarden voor uitvoering aanwezig zijn. inplannen: legt activiteiten in tijd vast. reguleren: stuurt het proces tijdens uitvoering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een passende leerstrategie kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerstrategie kiezen en waar nodig wijzigen op grond van de beoogde kennis of vaardigheid en de actuele voortgang. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1771,11 +1880,12 @@
     {
       "id": "CMP-000145",
       "label": "Reflecteren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000069"
+        "HA-000069",
+        "SK-000093"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Terugkijken zonder concrete analyse van de eigen keuze is onvoldoende. Brononderscheid: evalueren: kan ook een product of proces van iemand anders beoordelen. herzien: verandert daadwerkelijk iets. terugkijken: kan beschrijvend blijven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Terugkijken zonder concrete analyse van de eigen keuze is onvoldoende. Brononderscheid: evalueren: kan ook een product of proces van iemand anders beoordelen. herzien: verandert daadwerkelijk iets. terugkijken: kan beschrijvend blijven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Op het eigen professionele proces reflecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Het eigen professionele proces, de gevolgde redenering, beslismomenten en onzekerheden reconstrueren en onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1891,11 +2001,14 @@
     {
       "id": "CMP-000157",
       "label": "Een werkwijze mondeling uitleggen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000083"
+        "HA-000083",
+        "SK-000009",
+        "SK-000025",
+        "SK-000049"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een begrijpelijke uitleg moet inhoudelijk kloppen en voorwaarden bewaren. Brononderscheid: verklaren: richt zich op waardoor of waarom iets gebeurt. beschrijven: geeft kenmerken weer. onderbouwen: geeft bewijs of redenen voor een claim. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een begrijpelijke uitleg moet inhoudelijk kloppen en voorwaarden bewaren. Brononderscheid: verklaren: richt zich op waardoor of waarom iets gebeurt. beschrijven: geeft kenmerken weer. onderbouwen: geeft bewijs of redenen voor een claim. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'In eigen woorden uitleggen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De betekenis van inhoud zelf reconstrueren en begrijpelijk verwoorden zonder alleen de brontekst te reproduceren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een uitleg aanpassen aan een ander' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Eigen kennis of redenering toegankelijk maken voor een ander door uitleg, voorbeelden en reacties op vragen aan diens behoefte aan te passen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een passende vakinhoudelijke uitleg geven' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vakinhoudelijk correcte kennis, relaties of procedures begrijpelijk aanbieden, passend bij voorkennis, doel en context van de leerling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1931,11 +2044,12 @@
     {
       "id": "CMP-000161",
       "label": "Verbinden",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000087"
+        "HA-000087",
+        "SK-000008"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een associatie zonder verklaarde relatie is onvoldoende. Brononderscheid: koppelen: legt vaak een lokale één-op-éénrelatie. relateren: maakt expliciet hoe zaken samenhangen. integreren: maakt meerdere elementen onderdeel van één geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een associatie zonder verklaarde relatie is onvoldoende. Brononderscheid: koppelen: legt vaak een lokale één-op-éénrelatie. relateren: maakt expliciet hoe zaken samenhangen. integreren: maakt meerdere elementen onderdeel van één geheel. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Samenhang tussen begrippen verklaren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Relevante relaties tussen begrippen vaststellen en de aard van die relaties inhoudelijk verklaren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1981,11 +2095,12 @@
     {
       "id": "CMP-000166",
       "label": "Verklaren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000093"
+        "HA-000093",
+        "SK-000010"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herhalen wat zichtbaar is, of alleen een samenloop, is geen verklaring. Brononderscheid: uitleggen: kan ook een procedure, betekenis of werkwijze begrijpelijk maken. interpreteren: geeft betekenis. beschrijven: zegt wat er gebeurt zonder noodzakelijk het waarom te geven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herhalen wat zichtbaar is, of alleen een samenloop, is geen verklaring. Brononderscheid: uitleggen: kan ook een procedure, betekenis of werkwijze begrijpelijk maken. interpreteren: geeft betekenis. beschrijven: zegt wat er gebeurt zonder noodzakelijk het waarom te geven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Causaal redeneren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Mogelijke oorzaken en gevolgen verbinden, causale aanwijzingen beoordelen en alternatieve verklaringen onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -2011,21 +2126,23 @@
     {
       "id": "CMP-000169",
       "label": "Eigen inspanning doelgericht reguleren",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000096"
+        "HA-000096",
+        "SK-000022"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Volhouden is geen verplicht doorgaan met een onwerkzame aanpak. Brononderscheid: herhalen: voert dezelfde handeling opnieuw uit. reguleren: stuurt breder aandacht, strategie en gedrag. voltooien: zegt alleen dat het einde wordt bereikt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Volhouden is geen verplicht doorgaan met een onwerkzame aanpak. Brononderscheid: herhalen: voert dezelfde handeling opnieuw uit. reguleren: stuurt breder aandacht, strategie en gedrag. voltooien: zegt alleen dat het einde wordt bereikt. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Inspanning en aandacht doelgericht reguleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Inspanning, aandacht, werkomgeving of taakaanpak aanpassen op basis van het eigen doel en de ervaren voortgang. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000170",
       "label": "Voorspellen",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HA-000097"
+        "HA-000097",
+        "SK-000005"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een voorspelling is nog geen waarneming en moet met nieuwe informatie worden getoetst. Brononderscheid: extrapoleren: trekt specifiek een bestaand patroon door buiten het waargenomen gebied. anticiperen: past het huidige handelen aan op mogelijke toekomst. schatten: geeft een benaderde waarde of kans. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een voorspelling is nog geen waarneming en moet met nieuwe informatie worden getoetst. Brononderscheid: extrapoleren: trekt specifiek een bestaand patroon door buiten het waargenomen gebied. anticiperen: past het huidige handelen aan op mogelijke toekomst. schatten: geeft een benaderde waarde of kans. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een voorlopige hypothese formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige verklaring of verwachting op basis van aanwijzingen formuleren die nader kan worden onderzocht. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -2086,6 +2203,216 @@
         "HA-000103"
       ],
       "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een vindresultaat is nog geen betrouwbaar bewijs. Brononderscheid: onderzoeken: omvat ook verwerken en beoordelen. verzamelen: brengt gevonden materiaal bijeen. selecteren: bepaalt welke gevonden informatie relevant is. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000177",
+      "label": "Oriëntatie op taak en probleem",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000001"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van uitvoering: eerst vaststellen wat wordt gevraagd, niet de oplossing produceren. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000178",
+      "label": "Kennis opbouwen en begrijpen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000002"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van enkel ophalen: een betekenisvolle kennisstructuur kan nieuw gevormd of geordend worden. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000179",
+      "label": "Redeneren en problemen oplossen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000003"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van uitvoeren van een gegeven route: de gronden en keuzes zijn onderdeel van de beschreven vaardigheid. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000180",
+      "label": "Ideeën en uitwerkingen ontwikkelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000004"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van louter reproduceren: eigen ontwerp- of ontwikkelkeuzes dragen bij aan het resultaat. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000181",
+      "label": "Eigen leren en aanpak reguleren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000005"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van het inhoudelijke taakresultaat: het object is de eigen aanpak en voortgang. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000182",
+      "label": "Leren en handelen in interactie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000006"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van individuele uitvoering: betekenisvolle interactie of wederzijdse bijdragen zijn onderdeel van de handeling. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000183",
+      "label": "Onderzoekend handelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000007"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van algemene informatieverwerking: de onderzoeks- en bewijsvoorwaarden begrenzen de uitkomst. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000184",
+      "label": "Eigen uitvoering, behoud en toepassing zichtbaar maken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000008"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Een uitgevoerde handeling is nog geen bewezen beheersing; bewijs hangt af van beoordeling en omstandigheden. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000185",
+      "label": "Luisteren en de bijdrage van een ander interpreteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SK-000024"
+      ],
+      "basis": "Afzonderlijke vaardigheidscontext. De mondelinge bijdrage van een ander aandachtig volgen, de bedoelde betekenis reconstrueren en zo nodig controleren vóór een reactie. Niet reageren op een veronderstelde bedoeling; onderscheid eigen uitleg van de boodschap van de ander. Geen gedeelde identiteit vastgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000186",
+      "label": "Onderwijs ontwerpen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000009"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van uitvoering van onderwijs: de keuze en inrichting van het aanbod staan voorop. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000187",
+      "label": "Instrueren en voordoen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000010"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van diagnose: uitleg en modeling bieden inhoud of voorbeeld, een responscontrole onderzoekt vervolgens wat de leerling zelf kan. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000188",
+      "label": "Observeren en diagnosticeren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000011"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Een observatie is geen interpretatie of diagnose; interventiekeuze volgt niet automatisch. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000189",
+      "label": "Begeleiden, feedback en herstel",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000012"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van diagnose: de reactie op een behoefte staat voorop, terwijl de verklaring zo nodig openblijft. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000190",
+      "label": "Beoordelen en professioneel beslissen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000013"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van verzameling van gegevens: de bewijskracht en de beslissing worden afzonderlijk afgewogen. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000191",
+      "label": "Pedagogisch en relationeel handelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000014"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van vakinhoudelijk beoordelen: relationele en situationele omstandigheden bepalen mede welke actie passend is. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000192",
+      "label": "Professioneel communiceren en afstemmen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000015"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van individueel beslissen: gedeelde verantwoordelijkheid en informatieoverdracht zijn relevant. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000193",
+      "label": "Eigen professioneel handelen evalueren en verbeteren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SC-000016"
+      ],
+      "basis": "Afzonderlijk brongebonden indelingsbegrip. Onderscheid van beoordelen van leerlingen: het onderzochte object is de eigen professionele aanpak. Geen nieuwe taxonomiecategorie of gedeelde identiteit.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000194",
+      "label": "Veilig en aandachtig pedagogisch contact opbouwen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SK-000077"
+      ],
+      "basis": "Afzonderlijke vaardigheidscontext. Aandachtig en respectvol contact met een leerling tot stand brengen en onderhouden met ruimte voor diens reactie en passende professionele grenzen. Een uitnodiging garandeert geen vertrouwen; respecteer grenzen en vermijd druk tot persoonlijke onthulling. Geen gedeelde identiteit vastgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000195",
+      "label": "Luisteren naar de betekenis van een leerlingbijdrage",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SK-000078"
+      ],
+      "basis": "Afzonderlijke vaardigheidscontext. De betekenis van wat een leerling communiceert proberen te begrijpen en controleren vóór interpretatie of oplossingsadvies. Verwar eigen interpretatie niet met wat de leerling daadwerkelijk zei. Geen gedeelde identiteit vastgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000196",
+      "label": "Een professionele grens stellen en uitleggen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SK-000082"
+      ],
+      "basis": "Afzonderlijke vaardigheidscontext. Een noodzakelijke grens op basis van veiligheid, rol, regels of onderwijsverantwoordelijkheid stellen, uitleggen en een passend vervolg bieden. Grensstelling moet passend en uitlegbaar zijn, zonder onnodige persoonlijke informatie of machtsgebruik. Geen gedeelde identiteit vastgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000197",
+      "label": "Gevoelige informatie bij AI-gebruik afbakenen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "SK-000105"
+      ],
+      "basis": "Afzonderlijke vaardigheidscontext. Bepalen welke gegevens voor een AI-verzoek nodig en passend zijn binnen de concrete context en geldende afspraken, en onnodige gegevens uitsluiten. Gebruik alleen noodzakelijke gegevens binnen toepasselijke regels; pseudonimisering is niet automatisch anonimisering. Geen gedeelde identiteit vastgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],
