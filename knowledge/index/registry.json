@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "a01a3661db0053bb16dec5ac071be8d97f635ba4",
+      "publication_blob_sha": "ef62d9eb4dc32c20f8bbe458caf26e507ec71d31",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "72c09b96a3820c8fb30b2a1740e2a1a166adba7b",
+      "publication_blob_sha": "7bb90211c0fbc4842219d3b84cdd6d98070e030f",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "c998a46badbeb6a6d9120c3cf07fa0df70891fb3",
+      "publication_blob_sha": "ffcb7a3be7d85e0b60540f738f7e3934e2e24117",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "8158ebc6b67aabbeb60f74666fd856f9ca016a38",
+      "publication_blob_sha": "1fe8e8c2649ba59c370c510c7409d12a7d5ba5cf",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6903,7 +6903,7 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "9ba21961213cd16daf1fa5fb7a220015989fce00",
+      "publication_blob_sha": "8d2376f9d3fa7e39a1bfad13bfa00705b96d5a08",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/HANDOVER.md",
@@ -6915,7 +6915,7 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "305ad84230e837f61f7b3070dbc62cc78cc2bde3",
+      "publication_blob_sha": "3cebee449470d2252cc888e59d6a6f7e1103e5d4",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
@@ -6939,7 +6939,7 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "c62a0562533adcfd08bef73663790e10b2f86e27",
+      "publication_blob_sha": "cd8b8793a56caa4b15c9e390931405fa1ac169f7",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
@@ -6951,7 +6951,7 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "64581add9f946ac113a54c4f076e90a902c56825",
+      "publication_blob_sha": "99f651122eb14df5164eb252b4167bc89260c01e",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/README.md",
@@ -6963,7 +6963,7 @@
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "6769af5046b273f7262fd3b30ebcacb83580a629",
+      "publication_blob_sha": "909c45440eff8b51b62c87861e396ebc9983f91c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
@@ -7446,7 +7446,7 @@
       "id": "ART-000614",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_identity_decisions.py",
-      "publication_blob_sha": "a32ec1c340009b99c0870dcbc3f4154d45055154",
+      "publication_blob_sha": "56a9c97fbe5277f1f1e96787b7ae12a21ec9fe5c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_identity_decisions.py",
@@ -7458,7 +7458,7 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "bac8d513d87058855a4f219973623025d260f211",
+      "publication_blob_sha": "f43cad6b8ba7ee1b18d9604c74a6ac33bab865e9",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",
@@ -7470,7 +7470,7 @@
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "07e9899f90cdcec4ff56d1271bee089b59a7009c",
+      "publication_blob_sha": "21cd8098e7eb7ebf1b71fa304f8e59b1af69da41",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
@@ -7542,7 +7542,7 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "f01163dcfb11f5ab49612e47dc25d49d59e7ab5b",
+      "publication_blob_sha": "4063fc35ac59b4c9c23813fde2d4cebb4643afb9",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
@@ -7770,7 +7770,7 @@
       "id": "ART-000641",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-750-001/README.md",
-      "publication_blob_sha": "47feb5be05b38682a4a48fb44ebebeffd9e4b6e8",
+      "publication_blob_sha": "00c76a8115bcfebfe907e75b657f13a19ca7ac82",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/historical-750-001/README.md",
@@ -7782,7 +7782,7 @@
       "id": "ART-000642",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-750-001/scope.json",
-      "publication_blob_sha": "48a4143d8cc9851231835985dda348ab0620e2b0",
+      "publication_blob_sha": "6357b59c42d89b09f62269053fe58c35224bffd7",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/historical-750-001/scope.json",
@@ -7866,12 +7866,120 @@
       "id": "ART-000649",
       "origin": "publication_native",
       "publication_path": "knowledge/index/cross-batch-relations.json",
-      "publication_blob_sha": "8522f92f03b033b6eb8de696d836318f7d7e52b5",
-      "availability": "local_exact",
+      "publication_blob_sha": "2ae3ed5cb9745723e406c77a173e23e47375f7ec",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/cross-batch-relations.json",
         "blob_sha": "8522f92f03b033b6eb8de696d836318f7d7e52b5",
         "byte_size": 43265
+      }
+    },
+    {
+      "id": "ART-000650",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/records.json",
+      "publication_blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/records.json",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf",
+        "byte_size": 591404
+      }
+    },
+    {
+      "id": "ART-000651",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/argumentation/source-routes.json",
+      "publication_blob_sha": "c7de8a33fa21d9299e502dd44455ba6e7d87e4f2",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/argumentation/source-routes.json",
+        "blob_sha": "c7de8a33fa21d9299e502dd44455ba6e7d87e4f2",
+        "byte_size": 34677
+      }
+    },
+    {
+      "id": "ART-000652",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/learner-retrieval-and-independent-performance/source-routes.json",
+      "publication_blob_sha": "65061474e6a1e41b4548e454391556d2d0bb0665",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/learner-retrieval-and-independent-performance/source-routes.json",
+        "blob_sha": "65061474e6a1e41b4548e454391556d2d0bb0665",
+        "byte_size": 17919
+      }
+    },
+    {
+      "id": "ART-000653",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/learner-self-regulation-and-metacognition/source-routes.json",
+      "publication_blob_sha": "41f26f8638874ff62baca90159293133d24cf5f4",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/learner-self-regulation-and-metacognition/source-routes.json",
+        "blob_sha": "41f26f8638874ff62baca90159293133d24cf5f4",
+        "byte_size": 27692
+      }
+    },
+    {
+      "id": "ART-000654",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/teacher-diagnostic-judgement/source-routes.json",
+      "publication_blob_sha": "c05bc9ea2f825c5e04bd1dc97f2cef70e5f664a4",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/teacher-diagnostic-judgement/source-routes.json",
+        "blob_sha": "c05bc9ea2f825c5e04bd1dc97f2cef70e5f664a4",
+        "byte_size": 19831
+      }
+    },
+    {
+      "id": "ART-000655",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/teacher-pedagogical-judgement/source-routes.json",
+      "publication_blob_sha": "09e45ebf16f6c725ac2a2556fdf90b96ba5051f4",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/teacher-pedagogical-judgement/source-routes.json",
+        "blob_sha": "09e45ebf16f6c725ac2a2556fdf90b96ba5051f4",
+        "byte_size": 20937
+      }
+    },
+    {
+      "id": "ART-000656",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/teacher-scaffolding-and-feedback/source-routes.json",
+      "publication_blob_sha": "d95901b5b777e0c848d4fcf0683c393f192b2ec6",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/teacher-scaffolding-and-feedback/source-routes.json",
+        "blob_sha": "d95901b5b777e0c848d4fcf0683c393f192b2ec6",
+        "byte_size": 18801
+      }
+    },
+    {
+      "id": "ART-000657",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/manifest.json",
+      "publication_blob_sha": "31e441e62501776a4289b4ec10348096f5d1ad4f",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/manifest.json",
+        "blob_sha": "31e441e62501776a4289b4ec10348096f5d1ad4f",
+        "byte_size": 6295
+      }
+    },
+    {
+      "id": "ART-000658",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-microstructures-001/README.md",
+      "publication_blob_sha": "95b4cc3897756804bd43a8d4b1025212735a8a61",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-microstructures-001/README.md",
+        "blob_sha": "95b4cc3897756804bd43a8d4b1025212735a8a61",
+        "byte_size": 1652
       }
     }
   ],
@@ -10258,6 +10366,60 @@
       "source_version_as_recorded": "0.2.0-candidate",
       "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
       "source_path_as_recorded": "registries/skills/ai-interaction.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "argumentation",
+      "source_id": "SRC-000079",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "source_version_as_recorded": "0.1.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/argumentation.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "learner-retrieval-and-independent-performance",
+      "source_id": "SRC-000080",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "source_version_as_recorded": "0.3.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/learner-retrieval-and-independent-performance.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "learner-self-regulation-and-metacognition",
+      "source_id": "SRC-000081",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "source_version_as_recorded": "0.1.1-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/learner-self-regulation-and-metacognition.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "teacher-diagnostic-judgement",
+      "source_id": "SRC-000082",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "source_version_as_recorded": "0.3.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/teacher-diagnostic-judgement.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "teacher-pedagogical-judgement",
+      "source_id": "SRC-000083",
+      "source_blob_sha": "f425d7a2e18cbb69e40adf8de39f0707f42d80a2",
+      "source_version_as_recorded": "0.3.1-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/teacher-pedagogical-judgement.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000650",
+      "alias": "teacher-scaffolding-and-feedback",
+      "source_id": "SRC-000084",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "source_version_as_recorded": "0.3.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "registries/microstructures/teacher-scaffolding-and-feedback.yaml"
     }
   ],
   "collections": [
@@ -10608,6 +10770,27 @@
         "relations": 158,
         "source_routes": 153
       }
+    },
+    {
+      "id": "COL-000015",
+      "label": "Microstructuren en samengestelde menselijke handelingen",
+      "status": "candidate_not_released",
+      "artifact_ids": [
+        "ART-000650",
+        "ART-000651",
+        "ART-000652",
+        "ART-000653",
+        "ART-000654",
+        "ART-000655",
+        "ART-000656",
+        "ART-000657",
+        "ART-000658"
+      ],
+      "original_counts": {
+        "records": 125,
+        "relations": 201,
+        "source_routes": 119
+      }
     }
   ],
   "inputs": {
@@ -10627,7 +10810,8 @@
       "ART-000624",
       "ART-000628",
       "ART-000635",
-      "ART-000643"
+      "ART-000643",
+      "ART-000650"
     ],
     "archive_locators_path": "knowledge/index/archive-locators.json",
     "identity_decisions_artifact_id": "ART-000616",
@@ -10644,7 +10828,13 @@
       "ART-000639",
       "ART-000644",
       "ART-000645",
-      "ART-000646"
+      "ART-000646",
+      "ART-000651",
+      "ART-000652",
+      "ART-000653",
+      "ART-000654",
+      "ART-000655",
+      "ART-000656"
     ],
     "cross_batch_relation_artifact_id": "ART-000649"
   }

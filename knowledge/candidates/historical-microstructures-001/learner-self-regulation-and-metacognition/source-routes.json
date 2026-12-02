@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000081",
+  "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+  "source_artifact_id": "ART-000532",
+  "scope": "Alle 21 geregistreerde vindplaatsen; exacte bronblokken en onderscheid tussen bronindeling en operatie.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001461",
+      "source_id": "SRC-000081",
+      "selector": "L22",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000010",
+      "source_entry": {
+        "id": "LSR-G1",
+        "label": "orient_goal_and_plan",
+        "group": null,
+        "raw_text": "  - id: LSR-G1\n    label: orient_goal_and_plan"
+      },
+      "basis": "Bronindeling LSR-G1 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001462",
+      "source_id": "SRC-000081",
+      "selector": "L24",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000011",
+      "source_entry": {
+        "id": "LSR-G2",
+        "label": "monitor_and_detect",
+        "group": null,
+        "raw_text": "  - id: LSR-G2\n    label: monitor_and_detect"
+      },
+      "basis": "Bronindeling LSR-G2 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001463",
+      "source_id": "SRC-000081",
+      "selector": "L26",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000012",
+      "source_entry": {
+        "id": "LSR-G3",
+        "label": "regulate_support_and_strategy",
+        "group": null,
+        "raw_text": "  - id: LSR-G3\n    label: regulate_support_and_strategy"
+      },
+      "basis": "Bronindeling LSR-G3 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001464",
+      "source_id": "SRC-000081",
+      "selector": "L28",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000013",
+      "source_entry": {
+        "id": "LSR-G4",
+        "label": "regulate_effort_and_attention",
+        "group": null,
+        "raw_text": "  - id: LSR-G4\n    label: regulate_effort_and_attention"
+      },
+      "basis": "Bronindeling LSR-G4 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001465",
+      "source_id": "SRC-000081",
+      "selector": "L30",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000014",
+      "source_entry": {
+        "id": "LSR-G5",
+        "label": "evaluate_reflect_and_adapt",
+        "group": null,
+        "raw_text": "  - id: LSR-G5\n    label: evaluate_reflect_and_adapt"
+      },
+      "basis": "Bronindeling LSR-G5 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001466",
+      "source_id": "SRC-000081",
+      "selector": "L34",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000040",
+      "source_entry": {
+        "id": "MS-LSR-01",
+        "label": "distinguish_learning_goal_from_task_completion",
+        "group": "LSR-G1",
+        "raw_text": "  - id: MS-LSR-01\n    group: LSR-G1\n    actor: learner\n    label: distinguish_learning_goal_from_task_completion\n    description: Distinguish what should be learned or improved from merely finishing the current task or producing an acceptable output.\n    ai_takeover_risk: AI may optimise for task completion and provide a route to an acceptable product without the learner identifying what capability is meant to develop.\n    observable_signal: The learner can state what must be submitted but cannot state what they are trying to learn, practise or improve.\n    diagnostic_prompt: What are you trying to become able to do here, apart from finishing the task?\n    remediation_hint: Hide the AI-generated route or answer and require the learner to state the learning purpose before continuing.\n    evidence_types: [EV-02, EV-12]\n    relations:\n      - {type: contributes_to, target: LSK-040}"
+      },
+      "basis": "Bronoperatie MS-LSR-01 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001467",
+      "source_id": "SRC-000081",
+      "selector": "L47",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000041",
+      "source_entry": {
+        "id": "MS-LSR-02",
+        "label": "set_or_restate_learning_goal",
+        "group": "LSR-G1",
+        "raw_text": "  - id: MS-LSR-02\n    group: LSR-G1\n    actor: learner\n    label: set_or_restate_learning_goal\n    description: Formulate a sufficiently specific current learning goal that can guide choices during the task.\n    ai_takeover_risk: AI may formulate the goal, success target or improvement focus so that the learner follows a direction they did not construct or understand.\n    observable_signal: The learner accepts a generated goal but cannot explain why it matters or how it relates to the task.\n    diagnostic_prompt: What is your current learning goal, and why is that the useful goal now?\n    remediation_hint: Require a human restatement of the goal and one reason for choosing it before AI support resumes.\n    evidence_types: [EV-02, EV-12, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-040}"
+      },
+      "basis": "Bronoperatie MS-LSR-02 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001468",
+      "source_id": "SRC-000081",
+      "selector": "L60",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000042",
+      "source_entry": {
+        "id": "MS-LSR-03",
+        "label": "construct_action_plan",
+        "group": "LSR-G1",
+        "raw_text": "  - id: MS-LSR-03\n    group: LSR-G1\n    actor: learner\n    label: construct_action_plan\n    description: Determine a workable sequence of actions, resources and checkpoints for pursuing the current goal.\n    ai_takeover_risk: AI may provide the complete route, leaving the learner to execute steps without planning or sequencing them.\n    observable_signal: The learner follows a generated plan but cannot reconstruct why the steps are ordered that way or what should happen next without it.\n    diagnostic_prompt: What is your plan from here, and why is that order sensible?\n    remediation_hint: Remove the generated plan and ask the learner to create a minimal sequence with one explicit checkpoint.\n    evidence_types: [EV-02, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-041}"
+      },
+      "basis": "Bronoperatie MS-LSR-03 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001469",
+      "source_id": "SRC-000081",
+      "selector": "L73",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000043",
+      "source_entry": {
+        "id": "MS-LSR-04",
+        "label": "select_strategy_for_goal",
+        "group": "LSR-G1",
+        "raw_text": "  - id: MS-LSR-04\n    group: LSR-G1\n    actor: learner\n    label: select_strategy_for_goal\n    description: Choose a learning or problem-solving strategy because it fits the task, current state and intended learning.\n    ai_takeover_risk: AI may select the strategy automatically, so successful execution gives no evidence that the learner can choose an appropriate approach.\n    observable_signal: The learner can use a supplied strategy but cannot compare it with an alternative or explain why it fits.\n    diagnostic_prompt: Which strategy will you use, what alternative could you use, and why does this one fit better now?\n    remediation_hint: Offer or elicit at least two plausible strategies and require a learner selection with justification.\n    evidence_types: [EV-05, EV-08, EV-12]\n    relations:\n      - {type: contributes_to, target: LSK-042}"
+      },
+      "basis": "Bronoperatie MS-LSR-04 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001470",
+      "source_id": "SRC-000081",
+      "selector": "L86",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000044",
+      "source_entry": {
+        "id": "MS-LSR-05",
+        "label": "define_monitoring_criterion_or_checkpoint",
+        "group": "LSR-G1",
+        "raw_text": "  - id: MS-LSR-05\n    group: LSR-G1\n    actor: learner\n    label: define_monitoring_criterion_or_checkpoint\n    description: Decide what evidence or checkpoint will be used to judge whether understanding or progress remains adequate.\n    ai_takeover_risk: Continuous AI monitoring can make the learner dependent on system alerts instead of establishing a criterion for checking progress.\n    observable_signal: The learner waits for AI to signal success or error and cannot state what they would inspect themselves.\n    diagnostic_prompt: What will you check to know whether your approach is working before the system tells you?\n    remediation_hint: Pause automated checking and require one learner-defined criterion or checkpoint.\n    evidence_types: [EV-02, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-041}\n      - {type: contributes_to, target: LSK-043}"
+      },
+      "basis": "Bronoperatie MS-LSR-05 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001471",
+      "source_id": "SRC-000081",
+      "selector": "L100",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000045",
+      "source_entry": {
+        "id": "MS-LSR-06",
+        "label": "monitor_progress_against_goal",
+        "group": "LSR-G2",
+        "raw_text": "  - id: MS-LSR-06\n    group: LSR-G2\n    actor: learner\n    label: monitor_progress_against_goal\n    description: Compare current understanding, execution or progress with the stated goal and monitoring criterion while work is ongoing.\n    ai_takeover_risk: AI dashboards, adaptive tutors or agents may perform the monitoring and decide that progress is sufficient without the learner inspecting their own state.\n    observable_signal: The learner can report the system status but cannot explain what in their own performance shows progress or difficulty.\n    diagnostic_prompt: What in your current performance tells you that you are on track or not yet there?\n    remediation_hint: Require a learner judgement from the current work before revealing the AI status or recommendation.\n    evidence_types: [EV-02, EV-12, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-043}"
+      },
+      "basis": "Bronoperatie MS-LSR-06 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001472",
+      "source_id": "SRC-000081",
+      "selector": "L113",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000046",
+      "source_entry": {
+        "id": "MS-LSR-07",
+        "label": "detect_and_localise_impasse",
+        "group": "LSR-G2",
+        "raw_text": "  - id: MS-LSR-07\n    group: LSR-G2\n    actor: learner\n    label: detect_and_localise_impasse\n    description: Recognise that progress has become insufficient and identify where the problem currently lies before requesting or accepting support.\n    ai_takeover_risk: Proactive AI assistance may intervene before the learner notices or localises the difficulty, externalising both error detection and help initiation.\n    observable_signal: The learner accepts help immediately but cannot say what was difficult or where progress stopped.\n    diagnostic_prompt: Where exactly are you stuck, uncertain or no longer making progress?\n    remediation_hint: Delay substantive help and ask the learner to identify the smallest current impasse first.\n    evidence_types: [EV-02, EV-12, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-044}"
+      },
+      "basis": "Bronoperatie MS-LSR-07 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001473",
+      "source_id": "SRC-000081",
+      "selector": "L126",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000047",
+      "source_entry": {
+        "id": "MS-LSR-08",
+        "label": "determine_needed_support",
+        "group": "LSR-G3",
+        "raw_text": "  - id: MS-LSR-08\n    group: LSR-G3\n    actor: learner\n    label: determine_needed_support\n    description: Decide what kind and amount of support could address the current impasse while preserving the action the learner still intends to perform.\n    ai_takeover_risk: AI may escalate directly from uncertainty to a worked solution, bypassing the learner's judgement about what help is actually needed.\n    observable_signal: The learner asks for an answer or accepts maximal support without distinguishing a need for a cue, explanation, feedback, example or source.\n    diagnostic_prompt: What is the smallest kind of help that would let you continue yourself?\n    remediation_hint: Require the learner to name the needed support type before it is provided.\n    evidence_types: [EV-05, EV-12, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-045}\n      - {type: contributes_to, target: AIS-022}"
+      },
+      "basis": "Bronoperatie MS-LSR-08 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001474",
+      "source_id": "SRC-000081",
+      "selector": "L140",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000048",
+      "source_entry": {
+        "id": "MS-LSR-09",
+        "label": "formulate_targeted_help_request",
+        "group": "LSR-G3",
+        "raw_text": "  - id: MS-LSR-09\n    group: LSR-G3\n    actor: learner\n    label: formulate_targeted_help_request\n    description: Express a help request that identifies the current impasse and asks for bounded support rather than outsourcing the complete target action.\n    ai_takeover_risk: Generic requests such as “do this for me” may convert help seeking into task delegation while preserving the appearance of learner participation.\n    observable_signal: The learner cannot state what they still intend to do after receiving help.\n    diagnostic_prompt: What do you want help with, and what part will you still do yourself afterwards?\n    remediation_hint: Rewrite the request to target the impasse and explicitly preserve the learner operation.\n    evidence_types: [EV-02, EV-12, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-045}\n      - {type: contributes_to, target: AIS-022}"
+      },
+      "basis": "Bronoperatie MS-LSR-09 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001475",
+      "source_id": "SRC-000081",
+      "selector": "L154",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000049",
+      "source_entry": {
+        "id": "MS-LSR-10",
+        "label": "evaluate_support_before_use",
+        "group": "LSR-G3",
+        "raw_text": "  - id: MS-LSR-10\n    group: LSR-G3\n    actor: learner\n    label: evaluate_support_before_use\n    description: Judge whether received AI or human support is relevant, reliable and appropriately bounded before acting on it.\n    ai_takeover_risk: Fluent or personalised AI support may be accepted automatically, shifting regulatory judgement from learner to system.\n    observable_signal: The learner follows the suggestion but cannot state why it is useful, what it assumes or what they rejected.\n    diagnostic_prompt: What in this support is useful, what might be wrong or excessive, and what will you actually use?\n    remediation_hint: Require an explicit accept, adapt or reject decision before the learner acts on the support.\n    evidence_types: [EV-05, EV-13, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-042}\n      - {type: contributes_to, target: AIS-006}\n      - {type: contributes_to, target: AIS-015}\n      - {type: contributes_to, target: AIS-021}"
+      },
+      "basis": "Bronoperatie MS-LSR-10 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001476",
+      "source_id": "SRC-000081",
+      "selector": "L170",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000050",
+      "source_entry": {
+        "id": "MS-LSR-11",
+        "label": "resume_regulatory_control_after_support",
+        "group": "LSR-G3",
+        "raw_text": "  - id: MS-LSR-11\n    group: LSR-G3\n    actor: learner\n    label: resume_regulatory_control_after_support\n    description: Return decisions about the next step, monitoring and adjustment to the learner after a period of external or AI support.\n    ai_takeover_risk: AI may remain responsible for sequencing, checking and adaptation even after the learner can execute the visible task themselves.\n    observable_signal: The learner can complete assigned steps but waits for the system to determine every next action or support change.\n    diagnostic_prompt: What will you decide and monitor yourself from this point onward?\n    remediation_hint: Disable automatic routing for the next segment and require the learner to choose and justify the next step.\n    evidence_types: [EV-03, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-041}\n      - {type: contributes_to, target: LSK-043}\n      - {type: contributes_to, target: AIS-007}\n      - {type: contributes_to, target: AIS-008}\n      - {type: contributes_to, target: AIS-024}"
+      },
+      "basis": "Bronoperatie MS-LSR-11 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001477",
+      "source_id": "SRC-000081",
+      "selector": "L187",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000051",
+      "source_entry": {
+        "id": "MS-LSR-12",
+        "label": "change_strategy_from_evidence",
+        "group": "LSR-G3",
+        "raw_text": "  - id: MS-LSR-12\n    group: LSR-G3\n    actor: learner\n    label: change_strategy_from_evidence\n    description: Adjust strategy, sequence or support level because current evidence shows that the existing approach is insufficient or unnecessarily supported.\n    ai_takeover_risk: Adaptive AI may switch strategy or difficulty automatically, so the learner experiences the new route without making the regulatory decision.\n    observable_signal: The learner follows a changed route but cannot explain what evidence justified the change.\n    diagnostic_prompt: What evidence tells you to keep, change or stop your current strategy?\n    remediation_hint: Present the relevant evidence without the system recommendation and require a learner adjustment decision.\n    evidence_types: [EV-04, EV-05, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-042}\n      - {type: contributes_to, target: LSK-043}"
+      },
+      "basis": "Bronoperatie MS-LSR-12 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001478",
+      "source_id": "SRC-000081",
+      "selector": "L201",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000052",
+      "source_entry": {
+        "id": "MS-LSR-13",
+        "label": "regulate_effort_and_attention",
+        "group": "LSR-G4",
+        "raw_text": "  - id: MS-LSR-13\n    group: LSR-G4\n    actor: learner\n    label: regulate_effort_and_attention\n    description: Notice and deliberately adjust attention, persistence, pacing or task conditions when these affect progress toward the learning goal.\n    ai_takeover_risk: Automated nudges, pacing or task switching can regulate behaviour externally while the learner never identifies what needs adjustment.\n    observable_signal: Productive behaviour resumes only after system prompts, and the learner cannot name a self-initiated adjustment.\n    diagnostic_prompt: What do you need to change in your attention, effort, pace or environment to continue effectively?\n    remediation_hint: Delay the next nudge and require one learner-chosen adjustment with a later check on its effect.\n    evidence_types: [EV-01, EV-02, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-046}"
+      },
+      "basis": "Bronoperatie MS-LSR-13 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001479",
+      "source_id": "SRC-000081",
+      "selector": "L214",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000053",
+      "source_entry": {
+        "id": "MS-LSR-14",
+        "label": "evaluate_performance_against_goal",
+        "group": "LSR-G5",
+        "raw_text": "  - id: MS-LSR-14\n    group: LSR-G5\n    actor: learner\n    label: evaluate_performance_against_goal\n    description: Judge the current result and process against the learning goal and relevant evidence rather than relying only on completion, confidence or an AI score.\n    ai_takeover_risk: AI evaluation may replace self-evaluation, making the learner dependent on an external judgement of whether the work is good enough.\n    observable_signal: The learner reports that the task is complete or “correct according to AI” but cannot make an evidence-based judgement of their own performance.\n    diagnostic_prompt: What does your own evidence show about whether you reached the learning goal?\n    remediation_hint: Hide the AI evaluation temporarily and require a learner judgement using explicit evidence or criteria.\n    evidence_types: [EV-02, EV-05, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-047}"
+      },
+      "basis": "Bronoperatie MS-LSR-14 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001480",
+      "source_id": "SRC-000081",
+      "selector": "L227",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000054",
+      "source_entry": {
+        "id": "MS-LSR-15",
+        "label": "reconstruct_regulatory_process",
+        "group": "LSR-G5",
+        "raw_text": "  - id: MS-LSR-15\n    group: LSR-G5\n    actor: learner\n    label: reconstruct_regulatory_process\n    description: Reconstruct which goals, plans, strategies, monitoring judgements, help decisions and changes shaped the learning process.\n    ai_takeover_risk: AI can generate plausible reflective prose that creates the appearance of metacognition without evidence that the learner monitored or regulated the process.\n    observable_signal: Reflection is polished but contains no traceable learner decision, difficulty, change or reason.\n    diagnostic_prompt: Which decision did you make during the process, what evidence triggered it, and what changed afterwards?\n    remediation_hint: Require a short reconstruction tied to concrete decision points or process traces before using AI to improve wording.\n    evidence_types: [EV-02, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-048}"
+      },
+      "basis": "Bronoperatie MS-LSR-15 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001481",
+      "source_id": "SRC-000081",
+      "selector": "L240",
+      "source_blob_sha": "f56d8a76a552d6c4e031473e830295368ac68f2e",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000055",
+      "source_entry": {
+        "id": "MS-LSR-16",
+        "label": "specify_future_regulatory_adjustment",
+        "group": "LSR-G5",
+        "raw_text": "  - id: MS-LSR-16\n    group: LSR-G5\n    actor: learner\n    label: specify_future_regulatory_adjustment\n    description: Identify a concrete change in goal setting, planning, strategy, monitoring, help seeking or effort regulation to apply in a later relevant situation.\n    ai_takeover_risk: AI may produce generic “next time” advice that the learner endorses without deriving it from their own process evidence.\n    observable_signal: The learner repeats a future strategy suggestion but cannot link it to what happened in the current task.\n    diagnostic_prompt: What will you regulate differently next time, and what in this experience supports that change?\n    remediation_hint: Require one learner-chosen future adjustment explicitly linked to a concrete event or evidence from the current process.\n    evidence_types: [EV-02, EV-08, EV-14]\n    relations:\n      - {type: contributes_to, target: LSK-048}"
+      },
+      "basis": "Bronoperatie MS-LSR-16 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    }
+  ]
+}

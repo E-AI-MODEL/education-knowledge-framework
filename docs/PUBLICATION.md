@@ -8,9 +8,9 @@ Het Education Knowledge Framework heeft een eigen Git-geschiedenis. De definitie
 | --- | --- |
 | Framework 0.1.1-candidate | Alle 18 canonieke frameworkbestanden. 12 byte-identiek met de bron, zes redactioneel herzien of met bijgewerkte hashverwijzingen. |
 | Curriculum | Alle 397 bestanden uit de bestaande curriculummap en bijbehorende selectiebestanden zijn overgedragen. |
-| Kenniscollecties | Tien gegevensbestanden met 595 records en 688 relaties, plus 40 relaties tussen bestanden (728 in totaal), manifesten, vergelijking en voorbeeldillustratie. |
+| Kenniscollecties | Elf gegevensbestanden met 720 records en 889 relaties, plus 121 relaties tussen bestanden (1.010 in totaal), manifesten, vergelijking en voorbeeldillustratie. |
 | Kennisopbouw en onderhoud | Vulplan, instructies, bronbehoud en referentiegevallen. |
-| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen, waarvan 534 met een kennisrecordkoppeling. Alle 573 oorspronkelijke bestandidentiteiten zijn lokaal aanwezig. Van 550 is de publicatieversie byte-identiek met de bron; bij 23 is de oorspronkelijke versie apart bewaard. |
+| Gezamenlijke index 0.1.0-candidate | 573 oorspronkelijke bestandspaden, 91 bronregistraties en 1.695 historische vindplaatsen, waarvan 653 met een kennisrecordkoppeling. Alle 573 oorspronkelijke bestandidentiteiten zijn lokaal aanwezig. Van 550 is de publicatieversie byte-identiek met de bron; bij 23 is de oorspronkelijke versie apart bewaard. |
 | Historische broncollecties | 64 oorspronkelijke bestanden, byte-identiek overgebracht; 1.695 vindplaatsen. De broncollecties zijn afzonderlijk beschikbaar in [knowledge/sources](../knowledge/sources/README.md). |
 | Historische integratie en validatie | Tien oorspronkelijke bestanden, inclusief bronindex, 814 oorspronkelijke taxonomieroutes, 83 bronreviews en vier aanvullende testbestanden. Zie [historische integratie](../knowledge/sources/history/README.md). |
 | Technisch onderzoek | 50 oorspronkelijke onderzoeksbestanden, byte-identiek overgebracht in [technical-research](../technical-research/README.md). |

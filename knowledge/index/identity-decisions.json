@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 6,
+  "revision": 7,
   "as_of": "2026-12-02",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -44,6 +44,10 @@
     {
       "artifact_id": "ART-000643",
       "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+    },
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
     }
   ],
   "comparisons": [
@@ -2413,6 +2417,419 @@
         "SK-000105"
       ],
       "basis": "Afzonderlijke vaardigheidscontext. Bepalen welke gegevens voor een AI-verzoek nodig en passend zijn binnen de concrete context en geldende afspraken, en onnodige gegevens uitsluiten. Gebruik alleen noodzakelijke gegevens binnen toepasselijke regels; pseudonimisering is niet automatisch anonimisering. Geen gedeelde identiteit vastgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000198",
+      "label": "Een beargumenteerd standpunt ontwikkelen en toetsen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000001"
+      ],
+      "basis": "Samengestelde context met 5 functies en 27 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met HA-000007 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000199",
+      "label": "Vraagstuk en positie afbakenen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000001",
+        "MS-000001",
+        "MS-000002",
+        "MS-000003",
+        "MS-000004",
+        "MS-000005",
+        "MS-000006"
+      ],
+      "basis": "Het vraagstuk, standpunt, taal en uitgangspunten vaststellen voordat of terwijl gronden worden uitgewerkt. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000200",
+      "label": "Gronden opbouwen en ondersteunen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000002",
+        "MS-000007",
+        "MS-000008",
+        "MS-000009",
+        "MS-000010",
+        "MS-000011",
+        "MS-000012",
+        "MS-000013",
+        "MS-000014"
+      ],
+      "basis": "Redenen selecteren, structureren en met relevante voorbeelden of bronnen verbinden. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000201",
+      "label": "Redenering toetsen en beantwoorden",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000003",
+        "MS-000015",
+        "MS-000016",
+        "MS-000017",
+        "MS-000018",
+        "MS-000019",
+        "MS-000020"
+      ],
+      "basis": "Alternatieven, tegenwerpingen, aannames en zwakke gevolgtrekkingen onderzoeken en beantwoorden. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000202",
+      "label": "Argumentatie structureren en afronden",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000004",
+        "MS-000021",
+        "MS-000022",
+        "MS-000023"
+      ],
+      "basis": "Volgorde, samenhang en conclusie zichtbaar maken zonder nieuwe gronden te verzinnen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000203",
+      "label": "Eigen oordeel verantwoorden en overdenken",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000005",
+        "MS-000024",
+        "MS-000025",
+        "MS-000026",
+        "MS-000027"
+      ],
+      "basis": "Criteria, keuzes, ontwikkeling en resterende twijfel bij het eigen standpunt expliciteren. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000204",
+      "label": "Geleerde kennis zelfstandig reconstrueren en opnieuw toepassen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000002"
+      ],
+      "basis": "Samengestelde context met 4 functies en 12 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met SK-000036 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000205",
+      "label": "Eigen poging en kennis ophalen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000006",
+        "MS-000028",
+        "MS-000029",
+        "MS-000030"
+      ],
+      "basis": "Zelf beginnen en relevante kennis of procedures uit het geheugen reconstrueren voordat inhoudelijke antwoorden beschikbaar zijn. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000206",
+      "label": "Doelhandeling uitvoeren en volgen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000007",
+        "MS-000031",
+        "MS-000032",
+        "MS-000033"
+      ],
+      "basis": "De operatie uitvoeren, voortgang controleren en eigen tekortkomingen opmerken. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000207",
+      "label": "Hulp benutten en opnieuw uitvoeren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000008",
+        "MS-000034",
+        "MS-000035",
+        "MS-000036"
+      ],
+      "basis": "Een aanwijzing verwerken, zelf herstellen en de handeling op een nieuw geval opnieuw verrichten. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000208",
+      "label": "Uitvoering na tijd en in andere context",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000009",
+        "MS-000037",
+        "MS-000038",
+        "MS-000039"
+      ],
+      "basis": "Ophalen na een interval, toepassing in een gewijzigde situatie en zekerheid van aantoonbare uitvoering onderscheiden. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000209",
+      "label": "Eigen leerproces doelgericht sturen en bijstellen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000003"
+      ],
+      "basis": "Samengestelde context met 5 functies en 16 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met HA-000070 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000210",
+      "label": "Leerdoel, aanpak en plan bepalen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000010",
+        "MS-000040",
+        "MS-000041",
+        "MS-000042",
+        "MS-000043",
+        "MS-000044"
+      ],
+      "basis": "Het verschil tussen taak en leren bepalen, richting kiezen en controlepunten vastleggen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000211",
+      "label": "Voortgang volgen en vastlopen lokaliseren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000011",
+        "MS-000045",
+        "MS-000046"
+      ],
+      "basis": "De eigen uitvoering met het doel vergelijken en de plaats van een probleem bepalen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000212",
+      "label": "Hulp en strategie reguleren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000012",
+        "MS-000047",
+        "MS-000048",
+        "MS-000049",
+        "MS-000050",
+        "MS-000051"
+      ],
+      "basis": "Passende hulp bepalen, gericht vragen, beoordelen en benutten zonder volgende keuzes uit handen te geven. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000213",
+      "label": "Inspanning en aandacht reguleren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000013",
+        "MS-000052"
+      ],
+      "basis": "Taakcondities, concentratie, tempo en volhouden gericht aanpassen aan een leerdoel. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000214",
+      "label": "Uitvoering evalueren en toekomstige aanpak aanpassen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000014",
+        "MS-000053",
+        "MS-000054",
+        "MS-000055"
+      ],
+      "basis": "De huidige uitvoering en keuzes reconstrueren en een concrete vervolgaanpassing bepalen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000215",
+      "label": "Diagnostisch professioneel oordeel vormen en toetsen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000004"
+      ],
+      "basis": "Samengestelde context met 4 functies en 13 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met SK-000059 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000216",
+      "label": "Benodigde informatie bepalen en uitlokken",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000015",
+        "MS-000056",
+        "MS-000057"
+      ],
+      "basis": "De professionele vraag afbakenen en een respons kiezen die onderscheidende informatie geeft. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000217",
+      "label": "Waarnemen en eerste probleem lokaliseren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000016",
+        "MS-000058",
+        "MS-000059",
+        "MS-000060",
+        "MS-000061"
+      ],
+      "basis": "De uitvoering registreren, interpretatie uitstellen en het eerste betekenisvolle tekort aanwijzen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000218",
+      "label": "Verklaringen interpreteren en toetsen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000017",
+        "MS-000062",
+        "MS-000063",
+        "MS-000064",
+        "MS-000065"
+      ],
+      "basis": "Alternatieven vormen, aanvullende informatie verzamelen en de reikwijdte van het oordeel beperken. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000219",
+      "label": "Vervolg bepalen en effect nagaan",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000018",
+        "MS-000066",
+        "MS-000067",
+        "MS-000068"
+      ],
+      "basis": "Een onderwijsreactie kiezen, motiveren en toetsen aan volgende leerlinguitvoering. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000220",
+      "label": "Pedagogisch en relationeel afwegen en handelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000005"
+      ],
+      "basis": "Samengestelde context met 4 functies en 13 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met SK-000084 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000221",
+      "label": "Direct contact en leerlinguiting ontvangen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000019",
+        "MS-000069",
+        "MS-000070",
+        "MS-000071"
+      ],
+      "basis": "Maak ruimte voor de eigen woorden van de leerling en luister voordat een oplossing wordt bepaald. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000222",
+      "label": "Betekenis interpreteren en verifiëren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000020",
+        "MS-000072",
+        "MS-000073",
+        "MS-000074",
+        "MS-000075"
+      ],
+      "basis": "Toets de voorlopige interpretatie met de leerling en onderscheid actuele informatie van aannames. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000223",
+      "label": "Belangen wegen en vervolg besluiten",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000021",
+        "MS-000076",
+        "MS-000077",
+        "MS-000078",
+        "MS-000079"
+      ],
+      "basis": "Vergelijk onderwijsdoel, leerlingperspectief, veiligheid en proportionaliteit bij een professionele keuze. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000224",
+      "label": "Besluit communiceren en opvolgen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000022",
+        "MS-000080",
+        "MS-000081"
+      ],
+      "basis": "Leg een besluit begrijpelijk uit, geef ruimte voor reactie en onderzoek het verdere verloop. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000225",
+      "label": "Ondersteuning doelgericht kiezen, doseren en afbouwen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "MP-000006"
+      ],
+      "basis": "Samengestelde context met 4 functies en 12 afzonderlijke operaties. Het bereik verschilt van een los onderdeel of enkelvoudige vaardigheid; vergelijking met SK-000065 is vastgelegd als inhoudelijke relatie, niet als gelijkstelling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000226",
+      "label": "Behoefte aan ondersteuning lokaliseren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000023",
+        "MS-000082",
+        "MS-000083"
+      ],
+      "basis": "De bedoelde leerlinghandeling en de plaats van het probleem bepalen voordat hulp wordt gekozen. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000227",
+      "label": "Ondersteuning kiezen en aanbieden",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000024",
+        "MS-000084",
+        "MS-000085",
+        "MS-000086",
+        "MS-000087"
+      ],
+      "basis": "Een geschikte aanwijzing, vraag, correctieve informatie of demonstratie selecteren. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000228",
+      "label": "Ondersteuning volgen, doseren en afbouwen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000025",
+        "MS-000088",
+        "MS-000089",
+        "MS-000090"
+      ],
+      "basis": "De respons op hulp beoordelen en hulp verminderen of begrenzen wanneer uitvoering dat rechtvaardigt. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000229",
+      "label": "Teruggave van de handeling controleren",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "MC-000026",
+        "MS-000091",
+        "MS-000092",
+        "MS-000093"
+      ],
+      "basis": "De operatie teruggeven, opnieuw uitvoeren onder passende hulpgrenzen en oefening van herinstructie onderscheiden. De groep beschrijft de bronindeling; de records beschrijven afzonderlijke operaties met eigen uitvoering en voorwaarden. Het gedeelde onderwerp maakt ze vergelijkbaar, niet equivalent.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

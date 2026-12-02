@@ -205,6 +205,37 @@ def historical_skill_entry(text, selector):
         require("observable_examples" in entry, f"Missing skill source examples: {selector}")
     return entry
 
+MICROSTRUCTURE_SOURCES = {"SRC-000079": "ARG", "SRC-000080": "LRI",
+                          "SRC-000081": "LSR", "SRC-000082": "TDJ",
+                          "SRC-000083": "TPJ", "SRC-000084": "TSF"}
+
+def historical_microstructure_entry(text, selector, sid):
+    """Read an exact registered group or operation block from a pinned YAML source."""
+    require(sid in MICROSTRUCTURE_SOURCES and re.fullmatch(r"L[1-9][0-9]*", selector),
+            f"Invalid microstructure selector: {selector}")
+    lines = text.splitlines()
+    n = int(selector[1:]) - 1
+    require(n < len(lines), f"Unresolved microstructure line: {selector}")
+    prefix = MICROSTRUCTURE_SOURCES[sid]
+    match = re.fullmatch(r"  - id: ((?:MS-" + prefix + r"-[0-9]+|" + prefix + r"-G[0-9]+))", lines[n])
+    require(match is not None, f"Microstructure selector does not identify a source entry: {selector}")
+    end = n + 1
+    while end < len(lines) and not lines[end].startswith("  - id:") and not (lines[end] and not lines[end][0].isspace()):
+        end += 1
+    raw = "\n".join(lines[n:end]).rstrip()
+    label = re.search(r"^    label: (.+)$", raw, re.MULTILINE)
+    group = re.search(r"^    group: (.+)$", raw, re.MULTILINE)
+    require(label is not None, f"Missing microstructure label: {selector}")
+    if match.group(1).startswith("MS-"):
+        require(group is not None and re.fullmatch(prefix + r"-G[0-9]+", group.group(1))
+                and "    description: " in raw and "    observable_signal: " in raw,
+                f"Incomplete microstructure entry: {selector}")
+    else:
+        require(group is None, f"Invalid microstructure group: {selector}")
+    return {"id": match.group(1), "label": label.group(1),
+            "group": group.group(1) if group else None, "raw_text": raw}
+
+
 def build_cross_batch_relations(reg, arts, known, predicates, relations, read_artifact):
     """Index explicit, version-bound edges without rewriting either record batch."""
     aid = reg["inputs"].get("cross_batch_relation_artifact_id")
@@ -279,7 +310,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
         expected = {lid for lid, row in locators.items() if row["source_id"] == sid}
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
-        if skill_source:
+        micro_source = sid in MICROSTRUCTURE_SOURCES
+        if skill_source or micro_source:
             require(read_text_artifact is not None, f"Missing text reader: {sid}")
             raw_source = read_text_artifact(snap)
         else:
@@ -307,7 +339,15 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                    and source_kind is None and loc["family_ids"] == ["F03"]
                                    and re.fullmatch(r"/entries/[0-9]+", loc["selector"]) is not None)
             skill_entry = historical_skill_entry(raw_source, loc["selector"]) if skill_source else None
-            if skill_source:
+            micro_entry = historical_microstructure_entry(raw_source, loc["selector"], sid) if micro_source else None
+            if micro_source:
+                compatible = (source_kind is None and loc["family_ids"] == ["F03"]
+                              and loc["taxonomy_parent_ids"] == ["F03.P07"]
+                              and route.get("source_entry") == micro_entry
+                              and kind == "new_candidate_derivation"
+                              and ((micro_entry["group"] is None and target_type == "F14.P02.C02")
+                                   or (micro_entry["group"] is not None and target_type in {"F03.P07.C01", "F03.P07.C02"})))
+            elif skill_source:
                 is_family = skill_entry["id"].startswith(("LSF-", "TSF-"))
                 correct_registry = (sid == "SRC-000087" and skill_entry["id"].startswith(("LSF-", "LSK-"))
                                     or sid == "SRC-000088" and skill_entry["id"].startswith(("TSF-", "TSK-"))
@@ -373,7 +413,10 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                     and member["production_admitted"] is False,
                     f"Incompatible route target: {lid}")
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
-            original = skill_entry if skill_source else pointer(raw_source, route["selector"])
+            original = micro_entry if micro_source else (skill_entry if skill_source else pointer(raw_source, route["selector"]))
+            if micro_source:
+                expected_profile = "definition" if micro_entry["group"] is None else "microstructure"
+                require(raw.get("profile_id") == expected_profile, f"Wrong microstructure target profile: {lid}")
             if skill_source:
                 expected_profile = "definition" if skill_entry["id"].startswith(("LSF-", "TSF-")) else "human_action"
                 require(raw.get("profile_id") == expected_profile, f"Wrong skill target profile: {lid}")
@@ -385,7 +428,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
             if kind == "new_candidate_derivation":
-                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source)
+                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source)
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
@@ -649,6 +692,9 @@ def build(reg, archive, root=ROOT, check_hashes=True):
                     source_ref_status["local_pointer_resolved"] += 1
                 elif snap and source["availability"] == "local" and sid in {"SRC-000086", "SRC-000087", "SRC-000088"}:
                     historical_skill_entry(local_artifact(snap).read_text(encoding="utf-8"), selector)
+                    source_ref_status["local_line_resolved"] += 1
+                elif snap and source["availability"] == "local" and sid in MICROSTRUCTURE_SOURCES:
+                    historical_microstructure_entry(local_artifact(snap).read_text(encoding="utf-8"), selector, sid)
                     source_ref_status["local_line_resolved"] += 1
                 else:
                     source_ref_status["not_locally_resolved"] += 1

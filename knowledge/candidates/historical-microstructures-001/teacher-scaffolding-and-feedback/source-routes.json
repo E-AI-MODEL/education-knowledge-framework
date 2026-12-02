@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000084",
+  "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+  "source_artifact_id": "ART-000535",
+  "scope": "Alle 16 geregistreerde vindplaatsen; exacte bronblokken en onderscheid tussen bronindeling en operatie.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001516",
+      "source_id": "SRC-000084",
+      "selector": "L12",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000023",
+      "source_entry": {
+        "id": "TSF-G1",
+        "label": "locate_support_need",
+        "group": null,
+        "raw_text": "  - id: TSF-G1\n    label: locate_support_need"
+      },
+      "basis": "Bronindeling TSF-G1 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001517",
+      "source_id": "SRC-000084",
+      "selector": "L14",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000024",
+      "source_entry": {
+        "id": "TSF-G2",
+        "label": "select_support",
+        "group": null,
+        "raw_text": "  - id: TSF-G2\n    label: select_support"
+      },
+      "basis": "Bronindeling TSF-G2 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001518",
+      "source_id": "SRC-000084",
+      "selector": "L16",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000025",
+      "source_entry": {
+        "id": "TSF-G3",
+        "label": "regulate_and_fade",
+        "group": null,
+        "raw_text": "  - id: TSF-G3\n    label: regulate_and_fade"
+      },
+      "basis": "Bronindeling TSF-G3 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001519",
+      "source_id": "SRC-000084",
+      "selector": "L18",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000026",
+      "source_entry": {
+        "id": "TSF-G4",
+        "label": "verify_return_of_action",
+        "group": null,
+        "raw_text": "  - id: TSF-G4\n    label: verify_return_of_action"
+      },
+      "basis": "Bronindeling TSF-G4 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001520",
+      "source_id": "SRC-000084",
+      "selector": "L22",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000082",
+      "source_entry": {
+        "id": "MS-TSF-01",
+        "label": "identify_target_learner_action",
+        "group": "TSF-G1",
+        "raw_text": "  - id: MS-TSF-01\n    group: TSF-G1\n    actor: teacher_professional\n    label: identify_target_learner_action\n    description: Specify which learner operation should remain or become theirs before selecting support.\n    ai_takeover_risk: AI support may be selected without a clear target, making it impossible to see whether help displaces the intended action.\n    observable_signal: The teacher can describe the tool feature but not the learner operation it is meant to support.\n    diagnostic_prompt: What must the learner still do themselves after this support is given?\n    remediation_hint: Name the target learner action before choosing or accepting any support.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TSF-01 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001521",
+      "source_id": "SRC-000084",
+      "selector": "L33",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000083",
+      "source_entry": {
+        "id": "MS-TSF-02",
+        "label": "locate_current_impasse",
+        "group": "TSF-G1",
+        "raw_text": "  - id: MS-TSF-02\n    group: TSF-G1\n    actor: teacher_professional\n    label: locate_current_impasse\n    description: Identify where learner progress currently stops or becomes unreliable.\n    ai_takeover_risk: Generic AI help can be applied to the whole task rather than the actual point of difficulty.\n    observable_signal: Large amounts of support are provided while only one microstructure is failing.\n    diagnostic_prompt: At which step does the learner actually need help?\n    remediation_hint: Isolate the smallest relevant breakdown before adding support.\n    evidence_types: [EV-01, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TSF-02 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001522",
+      "source_id": "SRC-000084",
+      "selector": "L44",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000084",
+      "source_entry": {
+        "id": "MS-TSF-03",
+        "label": "select_least_intrusive_support",
+        "group": "TSF-G2",
+        "raw_text": "  - id: MS-TSF-03\n    group: TSF-G2\n    actor: teacher_professional\n    label: select_least_intrusive_support\n    description: Choose support that is sufficient to restart progress while preserving as much of the learner's target action as possible.\n    ai_takeover_risk: AI defaults to a complete explanation or answer when a cue would have been sufficient.\n    observable_signal: The learner succeeds only by following supplied steps that were part of the target operation.\n    diagnostic_prompt: What is the smallest cue that could allow the learner to resume?\n    remediation_hint: Replace solution-level help with a question, cue or partial prompt and observe whether the learner continues.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TSF-03 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001523",
+      "source_id": "SRC-000084",
+      "selector": "L55",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000085",
+      "source_entry": {
+        "id": "MS-TSF-04",
+        "label": "choose_question_that_elicits_action",
+        "group": "TSF-G2",
+        "raw_text": "  - id: MS-TSF-04\n    group: TSF-G2\n    actor: teacher_professional\n    label: choose_question_that_elicits_action\n    description: Ask a question that prompts the learner to perform the missing operation rather than merely reveal the answer.\n    ai_takeover_risk: AI-generated questions can contain the answer, narrow the response excessively or direct attention to the solution path.\n    observable_signal: The learner can answer the prompt but cannot repeat the underlying operation on a fresh item.\n    diagnostic_prompt: Does the question elicit the target operation, or does it encode the operation for the learner?\n    remediation_hint: Rewrite the prompt so the learner must supply the missing relation, choice or reasoning step.\n    evidence_types: [EV-01, EV-02]"
+      },
+      "basis": "Bronoperatie MS-TSF-04 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001524",
+      "source_id": "SRC-000084",
+      "selector": "L66",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000086",
+      "source_entry": {
+        "id": "MS-TSF-05",
+        "label": "provide_corrective_information_without_replacing_revision",
+        "group": "TSF-G2",
+        "raw_text": "  - id: MS-TSF-05\n    group: TSF-G2\n    actor: teacher_professional\n    label: provide_corrective_information_without_replacing_revision\n    description: Give information about the error or criterion while leaving the substantive correction to the learner when revision is the target action.\n    ai_takeover_risk: AI may produce the corrected version rather than information the learner can use to revise.\n    observable_signal: The product improves but the learner cannot explain or reproduce the correction.\n    diagnostic_prompt: What information does the learner need in order to make the correction themselves?\n    remediation_hint: Remove the rewritten answer and return only the relevant error signal or criterion.\n    evidence_types: [EV-04, EV-02]"
+      },
+      "basis": "Bronoperatie MS-TSF-05 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001525",
+      "source_id": "SRC-000084",
+      "selector": "L77",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000087",
+      "source_entry": {
+        "id": "MS-TSF-06",
+        "label": "model_when_needed",
+        "group": "TSF-G2",
+        "raw_text": "  - id: MS-TSF-06\n    group: TSF-G2\n    actor: teacher_professional\n    label: model_when_needed\n    description: Decide when demonstration is more appropriate than further prompting and make clear that the model is demonstration rather than learner performance.\n    ai_takeover_risk: AI modelling can become indistinguishable from doing the task for the learner.\n    observable_signal: The learner submits or repeats the model with little evidence of reconstruction.\n    diagnostic_prompt: Is modelling necessary now, and what will the learner do immediately after the model?\n    remediation_hint: Follow modelling with a fresh learner attempt that requires reconstruction rather than copying.\n    evidence_types: [EV-01, EV-03]"
+      },
+      "basis": "Bronoperatie MS-TSF-06 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001526",
+      "source_id": "SRC-000084",
+      "selector": "L88",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000088",
+      "source_entry": {
+        "id": "MS-TSF-07",
+        "label": "inspect_response_to_support",
+        "group": "TSF-G3",
+        "raw_text": "  - id: MS-TSF-07\n    group: TSF-G3\n    actor: teacher_professional\n    label: inspect_response_to_support\n    description: Observe what the learner does after support in order to decide whether the support was sufficient, excessive or misdirected.\n    ai_takeover_risk: AI systems may automatically escalate help without testing whether the learner can continue.\n    observable_signal: Support increases even when the learner had already resumed the target action.\n    diagnostic_prompt: What changed in the learner's performance after this support?\n    remediation_hint: Pause support and collect one response before deciding whether more help is needed.\n    evidence_types: [EV-01, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TSF-07 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001527",
+      "source_id": "SRC-000084",
+      "selector": "L99",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000089",
+      "source_entry": {
+        "id": "MS-TSF-08",
+        "label": "reduce_support_contingently",
+        "group": "TSF-G3",
+        "raw_text": "  - id: MS-TSF-08\n    group: TSF-G3\n    actor: teacher_professional\n    label: reduce_support_contingently\n    description: Remove or weaken support when learner evidence indicates that more of the target action can return to the learner.\n    ai_takeover_risk: Persistent AI assistance can remain active after it is no longer needed.\n    observable_signal: The learner never encounters the target operation without the same support layer.\n    diagnostic_prompt: Which support can be removed now without making the task inaccessible?\n    remediation_hint: Remove one support layer and inspect a fresh attempt.\n    evidence_types: [EV-03, EV-04]"
+      },
+      "basis": "Bronoperatie MS-TSF-08 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001528",
+      "source_id": "SRC-000084",
+      "selector": "L110",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000090",
+      "source_entry": {
+        "id": "MS-TSF-09",
+        "label": "prevent_support_escalation_from_becoming_takeover",
+        "group": "TSF-G3",
+        "raw_text": "  - id: MS-TSF-09\n    group: TSF-G3\n    actor: teacher_professional\n    label: prevent_support_escalation_from_becoming_takeover\n    description: Recognise when added help crosses from support into partial or full performance of the learner's target operation.\n    ai_takeover_risk: Success pressure may lead teacher or AI to keep adding help until the learner no longer performs the operation.\n    observable_signal: The final step or reasoning is supplied externally while the result is still counted as learner success.\n    diagnostic_prompt: Which part of the target operation is now being performed by the support rather than the learner?\n    remediation_hint: Reclassify the allocation, stop claiming independent learner performance and plan handback.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TSF-09 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001529",
+      "source_id": "SRC-000084",
+      "selector": "L121",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000091",
+      "source_entry": {
+        "id": "MS-TSF-10",
+        "label": "hand_back_target_action",
+        "group": "TSF-G4",
+        "raw_text": "  - id: MS-TSF-10\n    group: TSF-G4\n    actor: teacher_professional\n    label: hand_back_target_action\n    description: Return the relevant operation to learner execution after modelling, prompting or AI performance.\n    ai_takeover_risk: Support may end only when the task is finished, leaving no opportunity for the learner to perform the operation themselves.\n    observable_signal: The learner has seen the solution but has not executed an equivalent operation independently.\n    diagnostic_prompt: Where in this sequence does the learner regain responsibility for the target action?\n    remediation_hint: Add a fresh equivalent item after support and require human execution.\n    evidence_types: [EV-03, EV-04]"
+      },
+      "basis": "Bronoperatie MS-TSF-10 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001530",
+      "source_id": "SRC-000084",
+      "selector": "L132",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000092",
+      "source_entry": {
+        "id": "MS-TSF-11",
+        "label": "verify_reperformance_with_less_support",
+        "group": "TSF-G4",
+        "raw_text": "  - id: MS-TSF-11\n    group: TSF-G4\n    actor: teacher_professional\n    label: verify_reperformance_with_less_support\n    description: Check whether the learner can now perform the operation with reduced support.\n    ai_takeover_risk: Improvement during supported work can be mistaken for restored independent capability.\n    observable_signal: The only successful evidence was produced under the same support that previously performed part of the task.\n    diagnostic_prompt: Can the learner now perform the same operation on a fresh item with less help?\n    remediation_hint: Use a fresh item and reduce support to the level required by the claim.\n    evidence_types: [EV-03, EV-04]"
+      },
+      "basis": "Bronoperatie MS-TSF-11 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001531",
+      "source_id": "SRC-000084",
+      "selector": "L143",
+      "source_blob_sha": "69d2d9024cc0dd269b1c426217c03aabd023571f",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000093",
+      "source_entry": {
+        "id": "MS-TSF-12",
+        "label": "decide_between_more_practice_and_reinstruction",
+        "group": "TSF-G4",
+        "raw_text": "  - id: MS-TSF-12\n    group: TSF-G4\n    actor: teacher_professional\n    label: decide_between_more_practice_and_reinstruction\n    description: Determine whether the learner needs further execution opportunities or renewed explanation and modelling.\n    ai_takeover_risk: AI may recommend more practice when the underlying representation is wrong, or reteach when the issue is only fluency.\n    observable_signal: Repeated practice reproduces the same conceptual error or unnecessary reteaching interrupts stable performance.\n    diagnostic_prompt: Is the learner missing understanding, execution stability, or both?\n    remediation_hint: Use diagnostic evidence to distinguish knowledge gap from insufficient practice before choosing the route.\n    evidence_types: [EV-05, EV-08, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TSF-12 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    }
+  ]
+}

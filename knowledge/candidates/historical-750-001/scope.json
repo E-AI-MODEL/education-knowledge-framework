@@ -380,7 +380,7 @@
             "LOC-001444"
           ],
           "planned_count": 32,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000080",
@@ -405,7 +405,7 @@
             "LOC-001460"
           ],
           "planned_count": 16,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000081",
@@ -435,7 +435,7 @@
             "LOC-001481"
           ],
           "planned_count": 21,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000082",
@@ -461,7 +461,7 @@
             "LOC-001498"
           ],
           "planned_count": 17,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000083",
@@ -487,7 +487,7 @@
             "LOC-001515"
           ],
           "planned_count": 17,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000084",
@@ -512,7 +512,7 @@
             "LOC-001531"
           ],
           "planned_count": 16,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -966,8 +966,8 @@
       ]
     }
   ],
-  "completed_locator_count": 256,
-  "pending_locator_count": 494,
+  "completed_locator_count": 375,
+  "pending_locator_count": 375,
   "notes": [
     "Deze inventaris is een afgebakende werkvoorraad, geen claim van voltooide verwerking. Alleen werkelijk gekoppelde bronroutes tellen in de catalogus.",
     "Historische score-, systeem- en classificatiegegevens krijgen geen algemene onderwijsstatus op grond van hun aanwezigheid. Brongegevens blijven ongewijzigd en herleidbaar.",

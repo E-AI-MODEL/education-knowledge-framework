@@ -49,7 +49,7 @@ class WorkformSourceTests(unittest.TestCase):
         rows = self.routes(self.doc)
         first_rows = [r for r in rows if r["artifact_id"] == self.route_aid]
         self.assertEqual(len(first_rows), 64)
-        self.assertEqual(len(rows), 534)
+        self.assertEqual(len(rows), 653)
         self.assertEqual(rows, self.stored["source_routes"])
         self.assertEqual(len(self.batch["records"]), 47)
         self.assertEqual(len(self.batch["relations"]), 13)
@@ -90,13 +90,13 @@ class WorkformSourceTests(unittest.TestCase):
                   if r["disposition"] != "new_candidate_derivation"}
         self.assertEqual(reused, {"LOC-000233": "WF-000028", "LOC-000234": "DK-000008"})
         self.assertTrue(all(not r["production_admitted"] for r in doc["routes"]))
-        self.assertEqual(len({r["locator_id"] for r in rows}), 534)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 653)
 
     def test_four_didactic_sources_complete(self):
         from collections import Counter
         rows = self.routes(self.doc)
         self.assertEqual(rows, self.stored["source_routes"])
-        self.assertEqual(len(rows), 534)
+        self.assertEqual(len(rows), 653)
         expected = {"ART-000629": ("SRC-000003", 35),
                     "ART-000630": ("SRC-000002", 58),
                     "ART-000631": ("SRC-000004", 58),
@@ -120,7 +120,7 @@ class WorkformSourceTests(unittest.TestCase):
         self.assertEqual(Counter(r["disposition"] for r in fix_rows),
                          {"new_candidate_derivation": 15, "existing_source_derivation": 2,
                           "related_existing_variant": 1, "historical_instruction_route": 40})
-        self.assertEqual(len({r["locator_id"] for r in rows}), 534)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 653)
 
     def test_didactic_manifest_deliverables_match_registered_files(self):
         manifest_path = REPO / self.arts["ART-000633"]["publication_path"]
@@ -141,7 +141,7 @@ class WorkformSourceTests(unittest.TestCase):
                     "ART-000637": ("SRC-000071", 26),
                     "ART-000638": ("SRC-000072", 26),
                     "ART-000639": ("SRC-000073", 25)}
-        self.assertEqual(len(rows), 534)
+        self.assertEqual(len(rows), 653)
         for aid, (sid, count) in expected.items():
             selected = [r for r in rows if r["artifact_id"] == aid]
             self.assertEqual(len(selected), count)
@@ -162,8 +162,8 @@ class WorkformSourceTests(unittest.TestCase):
                    for lid in source["planned_locator_ids"]]
         self.assertEqual(len(planned), 750)
         self.assertEqual(len(set(planned)), 750)
-        self.assertEqual(scope["completed_locator_count"], 256)
-        self.assertEqual(scope["pending_locator_count"], 494)
+        self.assertEqual(scope["completed_locator_count"], 375)
+        self.assertEqual(scope["pending_locator_count"], 375)
         self.assertTrue(set(planned) <= self.locators.keys())
 
     def test_human_action_wrong_target_rejected(self):
@@ -199,6 +199,50 @@ class WorkformSourceTests(unittest.TestCase):
                                   "ART-000646", "ART-000647", "ART-000648")}
         self.assertEqual(set(manifest["expected_deliverables"]), registered)
         self.assertEqual(len(manifest["expected_deliverables"]), len(registered))
+
+
+    def test_microstructure_sources_complete_and_exact(self):
+        rows = self.routes(self.doc)
+        expected = {"ART-000651": ("SRC-000079", 32), "ART-000652": ("SRC-000080", 16),
+                    "ART-000653": ("SRC-000081", 21), "ART-000654": ("SRC-000082", 17),
+                    "ART-000655": ("SRC-000083", 17), "ART-000656": ("SRC-000084", 16)}
+        for aid, (sid, count) in expected.items():
+            selected = [r for r in rows if r["artifact_id"] == aid]
+            self.assertEqual(len(selected), count)
+            self.assertEqual({r["locator_id"] for r in selected},
+                             {l["id"] for l in self.archive["locators"] if l["source_id"] == sid})
+        batch = self.read_artifact("ART-000650")
+        manifest = self.read_artifact("ART-000657")
+        self.assertEqual(len(batch["records"]), 125)
+        self.assertEqual(len(batch["relations"]), 201)
+        for profile, count in (("microstructure", 93), ("definition", 26), ("human_action", 6)):
+            self.assertEqual(sum(r["profile_id"] == profile for r in batch["records"]), count)
+        self.assertEqual(manifest["quality_results"]["record_blob_sha"],
+                         self.arts["ART-000650"]["publication_blob_sha"])
+        self.assertEqual(set(manifest["created_record_ids"]), {r["id"] for r in batch["records"]})
+        by_id = {r["id"]: r for r in batch["records"]}
+        edges = {(r["subject_id"], r["predicate"], r["object_id"]) for r in batch["relations"]}
+        for r in batch["records"]:
+            if r["profile_id"] == "microstructure":
+                parent = r["content"]["parent_action_ref"]
+                self.assertEqual(by_id[parent]["profile_id"], "human_action")
+                self.assertIn((r["id"], "part_of", parent), edges)
+
+    def test_microstructure_source_block_and_target_cannot_change(self):
+        aid = "ART-000651"
+        doc = self.read_artifact(aid)
+        wrong = copy.deepcopy(doc)
+        wrong["routes"][0]["source_entry"]["raw_text"] = "Invented source text"
+        with self.assertRaisesRegex(ValueError, "Incompatible route target"):
+            self.routes(wrong, route_aid=aid)
+        wrong = copy.deepcopy(doc)
+        wrong["routes"][0]["target_record_id"] = "MS-000001"
+        with self.assertRaisesRegex(ValueError, "Incompatible route target"):
+            self.routes(wrong, route_aid=aid)
+        wrong = copy.deepcopy(doc)
+        next(r for r in wrong["routes"] if r["target_record_id"] == "MS-000001")["target_record_id"] = "MS-000002"
+        with self.assertRaisesRegex(ValueError, "Unresolved derivation"):
+            self.routes(wrong, route_aid=aid)
 
     def test_skill_entry_cannot_change_source_description_or_type(self):
         aid = "ART-000644"

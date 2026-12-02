@@ -921,6 +921,1869 @@
         "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
       },
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000041",
+      "subject_id": "MP-000001",
+      "predicate": "related_to",
+      "object_id": "HA-000007",
+      "rationale": "Een beargumenteerd standpunt ontwikkelen en toetsen omvat verschillende functies en deelhandelingen; het verwante bestaande record HA-000007 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000042",
+      "subject_id": "MP-000002",
+      "predicate": "related_to",
+      "object_id": "SK-000036",
+      "rationale": "Geleerde kennis zelfstandig reconstrueren en opnieuw toepassen omvat verschillende functies en deelhandelingen; het verwante bestaande record SK-000036 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000043",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000002",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-002. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000044",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000019",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000045",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000020",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-044. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000046",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000023",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-047. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000047",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000035",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-070. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000048",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000036",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-071. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000049",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000037",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-072. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000050",
+      "subject_id": "MP-000002",
+      "predicate": "contributes_to",
+      "object_id": "SK-000038",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-073. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/learner-retrieval-and-independent-performance.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000051",
+      "subject_id": "MP-000003",
+      "predicate": "related_to",
+      "object_id": "HA-000070",
+      "rationale": "Eigen leerproces doelgericht sturen en bijstellen omvat verschillende functies en deelhandelingen; het verwante bestaande record HA-000070 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000052",
+      "subject_id": "MS-000040",
+      "predicate": "contributes_to",
+      "object_id": "SK-000017",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-040. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-01 (L34), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000053",
+      "subject_id": "MS-000041",
+      "predicate": "contributes_to",
+      "object_id": "SK-000017",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-040. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-02 (L47), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000054",
+      "subject_id": "MS-000042",
+      "predicate": "contributes_to",
+      "object_id": "HA-000063",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-041. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-03 (L60), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000055",
+      "subject_id": "MS-000043",
+      "predicate": "contributes_to",
+      "object_id": "SK-000018",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-042. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-04 (L73), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000056",
+      "subject_id": "MS-000044",
+      "predicate": "contributes_to",
+      "object_id": "HA-000063",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-041. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-05 (L86), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000057",
+      "subject_id": "MS-000044",
+      "predicate": "contributes_to",
+      "object_id": "SK-000019",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-05 (L86), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000058",
+      "subject_id": "MS-000045",
+      "predicate": "contributes_to",
+      "object_id": "SK-000019",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-06 (L100), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000059",
+      "subject_id": "MS-000046",
+      "predicate": "contributes_to",
+      "object_id": "SK-000020",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-044. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-07 (L113), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000060",
+      "subject_id": "MS-000047",
+      "predicate": "contributes_to",
+      "object_id": "SK-000021",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-045. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-08 (L126), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000061",
+      "subject_id": "MS-000047",
+      "predicate": "contributes_to",
+      "object_id": "SK-000116",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-022. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-08 (L126), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000062",
+      "subject_id": "MS-000048",
+      "predicate": "contributes_to",
+      "object_id": "SK-000021",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-045. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-09 (L140), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000063",
+      "subject_id": "MS-000048",
+      "predicate": "contributes_to",
+      "object_id": "SK-000116",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-022. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-09 (L140), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000064",
+      "subject_id": "MS-000049",
+      "predicate": "contributes_to",
+      "object_id": "SK-000018",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-042. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-10 (L154), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000065",
+      "subject_id": "MS-000049",
+      "predicate": "contributes_to",
+      "object_id": "SK-000100",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-006. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-10 (L154), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000066",
+      "subject_id": "MS-000049",
+      "predicate": "contributes_to",
+      "object_id": "SK-000109",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-015. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-10 (L154), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000067",
+      "subject_id": "MS-000049",
+      "predicate": "contributes_to",
+      "object_id": "SK-000115",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-021. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-10 (L154), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000068",
+      "subject_id": "MS-000050",
+      "predicate": "contributes_to",
+      "object_id": "HA-000063",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-041. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-11 (L170), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000069",
+      "subject_id": "MS-000050",
+      "predicate": "contributes_to",
+      "object_id": "SK-000019",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-11 (L170), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000070",
+      "subject_id": "MS-000050",
+      "predicate": "contributes_to",
+      "object_id": "SK-000101",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-007. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-11 (L170), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000071",
+      "subject_id": "MS-000050",
+      "predicate": "contributes_to",
+      "object_id": "SK-000102",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-008. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-11 (L170), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000072",
+      "subject_id": "MS-000050",
+      "predicate": "contributes_to",
+      "object_id": "SK-000118",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid AIS-024. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-11 (L170), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000073",
+      "subject_id": "MS-000051",
+      "predicate": "contributes_to",
+      "object_id": "SK-000018",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-042. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-12 (L187), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000074",
+      "subject_id": "MS-000051",
+      "predicate": "contributes_to",
+      "object_id": "SK-000019",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-12 (L187), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000075",
+      "subject_id": "MS-000052",
+      "predicate": "contributes_to",
+      "object_id": "SK-000022",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-046. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-13 (L201), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000076",
+      "subject_id": "MS-000053",
+      "predicate": "contributes_to",
+      "object_id": "SK-000023",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-047. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-14 (L214), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000077",
+      "subject_id": "MS-000054",
+      "predicate": "contributes_to",
+      "object_id": "HA-000069",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-048. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-15 (L227), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000078",
+      "subject_id": "MS-000055",
+      "predicate": "contributes_to",
+      "object_id": "HA-000069",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid LSK-048. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie in MS-LSR-16 (L240), registries/microstructures/learner-self-regulation-and-metacognition.yaml."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000079",
+      "subject_id": "MP-000004",
+      "predicate": "related_to",
+      "object_id": "SK-000059",
+      "rationale": "Diagnostisch professioneel oordeel vormen en toetsen omvat verschillende functies en deelhandelingen; het verwante bestaande record SK-000059 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000080",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "HA-000075",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-030. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000081",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000056",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-031. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000082",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000057",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-032. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000083",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000058",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-033. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000084",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000059",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-034. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000085",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000060",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-035. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000086",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000061",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-036. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000087",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000074",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-055. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000088",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000075",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-056. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000089",
+      "subject_id": "MP-000004",
+      "predicate": "contributes_to",
+      "object_id": "SK-000076",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-057. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-diagnostic-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000090",
+      "subject_id": "MP-000005",
+      "predicate": "related_to",
+      "object_id": "SK-000084",
+      "rationale": "Pedagogisch en relationeel afwegen en handelen omvat verschillende functies en deelhandelingen; het verwante bestaande record SK-000084 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000091",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000074",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-055. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000092",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000075",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-056. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000093",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000076",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-057. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000094",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000077",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-060. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000095",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000078",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-061. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000096",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000079",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-062. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000097",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000080",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-063. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000098",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000081",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-064. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000099",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000083",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-066. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000100",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000084",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-067. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000101",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000085",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-068. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000102",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000087",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-071. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000103",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000089",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-073. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000104",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000090",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-080. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000105",
+      "subject_id": "MP-000005",
+      "predicate": "contributes_to",
+      "object_id": "SK-000091",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-081. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-pedagogical-judgement.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000106",
+      "subject_id": "MP-000006",
+      "predicate": "related_to",
+      "object_id": "SK-000065",
+      "rationale": "Ondersteuning doelgericht kiezen, doseren en afbouwen omvat verschillende functies en deelhandelingen; het verwante bestaande record SK-000065 beschrijft een algemenere of afzonderlijke vaardigheid.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000107",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000062",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-040. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000108",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000063",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-041. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000109",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000064",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-042. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000110",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000065",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-043. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000111",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000066",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-044. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000112",
+      "subject_id": "MP-000006",
+      "predicate": "contributes_to",
+      "object_id": "SK-000067",
+      "rationale": "De historische bron verbindt deze afgebakende operatie of samengestelde handeling met vaardigheid TSK-045. De verbinding beschrijft een mogelijke inhoudelijke bijdrage, niet bewezen beheersing.",
+      "conditions": "Beide handelingen zijn relevant in de concrete onderwijscontext; bronkoppeling nog inhoudelijk te beoordelen.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Expliciete bronrelatie op registerniveau in registries/microstructures/teacher-scaffolding-and-feedback.yaml; geen individueel effect afgeleid."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000113",
+      "subject_id": "MS-000006",
+      "predicate": "related_to",
+      "object_id": "HA-000028",
+      "rationale": "Het expliciteren van een aanname binnen argumentatie is een contextspecifieke uitvoering van het zichtbaar maken van een aanname.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000114",
+      "subject_id": "MS-000013",
+      "predicate": "related_to",
+      "object_id": "SK-000030",
+      "rationale": "Bronbeoordeling deelt de vraag naar betrouwbaarheid en relevantie voor de specifieke bewering; hier ligt de positie binnen argumentatie.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000115",
+      "subject_id": "MS-000022",
+      "predicate": "related_to",
+      "object_id": "SK-000033",
+      "rationale": "Een begrensde conclusie in betoog en onderzoek vereisen afstemming van reikwijdte op gronden.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000116",
+      "subject_id": "MS-000026",
+      "predicate": "related_to",
+      "object_id": "SK-000035",
+      "rationale": "Het reconstrueren van een standpunt is een specifieke context voor toelichten van de eigen redenering.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000117",
+      "subject_id": "MS-000029",
+      "predicate": "related_to",
+      "object_id": "HA-000058",
+      "rationale": "Ophalen tijdens zelfstandige uitvoering werkt een specifieke positie van de algemene ophaalhandeling uit.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000118",
+      "subject_id": "MS-000052",
+      "predicate": "related_to",
+      "object_id": "HA-000096",
+      "rationale": "Het reguleren van aandacht en inspanning binnen eigen leersturing beschrijft een concrete toepassing van de inspanningshandeling.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000119",
+      "subject_id": "MS-000057",
+      "predicate": "related_to",
+      "object_id": "SK-000056",
+      "rationale": "De microhandeling concretiseert de keuze van een onderscheidende respons binnen diagnostisch oordelen.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000120",
+      "subject_id": "MS-000074",
+      "predicate": "related_to",
+      "object_id": "SK-000080",
+      "rationale": "Het op grond van leerlinginformatie weergeven van perspectief concretiseert een onderdeel van het onderzoeken ervan.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000121",
+      "subject_id": "MS-000092",
+      "predicate": "related_to",
+      "object_id": "SK-000036",
+      "rationale": "De docent controleert opnieuw uitgevoerde handelingen; de leerling verricht de afzonderlijk beschreven eigen uitvoering met hulpgrens.",
+      "conditions": "De taak en context maken beide beschrijvingen relevant; geen gelijkstelling of leeruitkomst vastgesteld.",
+      "context": "Voorwaardelijke inhoudelijke verbinding tussen afzonderlijk geregistreerde kenniscollecties; geen gelijkstelling, bewezen effect of vaste volgorde.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van definitie, actor, taakbereik en uitvoeringsvoorwaarden."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
     }
   ]
 }
