@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "10224baed482acd7dfd4030a1c8d1255b4973190",
+      "publication_blob_sha": "a01a3661db0053bb16dec5ac071be8d97f635ba4",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "5228d154237319957aa7a4a286c7a15c4b98232b",
+      "publication_blob_sha": "72c09b96a3820c8fb30b2a1740e2a1a166adba7b",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "a92fad9a150e8716eb50c011abe20aea02b5bfc9",
+      "publication_blob_sha": "c998a46badbeb6a6d9120c3cf07fa0df70891fb3",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "212de6c30078c6200c26c9df857fbf8145e1524b",
+      "publication_blob_sha": "8158ebc6b67aabbeb60f74666fd856f9ca016a38",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6915,7 +6915,7 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "8eb9f4f431b14a4f5328b3d89071e734c72f6c5d",
+      "publication_blob_sha": "305ad84230e837f61f7b3070dbc62cc78cc2bde3",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
@@ -7027,7 +7027,7 @@
       "id": "ART-000585",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_production_pilot_002.py",
-      "publication_blob_sha": "99485b883b38e72f76291cf3c4ec1faa9d9054e1",
+      "publication_blob_sha": "0b4ace5402128bd37279f9e8c7d2c19fdc5d5139",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_production_pilot_002.py",

@@ -99,8 +99,13 @@ class ProductionPilotTests(unittest.TestCase):
         record_ids = [r['id'] for b in batches for r in b['records']]
         relation_ids = [r['id'] for b in batches for r in b['relations']]
         self.assertEqual(len(record_ids), len(set(record_ids)))
-        self.assertEqual(len(relation_ids), len(set(relation_ids)))
-        self.assertIn(f'{len(record_ids)} kennisrecords · {len(relation_ids)} relaties', overview_text)
+        cross_aid = registry['inputs'].get('cross_batch_relation_artifact_id')
+        cross_ids = ([r['id'] for r in load(REPO / artifacts[cross_aid]['publication_path'])['relations']]
+                     if cross_aid else [])
+        all_relation_ids = relation_ids + cross_ids
+        self.assertEqual(len(all_relation_ids), len(set(all_relation_ids)))
+        self.assertIn(f'{len(record_ids)} kennisrecords · {len(all_relation_ids)} relaties', overview_text)
+        self.assertIn(f'{len(relation_ids)} binnen bestanden · {len(cross_ids)} tussen bestanden', overview_text)
 
     def test_public_reading_routes(self):
         documents = [
