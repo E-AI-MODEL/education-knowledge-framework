@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000003",
+  "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+  "source_artifact_id": "ART-000460",
+  "scope": "Alle 35 geregistreerde vindplaatsen van SRC-000003; de aard en onderbouwing van iedere koppeling zijn afzonderlijk vastgelegd.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    },
+    {
+      "artifact_id": "ART-000044",
+      "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000117",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/AGENCY_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000001",
+      "basis": "De historische signaaldefinitie AGENCY_RISK is uitgewerkt als mogelijk onvoldoende eigen zeggenschap bij een taak. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000118",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/BALANCED_INTERACTION",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000002",
+      "basis": "De historische signaaldefinitie BALANCED_INTERACTION is uitgewerkt als passende verdeling van uitvoering en ondersteuning. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000119",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/COGNITIVE_LOAD_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000003",
+      "basis": "De historische signaaldefinitie COGNITIVE_LOAD_RISK is uitgewerkt als mogelijke overbelasting tijdens taakuitvoering. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000120",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/DATA_QUALITY",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000004",
+      "basis": "De historische signaaldefinitie DATA_QUALITY is uitgewerkt als toereikendheid van gegevens en bronmateriaal. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000121",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/EPISTEMIC_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000005",
+      "basis": "De historische signaaldefinitie EPISTEMIC_RISK is uitgewerkt als mogelijk onvoldoende onderbouwde bewering. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000122",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/EPISTEMIC_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000006",
+      "basis": "De historische signaaldefinitie EPISTEMIC_STRENGTH is uitgewerkt als onderbouwd en begrensd kennisoordeel. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000123",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/ETHICAL_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000007",
+      "basis": "De historische signaaldefinitie ETHICAL_STRENGTH is uitgewerkt als zichtbare ethische afweging. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000124",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/ETHICS_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000008",
+      "basis": "De historische signaaldefinitie ETHICS_RISK is uitgewerkt als mogelijk onvoldoende onderzochte ethische gevolgen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000125",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/KNOWLEDGE_TYPE",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000009",
+      "basis": "De historische signaaldefinitie KNOWLEDGE_TYPE is uitgewerkt als aard van de beoogde kennis of handeling. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000126",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/POSITIVE_AGENCY",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000010",
+      "basis": "De historische signaaldefinitie POSITIVE_AGENCY is uitgewerkt als zichtbare eigen keuzes en verantwoording. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000127",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/SOCIAL_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000011",
+      "basis": "De historische signaaldefinitie SOCIAL_RISK is uitgewerkt als mogelijk ongelijke of onduidelijke samenwerking. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000128",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/SOCIAL_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000012",
+      "basis": "De historische signaaldefinitie SOCIAL_STRENGTH is uitgewerkt als samenwerking met zichtbare bijdragen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000129",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/TECHNOLOGY_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000013",
+      "basis": "De historische signaaldefinitie TECHNOLOGY_RISK is uitgewerkt als mogelijk onjuist vertrouwen in een digitaal hulpmiddel. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000130",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/TRANSFER_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000014",
+      "basis": "De historische signaaldefinitie TRANSFER_RISK is uitgewerkt als onvoldoende bewijs voor toepassing buiten de eerdere taak. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000131",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/TRANSFER_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000015",
+      "basis": "De historische signaaldefinitie TRANSFER_STRENGTH is uitgewerkt als aanwijzing voor toepassing in een gewijzigde context. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000132",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/UNDERUSE_OR_MISFIT",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000016",
+      "basis": "De historische signaaldefinitie UNDERUSE_OR_MISFIT is uitgewerkt als mogelijk niet-passende inzet van ondersteuning. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000133",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/FEEDBACK_LITERACY_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "existing_source_derivation",
+      "target_record_id": "DK-000005",
+      "basis": "DK-000005 is aantoonbaar afgeleid van dezelfde, exact via de historische puntselector identificeerbare brondefinitie. De bestaande uitleg, waarnemingen en grenzen blijven behouden.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000134",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/EVALUATIVE_JUDGMENT_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000017",
+      "basis": "De historische signaaldefinitie EVALUATIVE_JUDGMENT_STRENGTH is uitgewerkt als criteriumgebonden kwaliteitsoordeel. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000135",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/OVERRELIANCE_RISK",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000018",
+      "basis": "De historische signaaldefinitie OVERRELIANCE_RISK is uitgewerkt als mogelijke afhankelijkheid van inhoudelijke hulp. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000136",
+      "source_id": "SRC-000003",
+      "selector": "/flag_model/meta_flag_definitions/SHARED_REGULATION_STRENGTH",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SIG-000019",
+      "basis": "De historische signaaldefinitie SHARED_REGULATION_STRENGTH is uitgewerkt als gedeeld plannen, volgen en bijsturen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000137",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/activate",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000001",
+      "basis": "De historische interventievorm activate is uitgewerkt als doel en relevante voorkennis aan het begin verhelderen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000138",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/challenge",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000002",
+      "basis": "De historische interventievorm challenge is uitgewerkt als een te snel vastgelegde redenering beproeven. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000139",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/collaborate",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000003",
+      "basis": "De historische interventievorm collaborate is uitgewerkt als gedeelde aanpak en verantwoordelijkheden opnieuw afspreken. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000140",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/compare",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000004",
+      "basis": "De historische interventievorm compare is uitgewerkt als een begripsverschil herstellen met een gerichte vergelijking. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000141",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/diagnose",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000005",
+      "basis": "De historische interventievorm diagnose is uitgewerkt als een onduidelijke taakvraag gezamenlijk afbakenen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000142",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/evaluate",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000006",
+      "basis": "De historische interventievorm evaluate is uitgewerkt als een oppervlakkig kwaliteitsoordeel inhoudelijk verdiepen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000143",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/fade",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "related_existing_variant",
+      "target_record_id": "DK-000009",
+      "basis": "Het bestaande algemene afbouwpatroon DK-000009 is uit de afzonderlijke handelingsinstructie /fading afgeleid en omvat gerichte vermindering van hulp, nieuwe eigen uitvoering en keuze van verdere steun. De brede historische interventievorm blijft broninformatie; geen exacte betekenisgelijkheid.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000144",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/practice",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000007",
+      "basis": "De historische interventievorm practice is uitgewerkt als een instabiele uitvoeringsstap gericht oefenen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000145",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/reflect",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000008",
+      "basis": "De historische interventievorm reflect is uitgewerkt als een vastgelopen aanpak via gerichte terugblik bijstellen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000146",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/repair",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000009",
+      "basis": "De historische interventievorm repair is uitgewerkt als een mogelijk onjuist begrip reconstrueren en toetsen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000147",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/scaffold",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SUP-000001",
+      "basis": "De historische interventievorm scaffold is uitgewerkt als tijdelijke tussenstap bij een afgebakend vastlooppunt. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000148",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/steer",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000010",
+      "basis": "De historische interventievorm steer is uitgewerkt als een afgedwaalde taakaanpak opnieuw richten. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000149",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/synthesize",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000011",
+      "basis": "De historische interventievorm synthesize is uitgewerkt als losse onderbouwde bevindingen verbinden tot een conclusie. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000150",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/transfer",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000012",
+      "basis": "De historische interventievorm transfer is uitgewerkt als een eerder geoefende aanpak in een andere context verdiepen. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000151",
+      "source_id": "SRC-000003",
+      "selector": "/intervention_model/mode_definitions/verify",
+      "source_blob_sha": "5ca72793c6c8878dfd2a4d23fc78cce402e4f41a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "INT-000013",
+      "basis": "De historische interventievorm verify is uitgewerkt als een onvoldoende gecontroleerde bewering nader onderzoeken. De bronclassificatie blijft intact; concrete toepassing, waarnemingen of voorwaarden zijn afzonderlijk beschreven. Geen automatische routering of bewezen effect.",
+      "production_admitted": false
+    }
+  ]
+}

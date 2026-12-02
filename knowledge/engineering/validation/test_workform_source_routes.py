@@ -48,7 +48,7 @@ class WorkformSourceTests(unittest.TestCase):
         rows = self.routes(self.doc)
         first_rows = [r for r in rows if r["artifact_id"] == self.route_aid]
         self.assertEqual(len(first_rows), 64)
-        self.assertEqual(len(rows), 121)
+        self.assertEqual(len(rows), 278)
         self.assertEqual(rows, self.stored["source_routes"])
         self.assertEqual(len(self.batch["records"]), 47)
         self.assertEqual(len(self.batch["relations"]), 13)
@@ -89,7 +89,85 @@ class WorkformSourceTests(unittest.TestCase):
                   if r["disposition"] != "new_candidate_derivation"}
         self.assertEqual(reused, {"LOC-000233": "WF-000028", "LOC-000234": "DK-000008"})
         self.assertTrue(all(not r["production_admitted"] for r in doc["routes"]))
-        self.assertEqual(len({r["locator_id"] for r in rows}), 121)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 278)
+
+    def test_four_didactic_sources_complete(self):
+        from collections import Counter
+        rows = self.routes(self.doc)
+        self.assertEqual(rows, self.stored["source_routes"])
+        self.assertEqual(len(rows), 278)
+        expected = {"ART-000629": ("SRC-000003", 35),
+                    "ART-000630": ("SRC-000002", 58),
+                    "ART-000631": ("SRC-000004", 58),
+                    "ART-000632": ("SRC-000006", 6)}
+        for aid, (sid, count) in expected.items():
+            selected = [r for r in rows if r["artifact_id"] == aid]
+            self.assertEqual(len(selected), count)
+            self.assertEqual({r["locator_id"] for r in selected},
+                             {l["id"] for l in self.archive["locators"] if l["source_id"] == sid})
+        batch = self.read_artifact("ART-000628")
+        manifest = self.read_artifact("ART-000633")
+        self.assertEqual(len(batch["records"]), 92)
+        self.assertEqual(len(batch["relations"]), 103)
+        self.assertEqual(Counter(r["profile_id"] for r in batch["records"]),
+                         {"flag": 19, "intervention": 13, "support": 1,
+                          "command": 17, "workform": 23, "fix": 13, "observation_pattern": 6})
+        self.assertEqual(manifest["created_record_ids"], [r["id"] for r in batch["records"]])
+        self.assertEqual(manifest["quality_results"]["record_blob_sha"],
+                         self.arts["ART-000628"]["publication_blob_sha"])
+        fix_rows = self.read_artifact("ART-000631")["routes"]
+        self.assertEqual(Counter(r["disposition"] for r in fix_rows),
+                         {"new_candidate_derivation": 15, "existing_source_derivation": 2,
+                          "related_existing_variant": 1, "historical_instruction_route": 40})
+        self.assertEqual(len({r["locator_id"] for r in rows}), 278)
+
+    def test_didactic_manifest_deliverables_match_registered_files(self):
+        manifest_path = REPO / self.arts["ART-000633"]["publication_path"]
+        manifest = catalog.load(manifest_path)
+        base = manifest_path.parent
+        registered = {str((REPO / self.arts[aid]["publication_path"]).relative_to(base))
+                      for aid in ("ART-000628", "ART-000629", "ART-000630",
+                                  "ART-000631", "ART-000632", "ART-000633", "ART-000634")}
+        deliverables = manifest["expected_deliverables"]
+        self.assertEqual(len(deliverables), len(set(deliverables)))
+        self.assertEqual(set(deliverables), registered)
+        for path in deliverables:
+            self.assertTrue((base / path).is_file(), path)
+
+    def test_historical_fix_must_match_exact_instruction_and_target(self):
+        aid = "ART-000631"
+        doc = self.read_artifact(aid)
+        row = next(r for r in doc["routes"] if r["disposition"] == "historical_instruction_route")
+        wrong = copy.deepcopy(doc)
+        other = next(r for r in self.read_artifact("ART-000630")["routes"]
+                     if r["locator_id"] != row["instruction_locator_id"]
+                     and r["target_record_id"] != row["target_record_id"])
+        next(r for r in wrong["routes"] if r["locator_id"] == row["locator_id"])["instruction_locator_id"] = other["locator_id"]
+        with self.assertRaisesRegex(ValueError, "Historical fix does not match registered instruction"):
+            self.routes(wrong, route_aid=aid)
+        wrong_target = copy.deepcopy(doc)
+        next(r for r in wrong_target["routes"] if r["locator_id"] == row["locator_id"])["target_record_id"] = "INS-000001"
+        with self.assertRaisesRegex(ValueError, "Historical fix does not match registered instruction"):
+            self.routes(wrong_target, route_aid=aid)
+
+    def test_fix_legacy_pair_must_be_unique(self):
+        aid = "ART-000631"
+        doc = self.read_artifact(aid)
+        source = self.read_artifact("ART-000459")
+        ambiguous = copy.deepcopy(source)
+        ambiguous["legacy_band_fix_defaults"][0]["legacy_rubric_id"] = source["legacy_band_fix_defaults"][1]["legacy_rubric_id"]
+        ambiguous["legacy_band_fix_defaults"][0]["legacy_band_id"] = source["legacy_band_fix_defaults"][1]["legacy_band_id"]
+        with self.assertRaisesRegex(ValueError, "Unresolved existing derivation"):
+            self.routes(doc, route_aid=aid, overrides={"ART-000459": ambiguous})
+
+    def test_signal_source_type_and_observation_source_type_are_not_interchangeable(self):
+        for aid, wrong_id in (("ART-000629", "OBS-000001"),
+                              ("ART-000632", "SIG-000001")):
+            with self.subTest(aid=aid):
+                doc = self.read_artifact(aid)
+                doc["routes"][0]["target_record_id"] = wrong_id
+                with self.assertRaisesRegex(ValueError, "Incompatible route target"):
+                    self.routes(doc, route_aid=aid)
 
     def test_legacy_slug_must_identify_exact_source_activity(self):
         aid = "ART-000625"

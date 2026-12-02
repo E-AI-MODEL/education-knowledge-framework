@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000006",
+  "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+  "source_artifact_id": "ART-000461",
+  "scope": "Alle 6 geregistreerde vindplaatsen van SRC-000006; de aard en onderbouwing van iedere koppeling zijn afzonderlijk vastgelegd.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000273",
+      "source_id": "SRC-000006",
+      "selector": "/observations/0",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000001",
+      "basis": "Bronpatroon MO_C1_P4 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000274",
+      "source_id": "SRC-000006",
+      "selector": "/observations/1",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000002",
+      "basis": "Bronpatroon MO_C2_S1 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000275",
+      "source_id": "SRC-000006",
+      "selector": "/observations/2",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000003",
+      "basis": "Bronpatroon MO_C2_I1 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000276",
+      "source_id": "SRC-000006",
+      "selector": "/observations/3",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000004",
+      "basis": "Bronpatroon MO_C1_P3 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000277",
+      "source_id": "SRC-000006",
+      "selector": "/observations/4",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000005",
+      "basis": "Bronpatroon MO_C4_E2 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000278",
+      "source_id": "SRC-000006",
+      "selector": "/observations/5",
+      "source_blob_sha": "f5fd755b00d54ef48be4d384950106f2729f5583",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "OBS-000006",
+      "basis": "Bronpatroon MO_C4_E4 uitgewerkt als mogelijke waarneming met concrete beschrijving, alternatieve verklaringen en tegenindicaties. Oorspronkelijke detectie- en routeringsregels blijven in het archief, geen automatische diagnose.",
+      "production_admitted": false
+    }
+  ]
+}
