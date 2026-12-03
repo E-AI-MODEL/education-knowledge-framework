@@ -314,6 +314,28 @@ def build_cross_batch_relations(reg, arts, known, predicates, relations, read_ar
     return output
 
 
+def historical_yaml_record(text, selector):
+    """Preserve the exact anchored YAML record block, not a fuzzy term match.
+
+    These versioned registries use two-space list entries and four-space
+    record fields. Stop at the next sibling or top-level section.
+    """
+    require(re.fullmatch(r"L[1-9][0-9]*", selector) is not None,
+            f"Invalid historical YAML selector: {selector}")
+    lines = text.splitlines()
+    start = int(selector[1:]) - 1
+    require(0 <= start < len(lines), f"Invalid historical YAML line: {selector}")
+    match = re.fullmatch(r"  - id: ([A-Za-z0-9_-]+)\s*", lines[start])
+    require(match is not None, f"Historical YAML selector is not a record: {selector}")
+    end = start + 1
+    while end < len(lines) and (not lines[end].strip() or re.match(r"\s{3,}", lines[end])):
+        end += 1
+    while end > start + 1 and not lines[end - 1].strip():
+        end -= 1
+    return dict(id=match.group(1), start_line=start + 1, end_line=end,
+                text="\n".join(lines[start:end]))
+
+
 def build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact, read_text_artifact=None):
     """Validate scoped source derivations without promoting archived source rows."""
     result = []
@@ -348,7 +370,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
         micro_source = sid in MICROSTRUCTURE_SOURCES
         remediation_source = sid == "SRC-000085"
-        if skill_source or micro_source or remediation_source:
+        dictionary_source = sid in {"SRC-000067", "SRC-000068"}
+        if skill_source or micro_source or remediation_source or dictionary_source:
             require(read_text_artifact is not None, f"Missing text reader: {sid}")
             raw_source = read_text_artifact(snap)
         else:
@@ -378,7 +401,15 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             skill_entry = historical_skill_entry(raw_source, loc["selector"]) if skill_source else None
             micro_entry = historical_microstructure_entry(raw_source, loc["selector"], sid) if micro_source else None
             remediation_entry = historical_remediation_entry(raw_source, loc["selector"]) if remediation_source else None
-            if remediation_source:
+            dictionary_entry = historical_yaml_record(raw_source, loc["selector"]) if dictionary_source else None
+            if dictionary_source:
+                compatible = (source_kind is None and loc["family_ids"] == ["F14"]
+                              and loc["taxonomy_parent_ids"] == ["F14.P01"]
+                              and route.get("source_entry") == dictionary_entry
+                              and target_type == "F14.P01.C01"
+                              and (kind == "new_candidate_derivation"
+                                   or (sid == "SRC-000067" and kind == "historical_dictionary_scope_route")))
+            elif remediation_source:
                 targets = (REMEDIATION_NEW_TARGETS if kind == "new_candidate_derivation"
                            else REMEDIATION_VARIANT_TARGETS if kind == "related_existing_variant" else {})
                 compatible = (source_kind is None and loc["family_ids"] == ["F10"]
@@ -501,7 +532,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             raw = pointer(read_artifact(member["artifact_id"]), member["pointer"])
             original = (remediation_entry if remediation_source else
                         micro_entry if micro_source else
-                        skill_entry if skill_source else pointer(raw_source, route["selector"]))
+                        skill_entry if skill_source else
+                        dictionary_entry if dictionary_source else pointer(raw_source, route["selector"]))
             if remediation_source:
                 expected_profile = {"F10.P03.C05": "fix", "F10.P03.C01": "fix",
                                     "F10.P02.C01": "intervention", "F07.P03.C04": "workform"}[target_type]
@@ -516,6 +548,9 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             if skill_source:
                 expected_profile = "definition" if skill_entry["id"].startswith(("LSF-", "TSF-")) else "human_action"
                 require(raw.get("profile_id") == expected_profile, f"Wrong skill target profile: {lid}")
+            if dictionary_source:
+                require(raw.get("profile_id") == "definition" and not raw.get("classification_refs"),
+                        f"Historical dictionary must remain a definition: {lid}")
             if human_action_source:
                 require(isinstance(original, dict) and isinstance(original.get("word"), str)
                         and isinstance(original.get("definition"), str)
@@ -527,7 +562,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                 require(raw.get("profile_id") == "definition" and not raw.get("classification_refs"),
                         f"Historical classification must remain a definition: {lid}")
             if kind == "new_candidate_derivation":
-                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source or remediation_source
+                require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source or remediation_source or dictionary_source
                          or (sid == "SRC-000007" and source_kind == "microdescriptor")
                          or (sid == "SRC-000001" and source_kind == "rubric")
                          or (sid == "SRC-000059" and re.fullmatch(r"/rubrics/[0-9]+", loc["selector"]) is not None))
@@ -597,6 +632,19 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and instruction["selector"] == "/command_library/command_profiles/~1" + command[1:]
                         and instruction["target_record_id"] == rid,
                         f"Historical fix does not match registered instruction: {lid}")
+            elif kind == "historical_dictionary_scope_route":
+                parent = registered_routes.get(route.get("dictionary_locator_id"))
+                same_meaning = {"kernhandeling": "core_learning_action",
+                                "bewijs_van_leren": "learning_evidence",
+                                "verantwoordelijkheid": "responsibility"}
+                require(sid == "SRC-000067" and parent is not None
+                        and parent["source_id"] == "SRC-000068"
+                        and parent["disposition"] == "new_candidate_derivation"
+                        and parent["target_record_id"] == rid
+                        and same_meaning.get(original["id"]) == parent["source_entry"]["id"]
+                        and (sid, loc["selector"]) in refs
+                        and ("SRC-000068", parent["selector"]) in refs,
+                        f"Historical sector term does not match registered dictionary meaning: {lid}")
             elif kind == "historical_band_observation_route":
                 descriptor = registered_routes.get(route.get("observation_locator_id"))
                 require(sid == "SRC-000001" and source_kind == "rubric_band" and descriptor is not None
@@ -640,7 +688,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
     return result
 
 
-def build_source_reviews(reg, arts, sources, locators, routes, read_artifact):
+def build_source_reviews(reg, arts, sources, locators, routes, read_artifact, read_text_artifact=None):
     """Retain exact historical metadata without fabricating a knowledge target."""
     declared = reg["inputs"].get("source_review_artifact_ids", [])
     actual = {aid for aid, artifact in arts.items()
@@ -653,7 +701,8 @@ def build_source_reviews(reg, arts, sources, locators, routes, read_artifact):
     for aid in declared:
         doc = read_artifact(aid)
         sid = doc["source_id"]
-        require(doc["schema_version"] == "1.0" and sid == "SRC-000058",
+        yaml_sources = {"SRC-000076", "SRC-000077", "SRC-000078"}
+        require(doc["schema_version"] == "1.0" and sid in (yaml_sources | {"SRC-000058", "SRC-000051"}),
                 "Unsupported historical metadata review")
         source = sources[sid]
         snap = source["snapshot_artifact_id"]
@@ -664,13 +713,26 @@ def build_source_reviews(reg, arts, sources, locators, routes, read_artifact):
         rows = unique(doc["reviews"], "locator_id", "source reviews")
         require(set(rows) == {lid for lid, row in locators.items() if row["source_id"] == sid},
                 "Incomplete historical metadata review")
-        original = read_artifact(snap)
+        if sid in yaml_sources:
+            require(read_text_artifact is not None, f"Missing metadata text reader: {sid}")
+            original = read_text_artifact(snap)
+        else:
+            original = read_artifact(snap)
         for n, (lid, row) in enumerate(rows.items()):
             loc = locators[lid]
-            require(lid not in used and row["source_id"] == sid and row["selector"] == loc["selector"]
-                    and re.fullmatch(r"/(source_manifest|modules|runtime_exports|review_artifacts)/[0-9]+", loc["selector"]) is not None
+            selector = loc["selector"]
+            if sid in yaml_sources:
+                entry = historical_yaml_record(original, selector)
+                supported_selector = (loc["taxonomy_parent_ids"] == (["F14.P04"] if sid == "SRC-000078" else ["F14.P05"]))
+            else:
+                pattern = (r"/legacy_to_gamma_rubrics/[0-9]+" if sid == "SRC-000051"
+                           else r"/(source_manifest|modules|runtime_exports|review_artifacts)/[0-9]+")
+                supported_selector = re.fullmatch(pattern, selector) is not None
+                entry = pointer(original, selector)
+            require(lid not in used and row["source_id"] == sid and row["selector"] == selector
+                    and supported_selector
                     and row["source_blob_sha"] == doc["source_blob_sha"]
-                    and row["source_entry"] == pointer(original, loc["selector"])
+                    and row["source_entry"] == entry
                     and row["disposition"] == "historical_metadata_only"
                     and "target_record_id" not in row and row["production_admitted"] is False
                     and isinstance(row["basis"], str) and row["basis"].strip(),
@@ -876,6 +938,9 @@ def build(reg, archive, root=ROOT, check_hashes=True):
                 elif snap and source["availability"] == "local" and sid == "SRC-000085":
                     historical_remediation_entry(local_artifact(snap).read_text(encoding="utf-8"), selector)
                     source_ref_status["local_line_resolved"] += 1
+                elif snap and source["availability"] == "local" and sid in {"SRC-000067", "SRC-000068"}:
+                    historical_yaml_record(local_artifact(snap).read_text(encoding="utf-8"), selector)
+                    source_ref_status["local_line_resolved"] += 1
                 else:
                     source_ref_status["not_locally_resolved"] += 1
             require(ss, f"Missing candidate source provenance: {x['id']}")
@@ -900,7 +965,8 @@ def build(reg, archive, root=ROOT, check_hashes=True):
         known[rid]["normalization"] = {"identity_id": nid, "role": "canonical_curriculum_record"}
     source_routes = build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact,
                                         lambda aid: local_artifact(aid).read_text(encoding="utf-8"))
-    source_reviews = build_source_reviews(reg, arts, sources, locators, source_routes, read_artifact)
+    source_reviews = build_source_reviews(reg, arts, sources, locators, source_routes, read_artifact,
+                                          lambda aid: local_artifact(aid).read_text(encoding="utf-8"))
     catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections),
                      normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]),
                      source_routes=source_routes, source_reviews=source_reviews)

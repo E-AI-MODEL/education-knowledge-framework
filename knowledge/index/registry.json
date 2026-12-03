@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "fcd1dbe657bcc39512fcb21d57730255d8ef7625",
+      "publication_blob_sha": "6518e0c942d1676d2b481a09fafa82ce504175de",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "8a07579279c37ba27cb586284fe830082bc38b44",
+      "publication_blob_sha": "7d33a43ff0b53c047064de431e1f1d8705b4e5bd",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "328ee39ac21a2ad24fe0b8f700195bff2e5e65a3",
+      "publication_blob_sha": "c31d4fcb0ef9a66784554df1517af1e0ed91da6c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "ac261f5fd2e7c81281654712aa37c66fe095e248",
+      "publication_blob_sha": "48d3223dc149eb01c41650da596903b8215a2796",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6903,24 +6903,24 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "53d1e581aff71628926e8a8847ffc3293f11081a",
+      "publication_blob_sha": "ffcd1078e59b55da6f9d02a060d82a77d3759869",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/HANDOVER.md",
-        "blob_sha": "53d1e581aff71628926e8a8847ffc3293f11081a",
-        "byte_size": 8256
+        "blob_sha": "ffcd1078e59b55da6f9d02a060d82a77d3759869",
+        "byte_size": 8260
       }
     },
     {
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "cb97a7db915f075b86490a95be8751ba2cfff1bf",
+      "publication_blob_sha": "487808e3956e8dad24300a7550602aa60701332a",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/PUBLICATION.md",
-        "blob_sha": "cb97a7db915f075b86490a95be8751ba2cfff1bf",
-        "byte_size": 3943
+        "blob_sha": "487808e3956e8dad24300a7550602aa60701332a",
+        "byte_size": 3949
       }
     },
     {
@@ -6939,11 +6939,11 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "5df5eb8397b86b78ee65f1aea0c6ce30f1d4dc33",
+      "publication_blob_sha": "41bc7a44d23494855b9b778b8654b5afce074f5b",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
-        "blob_sha": "5df5eb8397b86b78ee65f1aea0c6ce30f1d4dc33",
+        "blob_sha": "41bc7a44d23494855b9b778b8654b5afce074f5b",
         "byte_size": 10162
       }
     },
@@ -6951,24 +6951,24 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "5a8a074841bbabe4baf7e117d72a9149a4e2ad25",
+      "publication_blob_sha": "e239a3f811bfe37459b9c607eb6d8a93e551a05a",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/README.md",
-        "blob_sha": "5a8a074841bbabe4baf7e117d72a9149a4e2ad25",
-        "byte_size": 8553
+        "blob_sha": "e239a3f811bfe37459b9c607eb6d8a93e551a05a",
+        "byte_size": 8640
       }
     },
     {
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "1027df8c2844b56071f6a2b8e58e314bf451292f",
+      "publication_blob_sha": "019161cc6e60c16cd8ade6cf257a0faf2ff7d5a0",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
-        "blob_sha": "1027df8c2844b56071f6a2b8e58e314bf451292f",
-        "byte_size": 62380
+        "blob_sha": "019161cc6e60c16cd8ade6cf257a0faf2ff7d5a0",
+        "byte_size": 66561
       }
     },
     {
@@ -7446,11 +7446,11 @@
       "id": "ART-000614",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_identity_decisions.py",
-      "publication_blob_sha": "22997daa9b5f36e75952d537bd0cd65cffd538b2",
+      "publication_blob_sha": "335c7338e771074934e80ccbda6cc25d48693939",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_identity_decisions.py",
-        "blob_sha": "22997daa9b5f36e75952d537bd0cd65cffd538b2",
+        "blob_sha": "335c7338e771074934e80ccbda6cc25d48693939",
         "byte_size": 5798
       }
     },
@@ -7458,12 +7458,12 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "0433b9cdff552d3b075f911af91e81bcbbba469d",
+      "publication_blob_sha": "4f4918e45e0b9a4bc432372686dfba5a7b76e1b0",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",
-        "blob_sha": "0433b9cdff552d3b075f911af91e81bcbbba469d",
-        "byte_size": 10892
+        "blob_sha": "4f4918e45e0b9a4bc432372686dfba5a7b76e1b0",
+        "byte_size": 11831
       }
     },
     {
@@ -7542,12 +7542,12 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "1e73332db8409062e86f4a2122d1ff006f06db96",
+      "publication_blob_sha": "8d04c98c136d695465166934b0a4c9e29e3996f3",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
-        "blob_sha": "1e73332db8409062e86f4a2122d1ff006f06db96",
-        "byte_size": 30549
+        "blob_sha": "8d04c98c136d695465166934b0a4c9e29e3996f3",
+        "byte_size": 35553
       }
     },
     {
