@@ -412,6 +412,39 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                    or (not is_family
                                        and re.fullmatch(r"F03\.P0[1-6]\.C0[1-7]", target_type or "") is not None
                                        and kind in {"new_candidate_derivation", "related_existing_variant"})))
+            elif sid == "SRC-000001" and source_kind in {"rubric", "rubric_band"}:
+                entry = pointer(raw_source, loc["selector"])
+                compatible = (route.get("source_entry") == entry and loc["family_ids"] == ["F14"]
+                              and ((source_kind == "rubric" and kind == "new_candidate_derivation"
+                                    and target_type == "F14.P02.C02")
+                                   or (source_kind == "rubric_band" and kind == "historical_band_observation_route"
+                                       and target_type == "F09.P04.C03")))
+            elif sid == "SRC-000059":
+                entry = pointer(raw_source, loc["selector"])
+                selector = loc["selector"]
+                if re.fullmatch(r"/rubrics/[0-9]+", selector):
+                    compatible = (route.get("source_entry") == entry and kind == "new_candidate_derivation"
+                                  and target_type == "F14.P02.C02")
+                elif re.fullmatch(r"/rubrics/[0-9]+/bands/[0-9]+", selector):
+                    compatible = (route.get("source_entry") == entry and kind == "historical_band_definition_route"
+                                  and target_type == "F14.P02.C02")
+                else:
+                    targets = {
+                        "/interaction_protocol/logic_gates/0": "MS-000029",
+                        "/interaction_protocol/logic_gates/1": "WF-000099",
+                        "/interaction_protocol/logic_gates/2": "MS-000054",
+                        "/srl_model/states/0": "MS-000041",
+                        "/srl_model/states/1": "MS-000045",
+                        "/srl_model/states/2": "MS-000053",
+                        "/srl_model/states/3": "MS-000051",
+                    }
+                    compatible = (route.get("source_entry") == entry and kind == "historical_didactic_variant_route"
+                                  and targets.get(selector) == rid)
+            elif sid == "SRC-000052":
+                entry = pointer(raw_source, loc["selector"])
+                compatible = (route.get("source_entry") == entry
+                              and re.fullmatch(r"/rubric_registry/[0-9]+", loc["selector"]) is not None
+                              and kind == "historical_registry_route" and target_type == "F14.P02.C02")
             elif source_kind == "workform":
                 compatible = ("F07" in loc["family_ids"] and target_type == "F07.P03.C04"
                               and kind in {"new_candidate_derivation", "existing_source_derivation",
@@ -490,9 +523,14 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         f"Invalid human-action source or target: {lid}")
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
+            if sid in {"SRC-000001", "SRC-000059", "SRC-000052"} and target_type == "F14.P02.C02":
+                require(raw.get("profile_id") == "definition" and not raw.get("classification_refs"),
+                        f"Historical classification must remain a definition: {lid}")
             if kind == "new_candidate_derivation":
                 require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source or remediation_source
-                         or (sid == "SRC-000007" and source_kind == "microdescriptor"))
+                         or (sid == "SRC-000007" and source_kind == "microdescriptor")
+                         or (sid == "SRC-000001" and source_kind == "rubric")
+                         or (sid == "SRC-000059" and re.fullmatch(r"/rubrics/[0-9]+", loc["selector"]) is not None))
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
             elif kind == "existing_source_derivation":
@@ -559,6 +597,40 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and instruction["selector"] == "/command_library/command_profiles/~1" + command[1:]
                         and instruction["target_record_id"] == rid,
                         f"Historical fix does not match registered instruction: {lid}")
+            elif kind == "historical_band_observation_route":
+                descriptor = registered_routes.get(route.get("observation_locator_id"))
+                require(sid == "SRC-000001" and source_kind == "rubric_band" and descriptor is not None
+                        and descriptor["source_id"] == "SRC-000007"
+                        and descriptor["target_record_id"] == rid
+                        and descriptor["source_entry"]["id"] == original["microdescriptor_ref"]
+                        and descriptor["source_entry"]["band_id"] == original["id"]
+                        and descriptor["source_entry"]["rubric_id"] == original["rubric_id"]
+                        and raw.get("profile_id") == "observation_pattern"
+                        and not raw.get("classification_refs"),
+                        f"Historical band does not match registered descriptor: {lid}")
+            elif kind == "historical_band_definition_route":
+                parent = registered_routes.get(route.get("rubric_locator_id"))
+                selector = loc["selector"].rsplit("/bands/", 1)[0]
+                require(sid == "SRC-000059" and parent is not None and parent["source_id"] == sid
+                        and parent["selector"] == selector and parent["target_record_id"] == rid
+                        and parent["disposition"] == "new_candidate_derivation"
+                        and (sid, selector) in refs,
+                        f"Historical band does not match its versioned definition: {lid}")
+            elif kind == "historical_registry_route":
+                parent = registered_routes.get(route.get("rubric_locator_id"))
+                require(sid == "SRC-000052" and parent is not None and parent["source_id"] == "SRC-000001"
+                        and parent["target_record_id"] == rid and parent["disposition"] == "new_candidate_derivation"
+                        and original["module"] == sources["SRC-000001"]["provenance"]["path"]
+                        and original["id"] == parent["source_entry"]["id"]
+                        and original["name"] == parent["source_entry"]["name"]
+                        and original["perspective"] == parent["source_entry"]["perspective"]
+                        and original["band_count"] == len(parent["source_entry"]["bands"])
+                        and raw_source["version"] == sources["SRC-000001"]["source_version"]
+                        and ("SRC-000001", parent["selector"]) in refs,
+                        f"Historical registry does not match versioned rubric: {lid}")
+            elif kind == "historical_didactic_variant_route":
+                require(sid == "SRC-000059" and all(ref_sid != sid for ref_sid, _ in refs),
+                        f"Historical variant must point to separate existing knowledge: {lid}")
             else:
                 raise ValueError(f"Unknown source-route disposition: {lid}")
             result.append(dict(locator_id=lid, target_record_id=rid, disposition=kind,
@@ -566,6 +638,47 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             member.setdefault("historical_locator_ids", []).append(lid)
             registered_routes[lid] = route
     return result
+
+
+def build_source_reviews(reg, arts, sources, locators, routes, read_artifact):
+    """Retain exact historical metadata without fabricating a knowledge target."""
+    declared = reg["inputs"].get("source_review_artifact_ids", [])
+    actual = {aid for aid, artifact in arts.items()
+              if (artifact["publication_path"] or "").startswith("knowledge/candidates/")
+              and artifact["publication_path"].endswith("/metadata-review.json")}
+    require(len(declared) == len(set(declared)) and set(declared) == actual,
+            "Undeclared or missing source-review input")
+    used = {r["locator_id"] for r in routes}
+    output = []
+    for aid in declared:
+        doc = read_artifact(aid)
+        sid = doc["source_id"]
+        require(doc["schema_version"] == "1.0" and sid == "SRC-000058",
+                "Unsupported historical metadata review")
+        source = sources[sid]
+        snap = source["snapshot_artifact_id"]
+        require(doc["source_artifact_id"] == snap and source["availability"] == "local"
+                and doc["source_blob_sha"] == source["provenance"]["blob_sha"]
+                and arts[snap]["publication_blob_sha"] == doc["source_blob_sha"],
+                "Stale source-review snapshot")
+        rows = unique(doc["reviews"], "locator_id", "source reviews")
+        require(set(rows) == {lid for lid, row in locators.items() if row["source_id"] == sid},
+                "Incomplete historical metadata review")
+        original = read_artifact(snap)
+        for n, (lid, row) in enumerate(rows.items()):
+            loc = locators[lid]
+            require(lid not in used and row["source_id"] == sid and row["selector"] == loc["selector"]
+                    and re.fullmatch(r"/(source_manifest|modules|runtime_exports|review_artifacts)/[0-9]+", loc["selector"]) is not None
+                    and row["source_blob_sha"] == doc["source_blob_sha"]
+                    and row["source_entry"] == pointer(original, loc["selector"])
+                    and row["disposition"] == "historical_metadata_only"
+                    and "target_record_id" not in row and row["production_admitted"] is False
+                    and isinstance(row["basis"], str) and row["basis"].strip(),
+                    f"Invalid historical metadata review: {lid}")
+            used.add(lid)
+            output.append(dict(locator_id=lid, disposition=row["disposition"], artifact_id=aid,
+                               pointer=f"/reviews/{n}"))
+    return output
 
 
 def build(reg, archive, root=ROOT, check_hashes=True):
@@ -787,9 +900,10 @@ def build(reg, archive, root=ROOT, check_hashes=True):
         known[rid]["normalization"] = {"identity_id": nid, "role": "canonical_curriculum_record"}
     source_routes = build_source_routes(reg, arts, sources, locators, known, aliases, read_artifact,
                                         lambda aid: local_artifact(aid).read_text(encoding="utf-8"))
+    source_reviews = build_source_reviews(reg, arts, sources, locators, source_routes, read_artifact)
     catalogue = dict(schema_version="1.0-candidate", registry_version=reg["registry_version"], records=records, relations=relations, source_locator_ids=list(locators), source_ids=list(sources), collection_ids=list(collections),
                      normalization=dict(artifact_id=decision_aid, revision=decisions["revision"], comparison_ids=[c["id"] for c in decisions["comparisons"]], identity_ids=[i["id"] for i in decisions["identities"]]),
-                     source_routes=source_routes)
+                     source_routes=source_routes, source_reviews=source_reviews)
     return catalogue, {**source_ref_status, **archive_ref_status}
 
 
@@ -823,6 +937,9 @@ def main():
                         route = next((r for r in cat["source_routes"] if r["locator_id"] == row["id"]), None)
                         if route is not None:
                             row = {**row, "source_route": route}
+                        review = next((r for r in cat["source_reviews"] if r["locator_id"] == row["id"]), None)
+                        if review is not None:
+                            row = {**row, "source_review": review}
                     print(json.dumps(row, ensure_ascii=False, indent=2))
                     return
         raise SystemExit("Unknown ID")
