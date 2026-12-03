@@ -159,7 +159,7 @@
   },
   "rights": {
     "status": "external_reuse_license_not_verified",
-    "note": "Openbare inzage is geen algemene hergebruiklicentie. Rechten voor verdere herdistributie en broncollecties worden afzonderlijk vastgesteld."
+    "note": "De algemene gebruikslicentie voor eigen materiaal staat in LICENSE.md in de hoofdmap van de repository. Brongebonden rechten, externe rechtenverificatie en toestemming voor zelfstandige herdistributie blijven afzonderlijke beoordelingen."
   },
   "validation": {
     "semantic_status": "not_independently_reviewed",

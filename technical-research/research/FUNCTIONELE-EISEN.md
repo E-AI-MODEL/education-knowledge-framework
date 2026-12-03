@@ -3,7 +3,7 @@
 > Historische verkenning: deze bevindingen blijven voorlopige bronnen. De huidige technische uitwerking staat in de [specificatie v0.1](TECHNISCHE-SPECIFICATIE.md). Fase 4a toetst technische contracten; inhoudelijke uitwerking en definitieve hergebruikbesluiten blijven open.
 
 
-Ontwerp v0.2, 27 november 2026. Dit beschrijft voorgestelde functies en onderzoeksvragen, geen vastgestelde productfuncties van Neon. De aanleiding staat in [VERKENNING.md](VERKENNING.md) en [de Neon-bronnen](neon/BRONNEN.md).
+Ontwerp v0.2, 27 november 2026. Dit beschrijft voorgestelde functies en onderzoeksvragen, geen vastgestelde productfuncties van een specifieke aanbieder. De aanleiding staat in [VERKENNING.md](VERKENNING.md) en [de publieke onderzoekscontext](public-context/BRONNEN.md).
 
 ## Wie levert welke informatie?
 
@@ -66,6 +66,6 @@ Kies minimale eigen oefenfragmenten uit ten minste twee taaktypen: een Franse vr
 
 Een proef is pas nuttig wanneer zij alternatieven onderscheidt: correcte beslissingen zonder LLM, gevallen die een model nodig hebben, foutieve automatische routes, noodzakelijke informatie in context, werkelijke tokenmeting, extra aanroepen en responstijd. Test nieuwe regels desgewenst eerst in observatiemodus, zonder de werkelijke respons te wijzigen.
 
-## Open integratievragen voor Neon of een andere aanbieder
+## Open integratievragen voor aanbieders
 
 Welke gegevens levert de leseditor, hoe worden versies en docentaanpassingen geïdentificeerd, wat is het bestaande tutorcontract, welke broninhoud is voor een model toegankelijk, welke gegevens mogen worden opgeslagen, welke functies moeten zelfstandig of bij de docent blijven, welke feedbackgegevens zijn er, welke kwaliteits- en responstijdeisen gelden, hoe verloopt meertalige ondersteuning en wat zijn echte aantallen actieve gebruikers en pieken? Zonder die gegevens blijft dit een onafhankelijke referentie, geen plug-in die bewezen aansluit op hun huidige software.

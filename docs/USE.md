@@ -78,7 +78,7 @@ python3 knowledge/index/build_catalog.py --lookup HIV-000002
 python3 knowledge/index/build_catalog.py --lookup CBR-000404
 ```
 
-De zoekopdracht geeft onder meer de bestandsidentiteit (`artifact_id`) en het pad binnen de JSON (`pointer`). Zoek de bestandsidentiteit op met dezelfde lookup-opdracht. Het veld `publication_path` is het lokale bestandspad. Alle 573 oorspronkelijke bestandidentiteiten zijn lokaal beschikbaar. Bij redactioneel herziene publicatiebestanden is ook de oorspronkelijke blobversie terug te vinden via de [index](../knowledge/index/README.md).
+De zoekopdracht geeft onder meer de bestandsidentiteit (`artifact_id`) en het pad binnen de JSON (`pointer`). Zoek de bestandsidentiteit op met dezelfde lookup-opdracht. Het veld `publication_path` is het lokale bestandspad. Alle 573 oorspronkelijke bestandidentiteiten zijn lokaal beschikbaar. Bij redactioneel herziene publicatiebestanden is ook de oorspronkelijke blobversie terug te vinden via de [index](../knowledge/index/README.md), zo nodig vanuit een volledige Git-kloon.
 
 ## Curriculum gebruiken
 

@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -38,6 +39,40 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(blob(ROOT / path), digest, path)
         self.assertEqual(status['counts']['production_admitted'], 0)
         self.assertTrue(all(not r['production_admitted'] for r in status['records']))
+
+    @staticmethod
+    def excluded_name_pattern():
+        # Match the organization name and Dutch possessive, not substrings
+        # inside unrelated vocabulary. Underscores and hyphens delimit names.
+        name = bytes.fromhex("6e656f6e").decode("ascii")
+        return re.compile(r"(?<![^\W_])" + re.escape(name) + r"s?(?![^\W_])",
+                          re.IGNORECASE)
+
+    def test_excluded_name_boundaries(self):
+        pattern = self.excluded_name_pattern()
+        name = bytes.fromhex("6e656f6e").decode("ascii")
+        for sample in (name, name.upper(), name.capitalize() + "s",
+                       "https://www." + name + ".nl",
+                       "research/" + name + "/BRONNEN.md",
+                       "project_" + name + "-docs"):
+            self.assertIsNotNone(pattern.search(sample), sample)
+        for sample in ("machineonderdelen", "machineonderhoud", "neonatologie"):
+            self.assertIsNone(pattern.search(sample), sample)
+
+    def test_excluded_publication_name_absent(self):
+        pattern = self.excluded_name_pattern()
+        paths = subprocess.check_output(["git", "-C", str(REPO), "ls-files", "-z"])
+        findings = []
+        for raw in paths.split(b"\0"):
+            if not raw:
+                continue
+            path = raw.decode("utf-8")
+            content = (REPO / path).read_bytes().decode("utf-8", errors="replace")
+            matches = list(pattern.finditer(path + "\n" + content))
+            if matches:
+                findings.append(f"{path}: {len(matches)} match(es)")
+        self.assertFalse(findings, "Excluded name in tracked publication:\n" +
+                         "\n".join(findings))
 
     def test_public_reading_links(self):
         docs = [REPO / 'README.md', REPO / 'docs/PUBLICATION.md', ROOT / 'README.md',

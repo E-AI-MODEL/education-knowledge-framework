@@ -7,6 +7,8 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
+import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -62,6 +64,50 @@ def tree_hash(entries):
     return digest_tree(root)
 
 
+def history_command(root, *args):
+    """Read pinned local Git objects; never fetch or check out external code."""
+    try:
+        return subprocess.run(
+            ["git", "-C", str(root), *args], check=True,
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+        ).stdout
+    except (OSError, subprocess.CalledProcessError) as exc:
+        raise ValueError("Pinned original history unavailable; use a full Git clone") from exc
+
+
+def historical_original(root, provenance, tree_cache):
+    """Recover a redacted original from the pinned publication history."""
+    revision = provenance["historical_original"]
+    commit = revision["commit"]
+    expected = provenance["blob_sha"]
+    require(re.fullmatch(r"[a-f0-9]{40}", commit) is not None, "Invalid historical commit")
+    if commit not in tree_cache:
+        tree = history_command(root, "ls-tree", "-r", "-z", commit)
+        rows = []
+        for entry in tree.split(b"\0"):
+            if not entry:
+                continue
+            metadata, name = entry.split(b"\t", 1)
+            mode, kind, digest = metadata.decode("ascii").split()
+            if mode == "100644" and kind == "blob":
+                rows.append((name.decode("utf-8"), digest))
+        tree_cache[commit] = rows
+    path = provenance["path"]
+    if revision.get("original_path_from_history"):
+        prefix = revision["publication_prefix"]
+        require(prefix == "technical-research/", "Unexpected historical prefix")
+        candidates = [p for p, sha in tree_cache[commit]
+                      if sha == expected and p.startswith(prefix)]
+        require(len(candidates) == 1, "Historical original path missing or ambiguous")
+        path = candidates[0][len(prefix):]
+    else:
+        candidates = [p for p, sha in tree_cache[commit]
+                      if sha == expected and p == revision["publication_path"]]
+        require(len(candidates) == 1, "Historical original path missing or ambiguous")
+    parts(path)
+    return path, history_command(root, "cat-file", "blob", expected)
+
+
 def verify_snapshot(registry, root=ROOT):
     snapshot = registry["source_snapshot"]
     artifacts = registry["artifacts"]
@@ -76,12 +122,13 @@ def verify_snapshot(registry, root=ROOT):
             copies.setdefault(source_id, []).append(a)
     output = {}
     revised = 0
+    historical = 0
+    tree_cache = {}
     hashes = []
     for a in originals:
         prov = a["provenance"]
         path, expected, size = prov["path"], prov["blob_sha"], prov["byte_size"]
         parts(path)
-        require(path not in output, f"Duplicate source path: {path}")
         require(a["availability"] in ("local_exact", "local_revised"),
                 f"Original artifact not local: {a['id']}")
         current = local_file(root, a["publication_path"]).read_bytes()
@@ -93,14 +140,19 @@ def verify_snapshot(registry, root=ROOT):
         else:
             revised += 1
             require(a["publication_blob_sha"] != expected, f"Wrong revised status: {a['id']}")
-            matches = [c for c in copies.get(a["id"], [])
-                       if c["origin"] == "publication_native"
-                       and c["availability"] == "local_exact"
-                       and c["publication_blob_sha"] == expected
-                       and c["provenance"]["blob_sha"] == expected
-                       and c["provenance"].get("source_path") == path]
-            require(len(matches) == 1, f"Exact original revision missing or ambiguous: {a['id']}")
-            data = local_file(root, matches[0]["publication_path"]).read_bytes()
+            if "historical_original" in prov:
+                path, data = historical_original(root, prov, tree_cache)
+                historical += 1
+            else:
+                matches = [c for c in copies.get(a["id"], [])
+                           if c["origin"] == "publication_native"
+                           and c["availability"] == "local_exact"
+                           and c["publication_blob_sha"] == expected
+                           and c["provenance"]["blob_sha"] == expected
+                           and c["provenance"].get("source_path") == path]
+                require(len(matches) == 1, f"Exact original revision missing or ambiguous: {a['id']}")
+                data = local_file(root, matches[0]["publication_path"]).read_bytes()
+        require(path not in output, f"Duplicate source path: {path}")
         require(len(data) == size and git_hash("blob", data) == expected,
                 f"Original byte size or blob mismatch: {a['id']} {path}")
         output[path] = data
@@ -111,6 +163,7 @@ def verify_snapshot(registry, root=ROOT):
         "original_files": len(output),
         "unchanged_publications": len(output) - revised,
         "revised_publications_with_exact_original": revised,
+        "originals_in_pinned_git_history": historical,
         "bytes": sum(map(len, output.values())),
         "source_commit": snapshot["commit"],
         "source_tree": actual_tree,

@@ -64,7 +64,7 @@ De nuloptie blijft relevant: een bestaande lesfunctie, gewone lookup of gecontro
 
 ## Schaalvoorwaarden
 
-Het [schaalmodel](../benchmarks/SCHAALMODEL.md) blijft van toepassing. De aangenomen pieken zijn ongeveer 187 leerlingbeurten/s bij brede uitrol en 1.037/s bij het maximale scenario. Een route met drie modelcalls per beurt vraagt driemaal zoveel modelverzoeken als een route met één, nog zonder retries. Dit is geen voorspelling van de werkelijke NEON-belasting. Test dezelfde aangeboden stroom, ook wanneer een variant trager wordt. Meet de daadwerkelijk afgehandelde antwoorden binnen de overeengekomen responstijd.
+Het [schaalmodel](../benchmarks/SCHAALMODEL.md) blijft van toepassing. De aangenomen pieken zijn ongeveer 187 leerlingbeurten/s bij brede uitrol en 1.037/s bij het maximale scenario. Een route met drie modelcalls per beurt vraagt driemaal zoveel modelverzoeken als een route met één, nog zonder retries. Dit is geen voorspelling van de werkelijke belasting van een bestaande toepassing. Test dezelfde aangeboden stroom, ook wanneer een variant trager wordt. Meet de daadwerkelijk afgehandelde antwoorden binnen de overeengekomen responstijd.
 
 Gebruik per school/leerling/sessie geautoriseerde scope, met aparte per-user en globale providerbudgetten. Een gedeeld school-IP of proceslokale teller is geen passende identiteit. Een request-ID moet dubbele verwerking bij reconnect onderscheiden van een nieuwe hulpvraag; een versiecounter en atomaire opslag beschermen tegen verouderde modelresultaten. Een timeout zegt niet automatisch dat een externe provider niets heeft verwerkt of gefactureerd.
 

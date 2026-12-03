@@ -4,7 +4,7 @@ Versie 0.2 — 27 november 2026. Ontwerpscenario's, geen gemeten gebruik of voor
 
 ## Bron en afbakening
 
-[Neon meldde op 28 september 2026](https://www.neon.nl/nieuws/je-kunt-weer-lid-worden-van-neon-schrijf-jouw-bestuur-nu-in) ruim 1.500 aangesloten scholen met samen ongeveer 700.000 leerlingen. Zie ook [het bronnenregister](../research/neon/BRONNEN.md). Het is het bereik van de coöperatie in PO en VO, niet de huidige actieve gebruikerspopulatie van de digitale assistent. De eerste use case Frans 2 havo is een eigen inhoudelijke proef. Het volledige bereik dient als stressscenario voor een bredere assistent en zegt niets over het aantal leerlingen Frans.
+Een openbare bron meldde op 28 september 2026 ruim 1.500 aangesloten scholen met samen ongeveer 700.000 leerlingen. Zie ook [het bronnenregister](../research/public-context/BRONNEN.md). Het betreft een historisch voorbeeld van het bereik van een coöperatie in PO en VO, niet de huidige actieve gebruikerspopulatie van de digitale assistent. De eerste use case Frans 2 havo is een eigen inhoudelijke proef. Het volledige bereik dient als stressscenario voor een bredere assistent en zegt niets over het aantal leerlingen Frans.
 
 ## Instelbare aannames
 
@@ -72,6 +72,6 @@ Neem kosten van lokale/browsermodellen apart op: distributie van modelbestanden,
 
 Adoptie, gebruiksfrequentie, beurten per sessie en tokens per aanroep bepalen het jaarlijkse volume; piekfactor, contextlengte, antwoordlengte, gelijktijdigheid, route-mix en beschikbaarheidsnorm bepalen benodigde capaciteit. Varieer deze parameters afzonderlijk. Gebruik ook een scenario waarin eigen hosting duurder is dan een geoptimaliseerde API (lage GPU-benutting, goedkope API, veel reserve).
 
-Voor een NEON-specifieke businesscase zijn nodig: actieve leerlingen per school/vak/periode, docenten, sessies en beurten, uur- en minutenverdeling, context- en antwoordlengtes, factuur- en prijsverdeling, cache-hits, modelroutes, huidige kwaliteitsgrenzen, beveiligings- en beschikbaarheidseisen. Er is nog geen bewezen kostenreductie. Er is geen infrastructuur besteld en geen live belastingtest uitgevoerd.
+Voor een businesscase van een specifieke aanbieder zijn nodig: actieve leerlingen per school/vak/periode, docenten, sessies en beurten, uur- en minutenverdeling, context- en antwoordlengtes, factuur- en prijsverdeling, cache-hits, modelroutes, huidige kwaliteitsgrenzen, beveiligings- en beschikbaarheidseisen. Er is nog geen bewezen kostenreductie. Er is geen infrastructuur besteld en geen live belastingtest uitgevoerd.
 
 Machineleesbare ontwerpaannames: [scale-scenarios.json](scale-scenarios.json).

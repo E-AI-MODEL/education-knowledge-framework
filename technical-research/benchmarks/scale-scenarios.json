@@ -3,8 +3,8 @@
   "status": "illustrative_unmeasured",
   "source": {
     "date": "2026-09-28",
-    "url": "https://www.neon.nl/nieuws/je-kunt-weer-lid-worden-van-neon-schrijf-jouw-bestuur-nu-in",
-    "scope": "approximate enrolled pupils in member schools, not assistant users"
+    "scope": "historical illustrative reach assumption, not assistant users; original source details in versioned research archive",
+    "archive_artifact_id": "ART-000567"
   },
   "assumptions": {
     "reachableLearners": 700000,
