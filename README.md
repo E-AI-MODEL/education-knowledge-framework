@@ -1,42 +1,58 @@
 # Education Knowledge Framework
 
-Een onafhankelijk didactisch framework en een kennisbank voor het Nederlandse voortgezet onderwijs, beschikbaar in JSON en Markdown. Een school, leermiddelenontwikkelaar, onderzoeker of softwareontwikkelaar kan de structuur en inhoud in een eigen omgeving gebruiken en verder uitwerken.
+Een onafhankelijk didactisch framework en een kennisbank voor het Nederlandse voortgezet onderwijs. De gegevens zijn vastgelegd in JSON en Markdown, met eigen identiteiten, relaties en herleidbare bronnen. Ze zijn niet gebonden aan een onderwijsmodel, AI-systeem, leverancier of applicatie.
 
-Het framework beschrijft **hoe onderwijskennis wordt vastgelegd**. De kennisbank bevat concrete onderwijskennis volgens die afspraken: vakbegrippen, handelingen, leerdoelen, opdrachten, feedback en beoordeling. Relaties verbinden deze onderdelen. Het materiaal is niet gebonden aan een onderwijsmodel, AI-systeem, leverancier of applicatie.
+Het framework legt vast **hoe onderwijskennis wordt beschreven**: welke soorten kennis, handelingen, doelen, criteria, opdrachten en observaties er zijn en hoe die zich tot elkaar kunnen verhouden. De kennisbank bevat concrete uitwerkingen volgens die afspraken. Een school, leermiddelenontwikkelaar, onderzoeker of softwareontwikkelaar kan de definities en kandidaatinhoud raadplegen, beoordelen en, binnen de toepasselijke rechten, in een eigen omgeving verder uitwerken.
 
-## Wat is beschikbaar?
+### Een voorbeeld
 
-| Onderdeel | Inhoud | Direct naar |
+Een leerling moet een korting berekenen. Wat moet de leerling daarvoor kennen? Welke handeling moet de leerling zelf kunnen uitvoeren? Waaraan is te zien of de leerling de referentiehoeveelheid goed kiest?
+
+In de rekenbundel zijn het begrip, het leerdoel, de handeling, de diagnostische vraag en het criterium afzonderlijk beschreven en met relaties verbonden. Bij een mogelijk fout antwoord staan verschillende verklaringen, herstelhandelingen en een nieuwe taak zonder hulp. Een docent of ontwikkelaar kan deze onderdelen afzonderlijk raadplegen en combineren. De relaties leggen vast waarom onderdelen bij elkaar horen en onder welke voorwaarden. Ze schrijven geen vaste lesvolgorde of automatisch didactisch besluit voor.
+
+[Volg het rekenvoorbeeld aan de hand van de werkelijke records](docs/USE.md#voorbeeld-1-procenten-en-verhoudingen).
+
+De voorbeelden zijn ontworpen onderwijssituaties, geen verslagen van waargenomen leerlingprestaties of gemeten leereffecten.
+
+## Hoe de repository in elkaar zit
+
+![Het framework definieert de structuur van de onderwijskennis. De index maakt die vindbaar. Een werkelijk record-ID leidt via catalogus en register naar het gegevensbestand. Het digitale assistentonderzoek is afzonderlijk.](docs/illustraties/project-overzicht.svg)
+
+| Onderdeel | Wat is vastgelegd? | Naar de inhoud |
 | --- | --- | --- |
-| Didactisch framework | 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies, 52 contracten | [Definities en toepassing](knowledge/framework/README.md) |
-| Curriculum | 238 curriculumrecords, 364 wettelijke bronsecties | [Curriculum en dekking](knowledge/curriculum/README.md) |
-| VO-kennisbank | 979 kennisrecords, 1.481 relaties in en tussen zestien gegevensbestanden | [Inhoud per onderwerp](knowledge/candidates/README.md) |
-| Gezamenlijke index | 91 bronregistraties, 573 oorspronkelijke bestandidentiteiten, 1.695 historische vindplaatsen | [Zoeken en herkomst volgen](knowledge/index/README.md) |
-| Digitaal assistentonderzoek | 50 oorspronkelijke onderzoeksbestanden, specificaties, gebruikscasus en benchmarkprotocollen | [Onderzoek en atlas](technical-research/README.md) |
+| Didactisch framework | 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 contracten. | [Definities en toepassing](knowledge/framework/README.md) |
+| Curriculum | 238 curriculumrecords en 364 wettelijke bronsecties, met versie en toepassingsvoorwaarden. | [Curriculum en dekking](knowledge/curriculum/README.md) |
+| VO-kennisbank | 979 kennisrecords en 1.481 relaties in en tussen zestien gegevensbestanden. De collecties zijn per onderwerp geordend. | [Kenniscollecties](knowledge/candidates/README.md) |
+| Index en register | 91 bronregistraties, 573 oorspronkelijke bestandidentiteiten en 1.695 historische vindplaatsen. | [Zoeken en herkomst volgen](knowledge/index/README.md) |
 
-![Samenhang tussen framework, VO-kennisbank, index en afzonderlijk technisch onderzoek](docs/illustraties/project-overzicht.svg)
+Het [digitale assistentonderzoek](technical-research/README.md) bevat daarnaast 50 oorspronkelijke onderzoeksbestanden, specificaties, gebruikscasus en benchmarkprotocollen. Het onderzoek is afzonderlijk raadpleegbaar en geen technische voorwaarde voor gebruik van de kennisbank.
 
-## Wat kunt u ermee?
+## Begin bij de vraag die u hebt
 
-| Toepassing | Begin hier |
+| Ik wil… | Begin hier |
 | --- | --- |
-| Lesmateriaal ontwikkelen vanuit leerdoelen, vakkennis, handelingen, opdrachten en criteria | [Uitgewerkte voorbeelden voor rekenen en schrijven](docs/USE.md#twee-uitgewerkte-vakvoorbeelden) |
-| Didactische ondersteuning ontwerpen met werkvormen, vaardigheden, feedback en herstelhandelingen | [Kenniscollecties per onderwerp](knowledge/candidates/README.md) |
-| Gegevens opzoeken en opnemen in eigen software | [Gebruikershandleiding](docs/USE.md) en [gegevensmodel met importvoorbeeld](docs/DATA-MODEL.md) |
-| Eigen onderwijskennis toevoegen en de gegevens beheren | [Centraal register](knowledge/register/MASTER.md), [kennisopbouw](knowledge/research/PRODUCTION-METHOD.md) en [overdracht](docs/HANDOVER.md) |
+| Onderwijskennis of didactische uitwerkingen bekijken | [Kenniscollecties per onderwerp](knowledge/candidates/README.md) |
+| Zien hoe de gegevens bij het ontwerpen van onderwijs kunnen helpen | [Uitgewerkte voorbeelden voor rekenen en schrijven](docs/USE.md#twee-uitgewerkte-vakvoorbeelden) |
+| Zelf gegevens lezen en opnemen in software | [Gegevensmodel en importvoorbeeld](docs/DATA-MODEL.md), [index](knowledge/index/README.md) en [technische hulpmiddelen](knowledge/engineering/README.md) |
+| Eigen onderwijskennis volgens het framework beschrijven | [Centraal register](knowledge/register/MASTER.md), [kennisopbouw](knowledge/research/PRODUCTION-METHOD.md) en [overdracht](docs/HANDOVER.md) |
+| De inhoud, bronnen, kwaliteit en rechten beoordelen | [Overdracht en beheer](docs/HANDOVER.md) en [publicatiegegevens](docs/PUBLICATION.md) |
 
-### Een voorbeeld: procenten
+## Een technische vindroute
 
-Een leerling moet bepalen welk bedrag 100% is en daarop een korting berekenen. De kennisbank beschrijft de benodigde begrippen, het leerdoel, de eigen handeling, een criterium, een diagnostische vraag en mogelijke reacties. Bij een fout zijn meerdere verklaringen opgenomen, met vervolgvragen, herstel en een nieuwe taak zonder hulp.
+Het record `PP002-WI-K01` beschrijft de breuk als rationaal getal. In [catalog.json](knowledge/index/catalog.json) staat bij deze identiteit het bestands-ID `ART-000057` en de JSON-pointer `/records/0`. Het [register](knowledge/index/registry.json) koppelt dit bestands-ID aan het actuele publicatiepad en de bestandsversie. Het record zelf staat in [wi.json](knowledge/candidates/production-pilot-002/wi.json). De catalogus is een afgeleid overzicht; de inhoud en de definities blijven in hun eigen bestanden.
 
-In de [gebruikershandleiding](docs/USE.md#voorbeeld-1-procenten-en-verhoudingen) kunt u deze samenhang volgen aan de hand van de werkelijk geregistreerde records. Het is een ontworpen onderwijssituatie, geen verslag van gemeten leerlingprestaties.
+Vanaf de hoofdmap van een lokale kopie kan dezelfde identiteit worden opgezocht met:
 
-## Herkomst, kwaliteit en overdracht
+```sh
+python3 knowledge/index/build_catalog.py --lookup PP002-WI-K01
+```
+
+De bronverwijzingen, relaties, kwaliteitsstatus en rechteninformatie horen bij het record. Bewaar deze bij import. Zie het [gegevensmodel](docs/DATA-MODEL.md) voor de complete leesroute en de betekenis van de verschillende identiteiten.
+
+## Herkomst, beoordeling en overdracht
 
 Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming: 1.465 kennisrecordkoppelingen, 113 bronmetadataregistraties en 117 historische modelvermeldingen. De volledige geregistreerde momentopname van 573 oorspronkelijke bestanden is lokaal te herstellen.
 
-Het framework is ontworpen voor het gehele VO; de beschikbare vakuitwerkingen en curriculumdekking zijn nog niet landelijk volledig. De gegevens hebben een kandidaatstatus. De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen structuur, bronintegriteit, versies en verwijzingen. Onafhankelijke vakinhoudelijke beoordeling en formele toelating zijn niet afgerond. Openbare inzage geeft geen algemene toestemming voor hergebruik of verspreiding.
+Het framework is ontworpen voor het gehele VO. De beschikbare vakuitwerkingen en curriculumdekking zijn nog niet landelijk volledig. De gegevens hebben kandidaatstatus. De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen structuur, bronintegriteit, versies en verwijzingen; zij vormen geen onafhankelijke vakinhoudelijke beoordeling of empirische toets van leereffecten. Formele toelating en externe hergebruikrechten zijn nog niet afgerond. Openbare inzage geeft geen algemene toestemming voor hergebruik of verspreiding.
 
-[Overdracht en beheer](docs/HANDOVER.md) · [Publicatiegegevens en gebruiksrechten](docs/PUBLICATION.md) · [Technische hulpmiddelen](knowledge/engineering/README.md)
-
-Voor het lezen en gebruiken van de kennisbank is geen AI-model of oorspronkelijke applicatie nodig. Het [digitale assistentonderzoek](technical-research/README.md), waaronder de [gebruikscasus Frans 2 havo](technical-research/curriculum/french-havo2/USE-CASE.md), is afzonderlijk raadpleegbaar.
+Voor een ontvangende organisatie is de [overdrachtsdocumentatie](docs/HANDOVER.md) het vertrekpunt voor beoordeling, import en beheer. Voor NEON zijn het [bronnenregister](technical-research/research/neon/BRONNEN.md) en de [gebruikscasus Frans 2 havo](technical-research/curriculum/french-havo2/USE-CASE.md) aanvullend beschikbaar. Deze vormen geen audit van de interne software van NEON.

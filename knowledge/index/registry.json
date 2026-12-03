@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "fc523ec4c3dc8ad87cd3da426d3541b33c4eb84b",
+      "publication_blob_sha": "2ed3e2ee1ca22a203551222debba3209c6c2345a",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "c8777a04c4d5a9c64bc55396c2879c65ae6e4011",
+      "publication_blob_sha": "1557c7fbf7f9691330727d6da282077618b77707",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
