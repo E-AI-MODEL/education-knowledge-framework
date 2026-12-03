@@ -1,31 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-labelledby="title description">
-<title id="title">Samenhang tussen framework, VO-kennisbank, gezamenlijke index en afzonderlijk onderzoek</title>
-<desc id="description">Het framework geeft de definities en contracten voor de VO-kennisbank. De index maakt de gegevens en bronnen vindbaar. Digitaal assistentonderzoek is afzonderlijk en geen vereiste voor gebruik.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8Z" fill="#466582"/></marker></defs>
-<rect width="960" height="490" fill="#f5f7fa"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#18283c">
-<text x="28" y="34" fill="#37678e" font-size="15" font-weight="700">EDUCATION KNOWLEDGE FRAMEWORK</text>
-<rect x="28" y="58" width="584" height="125" rx="8" fill="#e6eff6" stroke="#37678e" stroke-width="1.5"/>
-<text x="48" y="90" font-size="24" font-weight="700">Onafhankelijk Didactisch Framework</text>
-<text x="48" y="119" font-size="17">Hoe onderwijskennis wordt beschreven</text>
-<text x="48" y="149" font-size="16">14 kennisfamilies · 337 recordtypen · 66 relatietypen</text>
-<path d="M320 184V226" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
-<text x="336" y="210" font-size="14" fill="#52657b">definities en contracten</text>
-<rect x="28" y="230" width="584" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5"/>
-<text x="48" y="261" font-size="24" font-weight="700">VO-kennisbank</text>
-<text x="48" y="289" font-size="17">Vakinhoud, curriculum, didactiek en beoordeling</text>
-<text x="48" y="316" font-size="16">238 curriculumrecords · 364 wettelijke bronsecties</text>
-<text x="48" y="342" font-size="16">979 kennisrecords · 1481 relaties</text>
-<text x="48" y="364" font-size="12" fill="#52657b">1068 binnen bestanden · 413 tussen bestanden</text>
-<path d="M320 382V396" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
-<rect x="28" y="400" width="584" height="62" rx="8" fill="#dbe9f4" stroke="#37678e"/>
-<text x="48" y="426" font-size="19" font-weight="700">Gezamenlijke index</text>
-<text x="48" y="448" font-size="14">Vaste identiteiten, bronversies, vindplaatsen en relaties</text>
-<rect x="644" y="230" width="288" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="664" y="258" font-size="14" font-weight="700" fill="#52657b">AFZONDERLIJK ONDERZOEK</text>
-<text x="664" y="287" font-size="21" font-weight="700">Digitale assistent</text>
-<text x="664" y="313" font-size="15">50 onderzoeksbestanden</text>
-<text x="664" y="339" font-size="14" fill="#52657b">Geen vereiste voor gebruik</text>
-<text x="644" y="409" font-size="14" fill="#52657b">Kennisrecords hebben kandidaatstatus.</text>
-<text x="644" y="431" font-size="14" fill="#52657b">Landelijke vulling is nog niet volledig.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title description">
+  <title id="title">Education Knowledge Framework: structuur, kennis en vindroute</title>
+  <desc id="description">Het framework definieert recordtypen, contracten en relaties voor onderwijskennis. Curriculum en kandidaatkennis staan in eigen gegevensbestanden. De catalogus is afgeleid; het register bewaart bestandsidentiteiten en bronversies. Een concrete zoekroute volgt PP002-WI-K01 via catalog.json en ART-000057 in registry.json naar records/0 in wi.json. Digitaal assistentonderzoek is afzonderlijk. De kandidaatstatus blijft gelden.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52677b"/></marker>
+  </defs>
+  <rect width="1000" height="760" rx="12" fill="#f4f7fa"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#152b40">
+    <rect width="1000" height="110" rx="12" fill="#142f48"/>
+    <path d="M0 98H1000V110H0Z" fill="#142f48"/>
+    <text x="32" y="32" font-size="13" font-weight="700" letter-spacing="1.7" fill="#a7d8eb">EDUCATION KNOWLEDGE FRAMEWORK / PROJECTOVERZICHT</text>
+    <text x="32" y="70" font-size="31" font-weight="700" fill="#ffffff">Van onderwijskennis naar vindbare gegevens</text>
+    <text x="32" y="94" font-size="16" fill="#d7e5ef">Onafhankelijke definities, concrete inhoud en controleerbare herkomst</text>
+
+    <rect x="32" y="140" width="252" height="222" rx="9" fill="#ffffff" stroke="#b8cbd8"/>
+    <rect x="32" y="140" width="252" height="7" rx="3" fill="#357b9b"/>
+    <text x="48" y="172" font-size="13" font-weight="700" fill="#326b87" letter-spacing="1">01 / DEFINITIES</text>
+    <text x="48" y="203" font-size="23" font-weight="700">Framework</text>
+    <text x="48" y="227" font-size="16">Hoe leggen we kennis vast?</text>
+    <path d="M48 241H268" stroke="#d5e0e8"/>
+    <text x="48" y="265" font-size="16"><tspan font-weight="700">14</tspan> kennisfamilies</text>
+    <text x="48" y="289" font-size="16"><tspan font-weight="700">337</tspan> recordtypen</text>
+    <text x="48" y="313" font-size="16"><tspan font-weight="700">66</tspan> relatietypen</text>
+    <text x="48" y="337" font-size="16"><tspan font-weight="700">52</tspan> contracten</text>
+    <path d="M284 213H340" stroke="#52677b" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="312" y="201" font-size="11" text-anchor="middle" fill="#52677b">definieert</text>
+
+    <rect x="344" y="140" width="312" height="222" rx="9" fill="#ffffff" stroke="#b8cbd8"/>
+    <rect x="344" y="140" width="312" height="7" rx="3" fill="#26816e"/>
+    <text x="360" y="172" font-size="13" font-weight="700" fill="#226e60" letter-spacing="1">02 / INHOUD</text>
+    <text x="360" y="203" font-size="23" font-weight="700">Onderwijskennis</text>
+    <rect x="360" y="218" width="280" height="54" rx="5" fill="#edf5f2"/>
+    <text x="372" y="239" font-size="15" font-weight="700">Curriculum</text>
+    <text x="372" y="258" font-size="14">238 records · 364 bronsecties</text>
+    <rect x="360" y="282" width="280" height="64" rx="5" fill="#edf5f2"/>
+    <text x="372" y="302" font-size="15" font-weight="700">VO-kennisbank</text>
+    <text x="372" y="321" font-size="14">979 kennisrecords · 1481 relaties</text>
+    <text x="372" y="338" font-size="12" fill="#42655e">1068 binnen bestanden · 413 tussen bestanden</text>
+    <path d="M656 213H712" stroke="#52677b" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="684" y="201" font-size="11" text-anchor="middle" fill="#52677b">indexeren</text>
+
+    <rect x="716" y="140" width="252" height="222" rx="9" fill="#ffffff" stroke="#b8cbd8"/>
+    <rect x="716" y="140" width="252" height="7" rx="3" fill="#ac7635"/>
+    <text x="732" y="172" font-size="13" font-weight="700" fill="#835d2d" letter-spacing="1">03 / VINDROUTE</text>
+    <text x="732" y="203" font-size="23" font-weight="700">Index en register</text>
+    <text x="732" y="227" font-size="15">Catalogus: afgeleide zoekindex</text>
+    <text x="732" y="250" font-size="15">Register: identiteit en versie</text>
+    <path d="M732 263H952" stroke="#d5e0e8"/>
+    <text x="732" y="285" font-size="16"><tspan font-weight="700">91</tspan> bronregistraties</text>
+    <text x="732" y="309" font-size="16"><tspan font-weight="700">573</tspan> oorspronkelijke bestanden</text>
+    <text x="732" y="333" font-size="16"><tspan font-weight="700">1695</tspan> historische vindplaatsen</text>
+
+    <text x="32" y="405" font-size="24" font-weight="700">Zo vindt software een kennisrecord</text>
+    <text x="32" y="429" font-size="16" fill="#52677b">Werkelijk record uit de rekenbundel · geen AI-model of applicatie nodig</text>
+    <g font-size="14">
+      <rect x="32" y="450" width="210" height="130" rx="7" fill="#e6eff6" stroke="#b8cbd8"/>
+      <text x="48" y="474" font-weight="700" fill="#326b87">Record-ID</text>
+      <text x="48" y="508" font-family="monospace" font-size="17" font-weight="700">PP002-WI-K01</text>
+      <text x="48" y="540">Zoek deze identiteit</text>
+      <path d="M242 515H260" stroke="#52677b" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="264" y="450" width="210" height="130" rx="7" fill="#ffffff" stroke="#b8cbd8"/>
+      <text x="280" y="474" font-weight="700" fill="#835d2d">catalog.json</text>
+      <text x="280" y="507" font-family="monospace" font-size="17" font-weight="700">ART-000057</text>
+      <text x="280" y="534" font-family="monospace">/records/0</text>
+      <text x="280" y="558" fill="#52677b">Bestands-ID + JSON-pointer</text>
+      <path d="M474 515H492" stroke="#52677b" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="496" y="450" width="210" height="130" rx="7" fill="#ffffff" stroke="#b8cbd8"/>
+      <text x="512" y="474" font-weight="700" fill="#835d2d">registry.json</text>
+      <text x="512" y="503" font-family="monospace" font-size="15">publication_path</text>
+      <text x="512" y="527" font-family="monospace" font-size="12">knowledge/candidates/</text>
+      <text x="512" y="546" font-family="monospace" font-size="12">production-pilot-002/</text>
+      <text x="512" y="565" font-family="monospace" font-size="12">wi.json</text>
+      <path d="M706 515H724" stroke="#52677b" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="728" y="450" width="240" height="130" rx="7" fill="#edf5f2" stroke="#a8cec4"/>
+      <text x="744" y="474" font-weight="700" fill="#226e60">wi.json → records[0]</text>
+      <text x="744" y="507" font-size="18" font-weight="700">Breuk als rationaal getal</text>
+      <text x="744" y="534">Definitie, context, relaties,</text>
+      <text x="744" y="554">bronverwijzingen en status</text>
+    </g>
+    <text x="32" y="606" font-size="14" fill="#52677b">Dezelfde index helpt bronversies en historische vindplaatsen terug te vinden; de inhoud staat in de gegevensbestanden.</text>
+    <path d="M32 628H968" stroke="#c6d3de"/>
+    <rect x="32" y="647" width="936" height="82" rx="8" fill="#ffffff" stroke="#b8cbd8" stroke-dasharray="6 4"/>
+    <text x="48" y="673" font-size="17" font-weight="700">Afzonderlijk: digitaal assistentonderzoek</text>
+    <text x="48" y="696" font-size="15" fill="#52677b">50 onderzoeksbestanden · specificaties, gebruikscasus en benchmarkprotocollen</text>
+    <text x="48" y="716" font-size="14" fill="#52677b">Geen technische afhankelijkheid voor het raadplegen van de kennisbank.</text>
+    <text x="968" y="748" font-size="12" text-anchor="end" fill="#52677b">Kandidaatstatus · landelijke vulling, beoordeling en hergebruikrechten nog niet afgerond</text>
+  </g>
+</svg>
