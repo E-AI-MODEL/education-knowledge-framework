@@ -28,7 +28,7 @@ Het framework kan zelfstandig worden gebruikt om eigen leermiddelen of onderwijs
 
 ## Oorspronkelijke bestanden
 
-De [bestandsregistratie](../knowledge/index/registry.json) bevat 573 oorspronkelijke bestandidentiteiten. Alle zijn lokaal beschikbaar: 550 bestanden zijn in hun oorspronkelijke vorm opgenomen, 23 hebben een redactioneel herziene publicatieversie. Ook van deze 23 is de exacte oorspronkelijke versie afzonderlijk lokaal bewaard. De bronmomentopname is vastgezet in `source_snapshot` (repository, commit en tree).
+De [bestandsregistratie](../knowledge/index/registry.json) bevat 573 oorspronkelijke bestandidentiteiten. Alle hebben een lokaal publicatiebestand: 541 bestanden zijn in hun oorspronkelijke vorm opgenomen, 32 hebben een redactioneel herziene publicatieversie. Van die 32 zijn 22 exacte oorspronkelijke versies in lokale bronkopieën bewaard en tien via de vastgelegde Git-geschiedenis beschikbaar. De bronmomentopname is vastgezet in `source_snapshot` (repository, commit en tree).
 
 | Overdrachtsdeel | Bestanden | Vindroute |
 | --- | ---: | --- |
@@ -38,9 +38,9 @@ De [bestandsregistratie](../knowledge/index/registry.json) bevat 573 oorspronkel
 | Technisch onderzoek, benchmarks, specificaties, illustraties, atlas en workflow | 50 | [Technisch onderzoek](../technical-research/README.md) |
 | **Totaal** | **573** | [Bestandsregister](../knowledge/index/registry.json) |
 
-De exacte oorspronkelijke versies bij redactionele wijzigingen worden via `provenance.source_snapshot_artifact_id` aan hun bestaande ART-identiteit gekoppeld. De extra archiefkopieën en nieuwe publicatiedocumenten tellen niet mee bij de 573 oorspronkelijke bestanden. De [historische revisies](../knowledge/sources/history/original-revisions/README.md) zijn geen tweede beheerde taxonomie. Gebruik de actuele publicatiepaden en definities voor nieuwe kennisrecords.
+De exacte lokale bronkopieën worden via `provenance.source_snapshot_artifact_id` aan hun bestaande ART-identiteit gekoppeld. Voor redactioneel herziene documenten die niet als exacte bronkopie in de actuele publicatie staan, registreert `provenance.historical_original` de vastgelegde Git-commit. Voor één hernoemd bestand wordt ook het oorspronkelijke pad uit die commit gereconstrueerd. De extra archiefkopieën en nieuwe publicatiedocumenten tellen niet mee bij de 573 oorspronkelijke bestanden. De [historische revisies](../knowledge/sources/history/original-revisions/README.md) zijn geen tweede beheerde taxonomie. Gebruik de actuele publicatiepaden en definities voor nieuwe kennisrecords.
 
-De oorspronkelijke bestandsnamen en relatieve verwijzingen blijven in archiefbestanden bewaard. De [indexhandleiding](../knowledge/index/README.md) legt uit hoe een oorspronkelijke padnaam naar een actuele lokale locatie of de exacte bronversie wordt herleid. Een lokaal bewaard bronbestand is nog geen genormaliseerd kennisrecord.
+De oorspronkelijke bestandsnamen en relatieve verwijzingen blijven in de bronkopieën of de vastgelegde Git-geschiedenis bewaard. De [indexhandleiding](../knowledge/index/README.md) legt uit hoe een oorspronkelijke padnaam naar een actuele lokale locatie of de exacte bronversie wordt herleid. Een lokaal bewaard bronbestand is nog geen genormaliseerd kennisrecord.
 
 ## Technisch onderzoek
 
@@ -57,7 +57,7 @@ python3 knowledge/index/export_source_snapshot.py --check
 python3 knowledge/index/export_source_snapshot.py --output /pad/naar/nieuwe-bronmap
 ```
 
-De [exportfunctie](../knowledge/index/export_source_snapshot.py) controleert de oorspronkelijke blobhash en bestandsgrootte van alle 573 bestanden en reconstrueert de oorspronkelijke Git-tree-identiteit. De uitvoer bevat uitsluitend de oorspronkelijke bestanden met hun oorspronkelijke paden. De doelmap mag niet bestaan en moet buiten de actieve repository liggen. De huidige kennisbank blijft ongewijzigd. De oorspronkelijke workflow wordt alleen als bestand geëxporteerd; de export voert geen historische code uit.
+De [exportfunctie](../knowledge/index/export_source_snapshot.py) controleert de oorspronkelijke blobhash en bestandsgrootte van alle 573 bestanden en reconstrueert de oorspronkelijke Git-tree-identiteit. Gebruik een volledige Git-kloon, geen ZIP-download of ondiepe kloon. De uitvoer bevat uitsluitend de oorspronkelijke bestanden met hun oorspronkelijke paden; zij vertegenwoordigt de historische bronversie, niet de actuele publicatie. De doelmap mag niet bestaan en moet buiten de actieve repository liggen. De huidige kennisbank blijft ongewijzigd. De oorspronkelijke workflow wordt alleen als bestand geëxporteerd; de export voert geen historische code uit.
 
 ## Uitgifte en beheer
 

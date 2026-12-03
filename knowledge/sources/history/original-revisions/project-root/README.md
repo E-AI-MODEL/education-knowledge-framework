@@ -1,5 +1,7 @@
 # Onderwijskennis en digitale ondersteuning
 
+> Redactionele leesversie van de oorspronkelijke projectbeschrijving. De exacte oorspronkelijke versie is via de vastgelegde Git-geschiedenis te reconstrueren.
+
 Onafhankelijk onderzoeks- en ontwikkelproject voor het voortgezet onderwijs. Het project omvat een didactisch framework, een kennisbank in opbouw en technisch onderzoek naar een digitale assistent-leraar. Elk onderdeel kan afzonderlijk worden bestudeerd.
 
 ![Het didactisch framework en de kennisbank gebruiken hetzelfde register. Het assistentonderzoek staat apart en is nog niet gekoppeld.](docs/illustraties/project-overzicht.svg)
@@ -28,6 +30,6 @@ De [uitgewerkte voorbeelden](knowledge/candidates/production-pilot-002/README.md
 
 Het framework en de kennisbank gebruiken één [masterregister](knowledge/register/MASTER.md). Teacher Assistant kan later een afnemer zijn; er is nog geen runtimekoppeling. De [technische onderzoeksatlas](docs/illustraties/atlas/README.md) toont eerder uitgewerkte hypothesen.
 
-Het onderzoek naar de digitale assistent is mede geïnspireerd op publiek beschreven onderwijsopgaven rond Neon. Het project is geen onderdeel van een Neon-methode en er is geen officiële samenwerking of toegang tot interne gegevens van Neon. Er is geen aangetoonde kostenbesparing op een bestaand product.
+Het onderzoek naar de digitale assistent is mede geïnspireerd op publiek beschreven onderwijsopgaven. Het is onafhankelijk; er is geen officiële samenwerking of toegang tot interne gegevens van een specifieke aanbieder. Er is geen aangetoonde kostenbesparing op een bestaand product.
 
 De kandidaatkennis en ontwerpcontracten moeten nog onafhankelijk inhoudelijk worden beoordeeld. Externe hergebruikrechten zijn nog niet vastgesteld. De bronherkomst, beperkingen en uitgevoerde controles staan bij de betreffende onderdelen.

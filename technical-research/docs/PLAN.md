@@ -6,7 +6,7 @@ Versie 0.5, 27 november 2026. De brede verkenning en eerdere technische specific
 
 Hoe kan een methodegebonden digitale assistent een leerling passende hulp geven met zo weinig mogelijk onnodige modelaanroepen, zonder verlies van vooraf vastgestelde vakinhoudelijke en didactische kwaliteit?
 
-De aanleiding is de publiek beschreven Digitale Assistent-Leraar van Neon. Het onderzoek is onafhankelijk. We kennen de interne software, gebruiksgegevens en modelkosten van Neon niet. Het doel is een vergelijkbare technische demonstratie en een onderbouwde kostenanalyse, geen claim over besparing op hun huidige product.
+De aanleiding is een publiek beschreven digitale assistent voor gebruik tijdens bestaande lessen. Het onderzoek is onafhankelijk. We beschikken niet over interne software, gebruiksgegevens of modelkosten van een aanbieder. Het doel is een eigen technische demonstratie en onderbouwde kostenanalyse, geen claim over besparing op een bestaand product.
 
 ## De vier vergelijkingshypothesen
 
@@ -27,7 +27,7 @@ De [combinatiehypothese](../research/COMBINATIE-HYPOTHESE.md) vergelijkt vooraf 
 
 | Fase | Werk | Op te leveren voor besluit |
 | --- | --- | --- |
-| 1 | Verkenning van Neon, intelligente tutorsystemen, EAI-bronnen en efficiëntie | [Bronnenonderzoek](../research/VERKENNING.md), [Neon-bronnen](../research/neon/BRONNEN.md); feiten, hypotheses en onbekenden gescheiden |
+| 1 | Verkenning van methodegebonden digitale assistenten, intelligente tutorsystemen, EAI-bronnen en efficiëntie | [Bronnenonderzoek](../research/VERKENNING.md), [Publieke onderzoekscontext](../research/public-context/BRONNEN.md); feiten, hypotheses en onbekenden gescheiden |
 | 2 | Functionele analyse, vóór schrijven van lesinhoud | [Functiematrix](../research/FUNCTIONELE-EISEN.md) met context, leerling/docenthandeling, mogelijke technieken, uitzonderingen, toegestane hulp, bewijs en gebruiksrechten |
 | 3a | Brede ideeën- en bronneninventarisatie | [Onderzoeksindeling](../research/ONDERZOEKSINDELING.md): tien onderzoekssporen, oorspronkelijke ontwerpgedachten, historie, code, boeken, proeven, positieve en negatieve resultaten. Ook buiten de eerste technische selectie zoeken; dekking en hiaten expliciet maken |
 | 3b | Kritische vergelijking, samenhang en nieuwe combinaties | Bestaande [technische audit](../research/TECHNIEKAUDIT.md) als eerste verzameling kandidaten; vergelijk alternatieven, bewijs en tegenbewijs, voorgangers en opvolgers. Bewaar de relatie tussen visie, inhoud, logica en uitvoering. Geen ongetoetste code of oude semantiek overnemen |
@@ -38,7 +38,7 @@ De [combinatiehypothese](../research/COMBINATIE-HYPOTHESE.md) vergelijkt vooraf 
 | 7 | Applicatie en vier varianten | Eén leerlingomgeving, één inhoudsbron, vier echt uitvoerbare routes, beveiligde modeladapters en meting; geen vier aparte codebases |
 | 8 | Kwaliteits- en modelvergelijking | Bevroren ontwikkelset en aparte ongeziene set, volledige gesprekken, vakdocentbeoordeling, werkelijke kosten en kwaliteit. Eventuele leerlingproef afzonderlijk met passende toestemming |
 | 9 | Belasting, schaal en totale kosten | Gelijke aangeboden belasting in A–D; 70.000 / 280.000 / 700.000 als aangenomen actieve aantallen; piek- en dalbelasting, uitval, GPU-benutting, kosten van auteurs en onderhoud, onzekerheid |
-| 10 | Demonstratie en overdracht | Werkende demonstratie, broncode, testresultaten, kostenmodel, beperkingen, integratievoorstel en benodigde informatie voor een echte Neon-proef |
+| 10 | Demonstratie en overdracht | Werkende demonstratie, broncode, testresultaten, kostenmodel, beperkingen, integratievoorstel en benodigde informatie voor een eventuele praktijkproef |
 
 Fasen 1 en 2 zijn inhoudelijk gevorderd. Fase 3a heeft een breed bronnenregister opgeleverd; 3b en 3c zijn gericht herbeoordeeld voor de begrensde technische proef. Het interne bronnenregister bewaart de bredere inventarisatie, eerdere bevindingen en open vragen. De [openbare afgeleide van de eerste inventarisatie](../research/register/public-repositories.json) en [eerste openbare bronronde](../research/register/RONDE-01.md) blijven beschikbaar. De [tussentijdse detailronde 09](../research/register/RONDE-09.md) legt de eerste passage langs alle 92 bekende namen vast, met 34 openbare bronrecords en [38 inhoudelijke afgeleiden uit besloten bronnen](../research/register/RONDE-09-AFGELEID.md). Overlap tussen beide selecties is mogelijk; de oorspronkelijke besloten bronkoppeling blijft intern. [Ronde 10](../research/register/RONDE-10-VERDIEPING.md) en [ronde 11](../research/register/RONDE-11-VERGELIJKING.md) verdiepen de bronvragen en aanroepketens. **Volgende stap: [start de afgebakende 4a-contractproef](../benchmarks/4A-STARTCONTRACT.md) na merge van het [onderzoeksbesluit](../research/FASE-3B-3C-BESLUIT.md).** Eerst de gedeelde P01–P03-contracten en minimale P/S/M-controles; daarna de zes factorconfiguraties. Geen proefcode of runtime-uitkomst in deze PR. Geen definitieve architectuur of modelkeuze, geen vakinhoud en geen echte inferentie. De fasen zijn werkpakketten, geen verplichting tot aparte PR's of CI-trajecten.
 

@@ -38,18 +38,35 @@ class SourceSnapshotTests(unittest.TestCase):
                                     if self.artifacts[aid]["origin"] == "source_snapshot"})
         for aid in expected:
             row = self.artifacts[aid]
-            self.assertEqual(row["availability"], "local_exact")
+            if "historical_original" in row["provenance"]:
+                self.assertEqual(row["availability"], "local_revised")
+                path, data = snapshot.historical_original(REPO, row["provenance"], {})
+                self.assertEqual(snapshot.git_hash("blob", data), row["provenance"]["blob_sha"])
+                self.assertEqual(len(data), row["provenance"]["byte_size"])
+                if not row["provenance"]["historical_original"].get("original_path_from_history"):
+                    self.assertEqual(path, row["provenance"]["path"])
+            else:
+                self.assertEqual(row["availability"], "local_exact")
             self.assertEqual(row["publication_path"], "technical-research/" + row["provenance"]["path"])
         self.assertFalse((REPO / ".github/workflows/knowledge-validation.yml").exists())
 
     def test_missing_original_revision_rejected(self):
         reg = copy.deepcopy(self.registry)
         revised = next(a for a in reg["artifacts"] if a["origin"] == "source_snapshot"
-                       and a["availability"] == "local_revised")
+                       and a["availability"] == "local_revised"
+                       and "historical_original" not in a["provenance"])
         reg["artifacts"] = [a for a in reg["artifacts"]
                             if a["provenance"].get("source_snapshot_artifact_id") != revised["id"]]
         with self.assertRaisesRegex(ValueError, "Exact original revision missing or ambiguous"):
             snapshot.verify_snapshot(reg)
+
+    def test_historical_original_must_resolve_exactly(self):
+        row = copy.deepcopy(next(a for a in self.registry["artifacts"]
+                                 if a["origin"] == "source_snapshot"
+                                 and "historical_original" in a["provenance"]))
+        row["provenance"]["historical_original"]["commit"] = "0" * 40
+        with self.assertRaisesRegex(ValueError, "Pinned original history unavailable"):
+            snapshot.historical_original(REPO, row["provenance"], {})
 
     def test_wrong_tree_rejected(self):
         reg = copy.deepcopy(self.registry)

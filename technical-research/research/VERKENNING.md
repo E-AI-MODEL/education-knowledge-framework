@@ -5,7 +5,7 @@
 
 ## Aanleiding en afbakening
 
-Een methodegebonden assistent ondersteunt leerlingen wanneer zij zelfstandig werken. Neon beschrijft in zijn openbare vacature en pilotberichten een onderzoek naar passende hints, wedervragen en uitleg, afgestemd op vak, niveau en leerdoel. De leraar blijft de les geven. De methodes zijn aanpasbaar; de assistent moet mogelijk ook kunnen omgaan met aangepaste inhoud, ander taalniveau en verschillende ondersteuningsafspraken. Zie [de afzonderlijke Neon-bronnen](neon/BRONNEN.md).
+Een methodegebonden assistent ondersteunt leerlingen wanneer zij zelfstandig werken. Een openbare vacature en pilotberichten beschrijven een onderzoek naar passende hints, wedervragen en uitleg, afgestemd op vak, niveau en leerdoel. De leraar blijft de les geven. De methodes zijn aanpasbaar; de assistent moet mogelijk ook kunnen omgaan met aangepaste inhoud, ander taalniveau en verschillende ondersteuningsafspraken. Zie [de publieke onderzoekscontext](public-context/BRONNEN.md).
 
 We weten niet hoe de interne chatbot werkt, of welke kosten werkelijk worden gemaakt. Circa 700.000 leerlingen bij aangesloten scholen is bereik en geen gebruiksmeting. De huidige openbare €10 miljoen betreft organisatiekosten, niet bewezen modelkosten. De vergelijking A–D onderzoekt een eigen referentie-implementatie.
 
@@ -21,8 +21,8 @@ Waar een bestaande leeromgeving gegevens kan aanleveren, is inferentie voor het 
 
 | Bron | Relevant bestaand werk | Bewijsgrens |
 | --- | --- | --- |
-| [GAIMHE: architectuur](https://gaimhe.github.io/project/) | Adaptieve sequencing blijft bij het tutorprogramma; vooraf genereren van opdrachten, hints en feedback; live generatie bij gerichte behoefte. | Onderzoeksarchitectuur, geen bewijs voor besparing bij Neon. |
-| [GAIMHE dataset card](https://huggingface.co/datasets/GAIMHE/Neurips) | De kaart meldt 7.239.840 interacties van 45.848 leerlingen bij 7.845 opdrachten, afkomstig uit Adaptiv'Math en MIA Seconde. Informatie over opdrachten, pogingen en pedagogische grafen. | Geen gebruiksgegevens van Neon, geen vrij toegankelijke productiedata: gated, CC-BY-NC-SA 4.0, uitsluitend niet-commercieel onderzoek, gegevens van minderjarigen. Alleen publieke beschrijving als inspiratie; geen toegang aangevraagd of dataset gedownload. |
+| [GAIMHE: architectuur](https://gaimhe.github.io/project/) | Adaptieve sequencing blijft bij het tutorprogramma; vooraf genereren van opdrachten, hints en feedback; live generatie bij gerichte behoefte. | Onderzoeksarchitectuur, geen bewijs voor besparing bij een bestaande aanbieder. |
+| [GAIMHE dataset card](https://huggingface.co/datasets/GAIMHE/Neurips) | De kaart meldt 7.239.840 interacties van 45.848 leerlingen bij 7.845 opdrachten, afkomstig uit Adaptiv'Math en MIA Seconde. Informatie over opdrachten, pogingen en pedagogische grafen. | Geen gebruiksgegevens van de onderzochte aanbieder, geen vrij toegankelijke productiedata: gated, CC-BY-NC-SA 4.0, uitsluitend niet-commercieel onderzoek, gegevens van minderjarigen. Alleen publieke beschrijving als inspiratie; geen toegang aangevraagd of dataset gedownload. |
 | [CTAT](https://tat.pact.cs.cmu.edu/CMUCTAT/CTAT/docs/index.html) / [voorbeeld-tracing onderzoek](https://doi.org/10.1007/s40593-015-0088-2) | Auteurs leggen meerdere geldige oplossingsroutes en hints vast; tutor herkent stappen. | Vereist inhoudsontwikkeling; CTAT is gratis voor onderzoek, niet vanzelf vrij voor elk gebruik. |
 | [ASSISTments authoring](https://lib.dr.iastate.edu/imse_pubs/98) | Per opdracht feedback, hints, stapsgewijze hulp en variabelen; hergebruik bij auteurs. | Wiskundige context overheerst in de beschreven implementatie; geen bewijs dat dezelfde aanpak alle vrije taalvragen afdekt. |
 | [STACK answer tests](https://docs.stack-assessment.org/en/Authoring/Answer_Tests/) | Controle van algebraïsche equivalentie, numerieke eigenschappen en gerichte feedback met computeralgebra. | Controleert afgesproken eigenschappen van antwoorden; zegt niet zonder meer dat een leerling zelf kan redeneren. |
@@ -31,7 +31,7 @@ Waar een bestaande leeromgeving gegevens kan aanleveren, is inferentie voor het 
 
 ### Aansluiting op bestaande gegevensformaten
 
-[CASE 1.1](https://standards.1edtech.org/case/) beschrijft uitwisseling van leerdoelen, competenties en relaties; [QTI](https://www.1edtech.org/standards/qti) uitwisseling van vragen en tests. Onderzoek aansluiting, gebruik geen nieuw formaat waar een bestaand contract volstaat. Dit betekent niet dat Neon deze standaarden gebruikt. Het oudere Nederlandse NLQTI-profiel wordt niet meer beheerd en heeft [einde registratie](https://www.edustandaard.nl/standaard_werkgroepen/uitwisseling-toetsmateriaal/). Niet als verplichte actuele standaard voorstellen. EAI Standard beschrijft de menselijke handeling en de AI-bijdrage; deze beschrijving vervangt geen content- of uitwisselformaat.
+[CASE 1.1](https://standards.1edtech.org/case/) beschrijft uitwisseling van leerdoelen, competenties en relaties; [QTI](https://www.1edtech.org/standards/qti) uitwisseling van vragen en tests. Onderzoek aansluiting, gebruik geen nieuw formaat waar een bestaand contract volstaat. Dit betekent niet dat een specifieke aanbieder deze standaarden gebruikt. Het oudere Nederlandse NLQTI-profiel wordt niet meer beheerd en heeft [einde registratie](https://www.edustandaard.nl/standaard_werkgroepen/uitwisseling-toetsmateriaal/). Niet als verplichte actuele standaard voorstellen. EAI Standard beschrijft de menselijke handeling en de AI-bijdrage; deze beschrijving vervangt geen content- of uitwisselformaat.
 
 ### Wat de EAI-bronnen toevoegen
 
@@ -72,4 +72,4 @@ Neem kosten van het vooraf maken, beoordelen en onderhouden van lesgebonden steu
 
 ## Status en brongebruik
 
-Deze verkenning gebruikt openbare primaire bronnen en selectieve inspectie van bestaande eigen repositories en eerdere onderzoeksverslagen. De openbare bronnen ondersteunen de beschreven mogelijkheden, niet de geschiktheid van onze nog te bouwen oplossing. Er zijn geen nieuwe modelruns, belastingtests, leerlingproeven, security-audits of integraties uitgevoerd. Niet alle eigen repositories zijn regel voor regel opnieuw beoordeeld. Er is geen interne Neon-code of gebruiksdata beschikbaar. De definitieve hergebruiksaudit, licentiebesluiten en technische proeven blijven volgende werkpakketten.
+Deze verkenning gebruikt openbare primaire bronnen en selectieve inspectie van bestaande eigen repositories en eerdere onderzoeksverslagen. De openbare bronnen ondersteunen de beschreven mogelijkheden, niet de geschiktheid van onze nog te bouwen oplossing. Er zijn geen nieuwe modelruns, belastingtests, leerlingproeven, security-audits of integraties uitgevoerd. Niet alle eigen repositories zijn regel voor regel opnieuw beoordeeld. Er is geen interne code van een aanbieder of gebruiksdata beschikbaar. De definitieve hergebruiksaudit, licentiebesluiten en technische proeven blijven volgende werkpakketten.

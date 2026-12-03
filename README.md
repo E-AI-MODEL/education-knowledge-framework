@@ -51,7 +51,7 @@ De bronverwijzingen, relaties, kwaliteitsstatus en rechteninformatie horen bij h
 
 ## Herkomst, beoordeling en overdracht
 
-Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming: 1.465 kennisrecordkoppelingen, 113 bronmetadataregistraties en 117 historische modelvermeldingen. De volledige geregistreerde momentopname van 573 oorspronkelijke bestanden is lokaal te herstellen.
+Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming: 1.465 kennisrecordkoppelingen, 113 bronmetadataregistraties en 117 historische modelvermeldingen. De geregistreerde momentopname van 573 oorspronkelijke bestanden is vanuit een volledige Git-kloon te herstellen. De actuele publicatie bevat waar nodig neutraal geredigeerde teksten; de oorspronkelijke bytes zijn in de vastgelegde geschiedenis bewaard.
 
 Het framework is ontworpen voor het gehele VO. De beschikbare vakuitwerkingen en curriculumdekking zijn nog niet landelijk volledig. De gegevens hebben kandidaatstatus. De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen structuur, bronintegriteit, versies en verwijzingen; zij vormen geen onafhankelijke vakinhoudelijke beoordeling of empirische toets van leereffecten. Formele toelating en onafhankelijke inhoudsbeoordeling staan nog open. Eigen materiaal mag worden gebruikt, aangepast en in eigen toepassingen worden opgenomen onder de [gebruikslicentie](LICENSE.md). De rechten van derden en afzonderlijke bronlicenties blijven gelden.
 

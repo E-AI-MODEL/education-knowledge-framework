@@ -31,7 +31,7 @@ De afzonderlijke [concept-PR #4](https://github.com/E-AI-MODEL/EAI-teacher-assis
 
 Frans 2 havo en rekenen in groep 7 zijn eerdere kandidaten voor demonstraties. De [casusschets Frans](../curriculum/french-havo2/USE-CASE.md) blijft voorlopig. De definitieve model- en hostingkeuze, praktijkproeven, rechten en budget staan open.
 
-De schaalberekening onderzoekt hypothetische aantallen van 70.000, 280.000 en 700.000 actieve leerlingen. Dit zijn geen vastgestelde gebruiksaantallen. De gekozen belasting, schoolpieken en aannames staan in het [schaalmodel](../benchmarks/SCHAALMODEL.md). Een eigen model heeft geen externe tokenfactuur, maar wel reken-, hosting- en beheerkosten. Er is geen gemeten besparing ten opzichte van Neon of een ander bestaand product.
+De schaalberekening onderzoekt hypothetische aantallen van 70.000, 280.000 en 700.000 actieve leerlingen. Dit zijn geen vastgestelde gebruiksaantallen. De gekozen belasting, schoolpieken en aannames staan in het [schaalmodel](../benchmarks/SCHAALMODEL.md). Een eigen model heeft geen externe tokenfactuur, maar wel reken-, hosting- en beheerkosten. Er is geen gemeten besparing ten opzichte van een bestaand product.
 
 ## Documentatie en bronnen
 
@@ -40,6 +40,6 @@ De schaalberekening onderzoekt hypothetische aantallen van 70.000, 280.000 en 70
 | Onderzoeksplan | [Plan v0.5](PLAN.md) · [Onderzoeksindeling](../research/ONDERZOEKSINDELING.md) · [Verdiepende verkenning](../research/VERKENNING.md) |
 | Eisen en hergebruik | [Functionele vergelijking](../research/FUNCTIONELE-EISEN.md) · [Technische hergebruiksaudit](../research/TECHNIEKAUDIT.md) · [Rechten](../research/HERGEBRUIK.md) |
 | Proeven | [Technische proeven](../benchmarks/TECHNISCHE-PROEVEN.md) · [Vergelijkingsprotocol](../benchmarks/PROTOCOL.md) · [Schaalmodel](../benchmarks/SCHAALMODEL.md) |
-| Bronnen | [Bronnenregister ronde 01](../research/register/RONDE-01.md) · [Openbare afgeleide bronselectie](../research/register/public-repositories.json) · [Publieke bronnen over Neon](../research/neon/BRONNEN.md) |
+| Bronnen | [Bronnenregister ronde 01](../research/register/RONDE-01.md) · [Openbare afgeleide bronselectie](../research/register/public-repositories.json) · [Publieke onderzoekscontext](../research/public-context/BRONNEN.md) |
 
-Het onderzoek staat los van Neon. Interne gebruiksgegevens, architectuur en kosten zijn niet bekend.
+Het onderzoek staat los van specifieke aanbieders. Interne gebruiksgegevens, architectuur en kosten zijn niet bekend.
