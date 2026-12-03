@@ -8,4 +8,11 @@ Daarnaast zijn 76 vindplaatsen uit vier historische administratieve bronbestande
 
 [Records en relaties](records.json) · [Manifest](manifest.json) · [Woordenboek](dictionary/source-routes.json) · [Sectortermen](sector-terms/source-routes.json) · [Versiekoppelingen](compatibility-map/metadata-review.json) · [Correcties](coverage-resolution/metadata-review.json) · [Dekkingsaudit](coverage-audit/metadata-review.json) · [Registerindex](registry-index/metadata-review.json).
 
-De afgebakende werkvoorraad is gedeeltelijk verwerkt: 170 van 667. De 497 overige vindplaatsen blijven open voor inhoudelijke uitwerking binnen dezelfde PR. De onafhankelijke inhoudsbeoordeling en eventuele externe hergebruikvrijgave staan nog open.
+
+De tweede uitwerking behandelt drie historische bronbestanden. Elf contextregels verwijzen naar bestaande kennis over zelfregulatie, kennis ophalen, voordoen, verificatie, groepswerk en zelfstandige uitvoering. Elke bronroute benoemt welk onderdeel vergelijkbaar is. De exacte oude bandcodes, commando’s en registratievelden blijven bij de bronversie.
+
+De catalogus bevat ook 117 historische modelvermeldingen. Het gaat om zes harde voorwaarden, vijf waarschuwingen, vier voorgestelde combinaties, 56 oudere graafverbindingen, 44 relaties uit de broncatalogus en twee ontwerpregels voor rapportages. Zoek deze op via hun LOC-identiteit. De oorspronkelijke richting, spiegelingen, bronstatus en eventuele verwijzingen blijven terugvindbaar. De registraties hebben status `historical_model_only` en vallen buiten de telling van kennisrelaties en administratieve bronmetadata.
+
+[Contextregels](context/source-routes.json) · [Voorwaarden en bronrelaties](model-constraints/model-review.json) · [Rapportageregels](reporting-rules/model-review.json).
+
+In deze werkvoorraad zijn 298 van de 667 vindplaatsen verwerkt. De twee eerdere bronversies met rubrics, observaties, herstelvoorstellen, instructies en flags bevatten de overige 369. De onafhankelijke inhoudsbeoordeling en eventuele externe hergebruikvrijgave staan nog open.

@@ -1,16 +1,19 @@
 {
   "batch_id": "historical-dictionary-001",
   "scope_and_work_inventory": {
-    "scope": "81 brongebonden begrippen en 13 Nederlandse sectortermen. Beschrijvende terminologie, betekenisverschillen tussen mens en systeem en concrete gebruikssituaties; geen bindende EAI-regels, juridisch oordeel of empirische effectclaim.",
+    "scope": "81 brongebonden begrippen en 13 Nederlandse sectortermen. Beschrijvende terminologie, betekenisverschillen tussen mens en systeem en concrete gebruikssituaties; geen bindende EAI-regels, juridisch oordeel of empirische effectclaim. Historische contextregels en modelvermeldingen uit drie bronbestanden.",
     "source_collections": [
       "SRC-000068",
       "SRC-000067",
       "SRC-000051",
       "SRC-000076",
       "SRC-000077",
-      "SRC-000078"
+      "SRC-000078",
+      "SRC-000053",
+      "SRC-000054",
+      "SRC-000055"
     ],
-    "source_locator_count": 170,
+    "source_locator_count": 298,
     "expected_candidate_records": 91,
     "expected_relations": 85,
     "scope_status": "complete_registered_source_scope"
@@ -57,6 +60,21 @@
       "id": "SRC-000078",
       "path": "registries/index.yaml",
       "blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b"
+    },
+    {
+      "id": "SRC-000053",
+      "path": "modules/ssot.constraints.17.0.0.json",
+      "blob_sha": "cec4e31d79636df2abf43e59d5bf12882341446a"
+    },
+    {
+      "id": "SRC-000054",
+      "path": "modules/ssot.context.17.0.0.json",
+      "blob_sha": "b45917ac987565525293a9ade006b282fa1dae47"
+    },
+    {
+      "id": "SRC-000055",
+      "path": "modules/ssot.governance.17.0.0.json",
+      "blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b"
     }
   ],
   "generation_or_extraction_method_version": "Exacte YAML-recordblokken of JSON-pointers; Nederlandse en Engelse bronbetekenis en afbakening, zelfstandige voorbeelden, expliciete bronrelaties en betekenisverschillen, afzonderlijke registratie van versie- en dekkingsadministratie.",
@@ -72,7 +90,10 @@
     "registry-index/metadata-review.json",
     "manifest.json",
     "README.md",
-    "scope.json"
+    "scope.json",
+    "context/source-routes.json",
+    "model-constraints/model-review.json",
+    "reporting-rules/model-review.json"
   ],
   "created_record_ids": [
     "HG-000001",
@@ -257,17 +278,29 @@
   "reused_record_ids": [
     "HG-000021",
     "HG-000044",
-    "HG-000065"
+    "HG-000065",
+    "MS-000041",
+    "MS-000045",
+    "MS-000053",
+    "MS-000051",
+    "MS-000029",
+    "WF-000099",
+    "MS-000054",
+    "WF-000070",
+    "SK-000099",
+    "HOB-000083",
+    "MP-000002"
   ],
   "failed_or_unfinished_record_ids": [],
   "quality_results": {
     "status": "author_prepared_ci_pending",
     "record_blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc",
-    "source_routes_count": 94,
+    "source_routes_count": 105,
     "metadata_only_count": 76,
     "semantic_review": "author_comparison_not_independently_reviewed",
     "release_admission": false,
-    "actual_performance_records": 0
+    "actual_performance_records": 0,
+    "historical_model_only_count": 117
   },
   "coverage_delta": {
     "candidate_records": 91,
@@ -275,13 +308,18 @@
     "cross_batch_relations": 33,
     "admitted_records": 0,
     "complete_curriculum_goals": 0,
-    "historical_locator_routes": 94,
-    "historical_metadata_reviews": 76
+    "historical_locator_routes": 105,
+    "historical_metadata_reviews": 76,
+    "historical_model_reviews": 117
   },
   "revision_log": [
     {
       "date": "2026-12-03",
       "change": "170 vindplaatsen: 94 kennisrecordroutes, 76 afzonderlijke metadataregistraties, 91 definities en 118 inhoudelijke relaties."
+    },
+    {
+      "date": "2026-12-03",
+      "change": "128 vindplaatsen toegevoegd: 11 bronroutes naar bestaande kennisrecords en 117 afzonderlijke historische modelvermeldingen."
     }
   ]
 }

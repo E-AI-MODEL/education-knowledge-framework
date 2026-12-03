@@ -49,7 +49,7 @@ class WorkformSourceTests(unittest.TestCase):
         rows = self.routes(self.doc)
         first_rows = [r for r in rows if r["artifact_id"] == self.route_aid]
         self.assertEqual(len(first_rows), 64)
-        self.assertEqual(len(rows), 1085)
+        self.assertEqual(len(rows), 1096)
         self.assertEqual(rows, self.stored["source_routes"])
         self.assertEqual(len(self.batch["records"]), 47)
         self.assertEqual(len(self.batch["relations"]), 13)
@@ -90,13 +90,13 @@ class WorkformSourceTests(unittest.TestCase):
                   if r["disposition"] != "new_candidate_derivation"}
         self.assertEqual(reused, {"LOC-000233": "WF-000028", "LOC-000234": "DK-000008"})
         self.assertTrue(all(not r["production_admitted"] for r in doc["routes"]))
-        self.assertEqual(len({r["locator_id"] for r in rows}), 1085)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 1096)
 
     def test_four_didactic_sources_complete(self):
         from collections import Counter
         rows = self.routes(self.doc)
         self.assertEqual(rows, self.stored["source_routes"])
-        self.assertEqual(len(rows), 1085)
+        self.assertEqual(len(rows), 1096)
         expected = {"ART-000629": ("SRC-000003", 35),
                     "ART-000630": ("SRC-000002", 58),
                     "ART-000631": ("SRC-000004", 58),
@@ -120,7 +120,7 @@ class WorkformSourceTests(unittest.TestCase):
         self.assertEqual(Counter(r["disposition"] for r in fix_rows),
                          {"new_candidate_derivation": 15, "existing_source_derivation": 2,
                           "related_existing_variant": 1, "historical_instruction_route": 40})
-        self.assertEqual(len({r["locator_id"] for r in rows}), 1085)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 1096)
 
     def test_didactic_manifest_deliverables_match_registered_files(self):
         manifest_path = REPO / self.arts["ART-000633"]["publication_path"]
@@ -141,7 +141,7 @@ class WorkformSourceTests(unittest.TestCase):
                     "ART-000637": ("SRC-000071", 26),
                     "ART-000638": ("SRC-000072", 26),
                     "ART-000639": ("SRC-000073", 25)}
-        self.assertEqual(len(rows), 1085)
+        self.assertEqual(len(rows), 1096)
         for aid, (sid, count) in expected.items():
             selected = [r for r in rows if r["artifact_id"] == aid]
             self.assertEqual(len(selected), count)
@@ -270,7 +270,6 @@ class WorkformSourceTests(unittest.TestCase):
                          self.arts["ART-000671"]["publication_blob_sha"])
         self.assertEqual(manifest["created_record_ids"], [r["id"] for r in batch["records"]])
         self.assertEqual(manifest["created_relation_ids"], [r["id"] for r in batch["relations"]])
-        self.assertEqual(len(manifest["reused_record_ids"]), 3)
 
         def reviews(aid, doc):
             return catalog.build_source_reviews(self.registry, self.arts, self.sources, self.locators,
@@ -291,17 +290,52 @@ class WorkformSourceTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Invalid historical metadata review"):
                 reviews(aid, altered)
 
+        context_aid = "ART-000681"
+        context = self.read_artifact(context_aid)
+        self.assertEqual(len(context["routes"]), 11)
+        reused_dictionary = {r["target_record_id"] for r in self.read_artifact("ART-000673")["routes"]
+                             if r["disposition"] == "historical_dictionary_scope_route"}
+        reused_context = {r["target_record_id"] for r in context["routes"]}
+        self.assertEqual(len(reused_dictionary), 3)
+        self.assertEqual(set(manifest["reused_record_ids"]), reused_dictionary | reused_context)
+        self.assertEqual(len(manifest["reused_record_ids"]), len(reused_dictionary | reused_context))
+        self.assertEqual(self.routes(context, route_aid=context_aid), self.stored["source_routes"])
+        wrong_context = copy.deepcopy(context)
+        wrong_context["routes"][0]["target_record_id"] = context["routes"][1]["target_record_id"]
+        with self.assertRaisesRegex(ValueError, "Incompatible route target"):
+            self.routes(wrong_context, route_aid=context_aid)
+
+        for aid, count in (("ART-000682", 115), ("ART-000683", 2)):
+            doc = self.read_artifact(aid)
+            self.assertEqual(len(doc["reviews"]), count)
+            self.assertEqual(reviews(aid, doc), self.stored["source_reviews"])
+            for altered in (
+                {**doc["reviews"][0], "source_entry": {}},
+                {**doc["reviews"][0], "target_record_id": context["routes"][0]["target_record_id"]},
+                {**doc["reviews"][0], "disposition": "historical_metadata_only"},
+                {**doc["reviews"][0], "production_admitted": True},
+            ):
+                wrong_review = {**doc, "reviews": [altered, *doc["reviews"][1:]]}
+                with self.assertRaisesRegex(ValueError, "Invalid historical model review"):
+                    reviews(aid, wrong_review)
+
         scope = self.read_artifact("ART-000680")
         planned = [lid for g in scope["source_groups"] for s in g["sources"] for lid in s["planned_locator_ids"]]
         self.assertEqual(len(planned), 667)
         self.assertEqual(len(set(planned)), 667)
         linked = {r["locator_id"] for r in self.stored["source_routes"]}
-        metadata = {r["locator_id"] for r in self.stored["source_reviews"]}
-        self.assertFalse(linked & metadata)
+        metadata = {r["locator_id"] for r in self.stored["source_reviews"]
+                    if r["disposition"] == "historical_metadata_only"}
+        model = {r["locator_id"] for r in self.stored["source_reviews"]
+                 if r["disposition"] == "historical_model_only"}
+        disposed = linked | metadata | model
+        self.assertEqual(len(disposed), len(linked) + len(metadata) + len(model))
+        self.assertEqual(len(set(planned) & model), scope["model_only_locator_count"])
+        self.assertFalse(model - set(planned))
         self.assertEqual(len(set(planned) & linked), scope["linked_locator_count"])
         self.assertEqual(len(set(planned) & metadata), scope["metadata_only_locator_count"])
-        self.assertEqual(len(set(planned) & (linked | metadata)), scope["completed_locator_count"])
-        self.assertEqual(len(set(planned) - (linked | metadata)), scope["pending_locator_count"])
+        self.assertEqual(len(set(planned) & disposed), scope["completed_locator_count"])
+        self.assertEqual(len(set(planned) - disposed), scope["pending_locator_count"])
         self.assertEqual(len(linked - set(planned)), scope["baseline_linked_locator_count"])
         self.assertEqual(len(metadata - set(planned)), scope["baseline_metadata_only_locator_count"])
         for g in scope["source_groups"]:
@@ -309,13 +343,15 @@ class WorkformSourceTests(unittest.TestCase):
                 ids = set(s["planned_locator_ids"])
                 self.assertEqual(ids, {lid for lid, row in self.locators.items()
                                        if row["source_id"] == s["source_id"]})
-                if s["status"] == "candidate_derivation_prepared":
+                if s["status"] in {"candidate_derivation_prepared", "existing_variant_routes_prepared"}:
                     self.assertTrue(ids <= linked)
                 elif s["status"] == "metadata_only_review_prepared":
                     self.assertTrue(ids <= metadata)
+                elif s["status"] == "model_only_review_prepared":
+                    self.assertTrue(ids <= model)
                 else:
                     self.assertEqual(s["status"], "pending_content_review")
-                    self.assertFalse(ids & (linked | metadata))
+                    self.assertFalse(ids & disposed)
 
     def test_human_action_wrong_target_rejected(self):
         aid = "ART-000636"

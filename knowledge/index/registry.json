@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "6518e0c942d1676d2b481a09fafa82ce504175de",
+      "publication_blob_sha": "2a9d42b7e65bae878fd0950868f6952d33499874",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "c31d4fcb0ef9a66784554df1517af1e0ed91da6c",
+      "publication_blob_sha": "c8341a470c3797b2acd044c656494a9e3502aca5",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "48d3223dc149eb01c41650da596903b8215a2796",
+      "publication_blob_sha": "c5c295148e5d2b1e0a3075ed7616cabc05b47731",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6903,24 +6903,24 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "ffcd1078e59b55da6f9d02a060d82a77d3759869",
+      "publication_blob_sha": "23a9c022fb28672a9ff7f655116ac41f9e139d4d",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/HANDOVER.md",
-        "blob_sha": "ffcd1078e59b55da6f9d02a060d82a77d3759869",
-        "byte_size": 8260
+        "blob_sha": "23a9c022fb28672a9ff7f655116ac41f9e139d4d",
+        "byte_size": 8335
       }
     },
     {
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "487808e3956e8dad24300a7550602aa60701332a",
+      "publication_blob_sha": "e8a99a1f2e882c94491b2505e98773a0b72aa78e",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/PUBLICATION.md",
-        "blob_sha": "487808e3956e8dad24300a7550602aa60701332a",
-        "byte_size": 3949
+        "blob_sha": "e8a99a1f2e882c94491b2505e98773a0b72aa78e",
+        "byte_size": 4024
       }
     },
     {
@@ -6951,24 +6951,24 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "e239a3f811bfe37459b9c607eb6d8a93e551a05a",
+      "publication_blob_sha": "a4480846fcc6ef9a4242ca3617707bdb5ef311ff",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/README.md",
-        "blob_sha": "e239a3f811bfe37459b9c607eb6d8a93e551a05a",
-        "byte_size": 8640
+        "blob_sha": "a4480846fcc6ef9a4242ca3617707bdb5ef311ff",
+        "byte_size": 8862
       }
     },
     {
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "019161cc6e60c16cd8ade6cf257a0faf2ff7d5a0",
+      "publication_blob_sha": "c09a3b6fca6684a829e9bed2b8ceecd744a6be1d",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
-        "blob_sha": "019161cc6e60c16cd8ade6cf257a0faf2ff7d5a0",
-        "byte_size": 66561
+        "blob_sha": "c09a3b6fca6684a829e9bed2b8ceecd744a6be1d",
+        "byte_size": 68384
       }
     },
     {
@@ -7458,12 +7458,12 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "4f4918e45e0b9a4bc432372686dfba5a7b76e1b0",
+      "publication_blob_sha": "f05b4d351fb69b540e8c4aaea0c2c0097243fd16",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",
-        "blob_sha": "4f4918e45e0b9a4bc432372686dfba5a7b76e1b0",
-        "byte_size": 11831
+        "blob_sha": "f05b4d351fb69b540e8c4aaea0c2c0097243fd16",
+        "byte_size": 12016
       }
     },
     {
@@ -7542,12 +7542,12 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "8d04c98c136d695465166934b0a4c9e29e3996f3",
+      "publication_blob_sha": "4c247e3185b7e2fcf85488e710db19537a156b9f",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
-        "blob_sha": "8d04c98c136d695465166934b0a4c9e29e3996f3",
-        "byte_size": 35553
+        "blob_sha": "4c247e3185b7e2fcf85488e710db19537a156b9f",
+        "byte_size": 37899
       }
     },
     {
@@ -8214,36 +8214,72 @@
       "id": "ART-000678",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-667-001/manifest.json",
-      "publication_blob_sha": "519d579b433026c89d758538ecbc82f7f95d0e74",
+      "publication_blob_sha": "e753071c2437e51a5ad8819a1b3daab32b19c70f",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-667-001/manifest.json",
-        "blob_sha": "519d579b433026c89d758538ecbc82f7f95d0e74",
-        "byte_size": 6969
+        "blob_sha": "e753071c2437e51a5ad8819a1b3daab32b19c70f",
+        "byte_size": 8125
       }
     },
     {
       "id": "ART-000679",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-667-001/README.md",
-      "publication_blob_sha": "a9b61113aa1142f10efa62b2b33b255ae65f4868",
+      "publication_blob_sha": "cc3635861a3bea60c4158e55c281e08c26033709",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-667-001/README.md",
-        "blob_sha": "a9b61113aa1142f10efa62b2b33b255ae65f4868",
-        "byte_size": 2047
+        "blob_sha": "cc3635861a3bea60c4158e55c281e08c26033709",
+        "byte_size": 3125
       }
     },
     {
       "id": "ART-000680",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-667-001/scope.json",
-      "publication_blob_sha": "1b622b7ae65a74fba14f37ae6fe4aaa8d439def7",
+      "publication_blob_sha": "2be270ff1370caeb3afeb01f50098d823f51f7da",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-667-001/scope.json",
-        "blob_sha": "1b622b7ae65a74fba14f37ae6fe4aaa8d439def7",
-        "byte_size": 21971
+        "blob_sha": "2be270ff1370caeb3afeb01f50098d823f51f7da",
+        "byte_size": 22025
+      }
+    },
+    {
+      "id": "ART-000681",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/context/source-routes.json",
+      "publication_blob_sha": "a1357b8abb1af1b1e5a4c639085faa871aa50c9a",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/context/source-routes.json",
+        "blob_sha": "a1357b8abb1af1b1e5a4c639085faa871aa50c9a",
+        "byte_size": 11172
+      }
+    },
+    {
+      "id": "ART-000682",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/model-constraints/model-review.json",
+      "publication_blob_sha": "b3745fe29bde1540a697bf5f9b7cd35b018fd967",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/model-constraints/model-review.json",
+        "blob_sha": "b3745fe29bde1540a697bf5f9b7cd35b018fd967",
+        "byte_size": 122651
+      }
+    },
+    {
+      "id": "ART-000683",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/reporting-rules/model-review.json",
+      "publication_blob_sha": "98963fbdb2925cf99b77ea237858541aafefd39a",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/reporting-rules/model-review.json",
+        "blob_sha": "98963fbdb2925cf99b77ea237858541aafefd39a",
+        "byte_size": 2353
       }
     }
   ],
@@ -11149,7 +11185,7 @@
     },
     {
       "id": "COL-000018",
-      "label": "Begrippen, sectortermen en historische registerinformatie",
+      "label": "Begrippen, bronregisters en historische modelbeschrijvingen",
       "status": "candidate_not_released",
       "artifact_ids": [
         "ART-000671",
@@ -11161,13 +11197,17 @@
         "ART-000677",
         "ART-000678",
         "ART-000679",
-        "ART-000680"
+        "ART-000680",
+        "ART-000681",
+        "ART-000682",
+        "ART-000683"
       ],
       "original_counts": {
         "records": 91,
         "relations": 85,
-        "source_routes": 94,
-        "source_reviews": 76
+        "source_routes": 105,
+        "source_reviews": 76,
+        "source_model_reviews": 117
       }
     }
   ],
@@ -11222,7 +11262,8 @@
       "ART-000666",
       "ART-000667",
       "ART-000672",
-      "ART-000673"
+      "ART-000673",
+      "ART-000681"
     ],
     "cross_batch_relation_artifact_id": "ART-000649",
     "source_review_artifact_ids": [
@@ -11230,7 +11271,9 @@
       "ART-000674",
       "ART-000675",
       "ART-000676",
-      "ART-000677"
+      "ART-000677",
+      "ART-000682",
+      "ART-000683"
     ]
   }
 }

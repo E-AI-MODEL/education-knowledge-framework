@@ -12,7 +12,7 @@ Dit document beschrijft wat een ontvangende organisatie in handen krijgt, welke 
 | Bronregistratie en vindbaarheid | [Index](../knowledge/index/README.md), bestandidentiteiten, bronversies, herkomst, vindplaatsen en afgeleide catalogus | Alle 573 oorspronkelijke bestandidentiteiten lokaal beschikbaar |
 | Gegevensgebruik en onderhoud | [Handleiding](USE.md), [gegevensmodel](DATA-MODEL.md), [kennisopbouw](../knowledge/research/PRODUCTION-METHOD.md), [vulplan](../knowledge/PLAN-VAN-AANPAK.md) | Aanwezig |
 | Controles en publicatie | [Technische hulpmiddelen](../knowledge/engineering/README.md), [validatieafspraken](../knowledge/framework/VALIDATION.md), [publicatiegegevens](PUBLICATION.md) | Structurele controles en alle vier oorspronkelijke aanvullende testbestanden aanwezig; actuele tests in de CI |
-| Oorspronkelijke kenniscollecties | [Bronbestanden, bronnotities, licenties en oude indexen](../knowledge/sources/README.md) | Alle 64 oorspronkelijke bestanden lokaal aanwezig; 1.695 vindplaatsen, waarvan 1.085 gekoppeld aan kennisrecords en 113 afzonderlijk geregistreerd als bronmetadata |
+| Oorspronkelijke kenniscollecties | [Bronbestanden, bronnotities, licenties en oude indexen](../knowledge/sources/README.md) | Alle 64 oorspronkelijke bestanden lokaal aanwezig; 1.695 vindplaatsen, waarvan 1.096 gekoppeld aan kennisrecords, 113 afzonderlijk geregistreerd als bronmetadata, 117 gearchiveerd als historische modelvermeldingen en 369 nog in uitwerking |
 | Technisch onderzoek | [Specificaties, onderzoeksverslagen, benchmarkprotocollen, onderzoeksatlas en gebruikscasus](../technical-research/README.md) | Alle 50 geregistreerde oorspronkelijke onderzoeksbestanden lokaal aanwezig |
 
 ## Oorspronkelijke bestanden

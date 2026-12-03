@@ -14,6 +14,27 @@ ROOT = Path(__file__).resolve().parents[2]
 INDEX = ROOT / "knowledge/index"
 
 
+# Source-specific readings of historical context rules. These target only the
+# comparable teaching activity. Implementation settings remain in the source.
+CONTEXT_VARIANT_TARGETS = {
+    "/srl_model/states/0": "MS-000041",
+    "/srl_model/states/1": "MS-000045",
+    "/srl_model/states/2": "MS-000053",
+    "/srl_model/states/3": "MS-000051",
+    "/interaction_protocol/logic_gates/0": "MS-000029",
+    "/interaction_protocol/logic_gates/1": "WF-000099",
+    "/interaction_protocol/logic_gates/2": "MS-000054",
+    "/interaction_protocol/logic_gates/3": "WF-000070",
+    "/interaction_protocol/logic_gates/4": "SK-000099",
+    "/interaction_protocol/logic_gates/5": "HOB-000083",
+    "/interaction_protocol/logic_gates/6": "MP-000002",
+}
+MODEL_REVIEW_SELECTORS = {
+    "SRC-000053": r"/(?:hard_constraints|soft_constraints|synergies|legacy_relation_model_reference/edges|declared_relation_catalog)/[0-9]+",
+    "SRC-000055": r"/delivery_guardrails/rules/[0-9]+",
+}
+
+
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -450,6 +471,10 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                     and target_type == "F14.P02.C02")
                                    or (source_kind == "rubric_band" and kind == "historical_band_observation_route"
                                        and target_type == "F09.P04.C03")))
+            elif sid == "SRC-000054":
+                compatible = (route.get("source_entry") == pointer(raw_source, loc["selector"])
+                              and kind == "historical_didactic_variant_route"
+                              and CONTEXT_VARIANT_TARGETS.get(loc["selector"]) == rid)
             elif sid == "SRC-000059":
                 entry = pointer(raw_source, loc["selector"])
                 selector = loc["selector"]
@@ -677,7 +702,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and ("SRC-000001", parent["selector"]) in refs,
                         f"Historical registry does not match versioned rubric: {lid}")
             elif kind == "historical_didactic_variant_route":
-                require(sid == "SRC-000059" and all(ref_sid != sid for ref_sid, _ in refs),
+                require(sid in {"SRC-000054", "SRC-000059"} and all(ref_sid != sid for ref_sid, _ in refs),
                         f"Historical variant must point to separate existing knowledge: {lid}")
             else:
                 raise ValueError(f"Unknown source-route disposition: {lid}")
@@ -689,11 +714,11 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
 
 
 def build_source_reviews(reg, arts, sources, locators, routes, read_artifact, read_text_artifact=None):
-    """Retain exact historical metadata without fabricating a knowledge target."""
+    """Index historical metadata and model statements without assigning a knowledge target."""
     declared = reg["inputs"].get("source_review_artifact_ids", [])
     actual = {aid for aid, artifact in arts.items()
               if (artifact["publication_path"] or "").startswith("knowledge/candidates/")
-              and artifact["publication_path"].endswith("/metadata-review.json")}
+              and artifact["publication_path"].endswith(("/metadata-review.json", "/model-review.json"))}
     require(len(declared) == len(set(declared)) and set(declared) == actual,
             "Undeclared or missing source-review input")
     used = {r["locator_id"] for r in routes}
@@ -702,7 +727,11 @@ def build_source_reviews(reg, arts, sources, locators, routes, read_artifact, re
         doc = read_artifact(aid)
         sid = doc["source_id"]
         yaml_sources = {"SRC-000076", "SRC-000077", "SRC-000078"}
-        require(doc["schema_version"] == "1.0" and sid in (yaml_sources | {"SRC-000058", "SRC-000051"}),
+        model_pattern = MODEL_REVIEW_SELECTORS.get(sid)
+        require(doc["schema_version"] == "1.0"
+                and (model_pattern is not None or sid in (yaml_sources | {"SRC-000058", "SRC-000051"}))
+                and arts[aid]["publication_path"].endswith(
+                    "/model-review.json" if model_pattern else "/metadata-review.json"),
                 "Unsupported historical metadata review")
         source = sources[sid]
         snap = source["snapshot_artifact_id"]
@@ -724,6 +753,9 @@ def build_source_reviews(reg, arts, sources, locators, routes, read_artifact, re
             if sid in yaml_sources:
                 entry = historical_yaml_record(original, selector)
                 supported_selector = (loc["taxonomy_parent_ids"] == (["F14.P04"] if sid == "SRC-000078" else ["F14.P05"]))
+            elif model_pattern:
+                supported_selector = re.fullmatch(model_pattern, selector) is not None
+                entry = pointer(original, selector)
             else:
                 pattern = (r"/legacy_to_gamma_rubrics/[0-9]+" if sid == "SRC-000051"
                            else r"/(source_manifest|modules|runtime_exports|review_artifacts)/[0-9]+")
@@ -733,10 +765,10 @@ def build_source_reviews(reg, arts, sources, locators, routes, read_artifact, re
                     and supported_selector
                     and row["source_blob_sha"] == doc["source_blob_sha"]
                     and row["source_entry"] == entry
-                    and row["disposition"] == "historical_metadata_only"
+                    and row["disposition"] == ("historical_model_only" if model_pattern else "historical_metadata_only")
                     and "target_record_id" not in row and row["production_admitted"] is False
                     and isinstance(row["basis"], str) and row["basis"].strip(),
-                    f"Invalid historical metadata review: {lid}")
+                    f"Invalid historical {'model' if model_pattern else 'metadata'} review: {lid}")
             used.add(lid)
             output.append(dict(locator_id=lid, disposition=row["disposition"], artifact_id=aid,
                                pointer=f"/reviews/{n}"))

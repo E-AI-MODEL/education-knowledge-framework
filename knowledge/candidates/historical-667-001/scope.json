@@ -6,9 +6,9 @@
   "baseline_linked_locator_count": 991,
   "baseline_metadata_only_locator_count": 37,
   "planned_locator_count": 667,
-  "completed_locator_count": 170,
-  "pending_locator_count": 497,
-  "linked_locator_count": 94,
+  "completed_locator_count": 298,
+  "pending_locator_count": 369,
+  "linked_locator_count": 105,
   "metadata_only_locator_count": 76,
   "source_groups": [
     {
@@ -753,7 +753,7 @@
             "LOC-001059",
             "LOC-001060"
           ],
-          "status": "pending_content_review"
+          "status": "model_only_review_prepared"
         }
       ]
     },
@@ -777,7 +777,7 @@
             "LOC-001070",
             "LOC-001071"
           ],
-          "status": "pending_content_review"
+          "status": "existing_variant_routes_prepared"
         }
       ]
     },
@@ -792,7 +792,7 @@
             "LOC-001072",
             "LOC-001073"
           ],
-          "status": "pending_content_review"
+          "status": "model_only_review_prepared"
         }
       ]
     }
@@ -801,5 +801,6 @@
     "Alle 667 op de beginversie nog niet afgehandelde LOC-identiteiten zijn opgenomen. Iedere vindplaats behoudt eigen bronidentiteit en betekenis; ook meerdere vindplaatsen met dezelfde pointer maar een andere bronrol blijven apart.",
     "Geen score, historische conformiteitsregel of technische metadata wordt automatisch actuele onderwijskennis. Brongebonden relaties, definities en herstelvoorstellen worden inhoudelijk beoordeeld; historische administratie blijft exact beschikbaar.",
     "Onafhankelijke inhoudsbeoordeling en externe hergebruikvrijgave staan open."
-  ]
+  ],
+  "model_only_locator_count": 117
 }
