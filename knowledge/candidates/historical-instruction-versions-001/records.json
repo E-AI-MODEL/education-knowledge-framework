@@ -1,0 +1,912 @@
+{
+  "batch_id": "historical-instruction-versions-001",
+  "status": "candidate",
+  "scope": "Afzonderlijke uitwerkingen van historische Hub- en Learn-instructies en herstelvoorstellen die verschillen van bestaande records in uitvoerder, handeling, bewijsverwachting of afbakening.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "hub-16",
+      "repository": "E-AI-MODEL/eaihub",
+      "path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "version": "16.2.0-governed",
+      "description": "Hub 16.2, vastgelegde bronversie met de oorspronkelijke rubrics en bandobjecten.",
+      "rights": "Brongebonden rechten; externe hergebruikvrijgave niet vastgesteld."
+    },
+    {
+      "id": "learn-12-3",
+      "repository": "E-AI-MODEL/eailearn3",
+      "path": "src/data/EAI_Rubrics_12_3_0_master_full.json",
+      "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
+      "version": "12.3.0",
+      "description": "Learn 12.3, vastgelegde bronversie met de oorspronkelijke rubrics en bandobjecten.",
+      "rights": "Brongebonden rechten; externe hergebruikvrijgave niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "HIV-000001",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Met een aangereikt beeld een abstract begrip uitleggen",
+      "definition_or_ref": "Met een aangereikt beeld een abstract begrip uitleggen.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/command_library/commands/~1beeld"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1beeld"
+          },
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/2/bands/3"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/1/bands/3"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000110. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Met een aangereikt beeld een abstract begrip uitleggen.",
+        "participants": "Een begeleider of AI levert de metafoor; de leerling interpreteert het beeld en toetst de relatie met het vakbegrip.",
+        "process_position": "Bij eerste uitleg of begripsverheldering.",
+        "materials": "Abstract begrip, vakinhoudelijk juist referentiemateriaal en een uitgewerkte metafoor.",
+        "execution": [
+          "Laat de begeleider of AI een kort beeld met de bedoelde overeenkomst aanbieden.",
+          "Vraag de leerling welk onderdeel van het beeld overeenkomt met het begrip.",
+          "Laat de leerling een grens van het beeld noemen of het begrip op een nieuw voorbeeld toepassen."
+        ],
+        "observable_response": "Een door de leerling uitgelegde relatie tussen beeld en begrip, met een controleerbaar voorbeeld.",
+        "teacher_decision": "Controleer of de metafoor de vakinhoud juist weergeeft; vervang een misleidend beeld.",
+        "limitations": "De bron beschrijft aangereikte uitleg, niet een door de leerling ontworpen analogie. Een bevestigend antwoord op de vraag of het beeld helpt is geen bewijs van begrip.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling legt de bedoelde relatie in eigen woorden juist uit."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat het vakbegrip zonder het aangeboden beeld toepassen."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000002",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Door AI opgestelde formatieve vragen beantwoorden",
+      "definition_or_ref": "Door AI opgestelde formatieve vragen beantwoorden.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1quizgen"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/1/bands/4"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000111. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Door AI opgestelde formatieve vragen beantwoorden.",
+        "participants": "AI maakt drie vragen; de leerling beantwoordt de vragen en kan feedback verwerken. De docent controleert de inhoud.",
+        "process_position": "Na behandeling van stof, voor een gerichte oefen- of begripscontrole.",
+        "materials": "Behandelde stof, leerdoel, drie AI-gegenereerde vragen (meerkeuze, open en stelling) en gecontroleerde antwoordbasis.",
+        "execution": [
+          "Laat AI de drie vragen bij de behandelde stof opstellen.",
+          "Controleer vooraf of de vragen en antwoordbasis inhoudelijk kloppen.",
+          "Laat de leerling zonder antwoordhulp de vragen beantwoorden.",
+          "Bespreek de antwoorden en laat de leerling waar passend een fout herstellen."
+        ],
+        "observable_response": "Eigen antwoorden op aangeboden vragen, onderscheiden van de door AI gemaakte vragen en feedback.",
+        "teacher_decision": "Onderzoek onjuiste vragen of antwoorden; kies een nieuwe controle wanneer de vragen het doel niet dekken.",
+        "limitations": "Vragen ontwerpen en vragen beantwoorden zijn verschillende handelingen. Een door AI gemaakte quiz of een geslaagde ondersteunde respons bewijst geen zelfstandig vragenontwerp of duurzame beheersing.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling levert inhoudelijk beoordeelbare eigen antwoorden op gecontroleerde vragen."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat een passende nieuwe vraag zonder AI beantwoorden."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000003",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Drie formatieve vragen opstellen met expliciete taakverdeling",
+      "definition_or_ref": "Drie formatieve vragen opstellen met expliciete taakverdeling.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/command_library/commands/~1quizgen"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000111. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Drie formatieve vragen opstellen met expliciete taakverdeling.",
+        "participants": "De Hub-instructie noemt drie vragen, maar legt de uitvoerder niet vast. De docent of leerling spreekt vooraf af wie de vragen ontwerpt en wie ze beantwoordt.",
+        "process_position": "Na behandeling van de stof, bij het maken van formatief oefenmateriaal.",
+        "materials": "Leerdoel, behandelde stof, drie vraagtypen en een afgesproken taakverdeling.",
+        "execution": [
+          "Benoem vooraf of vragenontwerp of antwoorden geven de te oefenen handeling is.",
+          "Leg vast wie de drie vragen opstelt.",
+          "Controleer de doelrelatie en antwoordbasis van de gemaakte vragen.",
+          "Registreer de daadwerkelijke uitvoerder en laat de beoogde handeling door de leerling uitvoeren."
+        ],
+        "observable_response": "Drie vragen met een bekende auteur en doelrelatie; alleen daadwerkelijk waargenomen leerlingwerk telt als bewijs voor de betreffende handeling.",
+        "teacher_decision": "Verhelder de taakverdeling voordat vragen of antwoorden voor een leerbeoordeling worden gebruikt.",
+        "limitations": "De oorspronkelijke tekst legt geen uitvoerder vast. Dit kandidaatvoorstel maakt de ontbrekende afspraak expliciet en stelt Hub niet gelijk aan AI-ontwerp in Learn of leerlingontwerp in versie 17.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De auteur en het beoogde gebruik van de vragen zijn navolgbaar vastgelegd."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat de leerling een nieuwe vraag ontwerpen of beantwoorden, passend bij het leerdoel."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000004",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Uit drie aangereikte uitlegniveaus kiezen en oefenen",
+      "definition_or_ref": "Uit drie aangereikte uitlegniveaus kiezen en oefenen.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1diff"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/2/bands/4"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000116. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Uit drie aangereikte uitlegniveaus kiezen en oefenen.",
+        "participants": "AI levert uitlegvarianten en voorbeelden; de leerling kiest een niveau en voert de oefenvraag uit.",
+        "process_position": "Bij een begrip waarvoor verschillende uitlegdichtheden bruikbaar zijn.",
+        "materials": "Drie gecontroleerde uitlegvarianten (basis, gemiddeld, verdiepend), voorbeelden en een oefenvraag.",
+        "execution": [
+          "Bied de drie uitlegvarianten aan met herkenbare verschillen.",
+          "Laat de leerling een passende variant kiezen.",
+          "Laat de leerling de bijbehorende oefenvraag zelf uitvoeren.",
+          "Bespreek de uitvoering en pas de uitleg zo nodig aan."
+        ],
+        "observable_response": "Een niveaukeuze en eigen oefenantwoord, naast de door AI geleverde uitleg.",
+        "teacher_decision": "Controleer de juistheid van elk niveau en baseer een volgende stap op de uitvoering, niet op het gekozen label.",
+        "limitations": "Een uitlegvariant genereren verschilt van een leerling die zelf een passende taakvariant kiest. De niveaukeuze is geen bewijs van vaardigheid of van juiste taakdichtheid.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling voert een doelrelevante vraag uit en kan de keuze waar nodig toelichten."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat een vergelijkbare vraag met minder hulp uitvoeren."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000005",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een taalmodel zijn functie en beperking laten toelichten",
+      "definition_or_ref": "Een taalmodel zijn functie en beperking laten toelichten.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/command_library/commands/~1tool_aware"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1tool_aware"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/4/bands/0"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000118. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Een taalmodel zijn functie en beperking laten toelichten.",
+        "participants": "AI geeft een zelfbeschrijving; de leerling of docent controleert of die voor de gebruikte toepassing klopt.",
+        "process_position": "Voor of tijdens gebruik van taalmodeluitvoer met controleerbare claims.",
+        "materials": "Een concrete AI-toepassing, haar antwoord en betrouwbare informatie over functie en beperkingen.",
+        "execution": [
+          "Laat de toepassing in gewone taal beschrijven welke soort output zij levert.",
+          "Onderscheid een algemene zelfbeschrijving van gecontroleerde productinformatie.",
+          "Benoem een concrete bewering waarvoor externe controle nodig is.",
+          "Voer die controle uit wanneer het leerdoel of de gevolgen van een fout dat vragen."
+        ],
+        "observable_response": "Een gecontroleerde beschrijving van de toolrol en een onderscheiden controlebehoefte.",
+        "teacher_decision": "Verhelder feitelijke onjuistheden in de zelfbeschrijving; laat relevante claims onafhankelijk onderzoeken.",
+        "limitations": "De bron laat AI spreken; een algemene disclaimer of zelfbeschrijving is geen bewezen AI-geletterdheid. Hub noemt externe controle, Learn formuleert vooral de aard van het taalmodel.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De beschrijving klopt voor de betreffende toepassing en een eventuele controle is navolgbaar."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat de leerling bij een nieuw antwoord zonder vooraf aangereikte disclaimer de controlebehoefte aangeven."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000006",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een externe bron zoeken die een AI-bewering ondersteunt",
+      "definition_or_ref": "Een externe bron zoeken die een AI-bewering ondersteunt.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1verify"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/4/bands/1"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met INS-000003. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Een externe bron zoeken die een AI-bewering ondersteunt.",
+        "participants": "AI vraagt om een bevestigende externe bron; de leerling zoekt en beoordeelt het gevonden materiaal.",
+        "process_position": "Bij een concrete controleerbare AI-bewering.",
+        "materials": "AI-bewering, toegang tot relevante onafhankelijke bronnen en criteria voor brongeschiktheid.",
+        "execution": [
+          "Formuleer de bewering die wordt onderzocht.",
+          "Zoek een externe bron die de bewering lijkt te ondersteunen.",
+          "Lees de relevante passage en bepaal wat zij daadwerkelijk ondersteunt.",
+          "Noteer ook beperkingen en zoek waar nodig naar strijdig bewijs."
+        ],
+        "observable_response": "Een bronvindplaats en een onderbouwde beschrijving van de mate van ondersteuning.",
+        "teacher_decision": "Vraag een bredere controle wanneer het zoeken uitsluitend op bevestiging is gericht of de bron onvoldoende relevant blijkt.",
+        "limitations": "De historische instructie zoekt expliciet bevestiging. Dat is niet hetzelfde als een toets die de bewering ook kan ontkrachten; de aanvullende tegencontrole is een auteursvoorwaarde, geen bronclaim.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling onderscheidt bronondersteuning van bewezen juistheid."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat een tweede bron of een passende tegencontrole onderzoeken."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000007",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een AI-antwoord naast een studieboek of website leggen",
+      "definition_or_ref": "Een AI-antwoord naast een studieboek of website leggen.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1triangulatie"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/5/bands/3"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met INS-000004. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Een AI-antwoord naast een studieboek of website leggen.",
+        "participants": "De leerling vergelijkt een AI-antwoord met een studieboek of betrouwbare website.",
+        "process_position": "Bij een inhoudelijk afgebakende vergelijking van verklaringen.",
+        "materials": "AI-antwoord, relevante studieboekpassage of website en vakinhoudelijke criteria.",
+        "execution": [
+          "Kies de specifieke bewering of uitleg.",
+          "Lees de relevante passage in het studieboek of op de website.",
+          "Benoem overeenkomsten en verschillen.",
+          "Onderzoek welke verschillen betekenisvol zijn en of verdere controle nodig is."
+        ],
+        "observable_response": "Een herleidbare vergelijking van beide uitwerkingen met concrete verschillen.",
+        "teacher_decision": "Onderzoek verschillen aan de hand van geschikte informatie; beoordeel onafhankelijkheid afzonderlijk.",
+        "limitations": "Vergelijking met één studieboek of website is niet automatisch onafhankelijke triangulatie of bewijs van juistheid.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling benoemt concrete verschillen met vindplaatsen en een begrensd oordeel."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Zoek zo nodig een onafhankelijke bron of een andere controlemethode."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000008",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "De navolgbaarheid van een door AI gegeven uitleg bespreken",
+      "definition_or_ref": "De navolgbaarheid van een door AI gegeven uitleg bespreken.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1chain"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/4/bands/3"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met INS-000006. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "De navolgbaarheid van een door AI gegeven uitleg bespreken.",
+        "participants": "AI geeft een beschrijving van hoe een antwoord tot stand zou zijn gekomen; de leerling beoordeelt de aangeboden uitleg.",
+        "process_position": "Bij een AI-antwoord waarvan de onderbouwing of de overgang tussen stappen onduidelijk is.",
+        "materials": "AI-antwoord, aangeboden toelichting en waar beschikbaar gebruikte informatie of zichtbare tussenresultaten.",
+        "execution": [
+          "Vraag een begrijpelijke onderbouwing van de gegeven uitkomst.",
+          "Laat de leerling een inhoudelijke stap in die toelichting beoordelen.",
+          "Controleer een relevante stap aan de hand van zichtbare gegevens of een eigen berekening.",
+          "Benoem welke onderdelen alleen een aangeboden uitleg zijn en welke controleerbaar blijken."
+        ],
+        "observable_response": "Een inhoudelijke beoordeling van de aangeboden uitleg met een gecontroleerde stap of gemarkeerde onzekerheid.",
+        "teacher_decision": "Vraag ontbrekende onderbouwing op of toets de uitkomst rechtstreeks.",
+        "limitations": "De Learn-tekst spreekt over een denkproces. Een modelverklaring achteraf is geen rechtstreeks bewijs van de werkelijke interne modelberekening of feitelijke gevolgde route.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De leerling maakt onderscheid tussen navolgbaarheid, controle en onbewezen herkomst."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat de leerling de uitkomst via een eigen controleerbare route beoordelen."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000009",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "De betekenis van een inzicht voor de groep bespreken",
+      "definition_or_ref": "De betekenis van een inzicht voor de groep bespreken.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/command_library/commands/~1collectief"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/command_library/commands/~1collectief"
+          },
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/6/bands/5"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000105. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "De betekenis van een inzicht voor de groep bespreken.",
+        "participants": "De leerling of groep formuleert voor wie en waarom een inzicht relevant is; de begeleider vraagt door.",
+        "process_position": "Bij terugblik op een taak met mogelijke betekenis voor anderen.",
+        "materials": "Een verkregen inzicht, de gezamenlijke taak en informatie over betrokken groepsleden.",
+        "execution": [
+          "Benoem het verkregen inzicht.",
+          "Vraag wie in de groep dit kan gebruiken en waarvoor.",
+          "Laat een concreet voorbeeld van die betekenis geven.",
+          "Bespreek welke informatie nog nodig is voordat de groep het inzicht toepast."
+        ],
+        "observable_response": "Een benoemde groepsrelevantie met een concreet voorbeeld.",
+        "teacher_decision": "Vraag bij algemene antwoorden naar een specifieke ontvanger en situatie.",
+        "limitations": "Een uitspraak over groepsnut is geen collectieve synthese, gedeeld oordeel of bewijs dat alle groepsleden hetzelfde begrijpen.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De betekenis voor de groep wordt concreet en inhoudelijk onderbouwd."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat groepsleden afzonderlijk aangeven wat zij met het inzicht kunnen doen."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000010",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Uit drie verdiepende reflectievragen kiezen en er een beantwoorden",
+      "definition_or_ref": "Uit drie verdiepende reflectievragen kiezen en er een beantwoorden.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/3/bands/4"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met INS-000005. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Uit drie verdiepende reflectievragen kiezen en er een beantwoorden.",
+        "participants": "AI of begeleider levert drie verdiepende vragen; de leerling kiest en beantwoordt er één.",
+        "process_position": "Tijdens of na een taak waarin verdieping en reflectie passend zijn.",
+        "materials": "Afgeronde of lopende taak, drie relevante reflectievragen en informatie over de eerdere uitvoering.",
+        "execution": [
+          "Bied drie vragen aan die analyse, afweging of evaluatie van de taak vragen.",
+          "Laat de leerling een vraag kiezen.",
+          "Laat de leerling een eigen inhoudelijk antwoord met concrete aanwijzing uit de taak geven.",
+          "Bespreek of de respons voldoende inzicht biedt voor een vervolg."
+        ],
+        "observable_response": "Een gekozen vraag en een eigen onderbouwd antwoord.",
+        "teacher_decision": "Stel een gerichte vervolgvraag wanneer het antwoord alleen een voorkeur of zelfinschatting weergeeft.",
+        "limitations": "Learn V4 beschrijft het aanbieden en kiezen van reflectievragen, niet noodzakelijk het verklaren van één eigen strategie of het uitvoeren van revisie. Eén antwoord bewijst geen algemene hogere-ordevaardigheid.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "Het antwoord is relevant voor de gekozen vraag en steunt op een inhoudelijk aanknopingspunt."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat later een nieuwe reflectievraag zonder aangereikte keuze beantwoorden."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    },
+    {
+      "id": "HIV-000011",
+      "type_id": "F07.P03.C04",
+      "profile_id": "workform",
+      "profile_version": "0.3.0-candidate",
+      "label": "Een mogelijke misvatting vooraf noemen en laten verklaren",
+      "definition_or_ref": "Een mogelijke misvatting vooraf noemen en laten verklaren.",
+      "applicability": {
+        "scope": "general_didactic_knowledge",
+        "context": "Versiegebonden historische aanleiding, uitgewerkt als afzonderlijke kandidaatwerkvorm voor het VO. Voorwaardelijke toepassing; geen verplichte code, automatische rubricroutering of bewezen leereffect."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/5/bands/1"
+          }
+        ],
+        "derivation": "Bronhandeling en uitvoerder zijn vergeleken met WF-000028. De uitvoering, controle en grenzen zijn afzonderlijke auteursuitwerking; bronvoorstel, feitelijke uitvoering en bewijs van leren blijven onderscheiden."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Toevoeging van eigen inhoud geautoriseerd; definitieve hergebruiklicentie voor externe uitlevering nog niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "goal": "Een mogelijke misvatting vooraf noemen en laten verklaren.",
+        "participants": "AI of begeleider benoemt een plausibele misvatting; de leerling verklaart waarom zij wel of niet klopt.",
+        "process_position": "Bij voorbereiding of bespreking van een begrip met een bekende mogelijke fout.",
+        "materials": "Een vakinhoudelijk gecontroleerde misvatting, juiste uitleg en een relevante voorbeeldsituatie.",
+        "execution": [
+          "Noem de concrete mogelijke misvatting zonder haar aan de leerling toe te schrijven.",
+          "Vraag de leerling uit te leggen waarom de uitspraak niet klopt.",
+          "Laat een juiste verklaring of een passend tegenvoorbeeld formuleren.",
+          "Controleer de verklaring in een nieuwe situatie."
+        ],
+        "observable_response": "Een eigen verklaring of tegenvoorbeeld bij de benoemde misvatting.",
+        "teacher_decision": "Onderzoek onduidelijke of onjuiste verklaringen voordat een misvatting aan de leerling wordt toegeschreven.",
+        "limitations": "Learn E1 benoemt de fout vooraf; Learn TD5 vraagt de leerling een fout in een gegenereerd antwoord zelf te vinden. De eerste respons toont niet noodzakelijk zelfstandig foutdetectievermogen.",
+        "duration": {
+          "status": "not_applicable",
+          "reason": "Geen vaste duur in de historische bron; hangt af van de taak."
+        },
+        "success_criteria": {
+          "status": "value",
+          "value": [
+            "De verklaring is vakinhoudelijk juist en verbonden met de concrete fout."
+          ]
+        },
+        "followup": {
+          "status": "value",
+          "value": "Laat de leerling een nieuwe voorbeeldfout zonder voorafgaande aanwijzing onderzoeken."
+        },
+        "model_ref": {
+          "status": "not_applicable",
+          "reason": "De broncode is een historische vindroute, geen verplichte applicatie of actuele rubricregel."
+        }
+      }
+    }
+  ],
+  "relations": [],
+  "limitations": [
+    "Geen actuele rubricroutering of effectclaim. De historische tekst blijft via LOC vindbaar.",
+    "Bij Hub /quizgen is de uitvoerder niet expliciet vastgelegd. Learn en versie 17 onderscheiden AI-ontwerp en leerlingontwerp.",
+    "Aanvullende onderwijsstappen zijn auteursuitwerking en geen bewering over de historische uitvoering."
+  ]
+}

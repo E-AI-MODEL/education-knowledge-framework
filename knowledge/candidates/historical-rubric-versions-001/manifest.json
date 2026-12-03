@@ -1,15 +1,15 @@
 {
   "batch_id": "historical-rubric-versions-001",
   "scope_and_work_inventory": {
-    "scope": "Negentien versiegebonden indelingsbegrippen uit Hub 16.2 en Learn 12.3 met hun exacte categorieën en onderscheiden toepassingen. De 58 Hub-herstelvoorstellen en twintig meta-flags zijn exact gekoppeld aan bestaande kandidaatkennis.",
+    "scope": "Negentien versiegebonden indelingsbegrippen uit Hub 16.2 en Learn 12.3 met hun exacte categorieën, herstelvoorstellen, instructies en flags; alle vindplaatsen verbonden met passende kandidaatkennis.",
     "source_collections": [
       "SRC-000008",
       "SRC-000009"
     ],
-    "source_locator_count": 209,
+    "source_locator_count": 369,
     "expected_candidate_records": 19,
     "expected_relations": 9,
-    "scope_status": "complete_for_rubrics_bands_and_hub_exact_fixes_flags"
+    "scope_status": "complete_registered_source_scope"
   },
   "curriculum_source_versions": {
     "status": "not_applicable",
@@ -78,9 +78,13 @@
     "HRVR-000009"
   ],
   "reused_record_ids": [
+    "DK-000001",
     "DK-000002",
+    "DK-000003",
     "DK-000005",
+    "DK-000006",
     "DK-000007",
+    "DK-000009",
     "FIX-000001",
     "FIX-000002",
     "FIX-000003",
@@ -98,14 +102,22 @@
     "INS-000002",
     "INS-000003",
     "INS-000004",
+    "INS-000005",
     "INS-000006",
     "INS-000007",
     "INS-000008",
+    "INS-000009",
+    "INS-000010",
+    "INS-000011",
     "INS-000012",
     "INS-000013",
+    "INS-000014",
+    "INS-000015",
     "INS-000016",
+    "INS-000017",
     "INT-000001",
     "INT-000002",
+    "INT-000011",
     "SIG-000001",
     "SIG-000002",
     "SIG-000003",
@@ -128,6 +140,7 @@
     "WF-000011",
     "WF-000021",
     "WF-000027",
+    "WF-000028",
     "WF-000029",
     "WF-000034",
     "WF-000050",
@@ -135,26 +148,33 @@
     "WF-000062",
     "WF-000063",
     "WF-000066",
+    "WF-000072",
     "WF-000103",
+    "WF-000104",
+    "WF-000106",
     "WF-000107",
     "WF-000108",
     "WF-000109",
     "WF-000112",
     "WF-000113",
+    "WF-000114",
     "WF-000115",
+    "WF-000116",
     "WF-000117",
     "WF-000118",
     "WF-000119",
     "WF-000120",
     "WF-000121",
+    "WF-000122",
     "WF-000123",
-    "WF-000124"
+    "WF-000124",
+    "WF-000125"
   ],
   "failed_or_unfinished_record_ids": [],
   "quality_results": {
     "status": "author_prepared_ci_pending",
     "record_blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c",
-    "source_routes_count": 209,
+    "source_routes_count": 369,
     "semantic_review": "author_comparison_not_independently_reviewed",
     "release_admission": false
   },
@@ -162,7 +182,24 @@
     "candidate_records": 19,
     "relations": 9,
     "cross_batch_relations": 19,
-    "historical_locator_routes": 209,
+    "historical_locator_routes": 369,
     "admitted_records": 0
+  },
+  "linked_separate_candidate_batch": {
+    "artifact_id": "ART-000689",
+    "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1",
+    "record_ids": [
+      "HIV-000001",
+      "HIV-000002",
+      "HIV-000003",
+      "HIV-000004",
+      "HIV-000005",
+      "HIV-000006",
+      "HIV-000007",
+      "HIV-000008",
+      "HIV-000009",
+      "HIV-000010",
+      "HIV-000011"
+    ]
   }
 }

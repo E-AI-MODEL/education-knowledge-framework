@@ -388,10 +388,7 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                     f"Stale route target batch: {bid}")
         rows = unique(doc["routes"], "locator_id", "source routes")
         versioned_rubrics = sid in VERSIONED_RUBRIC_SOURCES
-        expected = {lid for lid, row in locators.items() if row["source_id"] == sid
-                    and (not versioned_rubrics or row.get("source_kind") in
-                         ({"rubric", "rubric_band", "fix", "flag"} if sid == "SRC-000008"
-                          else {"rubric", "rubric_band"}))}
+        expected = {lid for lid, row in locators.items() if row["source_id"] == sid}
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
         micro_source = sid in MICROSTRUCTURE_SOURCES
@@ -476,6 +473,32 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                     and kind == "historical_exact_fix_route" and prior["source_id"] == "SRC-000004")
                                    or (source_kind == "flag" and loc["taxonomy_parent_ids"] == ["F09.P05"]
                                        and kind == "historical_exact_flag_route" and prior["source_id"] == "SRC-000003")))
+            elif versioned_rubrics and source_kind == "command":
+                # Code equality is not meaning equality across releases.
+                key = loc["selector"].rsplit("/", 1)[-1]
+                separate = {
+                    "SRC-000008": {"~1beeld": "HIV-000001", "~1quizgen": "HIV-000003",
+                                   "~1tool_aware": "HIV-000005", "~1collectief": "HIV-000009"},
+                    "SRC-000009": {"~1beeld": "HIV-000001", "~1quizgen": "HIV-000002",
+                                   "~1diff": "HIV-000004", "~1tool_aware": "HIV-000005",
+                                   "~1verify": "HIV-000006", "~1triangulatie": "HIV-000007",
+                                   "~1chain": "HIV-000008", "~1collectief": "HIV-000009"},
+                }[sid].get(key)
+                alternate = {"~1falsificatie": "~1twist", "~1mens_vs_ai": "~1auteurschap"} if sid == "SRC-000009" else {}
+                prior = registered_routes.get(route.get("prior_locator_id"))
+                entry = pointer(raw_source, loc["selector"])
+                compatible = (loc["taxonomy_parent_ids"] == ["F10.P04"]
+                              and isinstance(entry, str) and route.get("source_entry") == entry
+                              and ((separate is not None and kind == "new_candidate_derivation"
+                                    and rid == separate and target_type == "F07.P03.C04")
+                                   or (separate is None and kind == "historical_versioned_command_route"
+                                       and prior is not None and prior["source_id"] == "SRC-000002"
+                                       and prior["selector"] == "/command_library/command_profiles/" + alternate.get(key, key)
+                                       and prior["target_record_id"] == rid)))
+            elif sid == "SRC-000009" and source_kind == "fix":
+                compatible = (loc["taxonomy_parent_ids"] == ["F10.P03"]
+                              and kind == "historical_versioned_fix_route"
+                              and (target_type == "F07.P03.C04" or target_type.startswith("F10.")))
             elif versioned_rubrics:
                 expected_route = ("new_candidate_derivation" if source_kind == "rubric"
                                   else "historical_band_definition_route")
@@ -695,12 +718,39 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                             and instruction is not None and instruction["source_id"] == sid
                             and instruction["source_kind"] == "command"
                             and instruction["selector"] == "/command_library/commands/~1" + fields["command"][1:]
-                            and isinstance(pointer(raw_source, instruction["selector"]), str),
+                            and isinstance(pointer(raw_source, instruction["selector"]), str)
+                            and instruction["id"] in rows
+                            and rows[instruction["id"]]["source_entry"] == pointer(raw_source, instruction["selector"]),
                             f"Historical exact fix does not match source and versioned links: {lid}")
                 else:
                     require(prior["selector"] == loc["selector"] and previous == original
                             and route.get("source_entry") == original,
                             f"Historical exact flag does not match source: {lid}")
+            elif kind == "historical_versioned_command_route":
+                require(versioned_rubrics and source_kind == "command"
+                        and all(ref_sid != sid for ref_sid, _ in refs),
+                        f"Historical command variant must reference separate existing knowledge: {lid}")
+            elif kind == "historical_versioned_fix_route":
+                band = registered_routes.get(route.get("rubric_band_locator_id"))
+                instruction = registered_routes.get(route.get("instruction_locator_id"))
+                fields = dict(fix_text=original["fix"], command=original["fix_ref"],
+                              didactic_principle=original["didactic_principle"])
+                # Some band fixes differ materially from their own linked command.
+                # Preserve the source link but register the actual content separately.
+                overrides = {"V4": "HIV-000010", "E1": "HIV-000011",
+                             "B1": "WF-000113", "B4": "FIX-000009"}
+                expected_target = overrides.get(original["band_id"],
+                                                instruction["target_record_id"] if instruction else None)
+                require(sid == "SRC-000009" and route.get("source_entry") == fields
+                        and band is not None and band["source_id"] == sid
+                        and band["selector"] == loc["selector"]
+                        and band["disposition"] == "historical_band_definition_route"
+                        and instruction is not None and instruction["source_id"] == sid
+                        and locators[instruction["locator_id"]]["source_kind"] == "command"
+                        and instruction["selector"] == "/command_library/commands/~1" + fields["command"][1:]
+                        and rid == expected_target
+                        and (original["band_id"] not in {"V4", "E1"} or (sid, loc["selector"]) in refs),
+                        f"Historical Learn fix does not match source, versioned links or content target: {lid}")
             elif kind == "historical_dictionary_scope_route":
                 parent = registered_routes.get(route.get("dictionary_locator_id"))
                 same_meaning = {"kernhandeling": "core_learning_action",

@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "batch_id": "historical-667-001",
-  "status": "draft_partial",
+  "status": "draft_author_prepared",
   "baseline_commit": "ea0e701c67a615dfa346a8cc00ef1b579a1b0da2",
   "baseline_linked_locator_count": 991,
   "baseline_metadata_only_locator_count": 37,
   "planned_locator_count": 667,
-  "completed_locator_count": 507,
-  "pending_locator_count": 160,
-  "linked_locator_count": 314,
+  "completed_locator_count": 667,
+  "pending_locator_count": 0,
+  "linked_locator_count": 474,
   "metadata_only_locator_count": 76,
   "source_groups": [
     {
@@ -452,7 +452,7 @@
             "LOC-000715",
             "LOC-000716"
           ],
-          "status": "rubric_fix_flag_routes_prepared"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000009",
@@ -625,7 +625,7 @@
             "LOC-000880",
             "LOC-000881"
           ],
-          "status": "rubric_routes_prepared"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -800,7 +800,8 @@
   "notes": [
     "Alle 667 op de beginversie nog niet afgehandelde LOC-identiteiten zijn opgenomen. Iedere vindplaats behoudt eigen bronidentiteit en betekenis; ook meerdere vindplaatsen met dezelfde pointer maar een andere bronrol blijven apart.",
     "Geen score, historische conformiteitsregel of technische metadata wordt automatisch actuele onderwijskennis. Brongebonden relaties, definities en herstelvoorstellen worden inhoudelijk beoordeeld; historische administratie blijft exact beschikbaar.",
-    "Onafhankelijke inhoudsbeoordeling en externe hergebruikvrijgave staan open."
+    "Onafhankelijke inhoudsbeoordeling en externe hergebruikvrijgave staan open.",
+    "Alle 667 vindplaatsen zijn als kandidaatroute, historische modelvermelding of administratieve bronmetadata geregistreerd. Geen formele toelating of onafhankelijke inhoudsbeoordeling."
   ],
   "model_only_locator_count": 117
 }

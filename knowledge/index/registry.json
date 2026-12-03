@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "a7604ccf93a8f562817cd6644e771d72137188ff",
+      "publication_blob_sha": "09e9069d62c44401c72399dc9cbeb2ee33a571f7",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -458,7 +458,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "2f167568701a6513301fc056674329f8c59bbe6f",
+      "publication_blob_sha": "609ccbbab340158f52bc1307440eb89bf8b26f3d",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -482,7 +482,7 @@
     {
       "id": "ART-000040",
       "publication_path": "knowledge/README.md",
-      "publication_blob_sha": "085917c46042716b108095b0cacbd30ed4e85eca",
+      "publication_blob_sha": "661131b1909c3ba9927346ddd5bec5d0b350ab31",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/README.md",
@@ -518,7 +518,7 @@
     {
       "id": "ART-000043",
       "publication_path": "knowledge/candidates/README.md",
-      "publication_blob_sha": "3557cd17541896c46c8e88456d8b28858fdb79ae",
+      "publication_blob_sha": "1d18c86800a5bab5f029921c6f5bce1a0049da27",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/README.md",
@@ -6903,24 +6903,24 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "b0fc92a116c0eb73fb8d8bec37a097d6a0d0236a",
+      "publication_blob_sha": "dbee929848fe2384dca82cd220633b3fcd2bd6a0",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/HANDOVER.md",
-        "blob_sha": "b0fc92a116c0eb73fb8d8bec37a097d6a0d0236a",
-        "byte_size": 8335
+        "blob_sha": "dbee929848fe2384dca82cd220633b3fcd2bd6a0",
+        "byte_size": 8383
       }
     },
     {
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "2cb722ae7d5bfe1c91a2ccb680d7a683c1786320",
+      "publication_blob_sha": "36cb41b9afdedd4d351a606143eab5f6400668b8",
       "availability": "local_exact",
       "provenance": {
         "path": "docs/PUBLICATION.md",
-        "blob_sha": "2cb722ae7d5bfe1c91a2ccb680d7a683c1786320",
-        "byte_size": 4024
+        "blob_sha": "36cb41b9afdedd4d351a606143eab5f6400668b8",
+        "byte_size": 4079
       }
     },
     {
@@ -6939,11 +6939,11 @@
       "id": "ART-000578",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_catalog.py",
-      "publication_blob_sha": "3edf54bc79dbff392e6ac493409fad361b4755b6",
+      "publication_blob_sha": "4b0dd45d305e2768b9f4b045221362bb4a1c4060",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_catalog.py",
-        "blob_sha": "3edf54bc79dbff392e6ac493409fad361b4755b6",
+        "blob_sha": "4b0dd45d305e2768b9f4b045221362bb4a1c4060",
         "byte_size": 10162
       }
     },
@@ -6951,24 +6951,24 @@
       "id": "ART-000579",
       "origin": "publication_native",
       "publication_path": "knowledge/index/README.md",
-      "publication_blob_sha": "9ab7d703d686838ba33ddb227ef600e1bb0e2113",
+      "publication_blob_sha": "8bfc36ca3f490ccb9c8d44baa5a8c671529f47e2",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/README.md",
-        "blob_sha": "9ab7d703d686838ba33ddb227ef600e1bb0e2113",
-        "byte_size": 8951
+        "blob_sha": "8bfc36ca3f490ccb9c8d44baa5a8c671529f47e2",
+        "byte_size": 9123
       }
     },
     {
       "id": "ART-000580",
       "origin": "publication_native",
       "publication_path": "knowledge/index/build_catalog.py",
-      "publication_blob_sha": "d987ee47b4687a0d649893d8d9250ab4bdc963e3",
+      "publication_blob_sha": "0b011b5ed9da3d3a28ec3880ed076ca7aa972647",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/build_catalog.py",
-        "blob_sha": "d987ee47b4687a0d649893d8d9250ab4bdc963e3",
-        "byte_size": 72086
+        "blob_sha": "0b011b5ed9da3d3a28ec3880ed076ca7aa972647",
+        "byte_size": 76229
       }
     },
     {
@@ -7446,11 +7446,11 @@
       "id": "ART-000614",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_identity_decisions.py",
-      "publication_blob_sha": "4d4ad411ce0ff1ae75c9aa590833b891bcb7f936",
+      "publication_blob_sha": "64b6f9ac052963f13616f9e2ed95a4f7da680bb5",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_identity_decisions.py",
-        "blob_sha": "4d4ad411ce0ff1ae75c9aa590833b891bcb7f936",
+        "blob_sha": "64b6f9ac052963f13616f9e2ed95a4f7da680bb5",
         "byte_size": 5798
       }
     },
@@ -7458,24 +7458,24 @@
       "id": "ART-000615",
       "origin": "publication_native",
       "publication_path": "knowledge/index/NORMALIZATION.md",
-      "publication_blob_sha": "dcd2326ecc38b7d3ed55da2412eb0d980cab2c08",
+      "publication_blob_sha": "7e4990e036e3d1764b72d724ab8c6092e7e5731b",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/NORMALIZATION.md",
-        "blob_sha": "dcd2326ecc38b7d3ed55da2412eb0d980cab2c08",
-        "byte_size": 12284
+        "blob_sha": "7e4990e036e3d1764b72d724ab8c6092e7e5731b",
+        "byte_size": 12729
       }
     },
     {
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "49f09612defd0b9627df52a6533fdae7a745a5ca",
+      "publication_blob_sha": "54257d925b2c16c7325a909d6a997febb1c1702c",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
-        "blob_sha": "49f09612defd0b9627df52a6533fdae7a745a5ca",
-        "byte_size": 261250
+        "blob_sha": "54257d925b2c16c7325a909d6a997febb1c1702c",
+        "byte_size": 264231
       }
     },
     {
@@ -7542,12 +7542,12 @@
       "id": "ART-000622",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_workform_source_routes.py",
-      "publication_blob_sha": "26d9c2fd5cf7472e05e9a681c53aba9369153936",
+      "publication_blob_sha": "8c34df6f6e0b6cafba37ae80b669597488c269c2",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/engineering/validation/test_workform_source_routes.py",
-        "blob_sha": "26d9c2fd5cf7472e05e9a681c53aba9369153936",
-        "byte_size": 40971
+        "blob_sha": "8c34df6f6e0b6cafba37ae80b669597488c269c2",
+        "byte_size": 44191
       }
     },
     {
@@ -7866,12 +7866,12 @@
       "id": "ART-000649",
       "origin": "publication_native",
       "publication_path": "knowledge/index/cross-batch-relations.json",
-      "publication_blob_sha": "9239d66e95caa8c13ce2ab1548f91916b7ce3025",
+      "publication_blob_sha": "918dc0d6f811f7ee3e1081db41277062efbe28e2",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/cross-batch-relations.json",
-        "blob_sha": "9239d66e95caa8c13ce2ab1548f91916b7ce3025",
-        "byte_size": 484269
+        "blob_sha": "918dc0d6f811f7ee3e1081db41277062efbe28e2",
+        "byte_size": 496363
       }
     },
     {
@@ -8226,24 +8226,24 @@
       "id": "ART-000679",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-667-001/README.md",
-      "publication_blob_sha": "32a874ade67f97e022644e189dbd9af153e0f054",
+      "publication_blob_sha": "6d71e3566fd70aca657d3d04914259e9a4307734",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-667-001/README.md",
-        "blob_sha": "32a874ade67f97e022644e189dbd9af153e0f054",
-        "byte_size": 3643
+        "blob_sha": "6d71e3566fd70aca657d3d04914259e9a4307734",
+        "byte_size": 3911
       }
     },
     {
       "id": "ART-000680",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-667-001/scope.json",
-      "publication_blob_sha": "97975697a940f31d673c2b50e7de2d6a471fbf09",
+      "publication_blob_sha": "6f5bb7a2f1c218db73ae2cfcca3e2b89e1e9aad9",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-667-001/scope.json",
-        "blob_sha": "97975697a940f31d673c2b50e7de2d6a471fbf09",
-        "byte_size": 22034
+        "blob_sha": "6f5bb7a2f1c218db73ae2cfcca3e2b89e1e9aad9",
+        "byte_size": 22235
       }
     },
     {
@@ -8298,48 +8298,84 @@
       "id": "ART-000685",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-rubric-versions-001/hub-16/source-routes.json",
-      "publication_blob_sha": "dea88416cc3425764e8cb921e0c135fa18c94b70",
+      "publication_blob_sha": "1e3aa5c136586c164c057e10dc0f7ac2b2d4b3ee",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-rubric-versions-001/hub-16/source-routes.json",
-        "blob_sha": "dea88416cc3425764e8cb921e0c135fa18c94b70",
-        "byte_size": 756988
+        "blob_sha": "1e3aa5c136586c164c057e10dc0f7ac2b2d4b3ee",
+        "byte_size": 796392
       }
     },
     {
       "id": "ART-000686",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-rubric-versions-001/learn-12-3/source-routes.json",
-      "publication_blob_sha": "fb99c36cd48bcc23ea48454aabe6f75a89cc1127",
+      "publication_blob_sha": "c17f4cf0c3cbb6525ca4af06e9583d8e94de501a",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-rubric-versions-001/learn-12-3/source-routes.json",
-        "blob_sha": "fb99c36cd48bcc23ea48454aabe6f75a89cc1127",
-        "byte_size": 301721
+        "blob_sha": "c17f4cf0c3cbb6525ca4af06e9583d8e94de501a",
+        "byte_size": 384289
       }
     },
     {
       "id": "ART-000687",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-rubric-versions-001/manifest.json",
-      "publication_blob_sha": "7e8bbf439da6e2b60f73cd20607601d583e90940",
+      "publication_blob_sha": "b2075a942244b9c32046ecfc8133e47414860c36",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-rubric-versions-001/manifest.json",
-        "blob_sha": "7e8bbf439da6e2b60f73cd20607601d583e90940",
-        "byte_size": 4217
+        "blob_sha": "b2075a942244b9c32046ecfc8133e47414860c36",
+        "byte_size": 4894
       }
     },
     {
       "id": "ART-000688",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/historical-rubric-versions-001/README.md",
-      "publication_blob_sha": "73165ad07f7e19d0f0980773e02f39e82d793d22",
+      "publication_blob_sha": "b545fccc50cd029d31c7a700b9a7c60024468763",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/historical-rubric-versions-001/README.md",
-        "blob_sha": "73165ad07f7e19d0f0980773e02f39e82d793d22",
-        "byte_size": 1838
+        "blob_sha": "b545fccc50cd029d31c7a700b9a7c60024468763",
+        "byte_size": 2489
+      }
+    },
+    {
+      "id": "ART-000689",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-instruction-versions-001/records.json",
+      "publication_blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-instruction-versions-001/records.json",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1",
+        "byte_size": 45507
+      }
+    },
+    {
+      "id": "ART-000690",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-instruction-versions-001/manifest.json",
+      "publication_blob_sha": "c7c1aca05a5c7dd709c06c4a1e97676c58e2852d",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-instruction-versions-001/manifest.json",
+        "blob_sha": "c7c1aca05a5c7dd709c06c4a1e97676c58e2852d",
+        "byte_size": 2593
+      }
+    },
+    {
+      "id": "ART-000691",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-instruction-versions-001/README.md",
+      "publication_blob_sha": "fd07eebfef3de10f91813b2428c970d5c2770123",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-instruction-versions-001/README.md",
+        "blob_sha": "fd07eebfef3de10f91813b2428c970d5c2770123",
+        "byte_size": 2112
       }
     }
   ],
@@ -10852,6 +10888,24 @@
       "source_version_as_recorded": "12.3.0",
       "source_repository_as_recorded": "E-AI-MODEL/eailearn3",
       "source_path_as_recorded": "src/data/EAI_Rubrics_12_3_0_master_full.json"
+    },
+    {
+      "batch_artifact_id": "ART-000689",
+      "alias": "hub-16",
+      "source_id": "SRC-000008",
+      "source_blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "source_version_as_recorded": "16.2.0-governed",
+      "source_repository_as_recorded": "E-AI-MODEL/eaihub",
+      "source_path_as_recorded": "src/data/ssot_v16.json"
+    },
+    {
+      "batch_artifact_id": "ART-000689",
+      "alias": "learn-12-3",
+      "source_id": "SRC-000009",
+      "source_blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
+      "source_version_as_recorded": "12.3.0",
+      "source_repository_as_recorded": "E-AI-MODEL/eailearn3",
+      "source_path_as_recorded": "src/data/EAI_Rubrics_12_3_0_master_full.json"
     }
   ],
   "collections": [
@@ -11290,7 +11344,7 @@
     },
     {
       "id": "COL-000019",
-      "label": "Historische rubrics uit Hub 16.2 en Learn 12.3",
+      "label": "Historische rubricversies, instructies, herstelvoorstellen en flags uit Hub 16.2 en Learn 12.3",
       "status": "candidate_not_released",
       "artifact_ids": [
         "ART-000684",
@@ -11302,7 +11356,22 @@
       "original_counts": {
         "records": 19,
         "relations": 9,
-        "source_routes": 131
+        "source_routes": 369
+      }
+    },
+    {
+      "id": "COL-000020",
+      "label": "Afzonderlijke historische instructievarianten uit Hub en Learn",
+      "status": "candidate_not_released",
+      "artifact_ids": [
+        "ART-000689",
+        "ART-000690",
+        "ART-000691"
+      ],
+      "original_counts": {
+        "records": 11,
+        "relations": 0,
+        "cross_batch_relations": 11
       }
     }
   ],
@@ -11328,7 +11397,8 @@
       "ART-000659",
       "ART-000664",
       "ART-000671",
-      "ART-000684"
+      "ART-000684",
+      "ART-000689"
     ],
     "archive_locators_path": "knowledge/index/archive-locators.json",
     "identity_decisions_artifact_id": "ART-000616",

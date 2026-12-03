@@ -1,0 +1,76 @@
+{
+  "batch_id": "historical-instruction-versions-001",
+  "scope_and_work_inventory": {
+    "scope": "Elf afzonderlijke werkvormen bij inhoudelijk afwijkende Hub- en Learn-instructies en herstelvoorstellen; de 160 oorspronkelijke vindplaatsen worden in de bronroutes bij de rubricversies geregistreerd.",
+    "source_collections": [
+      "SRC-000008",
+      "SRC-000009"
+    ],
+    "source_locator_count": 160,
+    "expected_candidate_records": 11,
+    "expected_relations": 0,
+    "scope_status": "complete_registered_source_scope"
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Algemene historische onderwijsactiviteiten zonder wettelijke curriculumtoewijzing."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "SRC-000008",
+      "path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0"
+    },
+    {
+      "id": "SRC-000009",
+      "path": "src/data/EAI_Rubrics_12_3_0_master_full.json",
+      "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35"
+    }
+  ],
+  "generation_or_extraction_method_version": "Exacte bronversietekst, vergelijking met bestaande doelrecords en afzonderlijke werkvormuitwerking bij afwijkende handeling, uitvoerder of bewijsgrens.",
+  "review_plan": "Structurele validatie en afzonderlijke bron- en inhoudsbeoordeling.",
+  "rights_status": "Brongebonden rechten; externe hergebruikvrijgave niet vastgesteld.",
+  "expected_deliverables": [
+    "records.json",
+    "manifest.json",
+    "README.md"
+  ],
+  "created_record_ids": [
+    "HIV-000001",
+    "HIV-000002",
+    "HIV-000003",
+    "HIV-000004",
+    "HIV-000005",
+    "HIV-000006",
+    "HIV-000007",
+    "HIV-000008",
+    "HIV-000009",
+    "HIV-000010",
+    "HIV-000011"
+  ],
+  "created_relation_ids": [],
+  "reused_record_ids": [],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "author_prepared_ci_pending",
+    "record_blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1",
+    "semantic_review": "author_comparison_not_independently_reviewed",
+    "release_admission": false
+  },
+  "coverage_delta": {
+    "candidate_records": 11,
+    "relations": 0,
+    "cross_batch_relations": 11,
+    "historical_locator_routes": 0,
+    "admitted_records": 0
+  },
+  "source_route_location": "../historical-rubric-versions-001/README.md"
+}

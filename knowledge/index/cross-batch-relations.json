@@ -9247,6 +9247,259 @@
         "artifact_id": "ART-000664",
         "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
       }
+    },
+    {
+      "id": "CBR-000403",
+      "subject_id": "HIV-000001",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000110",
+      "rationale": "De bron beschrijft aangereikte uitleg, niet een door de leerling ontworpen analogie. Een bevestigend antwoord op de vraag of het beeld helpt is geen bewijs van begrip.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000404",
+      "subject_id": "HIV-000002",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000111",
+      "rationale": "Vragen ontwerpen en vragen beantwoorden zijn verschillende handelingen. Een door AI gemaakte quiz of een geslaagde ondersteunde respons bewijst geen zelfstandig vragenontwerp of duurzame beheersing.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000405",
+      "subject_id": "HIV-000003",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000111",
+      "rationale": "De oorspronkelijke tekst legt geen uitvoerder vast. Dit kandidaatvoorstel maakt de ontbrekende afspraak expliciet en stelt Hub niet gelijk aan AI-ontwerp in Learn of leerlingontwerp in versie 17.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000406",
+      "subject_id": "HIV-000004",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000116",
+      "rationale": "Een uitlegvariant genereren verschilt van een leerling die zelf een passende taakvariant kiest. De niveaukeuze is geen bewijs van vaardigheid of van juiste taakdichtheid.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000407",
+      "subject_id": "HIV-000005",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000118",
+      "rationale": "De bron laat AI spreken; een algemene disclaimer of zelfbeschrijving is geen bewezen AI-geletterdheid. Hub noemt externe controle, Learn formuleert vooral de aard van het taalmodel.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000408",
+      "subject_id": "HIV-000006",
+      "predicate": "contrasts_with",
+      "object_id": "INS-000003",
+      "rationale": "De historische instructie zoekt expliciet bevestiging. Dat is niet hetzelfde als een toets die de bewering ook kan ontkrachten; de aanvullende tegencontrole is een auteursvoorwaarde, geen bronclaim.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000409",
+      "subject_id": "HIV-000007",
+      "predicate": "contrasts_with",
+      "object_id": "INS-000004",
+      "rationale": "Vergelijking met één studieboek of website is niet automatisch onafhankelijke triangulatie of bewijs van juistheid.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000410",
+      "subject_id": "HIV-000008",
+      "predicate": "contrasts_with",
+      "object_id": "INS-000006",
+      "rationale": "De Learn-tekst spreekt over een denkproces. Een modelverklaring achteraf is geen rechtstreeks bewijs van de werkelijke interne modelberekening of feitelijke gevolgde route.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000411",
+      "subject_id": "HIV-000009",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000105",
+      "rationale": "Een uitspraak over groepsnut is geen collectieve synthese, gedeeld oordeel of bewijs dat alle groepsleden hetzelfde begrijpen.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000412",
+      "subject_id": "HIV-000010",
+      "predicate": "contrasts_with",
+      "object_id": "INS-000005",
+      "rationale": "Learn V4 beschrijft het aanbieden en kiezen van reflectievragen, niet noodzakelijk het verklaren van één eigen strategie of het uitvoeren van revisie. Eén antwoord bewijst geen algemene hogere-ordevaardigheid.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000628",
+        "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+      }
+    },
+    {
+      "id": "CBR-000413",
+      "subject_id": "HIV-000011",
+      "predicate": "contrasts_with",
+      "object_id": "WF-000028",
+      "rationale": "Learn E1 benoemt de fout vooraf; Learn TD5 vraagt de leerling een fout in een gegenereerd antwoord zelf te vinden. De eerste respons toont niet noodzakelijk zelfstandig foutdetectievermogen.",
+      "conditions": "Vergelijk de concrete bronversie, uitvoerder, handeling, bijdrage en bewijsgrens bij dezelfde taak.",
+      "context": "Versiegebonden vergelijking van didactische activiteiten; geen gelijkstelling of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van historische Hub- en Learn-bronnen met de bestaande kandidaatuitwerking."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000689",
+        "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+      },
+      "object_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      }
     }
   ]
 }

@@ -8953,7 +8953,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000115"
+        "LOC-000115",
+        "LOC-000688"
       ]
     },
     {
@@ -8997,7 +8998,10 @@
       "historical_locator_ids": [
         "LOC-000152",
         "LOC-000201",
-        "LOC-000082"
+        "LOC-000082",
+        "LOC-000646",
+        "LOC-000841",
+        "LOC-000734"
       ]
     },
     {
@@ -9056,7 +9060,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000059"
+        "LOC-000059",
+        "LOC-000690"
       ]
     },
     {
@@ -9121,7 +9126,10 @@
       },
       "historical_locator_ids": [
         "LOC-000143",
-        "LOC-000106"
+        "LOC-000106",
+        "LOC-000678",
+        "LOC-000873",
+        "LOC-000812"
       ]
     },
     {
@@ -12226,7 +12234,10 @@
         "LOC-000163",
         "LOC-000099",
         "LOC-000029",
-        "LOC-000576"
+        "LOC-000576",
+        "LOC-000666",
+        "LOC-000861",
+        "LOC-000784"
       ]
     },
     {
@@ -12444,7 +12455,10 @@
         "LOC-000173",
         "LOC-000073",
         "LOC-000043",
-        "LOC-000606"
+        "LOC-000606",
+        "LOC-000673",
+        "LOC-000868",
+        "LOC-000801"
       ]
     },
     {
@@ -12575,7 +12589,10 @@
         "LOC-000206",
         "LOC-000083",
         "LOC-000013",
-        "LOC-000541"
+        "LOC-000541",
+        "LOC-000647",
+        "LOC-000842",
+        "LOC-000736"
       ]
     },
     {
@@ -12591,7 +12608,8 @@
       "status": "candidate_not_admitted",
       "production_admitted": false,
       "cross_batch_relation_ids": [
-        "CBR-000006"
+        "CBR-000006",
+        "CBR-000413"
       ],
       "normalization": {
         "comparison_id": "CMP-000064",
@@ -12601,7 +12619,10 @@
         "LOC-000180",
         "LOC-000208",
         "LOC-000233",
-        "LOC-000092"
+        "LOC-000092",
+        "LOC-000656",
+        "LOC-000851",
+        "LOC-000755"
       ]
     },
     {
@@ -12625,7 +12646,10 @@
         "LOC-000210",
         "LOC-000095",
         "LOC-000026",
-        "LOC-000569"
+        "LOC-000569",
+        "LOC-000659",
+        "LOC-000854",
+        "LOC-000764"
       ]
     },
     {
@@ -12735,7 +12759,10 @@
         "LOC-000187",
         "LOC-000078",
         "LOC-000006",
-        "LOC-000526"
+        "LOC-000526",
+        "LOC-000640",
+        "LOC-000835",
+        "LOC-000721"
       ]
     },
     {
@@ -13064,7 +13091,8 @@
         "LOC-000218",
         "LOC-000097",
         "LOC-000039",
-        "LOC-000597"
+        "LOC-000597",
+        "LOC-000664"
       ]
     },
     {
@@ -13217,7 +13245,8 @@
         "LOC-000062",
         "LOC-000048",
         "LOC-001533",
-        "LOC-000617"
+        "LOC-000617",
+        "LOC-000693"
       ]
     },
     {
@@ -13333,7 +13362,8 @@
         "LOC-000063",
         "LOC-000052",
         "LOC-001538",
-        "LOC-000625"
+        "LOC-000625",
+        "LOC-000694"
       ]
     },
     {
@@ -13363,7 +13393,11 @@
         "LOC-000051",
         "LOC-001539",
         "LOC-000573",
-        "LOC-000623"
+        "LOC-000623",
+        "LOC-000681",
+        "LOC-000876",
+        "LOC-000768",
+        "LOC-000818"
       ]
     },
     {
@@ -13429,7 +13463,10 @@
         "LOC-000236",
         "LOC-000075",
         "LOC-000037",
-        "LOC-000593"
+        "LOC-000593",
+        "LOC-000662",
+        "LOC-000857",
+        "LOC-000775"
       ]
     },
     {
@@ -13561,7 +13598,10 @@
       },
       "historical_locator_ids": [
         "LOC-000242",
-        "LOC-000087"
+        "LOC-000087",
+        "LOC-000651",
+        "LOC-000846",
+        "LOC-000745"
       ]
     },
     {
@@ -14699,7 +14739,10 @@
         "LOC-000138",
         "LOC-000069",
         "LOC-000010",
-        "LOC-000534"
+        "LOC-000534",
+        "LOC-000644",
+        "LOC-000839",
+        "LOC-000729"
       ]
     },
     {
@@ -14906,7 +14949,10 @@
       },
       "historical_locator_ids": [
         "LOC-000149",
-        "LOC-000074"
+        "LOC-000074",
+        "LOC-000670",
+        "LOC-000865",
+        "LOC-000794"
       ]
     },
     {
@@ -14968,7 +15014,8 @@
       "historical_locator_ids": [
         "LOC-000060",
         "LOC-000031",
-        "LOC-000580"
+        "LOC-000580",
+        "LOC-000691"
       ]
     },
     {
@@ -14992,7 +15039,8 @@
         "LOC-000008",
         "LOC-000045",
         "LOC-000530",
-        "LOC-000610"
+        "LOC-000610",
+        "LOC-000692"
       ]
     },
     {
@@ -15012,7 +15060,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000064"
+        "LOC-000064",
+        "LOC-000695",
+        "LOC-000859",
+        "LOC-000779"
       ]
     },
     {
@@ -15037,7 +15088,8 @@
       "historical_locator_ids": [
         "LOC-000065",
         "LOC-000034",
-        "LOC-000586"
+        "LOC-000586",
+        "LOC-000696"
       ]
     },
     {
@@ -15053,7 +15105,8 @@
       "status": "candidate_not_admitted",
       "production_admitted": false,
       "cross_batch_relation_ids": [
-        "CBR-000144"
+        "CBR-000144",
+        "CBR-000408"
       ],
       "normalization": {
         "comparison_id": "CMP-000057",
@@ -15064,7 +15117,8 @@
         "LOC-000030",
         "LOC-000036",
         "LOC-000578",
-        "LOC-000591"
+        "LOC-000591",
+        "LOC-000661"
       ]
     },
     {
@@ -15086,7 +15140,11 @@
       "historical_locator_ids": [
         "LOC-000067",
         "LOC-000032",
-        "LOC-000582"
+        "LOC-000582",
+        "LOC-000668"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000409"
       ]
     },
     {
@@ -15102,14 +15160,18 @@
       "status": "candidate_not_admitted",
       "production_admitted": false,
       "cross_batch_relation_ids": [
-        "CBR-000039"
+        "CBR-000039",
+        "CBR-000412"
       ],
       "normalization": {
         "comparison_id": "CMP-000070",
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000068"
+        "LOC-000068",
+        "LOC-000643",
+        "LOC-000838",
+        "LOC-000727"
       ]
     },
     {
@@ -15130,6 +15192,9 @@
       },
       "historical_locator_ids": [
         "LOC-000071"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000411"
       ]
     },
     {
@@ -15149,7 +15214,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000072"
+        "LOC-000072",
+        "LOC-000675",
+        "LOC-000870",
+        "LOC-000805"
       ]
     },
     {
@@ -15165,7 +15233,8 @@
       "status": "candidate_not_admitted",
       "production_admitted": false,
       "cross_batch_relation_ids": [
-        "CBR-000218"
+        "CBR-000218",
+        "CBR-000410"
       ],
       "normalization": {
         "comparison_id": "CMP-000067",
@@ -15174,7 +15243,8 @@
       "historical_locator_ids": [
         "LOC-000076",
         "LOC-000038",
-        "LOC-000595"
+        "LOC-000595",
+        "LOC-000663"
       ]
     },
     {
@@ -15198,7 +15268,11 @@
         "LOC-000005",
         "LOC-000023",
         "LOC-000524",
-        "LOC-000563"
+        "LOC-000563",
+        "LOC-000639",
+        "LOC-000834",
+        "LOC-000719",
+        "LOC-000758"
       ]
     },
     {
@@ -15220,7 +15294,10 @@
       "historical_locator_ids": [
         "LOC-000079",
         "LOC-000007",
-        "LOC-000528"
+        "LOC-000528",
+        "LOC-000641",
+        "LOC-000836",
+        "LOC-000723"
       ]
     },
     {
@@ -15242,7 +15319,10 @@
       "historical_locator_ids": [
         "LOC-000080",
         "LOC-000004",
-        "LOC-000521"
+        "LOC-000521",
+        "LOC-000642",
+        "LOC-000837",
+        "LOC-000725"
       ]
     },
     {
@@ -15264,7 +15344,10 @@
       "historical_locator_ids": [
         "LOC-000081",
         "LOC-000011",
-        "LOC-000537"
+        "LOC-000537",
+        "LOC-000645",
+        "LOC-000840",
+        "LOC-000732"
       ]
     },
     {
@@ -15285,6 +15368,9 @@
       },
       "historical_locator_ids": [
         "LOC-000084"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000403"
       ]
     },
     {
@@ -15305,6 +15391,10 @@
       },
       "historical_locator_ids": [
         "LOC-000085"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000404",
+        "CBR-000405"
       ]
     },
     {
@@ -15326,7 +15416,10 @@
       "historical_locator_ids": [
         "LOC-000086",
         "LOC-000016",
-        "LOC-000547"
+        "LOC-000547",
+        "LOC-000650",
+        "LOC-000845",
+        "LOC-000742"
       ]
     },
     {
@@ -15348,7 +15441,13 @@
       "historical_locator_ids": [
         "LOC-000088",
         "LOC-000018",
-        "LOC-000552"
+        "LOC-000552",
+        "LOC-000652",
+        "LOC-000847",
+        "LOC-000864",
+        "LOC-000747",
+        "LOC-000792",
+        "LOC-000825"
       ]
     },
     {
@@ -15368,7 +15467,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000089"
+        "LOC-000089",
+        "LOC-000653",
+        "LOC-000848",
+        "LOC-000749"
       ]
     },
     {
@@ -15390,7 +15492,10 @@
       "historical_locator_ids": [
         "LOC-000090",
         "LOC-000020",
-        "LOC-000556"
+        "LOC-000556",
+        "LOC-000654",
+        "LOC-000849",
+        "LOC-000751"
       ]
     },
     {
@@ -15410,7 +15515,11 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000091"
+        "LOC-000091",
+        "LOC-000655"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000406"
       ]
     },
     {
@@ -15432,7 +15541,10 @@
       "historical_locator_ids": [
         "LOC-000093",
         "LOC-000024",
-        "LOC-000565"
+        "LOC-000565",
+        "LOC-000657",
+        "LOC-000852",
+        "LOC-000760"
       ]
     },
     {
@@ -15454,7 +15566,10 @@
       "historical_locator_ids": [
         "LOC-000094",
         "LOC-000025",
-        "LOC-000567"
+        "LOC-000567",
+        "LOC-000658",
+        "LOC-000853",
+        "LOC-000762"
       ]
     },
     {
@@ -15477,6 +15592,9 @@
         "LOC-000096",
         "LOC-000035",
         "LOC-000589"
+      ],
+      "cross_batch_relation_ids": [
+        "CBR-000407"
       ]
     },
     {
@@ -15499,7 +15617,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000098"
+        "LOC-000098",
+        "LOC-000665",
+        "LOC-000860",
+        "LOC-000781"
       ]
     },
     {
@@ -15522,7 +15643,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000100"
+        "LOC-000100",
+        "LOC-000667",
+        "LOC-000862",
+        "LOC-000788"
       ]
     },
     {
@@ -15542,7 +15666,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000101"
+        "LOC-000101",
+        "LOC-000669"
       ]
     },
     {
@@ -15564,7 +15689,10 @@
       "historical_locator_ids": [
         "LOC-000102",
         "LOC-000041",
-        "LOC-000602"
+        "LOC-000602",
+        "LOC-000671",
+        "LOC-000866",
+        "LOC-000797"
       ]
     },
     {
@@ -15586,7 +15714,10 @@
       "historical_locator_ids": [
         "LOC-000103",
         "LOC-000042",
-        "LOC-000604"
+        "LOC-000604",
+        "LOC-000672",
+        "LOC-000867",
+        "LOC-000799"
       ]
     },
     {
@@ -15610,7 +15741,10 @@
         "LOC-000044",
         "LOC-000054",
         "LOC-000608",
-        "LOC-000630"
+        "LOC-000630",
+        "LOC-000674",
+        "LOC-000869",
+        "LOC-000803"
       ]
     },
     {
@@ -15632,7 +15766,10 @@
       "historical_locator_ids": [
         "LOC-000105",
         "LOC-000047",
-        "LOC-000615"
+        "LOC-000615",
+        "LOC-000677",
+        "LOC-000872",
+        "LOC-000810"
       ]
     },
     {
@@ -15654,7 +15791,10 @@
       "historical_locator_ids": [
         "LOC-000107",
         "LOC-000049",
-        "LOC-000619"
+        "LOC-000619",
+        "LOC-000679",
+        "LOC-000874",
+        "LOC-000814"
       ]
     },
     {
@@ -15674,7 +15814,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000108"
+        "LOC-000108",
+        "LOC-000680",
+        "LOC-000875",
+        "LOC-000816"
       ]
     },
     {
@@ -15694,7 +15837,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000109"
+        "LOC-000109",
+        "LOC-000682",
+        "LOC-000877",
+        "LOC-000820"
       ]
     },
     {
@@ -15714,7 +15860,10 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000110"
+        "LOC-000110",
+        "LOC-000683",
+        "LOC-000878",
+        "LOC-000823"
       ]
     },
     {
@@ -15736,7 +15885,10 @@
       "historical_locator_ids": [
         "LOC-000111",
         "LOC-000056",
-        "LOC-000634"
+        "LOC-000634",
+        "LOC-000684",
+        "LOC-000879",
+        "LOC-000829"
       ]
     },
     {
@@ -15761,7 +15913,10 @@
       "historical_locator_ids": [
         "LOC-000112",
         "LOC-000055",
-        "LOC-000632"
+        "LOC-000632",
+        "LOC-000685",
+        "LOC-000880",
+        "LOC-000827"
       ]
     },
     {
@@ -15783,7 +15938,10 @@
       "historical_locator_ids": [
         "LOC-000113",
         "LOC-000058",
-        "LOC-000638"
+        "LOC-000638",
+        "LOC-000686",
+        "LOC-000881",
+        "LOC-000833"
       ]
     },
     {
@@ -15803,7 +15961,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000114"
+        "LOC-000114",
+        "LOC-000687"
       ]
     },
     {
@@ -15823,7 +15982,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000116"
+        "LOC-000116",
+        "LOC-000689"
       ]
     },
     {
@@ -16027,7 +16187,8 @@
         "LOC-000033",
         "LOC-000057",
         "LOC-000584",
-        "LOC-000636"
+        "LOC-000636",
+        "LOC-000831"
       ]
     },
     {
@@ -30166,6 +30327,273 @@
         "LOC-000828",
         "LOC-000830",
         "LOC-000832"
+      ]
+    },
+    {
+      "id": "HIV-000001",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/0",
+      "source_ids": [
+        "SRC-000008",
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000403"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000062",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000648",
+        "LOC-000843",
+        "LOC-000738"
+      ]
+    },
+    {
+      "id": "HIV-000002",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/1",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000404"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000064",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000844",
+        "LOC-000740"
+      ]
+    },
+    {
+      "id": "HIV-000003",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/2",
+      "source_ids": [
+        "SRC-000008"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000405"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000064",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000649"
+      ]
+    },
+    {
+      "id": "HIV-000004",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/3",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000406"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000065",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000850",
+        "LOC-000753"
+      ]
+    },
+    {
+      "id": "HIV-000005",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/4",
+      "source_ids": [
+        "SRC-000008",
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000407"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000081",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000660",
+        "LOC-000855",
+        "LOC-000771"
+      ]
+    },
+    {
+      "id": "HIV-000006",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/5",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000408"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000057",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000856",
+        "LOC-000773"
+      ]
+    },
+    {
+      "id": "HIV-000007",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/6",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000409"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000057",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000863",
+        "LOC-000790"
+      ]
+    },
+    {
+      "id": "HIV-000008",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/7",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000410"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000067",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000858",
+        "LOC-000777"
+      ]
+    },
+    {
+      "id": "HIV-000009",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/8",
+      "source_ids": [
+        "SRC-000008",
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000411"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000080",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000676",
+        "LOC-000871",
+        "LOC-000807"
+      ]
+    },
+    {
+      "id": "HIV-000010",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/9",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000412"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000070",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000766"
+      ]
+    },
+    {
+      "id": "HIV-000011",
+      "kind": "candidate_record",
+      "artifact_id": "ART-000689",
+      "pointer": "/records/10",
+      "source_ids": [
+        "SRC-000009"
+      ],
+      "type_id": "F07.P03.C04",
+      "edition": null,
+      "status": "candidate_not_admitted",
+      "production_admitted": false,
+      "cross_batch_relation_ids": [
+        "CBR-000413"
+      ],
+      "normalization": {
+        "comparison_id": "CMP-000064",
+        "identity_id": null
+      },
+      "historical_locator_ids": [
+        "LOC-000786"
       ]
     }
   ],
@@ -48313,6 +48741,138 @@
       "source_relation_type": null,
       "status": "not_checked",
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000403",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/402",
+      "subject_id": "HIV-000001",
+      "object_id": "WF-000110",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000404",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/403",
+      "subject_id": "HIV-000002",
+      "object_id": "WF-000111",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000405",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/404",
+      "subject_id": "HIV-000003",
+      "object_id": "WF-000111",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000406",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/405",
+      "subject_id": "HIV-000004",
+      "object_id": "WF-000116",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000407",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/406",
+      "subject_id": "HIV-000005",
+      "object_id": "WF-000118",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000408",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/407",
+      "subject_id": "HIV-000006",
+      "object_id": "INS-000003",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000409",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/408",
+      "subject_id": "HIV-000007",
+      "object_id": "INS-000004",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000410",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/409",
+      "subject_id": "HIV-000008",
+      "object_id": "INS-000006",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000411",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/410",
+      "subject_id": "HIV-000009",
+      "object_id": "WF-000105",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000412",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/411",
+      "subject_id": "HIV-000010",
+      "object_id": "INS-000005",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000413",
+      "kind": "candidate_relation",
+      "artifact_id": "ART-000649",
+      "pointer": "/relations/412",
+      "subject_id": "HIV-000011",
+      "object_id": "WF-000028",
+      "predicate": "contrasts_with",
+      "source_relation_type": null,
+      "status": "not_checked",
+      "production_admitted": false
     }
   ],
   "source_locator_ids": [
@@ -50124,11 +50684,12 @@
     "COL-000016",
     "COL-000017",
     "COL-000018",
-    "COL-000019"
+    "COL-000019",
+    "COL-000020"
   ],
   "normalization": {
     "artifact_id": "ART-000616",
-    "revision": 11,
+    "revision": 12,
     "comparison_ids": [
       "CMP-000001",
       "CMP-000002",
@@ -59188,6 +59749,412 @@
       "pointer": "/routes/145"
     },
     {
+      "locator_id": "LOC-000639",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/146"
+    },
+    {
+      "locator_id": "LOC-000640",
+      "target_record_id": "WF-000034",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/147"
+    },
+    {
+      "locator_id": "LOC-000641",
+      "target_record_id": "WF-000108",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/148"
+    },
+    {
+      "locator_id": "LOC-000642",
+      "target_record_id": "INS-000007",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/149"
+    },
+    {
+      "locator_id": "LOC-000643",
+      "target_record_id": "INS-000005",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/150"
+    },
+    {
+      "locator_id": "LOC-000644",
+      "target_record_id": "INT-000002",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/151"
+    },
+    {
+      "locator_id": "LOC-000645",
+      "target_record_id": "WF-000109",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/152"
+    },
+    {
+      "locator_id": "LOC-000646",
+      "target_record_id": "DK-000003",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/153"
+    },
+    {
+      "locator_id": "LOC-000647",
+      "target_record_id": "WF-000027",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/154"
+    },
+    {
+      "locator_id": "LOC-000648",
+      "target_record_id": "HIV-000001",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/155"
+    },
+    {
+      "locator_id": "LOC-000649",
+      "target_record_id": "HIV-000003",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/156"
+    },
+    {
+      "locator_id": "LOC-000650",
+      "target_record_id": "WF-000112",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/157"
+    },
+    {
+      "locator_id": "LOC-000651",
+      "target_record_id": "WF-000072",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/158"
+    },
+    {
+      "locator_id": "LOC-000652",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/159"
+    },
+    {
+      "locator_id": "LOC-000653",
+      "target_record_id": "WF-000114",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/160"
+    },
+    {
+      "locator_id": "LOC-000654",
+      "target_record_id": "WF-000115",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/161"
+    },
+    {
+      "locator_id": "LOC-000655",
+      "target_record_id": "WF-000116",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/162"
+    },
+    {
+      "locator_id": "LOC-000656",
+      "target_record_id": "WF-000028",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/163"
+    },
+    {
+      "locator_id": "LOC-000657",
+      "target_record_id": "WF-000117",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/164"
+    },
+    {
+      "locator_id": "LOC-000658",
+      "target_record_id": "INS-000008",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/165"
+    },
+    {
+      "locator_id": "LOC-000659",
+      "target_record_id": "WF-000029",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/166"
+    },
+    {
+      "locator_id": "LOC-000660",
+      "target_record_id": "HIV-000005",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/167"
+    },
+    {
+      "locator_id": "LOC-000661",
+      "target_record_id": "INS-000003",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/168"
+    },
+    {
+      "locator_id": "LOC-000662",
+      "target_record_id": "WF-000066",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/169"
+    },
+    {
+      "locator_id": "LOC-000663",
+      "target_record_id": "INS-000006",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/170"
+    },
+    {
+      "locator_id": "LOC-000664",
+      "target_record_id": "WF-000050",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/171"
+    },
+    {
+      "locator_id": "LOC-000665",
+      "target_record_id": "INS-000009",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/172"
+    },
+    {
+      "locator_id": "LOC-000666",
+      "target_record_id": "WF-000011",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/173"
+    },
+    {
+      "locator_id": "LOC-000667",
+      "target_record_id": "INS-000010",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/174"
+    },
+    {
+      "locator_id": "LOC-000668",
+      "target_record_id": "INS-000004",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/175"
+    },
+    {
+      "locator_id": "LOC-000669",
+      "target_record_id": "INS-000011",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/176"
+    },
+    {
+      "locator_id": "LOC-000670",
+      "target_record_id": "INT-000011",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/177"
+    },
+    {
+      "locator_id": "LOC-000671",
+      "target_record_id": "WF-000119",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/178"
+    },
+    {
+      "locator_id": "LOC-000672",
+      "target_record_id": "WF-000120",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/179"
+    },
+    {
+      "locator_id": "LOC-000673",
+      "target_record_id": "WF-000021",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/180"
+    },
+    {
+      "locator_id": "LOC-000674",
+      "target_record_id": "WF-000121",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/181"
+    },
+    {
+      "locator_id": "LOC-000675",
+      "target_record_id": "WF-000106",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/182"
+    },
+    {
+      "locator_id": "LOC-000676",
+      "target_record_id": "HIV-000009",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/183"
+    },
+    {
+      "locator_id": "LOC-000677",
+      "target_record_id": "INS-000012",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/184"
+    },
+    {
+      "locator_id": "LOC-000678",
+      "target_record_id": "DK-000009",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/185"
+    },
+    {
+      "locator_id": "LOC-000679",
+      "target_record_id": "INS-000013",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/186"
+    },
+    {
+      "locator_id": "LOC-000680",
+      "target_record_id": "INS-000014",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/187"
+    },
+    {
+      "locator_id": "LOC-000681",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/188"
+    },
+    {
+      "locator_id": "LOC-000682",
+      "target_record_id": "INS-000015",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/189"
+    },
+    {
+      "locator_id": "LOC-000683",
+      "target_record_id": "WF-000122",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/190"
+    },
+    {
+      "locator_id": "LOC-000684",
+      "target_record_id": "WF-000123",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/191"
+    },
+    {
+      "locator_id": "LOC-000685",
+      "target_record_id": "INS-000016",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/192"
+    },
+    {
+      "locator_id": "LOC-000686",
+      "target_record_id": "WF-000124",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/193"
+    },
+    {
+      "locator_id": "LOC-000687",
+      "target_record_id": "INS-000017",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/194"
+    },
+    {
+      "locator_id": "LOC-000688",
+      "target_record_id": "DK-000001",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/195"
+    },
+    {
+      "locator_id": "LOC-000689",
+      "target_record_id": "WF-000125",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/196"
+    },
+    {
+      "locator_id": "LOC-000690",
+      "target_record_id": "DK-000006",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/197"
+    },
+    {
+      "locator_id": "LOC-000691",
+      "target_record_id": "INS-000001",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/198"
+    },
+    {
+      "locator_id": "LOC-000692",
+      "target_record_id": "WF-000103",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/199"
+    },
+    {
+      "locator_id": "LOC-000693",
+      "target_record_id": "WF-000057",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/200"
+    },
+    {
+      "locator_id": "LOC-000694",
+      "target_record_id": "WF-000062",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/201"
+    },
+    {
+      "locator_id": "LOC-000695",
+      "target_record_id": "WF-000104",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/202"
+    },
+    {
+      "locator_id": "LOC-000696",
+      "target_record_id": "INS-000002",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/203"
+    },
+    {
       "locator_id": "LOC-000717",
       "target_record_id": "HRV-000011",
       "disposition": "new_candidate_derivation",
@@ -59627,6 +60594,720 @@
       "disposition": "historical_band_definition_route",
       "artifact_id": "ART-000686",
       "pointer": "/routes/62"
+    },
+    {
+      "locator_id": "LOC-000834",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/63"
+    },
+    {
+      "locator_id": "LOC-000835",
+      "target_record_id": "WF-000034",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/64"
+    },
+    {
+      "locator_id": "LOC-000836",
+      "target_record_id": "WF-000108",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/65"
+    },
+    {
+      "locator_id": "LOC-000837",
+      "target_record_id": "INS-000007",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/66"
+    },
+    {
+      "locator_id": "LOC-000838",
+      "target_record_id": "INS-000005",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/67"
+    },
+    {
+      "locator_id": "LOC-000839",
+      "target_record_id": "INT-000002",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/68"
+    },
+    {
+      "locator_id": "LOC-000840",
+      "target_record_id": "WF-000109",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/69"
+    },
+    {
+      "locator_id": "LOC-000841",
+      "target_record_id": "DK-000003",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/70"
+    },
+    {
+      "locator_id": "LOC-000842",
+      "target_record_id": "WF-000027",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/71"
+    },
+    {
+      "locator_id": "LOC-000843",
+      "target_record_id": "HIV-000001",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/72"
+    },
+    {
+      "locator_id": "LOC-000844",
+      "target_record_id": "HIV-000002",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/73"
+    },
+    {
+      "locator_id": "LOC-000845",
+      "target_record_id": "WF-000112",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/74"
+    },
+    {
+      "locator_id": "LOC-000846",
+      "target_record_id": "WF-000072",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/75"
+    },
+    {
+      "locator_id": "LOC-000847",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/76"
+    },
+    {
+      "locator_id": "LOC-000848",
+      "target_record_id": "WF-000114",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/77"
+    },
+    {
+      "locator_id": "LOC-000849",
+      "target_record_id": "WF-000115",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/78"
+    },
+    {
+      "locator_id": "LOC-000850",
+      "target_record_id": "HIV-000004",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/79"
+    },
+    {
+      "locator_id": "LOC-000851",
+      "target_record_id": "WF-000028",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/80"
+    },
+    {
+      "locator_id": "LOC-000852",
+      "target_record_id": "WF-000117",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/81"
+    },
+    {
+      "locator_id": "LOC-000853",
+      "target_record_id": "INS-000008",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/82"
+    },
+    {
+      "locator_id": "LOC-000854",
+      "target_record_id": "WF-000029",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/83"
+    },
+    {
+      "locator_id": "LOC-000855",
+      "target_record_id": "HIV-000005",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/84"
+    },
+    {
+      "locator_id": "LOC-000856",
+      "target_record_id": "HIV-000006",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/85"
+    },
+    {
+      "locator_id": "LOC-000857",
+      "target_record_id": "WF-000066",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/86"
+    },
+    {
+      "locator_id": "LOC-000858",
+      "target_record_id": "HIV-000008",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/87"
+    },
+    {
+      "locator_id": "LOC-000859",
+      "target_record_id": "WF-000104",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/88"
+    },
+    {
+      "locator_id": "LOC-000860",
+      "target_record_id": "INS-000009",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/89"
+    },
+    {
+      "locator_id": "LOC-000861",
+      "target_record_id": "WF-000011",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/90"
+    },
+    {
+      "locator_id": "LOC-000862",
+      "target_record_id": "INS-000010",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/91"
+    },
+    {
+      "locator_id": "LOC-000863",
+      "target_record_id": "HIV-000007",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/92"
+    },
+    {
+      "locator_id": "LOC-000864",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/93"
+    },
+    {
+      "locator_id": "LOC-000865",
+      "target_record_id": "INT-000011",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/94"
+    },
+    {
+      "locator_id": "LOC-000866",
+      "target_record_id": "WF-000119",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/95"
+    },
+    {
+      "locator_id": "LOC-000867",
+      "target_record_id": "WF-000120",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/96"
+    },
+    {
+      "locator_id": "LOC-000868",
+      "target_record_id": "WF-000021",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/97"
+    },
+    {
+      "locator_id": "LOC-000869",
+      "target_record_id": "WF-000121",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/98"
+    },
+    {
+      "locator_id": "LOC-000870",
+      "target_record_id": "WF-000106",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/99"
+    },
+    {
+      "locator_id": "LOC-000871",
+      "target_record_id": "HIV-000009",
+      "disposition": "new_candidate_derivation",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/100"
+    },
+    {
+      "locator_id": "LOC-000872",
+      "target_record_id": "INS-000012",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/101"
+    },
+    {
+      "locator_id": "LOC-000873",
+      "target_record_id": "DK-000009",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/102"
+    },
+    {
+      "locator_id": "LOC-000874",
+      "target_record_id": "INS-000013",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/103"
+    },
+    {
+      "locator_id": "LOC-000875",
+      "target_record_id": "INS-000014",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/104"
+    },
+    {
+      "locator_id": "LOC-000876",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/105"
+    },
+    {
+      "locator_id": "LOC-000877",
+      "target_record_id": "INS-000015",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/106"
+    },
+    {
+      "locator_id": "LOC-000878",
+      "target_record_id": "WF-000122",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/107"
+    },
+    {
+      "locator_id": "LOC-000879",
+      "target_record_id": "WF-000123",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/108"
+    },
+    {
+      "locator_id": "LOC-000880",
+      "target_record_id": "INS-000016",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/109"
+    },
+    {
+      "locator_id": "LOC-000881",
+      "target_record_id": "WF-000124",
+      "disposition": "historical_versioned_command_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/110"
+    },
+    {
+      "locator_id": "LOC-000719",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/111"
+    },
+    {
+      "locator_id": "LOC-000721",
+      "target_record_id": "WF-000034",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/112"
+    },
+    {
+      "locator_id": "LOC-000723",
+      "target_record_id": "WF-000108",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/113"
+    },
+    {
+      "locator_id": "LOC-000725",
+      "target_record_id": "INS-000007",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/114"
+    },
+    {
+      "locator_id": "LOC-000727",
+      "target_record_id": "INS-000005",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/115"
+    },
+    {
+      "locator_id": "LOC-000729",
+      "target_record_id": "INT-000002",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/116"
+    },
+    {
+      "locator_id": "LOC-000732",
+      "target_record_id": "WF-000109",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/117"
+    },
+    {
+      "locator_id": "LOC-000734",
+      "target_record_id": "DK-000003",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/118"
+    },
+    {
+      "locator_id": "LOC-000736",
+      "target_record_id": "WF-000027",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/119"
+    },
+    {
+      "locator_id": "LOC-000738",
+      "target_record_id": "HIV-000001",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/120"
+    },
+    {
+      "locator_id": "LOC-000740",
+      "target_record_id": "HIV-000002",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/121"
+    },
+    {
+      "locator_id": "LOC-000742",
+      "target_record_id": "WF-000112",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/122"
+    },
+    {
+      "locator_id": "LOC-000745",
+      "target_record_id": "WF-000072",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/123"
+    },
+    {
+      "locator_id": "LOC-000747",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/124"
+    },
+    {
+      "locator_id": "LOC-000749",
+      "target_record_id": "WF-000114",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/125"
+    },
+    {
+      "locator_id": "LOC-000751",
+      "target_record_id": "WF-000115",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/126"
+    },
+    {
+      "locator_id": "LOC-000753",
+      "target_record_id": "HIV-000004",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/127"
+    },
+    {
+      "locator_id": "LOC-000755",
+      "target_record_id": "WF-000028",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/128"
+    },
+    {
+      "locator_id": "LOC-000758",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/129"
+    },
+    {
+      "locator_id": "LOC-000760",
+      "target_record_id": "WF-000117",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/130"
+    },
+    {
+      "locator_id": "LOC-000762",
+      "target_record_id": "INS-000008",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/131"
+    },
+    {
+      "locator_id": "LOC-000764",
+      "target_record_id": "WF-000029",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/132"
+    },
+    {
+      "locator_id": "LOC-000766",
+      "target_record_id": "HIV-000010",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/133"
+    },
+    {
+      "locator_id": "LOC-000768",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/134"
+    },
+    {
+      "locator_id": "LOC-000771",
+      "target_record_id": "HIV-000005",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/135"
+    },
+    {
+      "locator_id": "LOC-000773",
+      "target_record_id": "HIV-000006",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/136"
+    },
+    {
+      "locator_id": "LOC-000775",
+      "target_record_id": "WF-000066",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/137"
+    },
+    {
+      "locator_id": "LOC-000777",
+      "target_record_id": "HIV-000008",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/138"
+    },
+    {
+      "locator_id": "LOC-000779",
+      "target_record_id": "WF-000104",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/139"
+    },
+    {
+      "locator_id": "LOC-000781",
+      "target_record_id": "INS-000009",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/140"
+    },
+    {
+      "locator_id": "LOC-000784",
+      "target_record_id": "WF-000011",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/141"
+    },
+    {
+      "locator_id": "LOC-000786",
+      "target_record_id": "HIV-000011",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/142"
+    },
+    {
+      "locator_id": "LOC-000788",
+      "target_record_id": "INS-000010",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/143"
+    },
+    {
+      "locator_id": "LOC-000790",
+      "target_record_id": "HIV-000007",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/144"
+    },
+    {
+      "locator_id": "LOC-000792",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/145"
+    },
+    {
+      "locator_id": "LOC-000794",
+      "target_record_id": "INT-000011",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/146"
+    },
+    {
+      "locator_id": "LOC-000797",
+      "target_record_id": "WF-000119",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/147"
+    },
+    {
+      "locator_id": "LOC-000799",
+      "target_record_id": "WF-000120",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/148"
+    },
+    {
+      "locator_id": "LOC-000801",
+      "target_record_id": "WF-000021",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/149"
+    },
+    {
+      "locator_id": "LOC-000803",
+      "target_record_id": "WF-000121",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/150"
+    },
+    {
+      "locator_id": "LOC-000805",
+      "target_record_id": "WF-000106",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/151"
+    },
+    {
+      "locator_id": "LOC-000807",
+      "target_record_id": "HIV-000009",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/152"
+    },
+    {
+      "locator_id": "LOC-000810",
+      "target_record_id": "INS-000012",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/153"
+    },
+    {
+      "locator_id": "LOC-000812",
+      "target_record_id": "DK-000009",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/154"
+    },
+    {
+      "locator_id": "LOC-000814",
+      "target_record_id": "INS-000013",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/155"
+    },
+    {
+      "locator_id": "LOC-000816",
+      "target_record_id": "INS-000014",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/156"
+    },
+    {
+      "locator_id": "LOC-000818",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/157"
+    },
+    {
+      "locator_id": "LOC-000820",
+      "target_record_id": "INS-000015",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/158"
+    },
+    {
+      "locator_id": "LOC-000823",
+      "target_record_id": "WF-000122",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/159"
+    },
+    {
+      "locator_id": "LOC-000825",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/160"
+    },
+    {
+      "locator_id": "LOC-000827",
+      "target_record_id": "INS-000016",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/161"
+    },
+    {
+      "locator_id": "LOC-000829",
+      "target_record_id": "WF-000123",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/162"
+    },
+    {
+      "locator_id": "LOC-000831",
+      "target_record_id": "FIX-000009",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/163"
+    },
+    {
+      "locator_id": "LOC-000833",
+      "target_record_id": "WF-000124",
+      "disposition": "historical_versioned_fix_route",
+      "artifact_id": "ART-000686",
+      "pointer": "/routes/164"
     }
   ],
   "source_reviews": [
