@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "2ed3e2ee1ca22a203551222debba3209c6c2345a",
+      "publication_blob_sha": "74cd8639c179d8431db117ecba50261056db35c9",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -5750,7 +5750,7 @@
     {
       "id": "ART-000479",
       "publication_path": "knowledge/framework/README.md",
-      "publication_blob_sha": "3227c1b748d2a55de42c317eb4274b13dbc0436f",
+      "publication_blob_sha": "b5af7941bdd5f555d6cde5efeba0fea0da14cbc0",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/framework/README.md",
@@ -5798,7 +5798,7 @@
     {
       "id": "ART-000483",
       "publication_path": "knowledge/framework/manifest.json",
-      "publication_blob_sha": "a940aa7fb8c06afe9ed87ce016dd89d590c97f74",
+      "publication_blob_sha": "fb6b037b1de01ece01d3078fdfc80bd438b222b1",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/framework/manifest.json",
@@ -6086,7 +6086,7 @@
     {
       "id": "ART-000507",
       "publication_path": "knowledge/research/SOURCE-PRESERVATION.md",
-      "publication_blob_sha": "92581db9b5e9714da2ee2c5ae8c68a4b7a335781",
+      "publication_blob_sha": "4c6856520501fd883763bfa56441f2844c7614e9",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/research/SOURCE-PRESERVATION.md",
@@ -6903,8 +6903,8 @@
       "id": "ART-000575",
       "origin": "publication_native",
       "publication_path": "docs/HANDOVER.md",
-      "publication_blob_sha": "ab5d7ced770ce45313fac83d41091cf1f76546e9",
-      "availability": "local_exact",
+      "publication_blob_sha": "ff4840ac78cadfda741f714be154a2759e621600",
+      "availability": "local_revised",
       "provenance": {
         "path": "docs/HANDOVER.md",
         "blob_sha": "ab5d7ced770ce45313fac83d41091cf1f76546e9",
@@ -6915,8 +6915,8 @@
       "id": "ART-000576",
       "origin": "publication_native",
       "publication_path": "docs/PUBLICATION.md",
-      "publication_blob_sha": "e3d26f5d589358e406c602b65c4eb7b096855203",
-      "availability": "local_exact",
+      "publication_blob_sha": "181287776a1600bbedcd390157be971cd5e3edef",
+      "availability": "local_revised",
       "provenance": {
         "path": "docs/PUBLICATION.md",
         "blob_sha": "e3d26f5d589358e406c602b65c4eb7b096855203",
@@ -8376,6 +8376,18 @@
         "path": "knowledge/candidates/historical-instruction-versions-001/README.md",
         "blob_sha": "fd07eebfef3de10f91813b2428c970d5c2770123",
         "byte_size": 2112
+      }
+    },
+    {
+      "id": "ART-000692",
+      "origin": "publication_native",
+      "publication_path": "LICENSE.md",
+      "publication_blob_sha": "4d57e9559f27a0fef531d59e4a92a686e116f88a",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "LICENSE.md",
+        "blob_sha": "4d57e9559f27a0fef531d59e4a92a686e116f88a",
+        "byte_size": 3904
       }
     }
   ],

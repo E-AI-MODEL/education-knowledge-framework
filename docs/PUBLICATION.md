@@ -25,6 +25,6 @@ De curriculumregistratie heeft een eigen peildatum en toepasselijkheidscontract;
 
 ## Toegang en gebruiksrechten
 
-De openbare repository is in te zien. Openbare inzage is geen algemene hergebruik- of herdistributielicentie. Rechten en toeschrijving worden per bron vastgelegd. De eigen publicatie- en licentievoorwaarden moeten bij een formele overdracht worden vastgesteld. De volledige geregistreerde bronmomentopname is lokaal beschikbaar. Verwijzingen naar externe bronnen of latere ontwikkelversies vallen buiten deze bestandsoverdracht.
+De openbare repository is in te zien. De [gebruikslicentie](../LICENSE.md) verleent kosteloze, niet-exclusieve toestemming voor gebruik, aanpassing en integratie van het eigen materiaal, zonder overdracht van auteursrechten. Zelfstandige verdere distributie en sublicentiëring vallen buiten deze toestemming, behoudens andere geldige rechten. Rechten en toeschrijving blijven per bron vastgelegd; materiaal van derden en afzonderlijke bronlicenties behouden hun eigen voorwaarden. De volledige geregistreerde bronmomentopname is lokaal beschikbaar. Verwijzingen naar externe bronnen of latere ontwikkelversies vallen buiten deze bestandsoverdracht.
 
 [Projectoverzicht](../README.md) · [Overdracht en beheer](HANDOVER.md)
