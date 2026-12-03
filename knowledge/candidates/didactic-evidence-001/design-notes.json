@@ -1,0 +1,17 @@
+{
+  "version": "1.0-candidate",
+  "date": "2026-12-03",
+  "status": "new_author_design_not_observed",
+  "goal": {
+    "id": "DES-001",
+    "statement": "De leerling kiest zelf een passend gegeven uit een korte bron en onderbouwt een standpunt met dat gegeven en een inhoudelijke reden.",
+    "scope": "Afgebakende opdracht over het beoordelen van een eenvoudige schoolmaatregel. Geen officiële curriculumtoewijzing."
+  },
+  "scenario": {
+    "context": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 van de 30 antwoordden van niet. Er is niet vastgesteld hoe de 30 leerlingen zijn geselecteerd.",
+    "task": "Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling.",
+    "repeat": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 24 soms vragen stellen na school; 16 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
+    "limitations": "Fictieve gegevens. Een geldig standpunt kan voor of tegen zijn; gegevens tonen voorkeur onder respondenten, geen effect van de maatregel of representativiteit. Er zijn geen waargenomen prestaties."
+  },
+  "design_conditions": "Eigen tekst en onderbouwing zonder modelantwoord, hints of inhoudelijke AI-feedback tijdens de zelfstandige taak. Bij instructie kan de docent voorbeeldredeneringen op andere gegevens voordoen."
+}
