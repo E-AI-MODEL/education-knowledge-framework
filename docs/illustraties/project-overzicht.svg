@@ -11,16 +11,17 @@
 <text x="48" y="149" font-size="16">14 kennisfamilies · 337 recordtypen · 66 relatietypen</text>
 <path d="M320 184V226" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
 <text x="336" y="210" font-size="14" fill="#52657b">definities en contracten</text>
-<rect x="28" y="230" width="584" height="138" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5"/>
+<rect x="28" y="230" width="584" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5"/>
 <text x="48" y="261" font-size="24" font-weight="700">VO-kennisbank</text>
 <text x="48" y="289" font-size="17">Vakinhoud, curriculum, didactiek en beoordeling</text>
-<text x="48" y="319" font-size="16">238 curriculumrecords · 364 wettelijke bronsecties</text>
-<text x="48" y="346" font-size="16">979 kennisrecords · 1.481 inhoudelijke relaties</text>
-<path d="M320 370V396" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="316" font-size="16">238 curriculumrecords · 364 wettelijke bronsecties</text>
+<text x="48" y="342" font-size="16">979 kennisrecords · 1481 relaties</text>
+<text x="48" y="364" font-size="12" fill="#52657b">1068 binnen bestanden · 413 tussen bestanden</text>
+<path d="M320 382V396" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
 <rect x="28" y="400" width="584" height="62" rx="8" fill="#dbe9f4" stroke="#37678e"/>
 <text x="48" y="426" font-size="19" font-weight="700">Gezamenlijke index</text>
 <text x="48" y="448" font-size="14">Vaste identiteiten, bronversies, vindplaatsen en relaties</text>
-<rect x="644" y="230" width="288" height="138" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="644" y="230" width="288" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="664" y="258" font-size="14" font-weight="700" fill="#52657b">AFZONDERLIJK ONDERZOEK</text>
 <text x="664" y="287" font-size="21" font-weight="700">Digitale assistent</text>
 <text x="664" y="313" font-size="15">50 onderzoeksbestanden</text>
