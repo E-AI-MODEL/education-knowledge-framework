@@ -8051,6 +8051,765 @@
         "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
       },
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000351",
+      "subject_id": "HG-000073",
+      "predicate": "related_to",
+      "object_id": "HC-000002",
+      "rationale": "De woordenboekdefinitie beschrijft de overname van de beoogde handeling; de historische rubric deelt de taakverdeling in categorieën in. De oude bandschaal is geen actuele toepassing.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie task_density met bestaand kennisrecord HC-000002."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000352",
+      "subject_id": "HG-000073",
+      "predicate": "related_to",
+      "object_id": "HC-000022",
+      "rationale": "De oudere rubric onderscheidt onder meer tijdelijk voordoen; de woordenboekterm beschrijft overname van de handeling die de leerling moet leren, niet een vaste score.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie task_density met bestaand kennisrecord HC-000022."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000353",
+      "subject_id": "HG-000012",
+      "predicate": "related_to",
+      "object_id": "HC-000008",
+      "rationale": "De woordenboekterm onderscheidt leerlingautonomie en systeemautonomie; de historische rubric betreft zelfstandige systeemacties.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie autonomy met bestaand kennisrecord HC-000008."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000354",
+      "subject_id": "HG-000076",
+      "predicate": "related_to",
+      "object_id": "HC-000017",
+      "rationale": "De algemene inspecteerbaarheid van rollen, bronnen en acties is verwant aan de historische rubric over technische controleerbaarheid.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie transparency met bestaand kennisrecord HC-000017."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000355",
+      "subject_id": "HG-000003",
+      "predicate": "related_to",
+      "object_id": "HC-000018",
+      "rationale": "Afstemming van onderwijsinhoud of hulp op informatie over leerlingen is breder dan de historische rubric over adaptieve systeemverwerking.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie adaptive_learning met bestaand kennisrecord HC-000018."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000356",
+      "subject_id": "HG-000066",
+      "predicate": "related_to",
+      "object_id": "HC-000005",
+      "rationale": "Latere beschikbaarheid van kennis is één afzonderlijk onderdeel van de bredere historische indeling over verbinding tussen leermomenten.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie retention met bestaand kennisrecord HC-000005."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000357",
+      "subject_id": "HG-000075",
+      "predicate": "related_to",
+      "object_id": "HC-000027",
+      "rationale": "Toepassing in gewijzigde omstandigheden is verwant aan de oude indeling over borging en transfer; de bronbanden zijn geen zelfstandige bewijsregels.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie transfer met bestaand kennisrecord HC-000027."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000358",
+      "subject_id": "HG-000037",
+      "predicate": "related_to",
+      "object_id": "DK-000010",
+      "rationale": "Het begrip benoemt bewijs onder passende hulpvoorwaarden; het bestaande record onderscheidt ondersteunde en zelfstandige uitvoering.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie independent_evidence met bestaand kennisrecord DK-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000044",
+        "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000359",
+      "subject_id": "HG-000020",
+      "predicate": "related_to",
+      "object_id": "MP-000002",
+      "rationale": "De bronterm beschrijft het tijdelijk wegnemen van relevante hulp; de samengestelde leerlinghandeling beschrijft de eigen reconstructie en uitvoering die daarna onderzocht kan worden.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie controlled_detachment met bestaand kennisrecord MP-000002."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000360",
+      "subject_id": "HG-000066",
+      "predicate": "related_to",
+      "object_id": "MS-000037",
+      "rationale": "Ophalen na een interval is een concrete handeling die bij passende omstandigheden informatie kan geven over retentie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie retention met bestaand kennisrecord MS-000037."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000361",
+      "subject_id": "HG-000070",
+      "predicate": "related_to",
+      "object_id": "MC-000010",
+      "rationale": "Doel, aanpak en plan bepalen is een afgebakend deel van zelfregulatie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie self_regulation met bestaand kennisrecord MC-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000362",
+      "subject_id": "HG-000070",
+      "predicate": "related_to",
+      "object_id": "MC-000011",
+      "rationale": "Voortgang volgen en vastlopen lokaliseren is een afgebakend deel van zelfregulatie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie self_regulation met bestaand kennisrecord MC-000011."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000363",
+      "subject_id": "HG-000070",
+      "predicate": "related_to",
+      "object_id": "MC-000014",
+      "rationale": "De eigen uitvoering evalueren en toekomstige aanpak aanpassen is een afgebakend deel van zelfregulatie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie self_regulation met bestaand kennisrecord MC-000014."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000364",
+      "subject_id": "HG-000055",
+      "predicate": "related_to",
+      "object_id": "MS-000042",
+      "rationale": "Een uitvoerbaar plan maken concretiseert de menselijke betekenis van plannen.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie planning met bestaand kennisrecord MS-000042."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000365",
+      "subject_id": "HG-000069",
+      "predicate": "related_to",
+      "object_id": "MC-000025",
+      "rationale": "Ondersteuning volgen, doseren en afbouwen concretiseert de beschreven tijdelijke hulp.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie scaffolding met bestaand kennisrecord MC-000025."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000366",
+      "subject_id": "HG-000051",
+      "predicate": "related_to",
+      "object_id": "MC-000026",
+      "rationale": "De teruggave van de handeling controleren kan zicht geven op de grens waar hulp de beoogde leerlinguitvoering overneemt.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie oversupport met bestaand kennisrecord MC-000026."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000367",
+      "subject_id": "HG-000049",
+      "predicate": "related_to",
+      "object_id": "MS-000058",
+      "rationale": "Relevante uitvoering waarnemen concretiseert de menselijke betekenis van waarneming.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie observation met bestaand kennisrecord MS-000058."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000368",
+      "subject_id": "HG-000049",
+      "predicate": "related_to",
+      "object_id": "MS-000059",
+      "rationale": "Het scheiden van waarneming en gevolgtrekking begrenst de interpretatieve component van de brondefinitie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie observation met bestaand kennisrecord MS-000059."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000369",
+      "subject_id": "HG-000063",
+      "predicate": "related_to",
+      "object_id": "MS-000054",
+      "rationale": "Het eigen regulatieproces reconstrueren is een concrete vorm van menselijke reflectie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie reflection met bestaand kennisrecord MS-000054."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000370",
+      "subject_id": "HG-000062",
+      "predicate": "related_to",
+      "object_id": "SC-000003",
+      "rationale": "De vaardigheidsgroep over redeneren en probleemoplossen beschrijft concrete menselijke handelingen die bij de menselijke betekenis van redeneren horen.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie reasoning met bestaand kennisrecord SC-000003."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000371",
+      "subject_id": "HG-000057",
+      "predicate": "related_to",
+      "object_id": "SC-000003",
+      "rationale": "De vaardigheidsgroep beschrijft handelingen die gronden, informatie en alternatieven gebruiken om een oplossing te vormen.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie problem_solving met bestaand kennisrecord SC-000003."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000372",
+      "subject_id": "HG-000048",
+      "predicate": "related_to",
+      "object_id": "SC-000005",
+      "rationale": "De vaardigheidsgroep beschrijft eigen doelen, planning, aandacht, voortgang en beoordeling; dit geeft concrete invulling aan aspecten van metacognitie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie metacognition met bestaand kennisrecord SC-000005."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000373",
+      "subject_id": "HG-000080",
+      "predicate": "related_to",
+      "object_id": "MC-000017",
+      "rationale": "Verklaringen interpreteren en toetsen concretiseert een professionele toepassing van verificatie.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie verification met bestaand kennisrecord MC-000017."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000374",
+      "subject_id": "HG-000030",
+      "predicate": "related_to",
+      "object_id": "SC-000012",
+      "rationale": "De vaardigheidsgroep beschrijft begeleidings- en herstelhandelingen die feedback kunnen gebruiken; informatie geven en het kiezen van een reactie blijven onderscheiden.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie feedback met bestaand kennisrecord SC-000012."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000375",
+      "subject_id": "HG-000040",
+      "predicate": "related_to",
+      "object_id": "SC-000013",
+      "rationale": "De vaardigheidsgroep beschrijft hoe informatie en criteria tot een begrensd professioneel oordeel leiden.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie judgement met bestaand kennisrecord SC-000013."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000376",
+      "subject_id": "HG-000044",
+      "predicate": "related_to",
+      "object_id": "SC-000008",
+      "rationale": "De vaardigheidsgroep maakt eigen uitvoering, behoud en toepassing onder beschreven voorwaarden zichtbaar; die kunnen verschillende uitspraken over leren ondersteunen.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van woordenboekdefinitie learning_evidence met bestaand kennisrecord SC-000008."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000377",
+      "subject_id": "HG-000084",
+      "predicate": "related_to",
+      "object_id": "SC-000013",
+      "rationale": "De bestaande vaardigheidsgroep beschrijft handelingen die informatie en criteria verbinden met een professioneel oordeel.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding professioneel_oordeel met bestaand kennisrecord SC-000013."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000378",
+      "subject_id": "HG-000085",
+      "predicate": "related_to",
+      "object_id": "SC-000014",
+      "rationale": "De bestaande groep beschrijft pedagogisch en relationeel handelen; het oordeel bepaalt een passende reactie in die context.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding pedagogisch_oordeel met bestaand kennisrecord SC-000014."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000379",
+      "subject_id": "HG-000085",
+      "predicate": "related_to",
+      "object_id": "MC-000021",
+      "rationale": "Het afwegen van belangen en beslissen over het vervolg concretiseert een onderdeel van pedagogisch oordeel.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding pedagogisch_oordeel met bestaand kennisrecord MC-000021."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000380",
+      "subject_id": "HG-000082",
+      "predicate": "related_to",
+      "object_id": "HC-000003",
+      "rationale": "Menselijke regie is breder dan de historische indeling van regulatiearbeid over leerling, systeem en docent.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding menselijke_regie met bestaand kennisrecord HC-000003."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000381",
+      "subject_id": "HG-000083",
+      "predicate": "related_to",
+      "object_id": "HC-000010",
+      "rationale": "De historische indeling beschrijft technische correctiemogelijkheden; de sectorterm verwijst ook naar bevoegdheid en mogelijke wettelijke context.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding menselijk_toezicht met bestaand kennisrecord HC-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000382",
+      "subject_id": "HG-000086",
+      "predicate": "related_to",
+      "object_id": "DK-000010",
+      "rationale": "Het bestaande onderscheid tussen ondersteunde en zelfstandige uitvoering helpt de claim over zelfstandige beheersing afbakenen.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding zelfstandige_beheersing met bestaand kennisrecord DK-000010."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000044",
+        "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000383",
+      "subject_id": "HG-000087",
+      "predicate": "related_to",
+      "object_id": "MC-000026",
+      "rationale": "De teruggave van de handeling concretiseert het onderscheid tussen hulp en uitvoering door de leerling.",
+      "conditions": "De concrete leeractiviteit, betrokken uitvoerders en bewijsvoorwaarden zijn bekend; vergelijk begrip en bestaande handeling of historische indeling zonder gelijkstelling.",
+      "context": "Verbinding van een beschrijvend begrip met bestaande kennis; geen automatische classificatie, verplichte methode of bewijs van effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van sectorvermelding ondersteunen_versus_overnemen met bestaand kennisrecord MC-000026."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
     }
   ]
 }

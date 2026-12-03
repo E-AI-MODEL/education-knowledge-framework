@@ -1,0 +1,898 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000051",
+  "source_artifact_id": "ART-000541",
+  "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+  "scope": "46 historische versiekoppelingen. Exacte oude mapping blijft vindbaar, zonder automatische scoreconversie.",
+  "reviews": [
+    {
+      "locator_id": "LOC-000882",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/0",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "K_KennisType",
+        "legacy_name": "Kennis & Automatisering",
+        "canonical_gamma_ids": [
+          "K"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor K_KennisType naar K (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000883",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/1",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "C_CoRegulatie",
+        "legacy_name": "Co-regulatie",
+        "canonical_gamma_ids": [
+          "C"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor C_CoRegulatie naar C (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000884",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/2",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "P_Procesfase",
+        "legacy_name": "Procesfase",
+        "canonical_gamma_ids": [
+          "P"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor P_Procesfase naar P (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000885",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/3",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "TD_Taakdichtheid",
+        "legacy_name": "Taakdichtheid",
+        "canonical_gamma_ids": [
+          "TD"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor TD_Taakdichtheid naar TD (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000886",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/4",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "V_Vaardigheidspotentieel",
+        "legacy_name": "Vaardigheidspotentieel",
+        "canonical_gamma_ids": [
+          "VC",
+          "VM",
+          "VS",
+          "VA"
+        ],
+        "mapping_type": "split",
+        "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor V_Vaardigheidspotentieel naar VC, VM, VS, VA (split). De bron splitst één eerdere categorie over meerdere latere domeinen. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000887",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/5",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+        "legacy_name": "Epistemische Veiligheid",
+        "canonical_gamma_ids": [
+          "E"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor E_EpistemischeBetrouwbaarheid naar E (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000888",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/6",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+        "legacy_name": "Tool Awareness",
+        "canonical_gamma_ids": [
+          "T"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor T_TechnologischeIntegratieVisibility naar T (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000889",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/7",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "S_SocialeInteractie",
+        "legacy_name": "Sociale Interactie",
+        "canonical_gamma_ids": [
+          "S"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor S_SocialeInteractie naar S (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000890",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/8",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+        "legacy_name": "Leercontinuïteit",
+        "canonical_gamma_ids": [
+          "L"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor L_LeercontinuiteitTransfer naar L (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000891",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/9",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "16.2",
+        "legacy_rubric_id": "B_BiasCorrectie",
+        "legacy_name": "Bias & Inclusie",
+        "canonical_gamma_ids": [
+          "B"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 16.2 voor B_BiasCorrectie naar B (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000892",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/10",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "C_CoRegulatie",
+        "legacy_name": "Co-regulatie",
+        "canonical_gamma_ids": [
+          "C"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor C_CoRegulatie naar C (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000893",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/11",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "P_Procesfase",
+        "legacy_name": "Procesfase-specificiteit",
+        "canonical_gamma_ids": [
+          "P"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor P_Procesfase naar P (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000894",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/12",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "TD_Taakdichtheid",
+        "legacy_name": "Taakdichtheid",
+        "canonical_gamma_ids": [
+          "TD"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor TD_Taakdichtheid naar TD (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000895",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/13",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "V_Vaardigheidspotentieel",
+        "legacy_name": "Vaardigheidspotentieel",
+        "canonical_gamma_ids": [
+          "VC",
+          "VM",
+          "VS",
+          "VA"
+        ],
+        "mapping_type": "split",
+        "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor V_Vaardigheidspotentieel naar VC, VM, VS, VA (split). De bron splitst één eerdere categorie over meerdere latere domeinen. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000896",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/14",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+        "legacy_name": "Technologische Integratie & Zichtbaarheid",
+        "canonical_gamma_ids": [
+          "T"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor T_TechnologischeIntegratieVisibility naar T (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000897",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/15",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+        "legacy_name": "Epistemische Betrouwbaarheid",
+        "canonical_gamma_ids": [
+          "E"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor E_EpistemischeBetrouwbaarheid naar E (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000898",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/16",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "S_SocialeInteractie",
+        "legacy_name": "Sociale Interactie",
+        "canonical_gamma_ids": [
+          "S"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor S_SocialeInteractie naar S (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000899",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/17",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+        "legacy_name": "Leercontinuïteit & Transfer",
+        "canonical_gamma_ids": [
+          "L"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor L_LeercontinuiteitTransfer naar L (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000900",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/18",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "15.9",
+        "legacy_rubric_id": "B_BiasCorrectie",
+        "legacy_name": "Bias-correctie & Inclusiviteit",
+        "canonical_gamma_ids": [
+          "B"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 15.9 voor B_BiasCorrectie naar B (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000901",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/19",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "C_CoRegulatie",
+        "legacy_name": "Co-regulatie",
+        "canonical_gamma_ids": [
+          "C"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor C_CoRegulatie naar C (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000902",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/20",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "P_Procesfase",
+        "legacy_name": "Procesfase-specificiteit",
+        "canonical_gamma_ids": [
+          "P"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor P_Procesfase naar P (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000903",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/21",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "TD_Taakdichtheid",
+        "legacy_name": "Taakdichtheid",
+        "canonical_gamma_ids": [
+          "TD"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor TD_Taakdichtheid naar TD (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000904",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/22",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "V_Vaardigheidspotentieel",
+        "legacy_name": "Vaardigheidspotentieel",
+        "canonical_gamma_ids": [
+          "VC",
+          "VM",
+          "VS",
+          "VA"
+        ],
+        "mapping_type": "split",
+        "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor V_Vaardigheidspotentieel naar VC, VM, VS, VA (split). De bron splitst één eerdere categorie over meerdere latere domeinen. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000905",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/23",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+        "legacy_name": "Technologische Integratie & Zichtbaarheid",
+        "canonical_gamma_ids": [
+          "T"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor T_TechnologischeIntegratieVisibility naar T (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000906",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/24",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+        "legacy_name": "Epistemische Betrouwbaarheid",
+        "canonical_gamma_ids": [
+          "E"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor E_EpistemischeBetrouwbaarheid naar E (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000907",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/25",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "S_SocialeInteractie",
+        "legacy_name": "Sociale Interactie",
+        "canonical_gamma_ids": [
+          "S"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor S_SocialeInteractie naar S (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000908",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/26",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+        "legacy_name": "Leercontinuïteit & Transfer",
+        "canonical_gamma_ids": [
+          "L"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor L_LeercontinuiteitTransfer naar L (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000909",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/27",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "13.0",
+        "legacy_rubric_id": "B_BiasCorrectie",
+        "legacy_name": "Bias-correctie & Inclusiviteit",
+        "canonical_gamma_ids": [
+          "B"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 13.0 voor B_BiasCorrectie naar B (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000910",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/28",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "C_CoRegulatie",
+        "legacy_name": "Co-regulatie",
+        "canonical_gamma_ids": [
+          "C"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor C_CoRegulatie naar C (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000911",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/29",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "P_Procesfase",
+        "legacy_name": "Procesfase-specificiteit",
+        "canonical_gamma_ids": [
+          "P"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor P_Procesfase naar P (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000912",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/30",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "TD_Taakdichtheid",
+        "legacy_name": "Taakdichtheid",
+        "canonical_gamma_ids": [
+          "TD"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor TD_Taakdichtheid naar TD (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000913",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/31",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "V_Vaardigheidspotentieel",
+        "legacy_name": "Vaardigheidspotentieel",
+        "canonical_gamma_ids": [
+          "VC",
+          "VM",
+          "VS",
+          "VA"
+        ],
+        "mapping_type": "split",
+        "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor V_Vaardigheidspotentieel naar VC, VM, VS, VA (split). De bron splitst één eerdere categorie over meerdere latere domeinen. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000914",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/32",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+        "legacy_name": "Technologische Integratie & Zichtbaarheid",
+        "canonical_gamma_ids": [
+          "T"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor T_TechnologischeIntegratieVisibility naar T (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000915",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/33",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+        "legacy_name": "Epistemische Betrouwbaarheid",
+        "canonical_gamma_ids": [
+          "E"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor E_EpistemischeBetrouwbaarheid naar E (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000916",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/34",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "S_SocialeInteractie",
+        "legacy_name": "Sociale Interactie",
+        "canonical_gamma_ids": [
+          "S"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor S_SocialeInteractie naar S (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000917",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/35",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+        "legacy_name": "Leercontinuïteit & Transfer",
+        "canonical_gamma_ids": [
+          "L"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor L_LeercontinuiteitTransfer naar L (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000918",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/36",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.3",
+        "legacy_rubric_id": "B_BiasCorrectie",
+        "legacy_name": "Bias-correctie & Inclusiviteit",
+        "canonical_gamma_ids": [
+          "B"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.3 voor B_BiasCorrectie naar B (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000919",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/37",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "C_CoRegulatie",
+        "legacy_name": "Co-regulatie",
+        "canonical_gamma_ids": [
+          "C"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor C_CoRegulatie naar C (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000920",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/38",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "P_Procesfase",
+        "legacy_name": "Procesfase-specificiteit",
+        "canonical_gamma_ids": [
+          "P"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor P_Procesfase naar P (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000921",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/39",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "TD_Taakdichtheid",
+        "legacy_name": "Taakdichtheid",
+        "canonical_gamma_ids": [
+          "TD"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor TD_Taakdichtheid naar TD (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000922",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/40",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "V_Vaardigheidspotentieel",
+        "legacy_name": "Vaardigheidspotentieel",
+        "canonical_gamma_ids": [
+          "VC",
+          "VM",
+          "VS",
+          "VA"
+        ],
+        "mapping_type": "split",
+        "notes": "oude brede vaardigheidsrubric is opgesplitst in vier vaardigheidsdomeinen"
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor V_Vaardigheidspotentieel naar VC, VM, VS, VA (split). De bron splitst één eerdere categorie over meerdere latere domeinen. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000923",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/41",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "T_TechnologischeIntegratieVisibility",
+        "legacy_name": "Technologische Integratie & Zichtbaarheid",
+        "canonical_gamma_ids": [
+          "T"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor T_TechnologischeIntegratieVisibility naar T (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000924",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/42",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "E_EpistemischeBetrouwbaarheid",
+        "legacy_name": "Epistemische Betrouwbaarheid",
+        "canonical_gamma_ids": [
+          "E"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor E_EpistemischeBetrouwbaarheid naar E (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000925",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/43",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "S_SocialeInteractie",
+        "legacy_name": "Sociale Interactie",
+        "canonical_gamma_ids": [
+          "S"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor S_SocialeInteractie naar S (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000926",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/44",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "L_LeercontinuiteitTransfer",
+        "legacy_name": "Leercontinuïteit & Transfer",
+        "canonical_gamma_ids": [
+          "L"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor L_LeercontinuiteitTransfer naar L (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-000927",
+      "source_id": "SRC-000051",
+      "selector": "/legacy_to_gamma_rubrics/45",
+      "source_blob_sha": "bc3f4ac557374e843fa5ada9a9a52346ab762417",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "source_version": "12.2",
+        "legacy_rubric_id": "B_BiasCorrectie",
+        "legacy_name": "Bias-correctie & Inclusiviteit",
+        "canonical_gamma_ids": [
+          "B"
+        ],
+        "mapping_type": "direct",
+        "notes": null
+      },
+      "basis": "Historische versiekoppeling uit 12.2 voor B_BiasCorrectie naar B (direct). De bron geeft een directe registerverwijzing. Dit is geen bewijs van equivalente bandbetekenissen, scoreconversie of geldende classificatie.",
+      "production_admitted": false
+    }
+  ]
+}

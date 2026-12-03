@@ -7470,12 +7470,12 @@
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "725934f5bb6f5f3274be9240b2fa7cecb3386134",
+      "publication_blob_sha": "f0a612fb02512f023fdb97a08fe7aa6f01e4421d",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
-        "blob_sha": "725934f5bb6f5f3274be9240b2fa7cecb3386134",
-        "byte_size": 219953
+        "blob_sha": "f0a612fb02512f023fdb97a08fe7aa6f01e4421d",
+        "byte_size": 259383
       }
     },
     {
@@ -7866,12 +7866,12 @@
       "id": "ART-000649",
       "origin": "publication_native",
       "publication_path": "knowledge/index/cross-batch-relations.json",
-      "publication_blob_sha": "62c772affdc72a7161a60b6c772751dc51fa5779",
+      "publication_blob_sha": "aca8313b24e7e3076e50cbdaa8e4b54a0da4ea5c",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/index/cross-batch-relations.json",
-        "blob_sha": "62c772affdc72a7161a60b6c772751dc51fa5779",
-        "byte_size": 427450
+        "blob_sha": "aca8313b24e7e3076e50cbdaa8e4b54a0da4ea5c",
+        "byte_size": 465455
       }
     },
     {
@@ -8124,6 +8124,126 @@
         "path": "knowledge/candidates/historical-classification-001/README.md",
         "blob_sha": "889ed4a14fa4fcf262b9f8f37abb6601a99ed562",
         "byte_size": 2137
+      }
+    },
+    {
+      "id": "ART-000671",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/records.json",
+      "publication_blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/records.json",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc",
+        "byte_size": 436583
+      }
+    },
+    {
+      "id": "ART-000672",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/dictionary/source-routes.json",
+      "publication_blob_sha": "c08ab4712be6076ecbfbfb680861730cafbc242a",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/dictionary/source-routes.json",
+        "blob_sha": "c08ab4712be6076ecbfbfb680861730cafbc242a",
+        "byte_size": 144862
+      }
+    },
+    {
+      "id": "ART-000673",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/sector-terms/source-routes.json",
+      "publication_blob_sha": "336e383eac7fda0134eccfe1fcdec5cb379e1580",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/sector-terms/source-routes.json",
+        "blob_sha": "336e383eac7fda0134eccfe1fcdec5cb379e1580",
+        "byte_size": 17632
+      }
+    },
+    {
+      "id": "ART-000674",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/compatibility-map/metadata-review.json",
+      "publication_blob_sha": "386d67fe877383b7ba3fd4cb2c94ced1eb2dfefb",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/compatibility-map/metadata-review.json",
+        "blob_sha": "386d67fe877383b7ba3fd4cb2c94ced1eb2dfefb",
+        "byte_size": 38123
+      }
+    },
+    {
+      "id": "ART-000675",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/coverage-resolution/metadata-review.json",
+      "publication_blob_sha": "22eb253c38547be3567c6a73a9d6acdc74ac2a0b",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/coverage-resolution/metadata-review.json",
+        "blob_sha": "22eb253c38547be3567c6a73a9d6acdc74ac2a0b",
+        "byte_size": 6803
+      }
+    },
+    {
+      "id": "ART-000676",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/coverage-audit/metadata-review.json",
+      "publication_blob_sha": "65a71348aab4760f42d42678503172b7fd161441",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/coverage-audit/metadata-review.json",
+        "blob_sha": "65a71348aab4760f42d42678503172b7fd161441",
+        "byte_size": 11091
+      }
+    },
+    {
+      "id": "ART-000677",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/registry-index/metadata-review.json",
+      "publication_blob_sha": "472e482f3a9fb28565e965b4b0ff5d5a22159419",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/registry-index/metadata-review.json",
+        "blob_sha": "472e482f3a9fb28565e965b4b0ff5d5a22159419",
+        "byte_size": 9700
+      }
+    },
+    {
+      "id": "ART-000678",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/manifest.json",
+      "publication_blob_sha": "519d579b433026c89d758538ecbc82f7f95d0e74",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/manifest.json",
+        "blob_sha": "519d579b433026c89d758538ecbc82f7f95d0e74",
+        "byte_size": 6969
+      }
+    },
+    {
+      "id": "ART-000679",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/README.md",
+      "publication_blob_sha": "a9b61113aa1142f10efa62b2b33b255ae65f4868",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/README.md",
+        "blob_sha": "a9b61113aa1142f10efa62b2b33b255ae65f4868",
+        "byte_size": 2047
+      }
+    },
+    {
+      "id": "ART-000680",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/historical-667-001/scope.json",
+      "publication_blob_sha": "1b622b7ae65a74fba14f37ae6fe4aaa8d439def7",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/historical-667-001/scope.json",
+        "blob_sha": "1b622b7ae65a74fba14f37ae6fe4aaa8d439def7",
+        "byte_size": 21971
       }
     }
   ],
@@ -10600,6 +10720,24 @@
       "source_version_as_recorded": "15.0.0",
       "source_repository_as_recorded": "E-AI-MODEL/eaihub",
       "source_path_as_recorded": "src/data/ssot_v15.json"
+    },
+    {
+      "batch_artifact_id": "ART-000671",
+      "alias": "dictionary-2026-09",
+      "source_id": "SRC-000068",
+      "source_blob_sha": "36637228bf723ae5b5bfcd91d96bb34fc99318aa",
+      "source_version_as_recorded": "0.5.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "dictionary/terms.yaml"
+    },
+    {
+      "batch_artifact_id": "ART-000671",
+      "alias": "sector-dictionary",
+      "source_id": "SRC-000067",
+      "source_blob_sha": "0c036868cdef70f0f42326295b9f067aa03bce5b",
+      "source_version_as_recorded": "0.5.0-candidate",
+      "source_repository_as_recorded": "E-AI-MODEL/EAI-standard",
+      "source_path_as_recorded": "dictionary/sector-terms.yaml"
     }
   ],
   "collections": [
@@ -11008,6 +11146,29 @@
         "source_routes": 219,
         "source_reviews": 37
       }
+    },
+    {
+      "id": "COL-000018",
+      "label": "Begrippen, sectortermen en historische registerinformatie",
+      "status": "candidate_not_released",
+      "artifact_ids": [
+        "ART-000671",
+        "ART-000672",
+        "ART-000673",
+        "ART-000674",
+        "ART-000675",
+        "ART-000676",
+        "ART-000677",
+        "ART-000678",
+        "ART-000679",
+        "ART-000680"
+      ],
+      "original_counts": {
+        "records": 91,
+        "relations": 85,
+        "source_routes": 94,
+        "source_reviews": 76
+      }
     }
   ],
   "inputs": {
@@ -11030,7 +11191,8 @@
       "ART-000643",
       "ART-000650",
       "ART-000659",
-      "ART-000664"
+      "ART-000664",
+      "ART-000671"
     ],
     "archive_locators_path": "knowledge/index/archive-locators.json",
     "identity_decisions_artifact_id": "ART-000616",
@@ -11058,11 +11220,17 @@
       "ART-000661",
       "ART-000665",
       "ART-000666",
-      "ART-000667"
+      "ART-000667",
+      "ART-000672",
+      "ART-000673"
     ],
     "cross_batch_relation_artifact_id": "ART-000649",
     "source_review_artifact_ids": [
-      "ART-000668"
+      "ART-000668",
+      "ART-000674",
+      "ART-000675",
+      "ART-000676",
+      "ART-000677"
     ]
   }
 }
