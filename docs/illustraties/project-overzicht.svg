@@ -1,59 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title description">
-  <title id="title">Education Knowledge Framework: definities, onderwijskennis en herkomst</title>
-  <desc id="description">Het framework definieert recordtypen, contracten en relaties. Curriculum en kandidaatkennis gebruiken deze definities. De afgeleide catalogus en het register maken bestanden, versies en bronnen vindbaar. Digitaal assistentonderzoek staat apart. De gegevens hebben kandidaatstatus.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#718596"/></marker>
-  </defs>
-  <rect width="960" height="560" rx="18" fill="#f3f6f8"/>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#18334a">
-    <text x="28" y="39" font-size="14" font-weight="700" letter-spacing="1.7" fill="#436b86">EDUCATION KNOWLEDGE FRAMEWORK</text>
-    <text x="28" y="80" font-size="34" font-weight="700">Hoe de onderdelen samenhangen</text>
-    <text x="28" y="108" font-size="19" fill="#536979">Definities, concrete onderwijskennis en controleerbare herkomst</text>
-    <g>
-      <rect x="28" y="140" width="250" height="276" rx="12" fill="#fff" stroke="#c6d6e0"/>
-      <rect x="28" y="140" width="250" height="8" rx="4" fill="#426f91"/>
-      <text x="46" y="176" font-size="14" font-weight="700" fill="#426f91">01 / DEFINITIES</text>
-      <text x="46" y="209" font-size="27" font-weight="700">Framework</text>
-      <text x="46" y="235" font-size="17" fill="#536979">Hoe beschrijven we kennis?</text>
-      <text x="46" y="294" font-size="51" font-weight="700" fill="#426f91">337</text>
-      <text x="46" y="318" font-size="18" font-weight="700">recordtypen</text>
-      <path d="M46 335H260" stroke="#d7e2e8"/>
-      <text x="46" y="360" font-size="17">14 kennisfamilies</text>
-      <text x="46" y="382" font-size="17">66 relatietypen</text>
-      <text x="46" y="404" font-size="17">52 contracten</text>
-      <path d="M278 278H299" stroke="#718596" stroke-width="2.5" marker-end="url(#arrow)"/>
-    </g>
-    <g>
-      <rect x="304" y="140" width="352" height="276" rx="12" fill="#fff" stroke="#b9d5cd"/>
-      <rect x="304" y="140" width="352" height="8" rx="4" fill="#247b6a"/>
-      <text x="322" y="176" font-size="14" font-weight="700" fill="#247b6a">02 / INHOUD</text>
-      <text x="322" y="209" font-size="27" font-weight="700">Onderwijskennis</text>
-      <rect x="322" y="226" width="316" height="67" rx="7" fill="#edf5f2"/>
-      <text x="335" y="252" font-size="19" font-weight="700">Curriculum</text>
-      <text x="335" y="278" font-size="17">238 records · 364 bronsecties</text>
-      <rect x="322" y="304" width="316" height="94" rx="7" fill="#e2f0eb"/>
-      <text x="335" y="331" font-size="19" font-weight="700" fill="#236959">VO-kennisbank</text>
-      <text x="335" y="359" font-size="17.5" font-weight="700">979 kennisrecords · 1481 relaties</text>
-      <text x="335" y="383" font-size="12.5" fill="#45695f">1068 binnen bestanden · 413 tussen bestanden</text>
-      <path d="M656 278H677" stroke="#718596" stroke-width="2.5" marker-end="url(#arrow)"/>
-    </g>
-    <g>
-      <rect x="682" y="140" width="250" height="276" rx="12" fill="#fff" stroke="#d9cdb6"/>
-      <rect x="682" y="140" width="250" height="8" rx="4" fill="#aa7735"/>
-      <text x="700" y="176" font-size="14" font-weight="700" fill="#916328">03 / HERKOMST</text>
-      <text x="700" y="209" font-size="27" font-weight="700">Index en register</text>
-      <text x="700" y="235" font-size="17" fill="#536979">Waar staat de informatie?</text>
-      <text x="700" y="294" font-size="51" font-weight="700" fill="#916328">1695</text>
-      <text x="700" y="318" font-size="18" font-weight="700">historische vindplaatsen</text>
-      <path d="M700 335H914" stroke="#e1d8c8"/>
-      <text x="700" y="360" font-size="17">91 bronregistraties</text>
-      <text x="700" y="382" font-size="17">573 oorspronkelijke</text>
-      <text x="700" y="404" font-size="17">bestandidentiteiten</text>
-    </g>
-    <rect x="28" y="438" width="904" height="76" rx="12" fill="#e6edf2"/>
-    <path d="M50 458H62V470H50ZM66 458H78V470H66ZM50 474H62V486H50ZM66 474H78V486H66Z" fill="#426f91"/>
-    <text x="96" y="466" font-size="21" font-weight="700">Afzonderlijk: digitaal assistentonderzoek</text>
-    <text x="96" y="493" font-size="17" fill="#536979">50 onderzoeksbestanden · geen vereiste voor gebruik van de kennisbank</text>
-    <text x="28" y="542" font-size="15" fill="#536979">Kandidaatstatus · gebruikslicentie voor eigen materiaal · bronrechten blijven gelden</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1024" viewBox="0 0 760 1024" role="img" aria-labelledby="title description">
+<title id="title">Architectuur van het Education Knowledge Framework</title><desc id="description">Het zelfstandige framework definieert de structuur voor curriculum en kennisbank. Catalogus en register maken inhoud en herkomst vindbaar. Mogelijke toepassingen zijn geen bestaande runtimekoppelingen. Digitaal assistentonderzoek staat apart. 979 kennisrecords · 1481 relaties; 1068 binnen bestanden · 413 tussen bestanden.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#718596"/></marker></defs>
+<rect x="0" y="0" width="760" height="1024" rx="14" fill="#f3f6f7" stroke="none"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="38" font-size="15" fill="#285779" font-weight="700" text-anchor="start">EDUCATION KNOWLEDGE FRAMEWORK / ARCHITECTUUR</text>
+<text x="28" y="83" font-size="35" fill="#152c3e" font-weight="700" text-anchor="start">Onderwijskennis als geheel</text>
+<text x="28" y="116" font-size="21" fill="#506677" font-weight="400" text-anchor="start">Zelfstandige definities, gegevens en controleerbare herkomst.</text>
+<rect x="28" y="145" width="704" height="158" rx="10" fill="#17354a" stroke="none"/>
+<text x="48" y="176" font-size="17" fill="#a4d5e0" font-weight="700" text-anchor="start">ZELFSTANDIG FRAMEWORK</text>
+<text x="48" y="210" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">Eén didactische beschrijvingstaal</text>
+<text x="48" y="254" font-size="38" fill="#ffffff" font-weight="700" text-anchor="start">14</text>
+<text x="48" y="278" font-size="18" fill="#d7e5ed" font-weight="400" text-anchor="start">families</text>
+<text x="190" y="254" font-size="38" fill="#ffffff" font-weight="700" text-anchor="start">337</text>
+<text x="190" y="278" font-size="18" fill="#d7e5ed" font-weight="400" text-anchor="start">recordtypen</text>
+<text x="372" y="254" font-size="38" fill="#ffffff" font-weight="700" text-anchor="start">66</text>
+<text x="372" y="278" font-size="18" fill="#d7e5ed" font-weight="400" text-anchor="start">relatietypen</text>
+<text x="548" y="254" font-size="38" fill="#ffffff" font-weight="700" text-anchor="start">52</text>
+<text x="548" y="278" font-size="18" fill="#d7e5ed" font-weight="400" text-anchor="start">contracten</text>
+<text x="28" y="327" font-size="15" fill="#506677" font-weight="700" text-anchor="start">INHOUDELIJKE STRUCTUUR EN CONTRACTEN</text>
+<path d="M380 303V344H194V360 M380 344H552V360" fill="none" stroke="#718596" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="28" y="365" width="286" height="180" rx="10" fill="#dce9f2" stroke="none"/>
+<text x="46" y="395" font-size="17" fill="#285779" font-weight="700" text-anchor="start">CURRICULUM</text>
+<text x="46" y="445" font-size="46" fill="#285779" font-weight="700" text-anchor="start">238</text>
+<text x="46" y="471" font-size="21" fill="#152c3e" font-weight="700" text-anchor="start">curriculumrecords</text>
+<text x="46" y="505" font-size="19" fill="#152c3e" font-weight="400" text-anchor="start">364 wettelijke bronsecties</text>
+<text x="46" y="529" font-size="17" fill="#506677" font-weight="400" text-anchor="start">Versies en toepasselijkheid</text>
+<rect x="330" y="365" width="402" height="180" rx="10" fill="#dceee7" stroke="none"/>
+<text x="350" y="395" font-size="17" fill="#147966" font-weight="700" text-anchor="start">VO-KENNISBANK</text>
+<text x="350" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">979</text>
+<text x="540" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">1.481</text>
+<text x="350" y="474" font-size="19" fill="#152c3e" font-weight="700" text-anchor="start">kennisrecords</text>
+<text x="540" y="474" font-size="19" fill="#152c3e" font-weight="700" text-anchor="start">relaties</text>
+<text x="350" y="511" font-size="18" fill="#152c3e" font-weight="400" text-anchor="start">1.068 binnen bestanden</text>
+<text x="350" y="534" font-size="18" fill="#506677" font-weight="400" text-anchor="start">413 tussen bestanden</text>
+<path d="M171 545V566H531V545" fill="none" stroke="#718596" stroke-width="2.2" />
+<path d="M380 566V583" fill="none" stroke="#718596" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="28" y="588" width="704" height="140" rx="10" fill="#f1e7d2" stroke="none"/>
+<text x="48" y="620" font-size="17" fill="#95631f" font-weight="700" text-anchor="start">INDEX, IDENTITEIT EN HERKOMST</text>
+<text x="48" y="655" font-size="26" fill="#152c3e" font-weight="700" text-anchor="start">Catalogus + bestands- en bronregister</text>
+<text x="48" y="690" font-size="19" fill="#152c3e" font-weight="400" text-anchor="start">573 bestandidentiteiten / 91 bronregistraties / 1.695 vindplaatsen</text>
+<text x="48" y="714" font-size="17" fill="#506677" font-weight="400" text-anchor="start">348 vergelijkingsgroepen · 82 indexdimensies in het framework</text>
+<path d="M380 728V758" fill="none" stroke="#718596" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="28" y="765" width="704" height="145" rx="10" fill="#fff" stroke="#8ba2b0"/>
+<text x="48" y="796" font-size="17" fill="#285779" font-weight="700" text-anchor="start">MOGELIJKE TOEPASSINGEN</text>
+<text x="48" y="832" font-size="22" fill="#152c3e" font-weight="700" text-anchor="start">Les- en leermiddelenontwerp</text>
+<text x="48" y="864" font-size="22" fill="#152c3e" font-weight="400" text-anchor="start">Onderzoek en vergelijking</text>
+<text x="410" y="832" font-size="20" fill="#152c3e" font-weight="700" text-anchor="start">Eigen software / zoekomgeving</text>
+<text x="410" y="864" font-size="22" fill="#152c3e" font-weight="400" text-anchor="start">Digitale assistenten</text>
+<text x="48" y="894" font-size="17" fill="#506677" font-weight="400" text-anchor="start">Geen verplichte toepassing of bestaande runtimekoppeling.</text>
+<text x="28" y="947" font-size="16" fill="#285779" font-weight="700" text-anchor="start">AFZONDERLIJK ONDERZOEK</text>
+<text x="28" y="974" font-size="19" fill="#506677" font-weight="400" text-anchor="start">50 bestanden over digitale assistenten, benchmarks en ontwerpen.</text>
+<text x="28" y="1005" font-size="17" fill="#506677" font-weight="400" text-anchor="start">Kandidaatstatus · onafhankelijke inhoudsbeoordeling staat open.</text>
+</g></svg>

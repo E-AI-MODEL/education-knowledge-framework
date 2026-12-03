@@ -19,6 +19,8 @@ De volgende voorbeelden volgen daadwerkelijk geregistreerde records en relaties 
 
 ### Voorbeeld 1: procenten en verhoudingen
 
+![Zes bestaande kandidaatkennisrecords en vijf geselecteerde relaties uit het rekenvoorbeeld.](illustraties/kennisrelaties.svg)
+
 Open de [rekenbundel](../knowledge/candidates/production-pilot-002/wi.json). Een trui kost €80 en krijgt 25% korting. Een jas van €160 heeft dezelfde procentuele korting. De leerling moet aangeven wat in beide situaties 100% is en de kortingsbedragen vergelijken.
 
 | Wat u zoekt | Record-ID | Geregistreerde samenhang |
