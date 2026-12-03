@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000082",
+  "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+  "source_artifact_id": "ART-000533",
+  "scope": "Alle 17 geregistreerde vindplaatsen; exacte bronblokken en onderscheid tussen bronindeling en operatie.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001482",
+      "source_id": "SRC-000082",
+      "selector": "L12",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000015",
+      "source_entry": {
+        "id": "TDJ-G1",
+        "label": "define_and_elicit",
+        "group": null,
+        "raw_text": "  - id: TDJ-G1\n    label: define_and_elicit"
+      },
+      "basis": "Bronindeling TDJ-G1 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001483",
+      "source_id": "SRC-000082",
+      "selector": "L14",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000016",
+      "source_entry": {
+        "id": "TDJ-G2",
+        "label": "observe_and_localise",
+        "group": null,
+        "raw_text": "  - id: TDJ-G2\n    label: observe_and_localise"
+      },
+      "basis": "Bronindeling TDJ-G2 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001484",
+      "source_id": "SRC-000082",
+      "selector": "L16",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000017",
+      "source_entry": {
+        "id": "TDJ-G3",
+        "label": "interpret_and_test",
+        "group": null,
+        "raw_text": "  - id: TDJ-G3\n    label: interpret_and_test"
+      },
+      "basis": "Bronindeling TDJ-G3 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001485",
+      "source_id": "SRC-000082",
+      "selector": "L18",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000018",
+      "source_entry": {
+        "id": "TDJ-G4",
+        "label": "decide_and_follow_up",
+        "group": null,
+        "raw_text": "  - id: TDJ-G4\n    label: decide_and_follow_up"
+      },
+      "basis": "Bronindeling TDJ-G4 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001486",
+      "source_id": "SRC-000082",
+      "selector": "L22",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000056",
+      "source_entry": {
+        "id": "MS-TDJ-01",
+        "label": "define_what_evidence_is_needed",
+        "group": "TDJ-G1",
+        "raw_text": "  - id: MS-TDJ-01\n    group: TDJ-G1\n    actor: teacher_professional\n    label: define_what_evidence_is_needed\n    description: Determine what learner information would be relevant to the instructional or professional question at hand.\n    ai_takeover_risk: AI may determine what counts as relevant evidence before the teacher has defined the question or claim.\n    observable_signal: The teacher accepts an AI-generated metric or indicator but cannot explain why it bears on the judgement.\n    diagnostic_prompt: What exactly do you need to know about the learner before deciding the next step?\n    remediation_hint: Restate the instructional question and identify the minimum evidence needed before looking at AI analysis.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-01 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001487",
+      "source_id": "SRC-000082",
+      "selector": "L33",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000057",
+      "source_entry": {
+        "id": "MS-TDJ-02",
+        "label": "elicit_discriminating_response",
+        "group": "TDJ-G1",
+        "raw_text": "  - id: MS-TDJ-02\n    group: TDJ-G1\n    actor: teacher_professional\n    label: elicit_discriminating_response\n    description: Select or create a prompt that helps distinguish among plausible learner states rather than merely producing another answer.\n    ai_takeover_risk: AI may generate a follow-up that is fluent but does not discriminate among the relevant explanations.\n    observable_signal: The follow-up produces more work but no clearer basis for deciding what the learner understands.\n    diagnostic_prompt: What response would help you distinguish between the two most plausible explanations?\n    remediation_hint: Define competing explanations first, then design one human-selected probe that would separate them.\n    evidence_types: [EV-01, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-02 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001488",
+      "source_id": "SRC-000082",
+      "selector": "L44",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000058",
+      "source_entry": {
+        "id": "MS-TDJ-03",
+        "label": "observe_relevant_response",
+        "group": "TDJ-G2",
+        "raw_text": "  - id: MS-TDJ-03\n    group: TDJ-G2\n    actor: teacher_professional\n    label: observe_relevant_response\n    description: Notice and record the learner response or behaviour that is relevant to the current question before interpreting it.\n    ai_takeover_risk: AI summaries can compress or reframe the original learner evidence before the teacher sees it.\n    observable_signal: The teacher can report the AI interpretation but not the learner response on which it was based.\n    diagnostic_prompt: What did the learner actually say, write or do before you interpret it?\n    remediation_hint: Return to the original response and record the observation separately from any interpretation.\n    evidence_types: [EV-01, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-03 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001489",
+      "source_id": "SRC-000082",
+      "selector": "L55",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000059",
+      "source_entry": {
+        "id": "MS-TDJ-04",
+        "label": "separate_observation_from_inference",
+        "group": "TDJ-G2",
+        "raw_text": "  - id: MS-TDJ-04\n    group: TDJ-G2\n    actor: teacher_professional\n    label: separate_observation_from_inference\n    description: Distinguish what was directly observed from what is inferred about understanding, motivation, misconception or need.\n    ai_takeover_risk: AI language can make an inference sound like an observed fact.\n    observable_signal: Interpretive labels are stated without traceable learner evidence.\n    diagnostic_prompt: Which part is directly visible, and which part is your interpretation?\n    remediation_hint: 'Rewrite the judgement in two columns: observation and inference.'\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-04 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001490",
+      "source_id": "SRC-000082",
+      "selector": "L66",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000060",
+      "source_entry": {
+        "id": "MS-TDJ-05",
+        "label": "locate_first_breakdown",
+        "group": "TDJ-G2",
+        "raw_text": "  - id: MS-TDJ-05\n    group: TDJ-G2\n    actor: teacher_professional\n    label: locate_first_breakdown\n    description: Trace the learner's performance to identify the earliest point at which the target process becomes insufficient.\n    ai_takeover_risk: AI may flag the final wrong answer rather than the upstream breakdown that produced it.\n    observable_signal: Intervention targets the last visible error while the same error recurs in a new item.\n    diagnostic_prompt: At which step does the learner first depart from a workable approach?\n    remediation_hint: Reconstruct the learner path step by step and identify the first unsupported transition.\n    evidence_types: [EV-02, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-05 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001491",
+      "source_id": "SRC-000082",
+      "selector": "L77",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000061",
+      "source_entry": {
+        "id": "MS-TDJ-06",
+        "label": "distinguish_error_type",
+        "group": "TDJ-G2",
+        "raw_text": "  - id: MS-TDJ-06\n    group: TDJ-G2\n    actor: teacher_professional\n    label: distinguish_error_type\n    description: Distinguish among plausible categories such as missing knowledge, procedural error, misapplied strategy, language issue, attention lapse or task misunderstanding when such distinctions matter for the response.\n    ai_takeover_risk: AI may assign a diagnostic label from surface features without sufficient evidence.\n    observable_signal: A diagnostic label is used but no evidence is given that rules out plausible alternatives.\n    diagnostic_prompt: What alternative explanation could produce the same response?\n    remediation_hint: Name at least two plausible error types and seek evidence that discriminates between them.\n    evidence_types: [EV-02, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-06 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001492",
+      "source_id": "SRC-000082",
+      "selector": "L88",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000062",
+      "source_entry": {
+        "id": "MS-TDJ-07",
+        "label": "generate_competing_explanations",
+        "group": "TDJ-G3",
+        "raw_text": "  - id: MS-TDJ-07\n    group: TDJ-G3\n    actor: teacher_professional\n    label: generate_competing_explanations\n    description: Form more than one plausible explanation for a learner response before selecting the most likely interpretation.\n    ai_takeover_risk: AI may present one polished explanation that anchors subsequent judgement.\n    observable_signal: The teacher cannot name a credible alternative interpretation.\n    diagnostic_prompt: What else could explain the same learner response?\n    remediation_hint: Delay the AI recommendation and generate at least one alternative explanation from the raw evidence.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-07 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001493",
+      "source_id": "SRC-000082",
+      "selector": "L99",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000063",
+      "source_entry": {
+        "id": "MS-TDJ-08",
+        "label": "test_explanation_against_new_evidence",
+        "group": "TDJ-G3",
+        "raw_text": "  - id: MS-TDJ-08\n    group: TDJ-G3\n    actor: teacher_professional\n    label: test_explanation_against_new_evidence\n    description: Seek or inspect additional evidence that can strengthen, weaken or distinguish a proposed explanation.\n    ai_takeover_risk: AI may convert a tentative interpretation into a confident diagnosis without an additional test.\n    observable_signal: The explanation remains unchanged despite conflicting learner evidence.\n    diagnostic_prompt: What evidence would make you revise this explanation?\n    remediation_hint: Use a fresh probe selected to challenge the current interpretation.\n    evidence_types: [EV-01, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-08 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001494",
+      "source_id": "SRC-000082",
+      "selector": "L110",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000064",
+      "source_entry": {
+        "id": "MS-TDJ-09",
+        "label": "bound_the_interpretation",
+        "group": "TDJ-G3",
+        "raw_text": "  - id: MS-TDJ-09\n    group: TDJ-G3\n    actor: teacher_professional\n    label: bound_the_interpretation\n    description: State only what the available evidence warrants and avoid extending the judgement beyond the observed task, moment or construct.\n    ai_takeover_risk: AI may generalise from one response to broad claims about ability, motivation or mastery.\n    observable_signal: A local error becomes a global learner label without additional evidence.\n    diagnostic_prompt: What is the strongest claim the current evidence actually supports?\n    remediation_hint: Narrow the judgement to the task, action or evidence currently available.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-09 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001495",
+      "source_id": "SRC-000082",
+      "selector": "L121",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000065",
+      "source_entry": {
+        "id": "MS-TDJ-10",
+        "label": "preserve_uncertainty",
+        "group": "TDJ-G3",
+        "raw_text": "  - id: MS-TDJ-10\n    group: TDJ-G3\n    actor: teacher_professional\n    label: preserve_uncertainty\n    description: Keep uncertainty explicit when evidence does not support a confident interpretation.\n    ai_takeover_risk: AI confidence language may encourage premature closure.\n    observable_signal: The teacher chooses a definitive diagnosis despite acknowledged missing information.\n    diagnostic_prompt: What remains unknown, and does that uncertainty matter for the next decision?\n    remediation_hint: Record the unknown explicitly and collect the smallest additional evidence that would matter.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-10 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001496",
+      "source_id": "SRC-000082",
+      "selector": "L132",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000066",
+      "source_entry": {
+        "id": "MS-TDJ-11",
+        "label": "select_next_instructional_response",
+        "group": "TDJ-G4",
+        "raw_text": "  - id: MS-TDJ-11\n    group: TDJ-G4\n    actor: teacher_professional\n    label: select_next_instructional_response\n    description: Choose a next step that follows from the bounded interpretation and educational goal.\n    ai_takeover_risk: AI may recommend an intervention that is accepted because it sounds plausible rather than because it matches the diagnosed gap.\n    observable_signal: The chosen action cannot be linked to the evidence or identified breakdown.\n    diagnostic_prompt: Which specific evidence makes this the best next response?\n    remediation_hint: Compare at least two plausible responses and justify the selection against the evidence.\n    evidence_types: [EV-05, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-11 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001497",
+      "source_id": "SRC-000082",
+      "selector": "L143",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000067",
+      "source_entry": {
+        "id": "MS-TDJ-12",
+        "label": "justify_professional_judgement",
+        "group": "TDJ-G4",
+        "raw_text": "  - id: MS-TDJ-12\n    group: TDJ-G4\n    actor: teacher_professional\n    label: justify_professional_judgement\n    description: Make the evidence, interpretation and considerations behind a professional decision traceable.\n    ai_takeover_risk: Human approval can become nominal when the AI recommendation supplies both conclusion and rationale.\n    observable_signal: The teacher endorses the recommendation but cannot independently reconstruct the reasoning.\n    diagnostic_prompt: If the AI recommendation disappeared, how would you justify the same decision from the learner evidence?\n    remediation_hint: Hide the recommendation and reconstruct the decision from original evidence before comparing with AI output.\n    evidence_types: [EV-02, EV-08]"
+      },
+      "basis": "Bronoperatie MS-TDJ-12 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001498",
+      "source_id": "SRC-000082",
+      "selector": "L154",
+      "source_blob_sha": "c085d15075cc2ce7d3b77dae2a6231fc0820aaa2",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000068",
+      "source_entry": {
+        "id": "MS-TDJ-13",
+        "label": "evaluate_response_effect",
+        "group": "TDJ-G4",
+        "raw_text": "  - id: MS-TDJ-13\n    group: TDJ-G4\n    actor: teacher_professional\n    label: evaluate_response_effect\n    description: Inspect subsequent learner evidence to determine whether the selected response addressed the intended gap.\n    ai_takeover_risk: AI may mark an intervention complete without evidence that the learner's performance changed.\n    observable_signal: Completion of the intervention is treated as proof of recovery.\n    diagnostic_prompt: What changed in the learner's performance after the intervention?\n    remediation_hint: Require a fresh learner performance and compare it with the earlier breakdown.\n    evidence_types: [EV-03, EV-04, EV-09]"
+      },
+      "basis": "Bronoperatie MS-TDJ-13 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    }
+  ]
+}

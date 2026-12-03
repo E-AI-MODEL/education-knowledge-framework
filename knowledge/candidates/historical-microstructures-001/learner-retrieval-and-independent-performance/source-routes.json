@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000080",
+  "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+  "source_artifact_id": "ART-000531",
+  "scope": "Alle 16 geregistreerde vindplaatsen; exacte bronblokken en onderscheid tussen bronindeling en operatie.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001445",
+      "source_id": "SRC-000080",
+      "selector": "L12",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000006",
+      "source_entry": {
+        "id": "LRI-G1",
+        "label": "prepare_and_retrieve",
+        "group": null,
+        "raw_text": "  - id: LRI-G1\n    label: prepare_and_retrieve"
+      },
+      "basis": "Bronindeling LRI-G1 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001446",
+      "source_id": "SRC-000080",
+      "selector": "L14",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000007",
+      "source_entry": {
+        "id": "LRI-G2",
+        "label": "execute_and_monitor",
+        "group": null,
+        "raw_text": "  - id: LRI-G2\n    label: execute_and_monitor"
+      },
+      "basis": "Bronindeling LRI-G2 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001447",
+      "source_id": "SRC-000080",
+      "selector": "L16",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000008",
+      "source_entry": {
+        "id": "LRI-G3",
+        "label": "recover_and_reperform",
+        "group": null,
+        "raw_text": "  - id: LRI-G3\n    label: recover_and_reperform"
+      },
+      "basis": "Bronindeling LRI-G3 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001448",
+      "source_id": "SRC-000080",
+      "selector": "L18",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000009",
+      "source_entry": {
+        "id": "LRI-G4",
+        "label": "delay_and_transfer",
+        "group": null,
+        "raw_text": "  - id: LRI-G4\n    label: delay_and_transfer"
+      },
+      "basis": "Bronindeling LRI-G4 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001449",
+      "source_id": "SRC-000080",
+      "selector": "L22",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000028",
+      "source_entry": {
+        "id": "MS-LRI-01",
+        "label": "attempt_before_answer_access",
+        "group": "LRI-G1",
+        "raw_text": "  - id: MS-LRI-01\n    group: LRI-G1\n    actor: learner\n    label: attempt_before_answer_access\n    description: Make an initial human attempt before seeing substantive answer content when the task is intended to produce evidence of the learner's own capability.\n    ai_takeover_risk: AI answer exposure can change retrieval into recognition or copying.\n    observable_signal: The learner recognises the right answer after seeing it but cannot generate it independently.\n    diagnostic_prompt: What can you produce before looking at any answer or hint?\n    remediation_hint: Use a fresh item with answer access removed and collect the first human attempt.\n    evidence_types: [EV-01, EV-03]"
+      },
+      "basis": "Bronoperatie MS-LRI-01 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001450",
+      "source_id": "SRC-000080",
+      "selector": "L33",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000029",
+      "source_entry": {
+        "id": "MS-LRI-02",
+        "label": "retrieve_relevant_knowledge",
+        "group": "LRI-G1",
+        "raw_text": "  - id: MS-LRI-02\n    group: LRI-G1\n    actor: learner\n    label: retrieve_relevant_knowledge\n    description: Bring relevant knowledge, rule, concept or procedure to mind from memory when it is needed.\n    ai_takeover_risk: AI may supply the needed fact or rule before retrieval occurs.\n    observable_signal: The learner can use supplied information but cannot recall what is needed on a fresh item.\n    diagnostic_prompt: What do you already know that is relevant here?\n    remediation_hint: Remove the supplied content and use a new prompt that requires recall before support.\n    evidence_types: [EV-01, EV-03]"
+      },
+      "basis": "Bronoperatie MS-LRI-02 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001451",
+      "source_id": "SRC-000080",
+      "selector": "L44",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000030",
+      "source_entry": {
+        "id": "MS-LRI-03",
+        "label": "reconstruct_procedure_or_relation",
+        "group": "LRI-G1",
+        "raw_text": "  - id: MS-LRI-03\n    group: LRI-G1\n    actor: learner\n    label: reconstruct_procedure_or_relation\n    description: Recreate the relevant sequence, relation or rule rather than repeating a visible model.\n    ai_takeover_risk: AI can provide the ordered steps so the learner only follows them.\n    observable_signal: The learner succeeds with the steps visible but cannot reconstruct them when they are removed.\n    diagnostic_prompt: What are the steps or relations you need, in your own order?\n    remediation_hint: Hide the model and require reconstruction before execution.\n    evidence_types: [EV-02, EV-03]"
+      },
+      "basis": "Bronoperatie MS-LRI-03 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001452",
+      "source_id": "SRC-000080",
+      "selector": "L55",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000031",
+      "source_entry": {
+        "id": "MS-LRI-04",
+        "label": "execute_target_operation",
+        "group": "LRI-G2",
+        "raw_text": "  - id: MS-LRI-04\n    group: LRI-G2\n    actor: learner\n    label: execute_target_operation\n    description: Perform the operation that the task is intended to practise or demonstrate.\n    ai_takeover_risk: AI partial or full performance can produce a correct result without human execution.\n    observable_signal: The learner can submit the result but cannot reproduce the operation on a fresh item.\n    diagnostic_prompt: Which part of this result did you actually perform yourself?\n    remediation_hint: Give a fresh equivalent task and require human execution of the target operation.\n    evidence_types: [EV-01, EV-03]"
+      },
+      "basis": "Bronoperatie MS-LRI-04 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001453",
+      "source_id": "SRC-000080",
+      "selector": "L66",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000032",
+      "source_entry": {
+        "id": "MS-LRI-05",
+        "label": "monitor_own_progress",
+        "group": "LRI-G2",
+        "raw_text": "  - id: MS-LRI-05\n    group: LRI-G2\n    actor: learner\n    label: monitor_own_progress\n    description: Check whether current execution remains consistent with the goal, method or expected result.\n    ai_takeover_risk: Continuous AI checking can externalise monitoring completely.\n    observable_signal: The learner proceeds until AI flags an error and cannot state how they would check independently.\n    diagnostic_prompt: How can you tell whether your current step is still on track?\n    remediation_hint: Pause automated checking and require one human self-check using an explicit criterion.\n    evidence_types: [EV-02, EV-04]"
+      },
+      "basis": "Bronoperatie MS-LRI-05 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001454",
+      "source_id": "SRC-000080",
+      "selector": "L77",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000033",
+      "source_entry": {
+        "id": "MS-LRI-06",
+        "label": "detect_own_error_or_gap",
+        "group": "LRI-G2",
+        "raw_text": "  - id: MS-LRI-06\n    group: LRI-G2\n    actor: learner\n    label: detect_own_error_or_gap\n    description: Notice that current knowledge or execution is insufficient before an external system supplies the correction.\n    ai_takeover_risk: Immediate AI correction can remove the opportunity for error detection.\n    observable_signal: The learner corrects only after the system identifies the exact error.\n    diagnostic_prompt: Where do you think your own response may be weak or uncertain?\n    remediation_hint: Delay detailed feedback and first ask the learner to inspect the work against a criterion.\n    evidence_types: [EV-04, EV-02]"
+      },
+      "basis": "Bronoperatie MS-LRI-06 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001455",
+      "source_id": "SRC-000080",
+      "selector": "L88",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000034",
+      "source_entry": {
+        "id": "MS-LRI-07",
+        "label": "use_hint_without_outsourcing_operation",
+        "group": "LRI-G3",
+        "raw_text": "  - id: MS-LRI-07\n    group: LRI-G3\n    actor: learner\n    label: use_hint_without_outsourcing_operation\n    description: Use a cue or hint to resume work while still performing the substantive target operation.\n    ai_takeover_risk: A so-called hint may encode the decisive reasoning or next step.\n    observable_signal: The learner can proceed only by copying the hinted operation.\n    diagnostic_prompt: What can you now do yourself because of the hint?\n    remediation_hint: Reduce the hint to a cue and require the learner to supply the substantive relation or step.\n    evidence_types: [EV-01, EV-02]"
+      },
+      "basis": "Bronoperatie MS-LRI-07 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001456",
+      "source_id": "SRC-000080",
+      "selector": "L99",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000035",
+      "source_entry": {
+        "id": "MS-LRI-08",
+        "label": "self_correct_after_feedback",
+        "group": "LRI-G3",
+        "raw_text": "  - id: MS-LRI-08\n    group: LRI-G3\n    actor: learner\n    label: self_correct_after_feedback\n    description: Use feedback information to make the substantive correction personally.\n    ai_takeover_risk: AI may rewrite the answer, leaving no learner correction to observe.\n    observable_signal: The final product improves but the learner cannot explain what changed or why.\n    diagnostic_prompt: What exactly will you change, and what in the feedback tells you to change it?\n    remediation_hint: Return only the feedback cue or criterion and require a new learner revision.\n    evidence_types: [EV-04, EV-02]"
+      },
+      "basis": "Bronoperatie MS-LRI-08 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001457",
+      "source_id": "SRC-000080",
+      "selector": "L110",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000036",
+      "source_entry": {
+        "id": "MS-LRI-09",
+        "label": "reperform_on_fresh_item",
+        "group": "LRI-G3",
+        "raw_text": "  - id: MS-LRI-09\n    group: LRI-G3\n    actor: learner\n    label: reperform_on_fresh_item\n    description: Execute the same underlying operation on a new item after support or correction.\n    ai_takeover_risk: Reusing the same item can measure memory for the supplied answer rather than restored capability.\n    observable_signal: The learner can repeat the corrected example but fails when surface details change.\n    diagnostic_prompt: Can you do the same operation on a new item without the previous answer?\n    remediation_hint: Use a fresh item with the same underlying operation and reduced support.\n    evidence_types: [EV-03, EV-04]"
+      },
+      "basis": "Bronoperatie MS-LRI-09 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001458",
+      "source_id": "SRC-000080",
+      "selector": "L121",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000037",
+      "source_entry": {
+        "id": "MS-LRI-10",
+        "label": "retrieve_after_delay",
+        "group": "LRI-G4",
+        "raw_text": "  - id: MS-LRI-10\n    group: LRI-G4\n    actor: learner\n    label: retrieve_after_delay\n    description: Reconstruct and perform relevant learning after a meaningful interval without re-exposure to the prior answer immediately beforehand.\n    ai_takeover_risk: AI reminders that contain the answer can contaminate retention evidence.\n    observable_signal: Delayed performance succeeds only after the earlier answer or full solution is resurfaced.\n    diagnostic_prompt: What can you still reconstruct now without looking back at the earlier solution?\n    remediation_hint: Use delayed reperformance with answer access removed until the first attempt is recorded.\n    evidence_types: [EV-06]"
+      },
+      "basis": "Bronoperatie MS-LRI-10 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001459",
+      "source_id": "SRC-000080",
+      "selector": "L132",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000038",
+      "source_entry": {
+        "id": "MS-LRI-11",
+        "label": "adapt_operation_to_new_context",
+        "group": "LRI-G4",
+        "raw_text": "  - id: MS-LRI-11\n    group: LRI-G4\n    actor: learner\n    label: adapt_operation_to_new_context\n    description: Recognise when the same underlying knowledge or operation applies in a meaningfully different context and adapt it appropriately.\n    ai_takeover_risk: AI may identify the analogy and map the old solution onto the new task for the learner.\n    observable_signal: The learner succeeds only after AI states which prior method applies.\n    diagnostic_prompt: What makes this new situation similar enough for the earlier method to apply, and what must change?\n    remediation_hint: Use a new context and require the learner to select and adapt the operation before AI assistance.\n    evidence_types: [EV-07]"
+      },
+      "basis": "Bronoperatie MS-LRI-11 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001460",
+      "source_id": "SRC-000080",
+      "selector": "L143",
+      "source_blob_sha": "8842d129178b5e2ed72dd427896fe2bc99065a7a",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000039",
+      "source_entry": {
+        "id": "MS-LRI-12",
+        "label": "distinguish_confidence_from_evidence",
+        "group": "LRI-G4",
+        "raw_text": "  - id: MS-LRI-12\n    group: LRI-G4\n    actor: learner\n    label: distinguish_confidence_from_evidence\n    description: Judge personal certainty separately from what actual performance evidence shows.\n    ai_takeover_risk: Fluent AI explanations or successful supported work can inflate confidence without corresponding independent performance.\n    observable_signal: The learner reports mastery but cannot demonstrate it under reduced support.\n    diagnostic_prompt: What performance evidence supports your confidence that you can do this independently?\n    remediation_hint: Compare confidence with a fresh unsupported attempt and update the judgement from the evidence.\n    evidence_types: [EV-02, EV-03, EV-06]"
+      },
+      "basis": "Bronoperatie MS-LRI-12 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    }
+  ]
+}

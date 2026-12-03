@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000072",
+  "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+  "source_artifact_id": "ART-000527",
+  "scope": "Alle 26 vindplaatsen uit SRC-000072.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000635",
+      "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001332",
+      "source_id": "SRC-000072",
+      "selector": "/entries/0",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000053",
+      "basis": "Brondefinitie 'Onderzoeken' is uitgewerkt als 'Onderzoeken' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001333",
+      "source_id": "SRC-000072",
+      "selector": "/entries/1",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000054",
+      "basis": "Brondefinitie 'Ontleden' is uitgewerkt als 'Ontleden' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001334",
+      "source_id": "SRC-000072",
+      "selector": "/entries/2",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000055",
+      "basis": "Brondefinitie 'Ontwerpen' is uitgewerkt als 'Ontwerpen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001335",
+      "source_id": "SRC-000072",
+      "selector": "/entries/3",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000056",
+      "basis": "Brondefinitie 'Ontwikkelen' is uitgewerkt als 'Ontwikkelen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001336",
+      "source_id": "SRC-000072",
+      "selector": "/entries/4",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000057",
+      "basis": "Brondefinitie 'Oordelen' is uitgewerkt als 'Oordelen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001337",
+      "source_id": "SRC-000072",
+      "selector": "/entries/5",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000058",
+      "basis": "Brondefinitie 'Ophalen' is uitgewerkt als 'Ophalen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001338",
+      "source_id": "SRC-000072",
+      "selector": "/entries/6",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000059",
+      "basis": "Brondefinitie 'Oplossen' is uitgewerkt als 'Oplossen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001339",
+      "source_id": "SRC-000072",
+      "selector": "/entries/7",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000060",
+      "basis": "Brondefinitie 'Opmerken' is uitgewerkt als 'Een opvallend kenmerk tijdens docentobservatie opmerken' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001340",
+      "source_id": "SRC-000072",
+      "selector": "/entries/8",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000061",
+      "basis": "Brondefinitie 'Ordenen' is uitgewerkt als 'Ordenen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001341",
+      "source_id": "SRC-000072",
+      "selector": "/entries/9",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000062",
+      "basis": "Brondefinitie 'Overwegen' is uitgewerkt als 'Overwegen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001342",
+      "source_id": "SRC-000072",
+      "selector": "/entries/10",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000063",
+      "basis": "Brondefinitie 'Plannen' is uitgewerkt als 'Plannen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001343",
+      "source_id": "SRC-000072",
+      "selector": "/entries/11",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000064",
+      "basis": "Brondefinitie 'Prioriteren' is uitgewerkt als 'Prioriteren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001344",
+      "source_id": "SRC-000072",
+      "selector": "/entries/12",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000065",
+      "basis": "Brondefinitie 'Rangschikken' is uitgewerkt als 'Rangschikken' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001345",
+      "source_id": "SRC-000072",
+      "selector": "/entries/13",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000066",
+      "basis": "Brondefinitie 'Rechtvaardigen' is uitgewerkt als 'Rechtvaardigen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001346",
+      "source_id": "SRC-000072",
+      "selector": "/entries/14",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000067",
+      "basis": "Brondefinitie 'Reconstrueren' is uitgewerkt als 'Reconstrueren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001347",
+      "source_id": "SRC-000072",
+      "selector": "/entries/15",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000068",
+      "basis": "Brondefinitie 'Redeneren' is uitgewerkt als 'Redeneren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001348",
+      "source_id": "SRC-000072",
+      "selector": "/entries/16",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000069",
+      "basis": "Brondefinitie 'Reflecteren' is uitgewerkt als 'Reflecteren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001349",
+      "source_id": "SRC-000072",
+      "selector": "/entries/17",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000070",
+      "basis": "Brondefinitie 'Reguleren' is uitgewerkt als 'Reguleren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001350",
+      "source_id": "SRC-000072",
+      "selector": "/entries/18",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000071",
+      "basis": "Brondefinitie 'Samenvatten' is uitgewerkt als 'Een bron schriftelijk samenvatten' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001351",
+      "source_id": "SRC-000072",
+      "selector": "/entries/19",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000072",
+      "basis": "Brondefinitie 'Samenwerken' is uitgewerkt als 'Samenwerken' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001352",
+      "source_id": "SRC-000072",
+      "selector": "/entries/20",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000073",
+      "basis": "Brondefinitie 'Schatten' is uitgewerkt als 'Schatten' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001353",
+      "source_id": "SRC-000072",
+      "selector": "/entries/21",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000074",
+      "basis": "Brondefinitie 'Selecteren' is uitgewerkt als 'Selecteren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001354",
+      "source_id": "SRC-000072",
+      "selector": "/entries/22",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000075",
+      "basis": "Brondefinitie 'Signaleren' is uitgewerkt als 'Een waarneming als didactisch aandachtspunt signaleren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001355",
+      "source_id": "SRC-000072",
+      "selector": "/entries/23",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000076",
+      "basis": "Brondefinitie 'Structureren' is uitgewerkt als 'Structureren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001356",
+      "source_id": "SRC-000072",
+      "selector": "/entries/24",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000077",
+      "basis": "Brondefinitie 'Synthetiseren' is uitgewerkt als 'Synthetiseren' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001357",
+      "source_id": "SRC-000072",
+      "selector": "/entries/25",
+      "source_blob_sha": "8c8e7e1655cef21b2a96bab211a2977e7beef717",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HA-000078",
+      "basis": "Brondefinitie 'Toepassen' is uitgewerkt als 'Toepassen' met concrete onderwijscontext, uitvoering en begrenzing; geen automatische classificatie of bewezen beheersing.",
+      "production_admitted": false
+    }
+  ]
+}

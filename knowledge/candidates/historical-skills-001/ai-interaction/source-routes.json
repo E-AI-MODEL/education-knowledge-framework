@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000086",
+  "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+  "source_artifact_id": "ART-000537",
+  "scope": "Alle 24 geregistreerde vindplaatsen; bronvaardigheid, bronindeling en hergebruik afzonderlijk herkenbaar.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000643",
+      "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001543",
+      "source_id": "SRC-000086",
+      "selector": "L13",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000095",
+      "source_entry": {
+        "id": "AIS-001",
+        "label": "define_ai_role",
+        "description": "State what role AI is intended to have in the current task and what it should not do.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[state_allowed_role, state_excluded_action, connect_role_to_goal]"
+      },
+      "basis": "De bronvaardigheid 'define_ai_role' is als 'De beoogde rol van AI bij een taak bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001544",
+      "source_id": "SRC-000086",
+      "selector": "L19",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000096",
+      "source_entry": {
+        "id": "AIS-002",
+        "label": "frame_request",
+        "description": "Provide enough task-relevant context, constraints and intent for the AI interaction without outsourcing the human action that should remain human.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[state_context, state_constraint, preserve_target_action]"
+      },
+      "basis": "De bronvaardigheid 'frame_request' is als 'Een AI-verzoek passend bij doel en grenzen formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001545",
+      "source_id": "SRC-000086",
+      "selector": "L25",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000097",
+      "source_entry": {
+        "id": "AIS-003",
+        "label": "select_ai_action_type",
+        "description": "Choose an AI action such as question, hint, alternative, feedback, verification or generation because it fits the intended human action.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_needed_support, choose_action_type, explain_fit]"
+      },
+      "basis": "De bronvaardigheid 'select_ai_action_type' is als 'Een passend type AI-ondersteuning kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001546",
+      "source_id": "SRC-000086",
+      "selector": "L31",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000098",
+      "source_entry": {
+        "id": "AIS-004",
+        "label": "inspect_ai_output",
+        "description": "Examine AI output before accepting, using or acting on it.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[read_critically, identify_claim, identify_uncertainty_or_gap]"
+      },
+      "basis": "De bronvaardigheid 'inspect_ai_output' is als 'AI-uitvoer inhoudelijk inspecteren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001547",
+      "source_id": "SRC-000086",
+      "selector": "L37",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000099",
+      "source_entry": {
+        "id": "AIS-005",
+        "label": "verify_ai_claim",
+        "description": "Check a material AI-generated claim against suitable evidence when the context requires factual or source reliability.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_checkable_claim, locate_source, compare_claim_to_source]"
+      },
+      "basis": "De bronvaardigheid 'verify_ai_claim' is als 'Een relevante AI-bewering onafhankelijk verifiëren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001548",
+      "source_id": "SRC-000086",
+      "selector": "L43",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000100",
+      "source_entry": {
+        "id": "AIS-006",
+        "label": "evaluate_ai_fit",
+        "description": "Judge whether AI output is relevant and appropriate for the actual goal, context and human action.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[compare_to_goal, reject_irrelevant_output, adapt_use]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_ai_fit' is als 'Geschiktheid van AI-uitvoer voor de taak beoordelen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001549",
+      "source_id": "SRC-000086",
+      "selector": "L49",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000101",
+      "source_entry": {
+        "id": "AIS-007",
+        "label": "preserve_human_action",
+        "description": "Recognise when AI is beginning to perform an action that the current goal requires the human to execute.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_displacement, stop_or_reduce_support, resume_human_execution]"
+      },
+      "basis": "De bronvaardigheid 'preserve_human_action' is als 'Herkennen dat AI de beoogde eigen handeling overneemt' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001550",
+      "source_id": "SRC-000086",
+      "selector": "L55",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000102",
+      "source_entry": {
+        "id": "AIS-008",
+        "label": "choose_handback_point",
+        "description": "Determine when AI support should be reduced or removed so the relevant human action becomes visible again.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_target_action, define_support_reduction, initiate_reperformance]"
+      },
+      "basis": "De bronvaardigheid 'choose_handback_point' is als 'Een moment voor teruggave van een handeling bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001551",
+      "source_id": "SRC-000086",
+      "selector": "L61",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000103",
+      "source_entry": {
+        "id": "AIS-009",
+        "label": "distinguish_ai_output_from_human_evidence",
+        "description": "Distinguish what a combined human-AI product shows from what it actually evidences about human capability or judgement.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_ai_contribution, identify_human_contribution, bound_claim]"
+      },
+      "basis": "De bronvaardigheid 'distinguish_ai_output_from_human_evidence' is als 'AI-uitvoer onderscheiden van bewijs over menselijke uitvoering' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001552",
+      "source_id": "SRC-000086",
+      "selector": "L67",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000104",
+      "source_entry": {
+        "id": "AIS-010",
+        "label": "recognise_model_limit",
+        "description": "Recognise relevant uncertainty, fabrication, bias, context loss or capability limits without assuming that every output is unreliable.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_limit, assess_relevance_of_limit, adjust_reliance]"
+      },
+      "basis": "De bronvaardigheid 'recognise_model_limit' is als 'Relevante beperkingen van een AI-model herkennen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001553",
+      "source_id": "SRC-000086",
+      "selector": "L73",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000105",
+      "source_entry": {
+        "id": "AIS-011",
+        "label": "manage_sensitive_information",
+        "description": "Decide what information may appropriately be supplied to an AI system in the current setting.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[recognise_sensitive_data, minimise_input, use_approved_route]"
+      },
+      "basis": "De bronvaardigheid 'manage_sensitive_information' is als 'Gevoelige informatie bij AI-gebruik afbakenen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001554",
+      "source_id": "SRC-000086",
+      "selector": "L79",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000106",
+      "source_entry": {
+        "id": "AIS-012",
+        "label": "document_material_ai_contribution",
+        "description": "Make a material AI contribution traceable where transparency, assessment or accountability requires it.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_material_use, record_ai_role, preserve_relevant_trace]"
+      },
+      "basis": "De bronvaardigheid 'document_material_ai_contribution' is als 'Een relevante AI-bijdrage navolgbaar vastleggen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001555",
+      "source_id": "SRC-000086",
+      "selector": "L85",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000107",
+      "source_entry": {
+        "id": "AIS-013",
+        "label": "compare_ai_and_human_alternatives",
+        "description": "Use AI output as an alternative or contrast while preserving human comparison and judgement.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[generate_or_receive_alternative, compare, justify_acceptance_or_rejection]"
+      },
+      "basis": "De bronvaardigheid 'compare_ai_and_human_alternatives' is als 'AI- en menselijke alternatieven vergelijken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001556",
+      "source_id": "SRC-000086",
+      "selector": "L91",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000108",
+      "source_entry": {
+        "id": "AIS-014",
+        "label": "resist_automation_bias",
+        "description": "Avoid treating an AI suggestion as more authoritative merely because it is fluent, ranked or system-generated.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[seek_independent_evidence, consider_alternative, override_with_reason]"
+      },
+      "basis": "De bronvaardigheid 'resist_automation_bias' is als 'Automatisch gezag aan AI-uitvoer tegengaan' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001557",
+      "source_id": "SRC-000086",
+      "selector": "L97",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000109",
+      "source_entry": {
+        "id": "AIS-015",
+        "label": "calibrate_reliance",
+        "description": "Adjust reliance on AI to the consequence of error, available verification and importance of the human action.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_consequence, identify_verification_route, choose_reliance_level]"
+      },
+      "basis": "De bronvaardigheid 'calibrate_reliance' is als 'De mate van vertrouwen in AI passend kiezen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001558",
+      "source_id": "SRC-000086",
+      "selector": "L103",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000110",
+      "source_entry": {
+        "id": "AIS-016",
+        "label": "recover_after_overreliance",
+        "description": "Restore human execution and collect new human evidence after AI has displaced a relevant human action.",
+        "applies_to": "[teacher_professional, learner]",
+        "observable_examples": "[identify_displaced_action, apply_handback, reperform, collect_new_evidence]"
+      },
+      "basis": "De bronvaardigheid 'recover_after_overreliance' is als 'Eigen uitvoering herstellen na te veel AI-overname' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001559",
+      "source_id": "SRC-000086",
+      "selector": "L109",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000111",
+      "source_entry": {
+        "id": "AIS-017",
+        "label": "configure_ai_for_learning",
+        "description": "Configure an AI interaction so that its behaviour supports the intended learner actions rather than merely maximising answer completion.",
+        "applies_to": "[teacher_professional]",
+        "observable_examples": "[define_allowed_actions, define_wait_rule, define_feedback_boundary, define_handback]"
+      },
+      "basis": "De bronvaardigheid 'configure_ai_for_learning' is als 'AI-ondersteuning voor een leerdoel ontwerpen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001560",
+      "source_id": "SRC-000086",
+      "selector": "L115",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000112",
+      "source_entry": {
+        "id": "AIS-018",
+        "label": "evaluate_ai_impact_on_task",
+        "description": "Analyse how introducing AI changes the task, including which human actions become easier, hidden, displaced or newly possible.",
+        "applies_to": "[teacher_professional]",
+        "observable_examples": "[compare_without_ai_and_with_ai, identify_changed_microstructure, identify_new_evidence_need]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_ai_impact_on_task' is als 'Veranderingen in taakuitvoering door AI onderzoeken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001561",
+      "source_id": "SRC-000086",
+      "selector": "L121",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000113",
+      "source_entry": {
+        "id": "AIS-019",
+        "label": "evaluate_ai_impact_on_assessment",
+        "description": "Determine whether AI participation changes what an assessment product can validly evidence.",
+        "applies_to": "[teacher_professional]",
+        "observable_examples": "[identify_ai_contribution, revisit_claim, redesign_evidence_opportunity]"
+      },
+      "basis": "De bronvaardigheid 'evaluate_ai_impact_on_assessment' is als 'De invloed van AI op beoordelingsbewijs bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001562",
+      "source_id": "SRC-000086",
+      "selector": "L127",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000114",
+      "source_entry": {
+        "id": "AIS-020",
+        "label": "configure_support_density",
+        "description": "Determine how much and what kind of AI support is appropriate across the relevant actions of a task.",
+        "applies_to": "[teacher_professional]",
+        "observable_examples": "[map_actions, set_support_by_action, plan_reduction]"
+      },
+      "basis": "De bronvaardigheid 'configure_support_density' is als 'Omvang en aard van AI-hulp per handeling bepalen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001563",
+      "source_id": "SRC-000086",
+      "selector": "L133",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000115",
+      "source_entry": {
+        "id": "AIS-021",
+        "label": "use_ai_feedback_productively",
+        "description": "Interpret AI feedback, decide what is useful and make one's own targeted change rather than accepting revisions wholesale.",
+        "applies_to": "[learner]",
+        "observable_examples": "[restate_feedback, judge_relevance, revise_with_reason]"
+      },
+      "basis": "De bronvaardigheid 'use_ai_feedback_productively' is als 'AI-feedback afwegen en zelf verwerken' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001564",
+      "source_id": "SRC-000086",
+      "selector": "L139",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000116",
+      "source_entry": {
+        "id": "AIS-022",
+        "label": "formulate_targeted_help_request",
+        "description": "Ask AI for support that addresses an impasse while preserving the learner action that should remain theirs.",
+        "applies_to": "[learner]",
+        "observable_examples": "[state_where_stuck, request_hint_or_question, resume_own_work]"
+      },
+      "basis": "De bronvaardigheid 'formulate_targeted_help_request' is als 'Een gerichte AI-hulpvraag bij een vastlooppunt formuleren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001565",
+      "source_id": "SRC-000086",
+      "selector": "L145",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000117",
+      "source_entry": {
+        "id": "AIS-023",
+        "label": "challenge_ai_response",
+        "description": "Question an AI response, ask for justification or produce a counterexample rather than treating the output as final.",
+        "applies_to": "[learner]",
+        "observable_examples": "[ask_for_basis, identify_possible_error, provide_counterexample]"
+      },
+      "basis": "De bronvaardigheid 'challenge_ai_response' is als 'Een AI-antwoord inhoudelijk bevragen' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001566",
+      "source_id": "SRC-000086",
+      "selector": "L151",
+      "source_blob_sha": "8e5cd16a2dd328365f5d952d9642e79f492b0711",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "SK-000118",
+      "source_entry": {
+        "id": "AIS-024",
+        "label": "reconstruct_after_ai_support",
+        "description": "Reperform or explain the relevant action after AI support so the learner can distinguish supported performance from own capability.",
+        "applies_to": "[learner]",
+        "observable_examples": "[close_ai_output, reconstruct, explain_steps]"
+      },
+      "basis": "De bronvaardigheid 'reconstruct_after_ai_support' is als 'Een eigen handeling na AI-hulp opnieuw uitvoeren' uitgewerkt met concrete voorwaarden, uitvoering, afweging en kwaliteitsgrens.",
+      "production_admitted": false
+    }
+  ]
+}

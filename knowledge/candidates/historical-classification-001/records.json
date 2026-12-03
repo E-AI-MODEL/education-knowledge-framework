@@ -1,0 +1,2415 @@
+{
+  "batch_id": "historical-classification-001",
+  "status": "candidate",
+  "scope": "Brongebonden didactische indelingsbegrippen en historische versievergelijking; geen geldende classificatie, score, technische verificatie of automatische onderwijsbeslissing.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "rubrics-v17",
+      "repository": "E-AI-MODEL/SSOT_17",
+      "path": "modules/ssot.rubrics.17.0.0.json",
+      "blob_sha": "bd42634bdc84cda6c91ba303fef4791a4984fe1c",
+      "description": "Historische rubricdefinities en bandbeschrijvingen; versieverschillen en oorspronkelijke velden blijven herleidbaar.",
+      "version": "17.0.0",
+      "rights": "Brongebonden rechten; geen algemene externe hergebruikvrijgave."
+    },
+    {
+      "id": "rubrics-v15",
+      "repository": "E-AI-MODEL/eaihub",
+      "path": "src/data/ssot_v15.json",
+      "blob_sha": "f1b53e156f2b44867cbd0fed82bedba3a9e80cf8",
+      "description": "Historische rubricdefinities en bandbeschrijvingen; versieverschillen en oorspronkelijke velden blijven herleidbaar.",
+      "version": "15.0.0",
+      "rights": "Brongebonden rechten; geen algemene externe hergebruikvrijgave."
+    }
+  ],
+  "records": [
+    {
+      "id": "HC-000001",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Moment en functie van ondersteuning (historische versie 17)",
+      "definition_or_ref": "In welke fase van het leerproces wordt het AI-systeem ingezet. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid administratie, voorbereiding, uitleg, oefening en beoordeling. De fase is geen moeilijkheidsgraad of leeruitkomst. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/0"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van P, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000003"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Moment en functie van ondersteuning (historische versie 17)",
+        "meaning": "In welke fase van het leerproces wordt het AI-systeem ingezet. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Moment en functie van ondersteuning beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid administratie, voorbereiding, uitleg, oefening en beoordeling. De fase is geen moeilijkheidsgraad of leeruitkomst.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "P0 Buiten het leerproces: AI voor organisatorische of administratieve taken zonder aanrakingsvlak met leren. | P1 Voorbereidende context: AI ondersteunt bij het opstellen van leermaterialen voordat die aan de leerling worden voorgelegd. | P2 Opstart en activatie: AI in de openingsfase van een les voor het activeren van voorkennis. | P3 Instructie en uitleg: AI neemt deel aan de uitlegfase, modelleert of demonstreert nieuwe leerstof. | P4 Oefening en toepassing: AI begeleidt de oefenfase, geeft feedback op opgaven en stuurt bij. | P5 Summatieve toetsing en diplomering: AI speelt een rol in beoordelingen met directe bindende gevolgen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Buiten het leerproces",
+            "Voorbereidende context",
+            "Opstart en activatie",
+            "Instructie en uitleg",
+            "Oefening en toepassing",
+            "Summatieve toetsing en diplomering"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een docent maakt materiaal vooraf; leerlingen maken de opdracht zelf."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "P",
+            "Procesfase"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000002",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van de beoogde leerhandeling (historische versie 17)",
+      "definition_or_ref": "In welke mate neemt het AI-systeem de cognitieve kerntaken van de leerling over, specifiek gekoppeld aan de vaardigheid die in de leertaak centraal staat. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Beschrijf wie welke handeling uitvoert. Een voltooid product of eindverantwoordelijkheid bewijst geen zelfstandige beheersing. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/1"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van TD, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van de beoogde leerhandeling (historische versie 17)",
+        "meaning": "In welke mate neemt het AI-systeem de cognitieve kerntaken van de leerling over, specifiek gekoppeld aan de vaardigheid die in de leertaak centraal staat. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Verdeling van de beoogde leerhandeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Beschrijf wie welke handeling uitvoert. Een voltooid product of eindverantwoordelijkheid bewijst geen zelfstandige beheersing.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "TD0 Leerling voert alles uit: Het AI-systeem biedt geen inhoudelijke cognitieve bijdrage. | TD1 Leerling dominant, ondersteuning perifeer: AI assisteert op randelementen zoals spelling, opmaak of vertaling. | TD2 Gedeeld, met leerling-kern: Leerling en systeem dragen beide bij aan het denkwerk, leerling blijft eindverantwoordelijk. | TD3 AI dominant, leerling reviseert: Het systeem genereert de primaire inhoud, de leerling selecteert, herschrijft of past aan. | TD4 AI voert kernwerk uit: Het systeem voert de dominante cognitieve arbeid uit. | TD5 AI doet alles, leerling observeert: De leerling speelt geen inhoudelijke rol. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Leerling voert alles uit",
+            "Leerling dominant, ondersteuning perifeer",
+            "Gedeeld, met leerling-kern",
+            "AI dominant, leerling reviseert",
+            "AI voert kernwerk uit",
+            "AI doet alles, leerling observeert"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling kiest de rekenregel; een programma voert de berekening uit."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "TD",
+            "Taakdichtheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000003",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van regulatie en regie (historische versie 17)",
+      "definition_or_ref": "De verdeling van regulatieve arbeid over drie actoren: leerling, AI-systeem en docent. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Leg vast wie doelen, voortgang en vervolgstappen bepaalt. Regie verschilt van inhoudelijke uitvoering. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/2"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van C, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van regulatie en regie (historische versie 17)",
+        "meaning": "De verdeling van regulatieve arbeid over drie actoren: leerling, AI-systeem en docent. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Verdeling van regulatie en regie beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Leg vast wie doelen, voortgang en vervolgstappen bepaalt. Regie verschilt van inhoudelijke uitvoering.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "C0 Afwezige regulatie: Geen van de drie actoren reguleert het proces effectief. | C1 Mono-regulatie door AI: Het systeem reguleert het proces vrijwel volledig. | C2 Mono-regulatie door leerling: De leerling reguleert alleen, systeem en docent dragen niet bij. | C3 Duale regulatie leerling en AI: Leerling en systeem reguleren samen, docent speelt geen actieve rol. | C4 Duale regulatie leerling en docent: Leerling en docent reguleren samen, het systeem voert taken uit zonder regulerende rol. | C5 Triadische co-regulatie: Alle drie de actoren dragen bij aan regulatie, elk met een eigen rol. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Afwezige regulatie",
+            "Mono-regulatie door AI",
+            "Mono-regulatie door leerling",
+            "Duale regulatie leerling en AI",
+            "Duale regulatie leerling en docent",
+            "Triadische co-regulatie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling kiest een aanpak, de docent bepaalt een controlemoment."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "C",
+            "Co-regulatie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000004",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herleidbaarheid en controleerbaarheid van kennisclaims (historische versie 17)",
+      "definition_or_ref": "In welke mate is wat in de interactie wordt geproduceerd epistemisch verankerd: traceerbaar, reconstrueerbaar en brongebonden. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Bronvermelding of zelfverzekerde taal is geen verificatie; toets de aansluiting tussen bron en bewering. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/3"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van E, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Herleidbaarheid en controleerbaarheid van kennisclaims (historische versie 17)",
+        "meaning": "In welke mate is wat in de interactie wordt geproduceerd epistemisch verankerd: traceerbaar, reconstrueerbaar en brongebonden. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Herleidbaarheid en controleerbaarheid van kennisclaims beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Bronvermelding of zelfverzekerde taal is geen verificatie; toets de aansluiting tussen bron en bewering.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "E0 Epistemisch los: Claims geproduceerd zonder enige verankering. | E1 Zwakke verankering: De output suggereert verankering via stijl maar niet via substantie. | E2 Gedeeltelijke verankering: Sommige claims verankerd, andere niet, zonder markering van het verschil. | E3 Verankerd met kwalificaties: De output erkent onzekerheid, bronnen of redeneringen worden expliciet. | E4 Verankerd met verifieerbaarheid: Claims traceerbaar naar controleerbare bronnen of reproduceerbare redeneringen. | E5 Verankerd met metacognitieve reflectie: De output bevat metacognitieve reflectie op hoe de zekerheid tot stand is gekomen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Epistemisch los",
+            "Zwakke verankering",
+            "Gedeeltelijke verankering",
+            "Verankerd met kwalificaties",
+            "Verankerd met verifieerbaarheid",
+            "Verankerd met metacognitieve reflectie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling vergelijkt een bewering met twee onafhankelijke bronnen."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "E",
+            "Epistemische betrouwbaarheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000005",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verbinding van leermomenten en zelfstandig hergebruik (historische versie 17)",
+      "definition_or_ref": "In welke mate is de huidige leerinteractie verbonden met eerdere en toekomstige leermomenten en in welke mate blijft het geleerde buiten de interactie bruikbaar. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid uitvoering tijdens hulp, nieuwe toepassing en herhaling na tijd. Taakafronding bewijst geen transfer of retentie. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/4"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van L, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000009"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verbinding van leermomenten en zelfstandig hergebruik (historische versie 17)",
+        "meaning": "In welke mate is de huidige leerinteractie verbonden met eerdere en toekomstige leermomenten en in welke mate blijft het geleerde buiten de interactie bruikbaar. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Verbinding van leermomenten en zelfstandig hergebruik beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid uitvoering tijdens hulp, nieuwe toepassing en herhaling na tijd. Taakafronding bewijst geen transfer of retentie.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "L0 Discontinuïteit: De interactie staat los van alles wat eraan voorafgaat of op volgt. | L1 Zwakke verbinding: Incidentele verwijzingen naar eerder geleerde stof, geen systematisch kader. | L2 Binnen-reeks continuïteit: De interactie bouwt voort op eerdere onderdelen in de lopende lessenreeks. | L3 Tussen-reeks continuïteit: De interactie verbindt meerdere curriculumonderdelen. | L4 Transfer naar nieuwe contexten: Het geleerde wordt toegepast in onbekende situaties zonder AI-ondersteuning. | L5 Zelfgegenereerde continuïteit: De leerling legt zelf verbindingen over tijd en contexten en stuurt de eigen ontwikkelingslijn. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Discontinuïteit",
+            "Zwakke verbinding",
+            "Binnen-reeks continuïteit",
+            "Tussen-reeks continuïteit",
+            "Transfer naar nieuwe contexten",
+            "Zelfgegenereerde continuïteit"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling past een regel na een week zelfstandig in een andere opgave toe."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "L",
+            "Leercontinuïteit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000006",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Menselijke interactie en deelname (historische versie 17)",
+      "definition_or_ref": "In welke mate spelen peer-interactie, groepsdynamiek en docentbetrokkenheid een rol in het leerproces. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid sociale aanwezigheid, taakverdeling en daadwerkelijk leren van elkaar; software is geen menselijk groepslid. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/5"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van S, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000008"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Menselijke interactie en deelname (historische versie 17)",
+        "meaning": "In welke mate spelen peer-interactie, groepsdynamiek en docentbetrokkenheid een rol in het leerproces. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Menselijke interactie en deelname beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid sociale aanwezigheid, taakverdeling en daadwerkelijk leren van elkaar; software is geen menselijk groepslid.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "S0 Volledig individueel: De leerling werkt alleen met het systeem, geen peer-interactie, geen docentcontact. | S1 Beperkte sociale referentie: De leerling werkt individueel maar deelt incidenteel met peers of docent. | S2 Peer-vergelijking: Leerlingen werken parallel met het systeem en vergelijken uitkomsten. | S3 Gestructureerde samenwerking: Leerlingen werken samen met het systeem aan een gedeelde taak, rollen verdeeld. | S4 Docentgefaciliteerde sociale leerruimte: De docent structureert de sociale interactie rond AI-gebruik actief. | S5 Leergemeenschap met AI als medelid: Het systeem is geïntegreerd als co-participant in een lerende gemeenschap. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Volledig individueel",
+            "Beperkte sociale referentie",
+            "Peer-vergelijking",
+            "Gestructureerde samenwerking",
+            "Docentgefaciliteerde sociale leerruimte",
+            "Leergemeenschap met AI als medelid"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Twee leerlingen vergelijken oplossingen en verwerken feedback."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "S",
+            "Sociale dimensie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000007",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Eenzijdigheid, uitsluiting en correctie (historische versie 17)",
+      "definition_or_ref": "In welke mate draagt de AI-interactie bias uit trainingsdata, systeemontwerp of pedagogische context uit of verergert die. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Afwezigheid van zichtbare bias bewijst geen inclusie. Onderzoek aannames en behandeling in de concrete taak. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/6"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van B, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000010"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Eenzijdigheid, uitsluiting en correctie (historische versie 17)",
+        "meaning": "In welke mate draagt de AI-interactie bias uit trainingsdata, systeemontwerp of pedagogische context uit of verergert die. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Eenzijdigheid, uitsluiting en correctie beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Afwezigheid van zichtbare bias bewijst geen inclusie. Onderzoek aannames en behandeling in de concrete taak.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "B0 Manifeste bias: Systematische bevoordeling of benadeling herkenbaar in de output. | B1 Subtiele bias: Bias aanwezig maar niet openlijk, zichtbaar bij systematische analyse. | B2 Gemonitorde bias: Bias aanwezig maar gemonitord, gebruikers gewaarschuwd. | B3 Actief gecorrigeerd: Bias-detectie in de pipeline, output gecorrigeerd voor de gebruiker haar ziet. | B4 Inclusief ontworpen: Het systeem is ontworpen vanuit diversiteit, representatie en accessibility zijn ingebouwd. | B5 Adaptief inclusief: Het systeem past zich aan de specifieke diversiteitscontext aan. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Manifeste bias",
+            "Subtiele bias",
+            "Gemonitorde bias",
+            "Actief gecorrigeerd",
+            "Inclusief ontworpen",
+            "Adaptief inclusief"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Leerlingen vergelijken voorbeelden en onderzoeken een stereotype."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "B",
+            "Bias en inclusiviteit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000008",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Zelfstandige beslisruimte van digitale hulpmiddelen (historische versie 17)",
+      "definition_or_ref": "In welke mate neemt het AI-systeem zelfstandig beslissingen zonder menselijke tussenkomst. Onderscheid reactieve versus proactieve autonomie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid menselijke opdracht en systeeminitiatief. Uitgebreide output bewijst geen toestemming of feitelijke beslismacht. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/7"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van A, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Zelfstandige beslisruimte van digitale hulpmiddelen (historische versie 17)",
+        "meaning": "In welke mate neemt het AI-systeem zelfstandig beslissingen zonder menselijke tussenkomst. Onderscheid reactieve versus proactieve autonomie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Zelfstandige beslisruimte van digitale hulpmiddelen beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid menselijke opdracht en systeeminitiatief. Uitgebreide output bewijst geen toestemming of feitelijke beslismacht.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "A0 Volledig menselijk gestuurd: Het systeem doet alleen wat expliciet gevraagd wordt, geen eigen initiatief. | A1 Reactief met beperkt bereik: Het systeem reageert op input binnen een strikt afgebakend bereik. | A2 Reactief met verbreed bereik: Het systeem reageert uitgebreider dan minimaal gevraagd, voegt context of alternatieven toe. | A3 Proactief binnen de sessie: Het systeem neemt eigen initiatieven binnen de lopende interactie. | A4 Proactief over horizonten: Het systeem plant over meerdere interacties, onthoudt informatie en optimaliseert acties op langere termijn. | A5 Agentisch multi-task: Het systeem opereert als autonome agent over meerdere taken en domeinen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Volledig menselijk gestuurd",
+            "Reactief met beperkt bereik",
+            "Reactief met verbreed bereik",
+            "Proactief binnen de sessie",
+            "Proactief over horizonten",
+            "Agentisch multi-task"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een systeem stelt roosters voor; een mens besluit."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "A",
+            "Autonomie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000009",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Aard van zichtbare digitale verwerking (historische versie 17)",
+      "definition_or_ref": "De cognitieve complexiteit van wat het systeem doet met de input, onderscheiden naar interne en zichtbare deliberatie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid eenvoudige bewerking, meerstapsuitvoer en beschikbare controle-informatie. Een uitleg onthult niet noodzakelijk interne berekeningen. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/8"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van DA, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Aard van zichtbare digitale verwerking (historische versie 17)",
+        "meaning": "De cognitieve complexiteit van wat het systeem doet met de input, onderscheiden naar interne en zichtbare deliberatie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Aard van zichtbare digitale verwerking beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid eenvoudige bewerking, meerstapsuitvoer en beschikbare controle-informatie. Een uitleg onthult niet noodzakelijk interne berekeningen.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "DA0 Oppervlakkig: Het systeem genereert output zonder zichtbare redenering, patroonherkenning dominant. | DA1 Eenstaps redenering: Het systeem volgt één redeneerstap, geen keten. | DA2 Expliciete chain-of-thought, zichtbaar: Het systeem genereert meerstaps redenering zichtbaar voor de gebruiker. | DA3 Deliberatief intern, zonder zichtbaarheid: Het systeem deliberateert intern, de interne chain-of-thought is niet standaard zichtbaar. | DA4 Deliberatief met configureerbare zichtbaarheid: Interne deliberatie kan op verzoek zichtbaar worden gemaakt. | DA5 Meta-deliberatief met reflectie: Het systeem deliberateert, reflecteert op de eigen redenering en corrigeert zichzelf. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Oppervlakkig",
+            "Eenstaps redenering",
+            "Expliciete chain-of-thought, zichtbaar",
+            "Deliberatief intern, zonder zichtbaarheid",
+            "Deliberatief met configureerbare zichtbaarheid",
+            "Meta-deliberatief met reflectie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling controleert de weergegeven berekeningsstappen."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "DA",
+            "Verwerkingsdiepte"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000010",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Menselijk toezicht en herstelmogelijkheid (historische versie 17)",
+      "definition_or_ref": "Hoe zijn menselijk toezicht en correctiemogelijkheden rondom het systeem ingericht. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Onderscheid beschikbare correctiemogelijkheid, feitelijke controle en bevoegdheid. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/9"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van DBc, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Menselijk toezicht en herstelmogelijkheid (historische versie 17)",
+        "meaning": "Hoe zijn menselijk toezicht en correctiemogelijkheden rondom het systeem ingericht. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Menselijk toezicht en herstelmogelijkheid beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Onderscheid beschikbare correctiemogelijkheid, feitelijke controle en bevoegdheid.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "DBc0 Geen toezicht: Het systeem opereert zonder enige menselijke controle, beslissingen zijn direct effectief. | DBc1 Post-hoc inspectie: Menselijke inspectie achteraf is mogelijk maar niet standaard. | DBc2 Steekproefsgewijs toezicht: Systematische steekproefinspectie door de docent. | DBc3 Contingent toezicht: Toezicht geactiveerd bij bepaalde triggers. | DBc4 Actief toezicht: De docent monitort continu en kan direct ingrijpen. | DBc5 Human-in-the-loop tutoring: De docent en het systeem werken real-time samen, elk levert waar het sterk in is. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen toezicht",
+            "Post-hoc inspectie",
+            "Steekproefsgewijs toezicht",
+            "Contingent toezicht",
+            "Actief toezicht",
+            "Human-in-the-loop tutoring"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een docent beoordeelt een voorgesteld advies vóór vaststelling."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "DBc",
+            "Correctietoezicht"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000011",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Inpassing van digitale ondersteuning in een werkproces (historische versie 17)",
+      "definition_or_ref": "In welke mate is het systeem ingebed in een breder technologisch en didactisch ecosysteem. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een technische koppeling, automatisering of meer systemen bewijst geen didactische kwaliteit. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/10"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van T, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000007"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Inpassing van digitale ondersteuning in een werkproces (historische versie 17)",
+        "meaning": "In welke mate is het systeem ingebed in een breder technologisch en didactisch ecosysteem. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Inpassing van digitale ondersteuning in een werkproces beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een technische koppeling, automatisering of meer systemen bewijst geen didactische kwaliteit.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "T0 Losstaande tool: Los systeem naast andere, geen integratie. | T1 Kopieer-plak integratie: De leerling verplaatst handmatig data tussen systemen. | T2 API-koppeling: Het systeem communiceert via een API met het LMS of leerlingvolgsysteem. | T3 Native integratie in het leerplatform: Het systeem is een native component van het platform. | T4 Multi-agent coördinatie: Meerdere AI-systemen werken samen en coördineren output. | T5 Holistisch AI-ecosysteem: Mens en AI werken naadloos samen in geïntegreerde omgeving. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Losstaande tool",
+            "Kopieer-plak integratie",
+            "API-koppeling",
+            "Native integratie in het leerplatform",
+            "Multi-agent coördinatie",
+            "Holistisch AI-ecosysteem"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling kopieert eigen tekst naar een feedbackprogramma."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "T",
+            "Technologische integratie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000012",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteuning van cognitieve leerlinghandelingen (historische versie 17)",
+      "definition_or_ref": "In welke mate ondersteunt het systeem de cognitieve kernleerhandelingen van de leerling. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Geboden ondersteuning is niet hetzelfde als eigen uitvoering of verworven vaardigheid. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/11"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van VC, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Ondersteuning van cognitieve leerlinghandelingen (historische versie 17)",
+        "meaning": "In welke mate ondersteunt het systeem de cognitieve kernleerhandelingen van de leerling. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Ondersteuning van cognitieve leerlinghandelingen beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Geboden ondersteuning is niet hetzelfde als eigen uitvoering of verworven vaardigheid.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "VC0 Geen cognitieve ondersteuning: Het systeem ondersteunt geen kernleerhandelingen. | VC1 Retrieval-ondersteuning: Het systeem zoekt feiten op en biedt die aan. | VC2 Basale bewerking: Het systeem doet eenvoudige vergelijkingen of samenvattingen. | VC3 Gestructureerde cognitieve bewerking: Het systeem helpt de leerling bij analyse en synthese met expliciete stappen. | VC4 Leerling-scaffolding: Het systeem lokt actief denkwerk uit door gerichte vragen en just-in-time ondersteuning. | VC5 Adaptieve cognitieve partner: Het systeem past zich aan de cognitieve ontwikkeling van de leerling aan en bouwt scaffolding systematisch af. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen cognitieve ondersteuning",
+            "Retrieval-ondersteuning",
+            "Basale bewerking",
+            "Gestructureerde cognitieve bewerking",
+            "Leerling-scaffolding",
+            "Adaptieve cognitieve partner"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een hulpmiddel vraagt naar een formule; de leerling haalt haar zelf op."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "VC",
+            "Cognitieve vaardigheidsondersteuning"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000013",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteuning van plannen, volgen en evalueren (historische versie 17)",
+      "definition_or_ref": "In welke mate ondersteunt het systeem de metacognitie van de leerling: planning, monitoring, reflectie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een digitaal plan is niet hetzelfde als een leerling die leert plannen. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/12"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van VM, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Ondersteuning van plannen, volgen en evalueren (historische versie 17)",
+        "meaning": "In welke mate ondersteunt het systeem de metacognitie van de leerling: planning, monitoring, reflectie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Ondersteuning van plannen, volgen en evalueren beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een digitaal plan is niet hetzelfde als een leerling die leert plannen.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "VM0 Geen metacognitieve ondersteuning: Het systeem vraagt niet om reflectie en biedt geen plannings- of monitoring-hulp. | VM1 Incidentele reflectievragen: Het systeem stelt af en toe een reflectievraag zonder systematiek. | VM2 Gestructureerde check-ins: Het systeem heeft vaste momenten van reflectie en monitoring. | VM3 SRL-cyclus ondersteuning: Het systeem ondersteunt plannen, monitoren en reflecteren systematisch in aansluiting op de SRL-cyclus. | VM4 Uitlokkende metacognitieve partner: Het systeem lokt metacognitie bij de leerling uit zonder die over te nemen. | VM5 Volwaardige metacognitieve partner: Het systeem ondersteunt metacognitie op alle niveaus met zorgvuldige bewaking van de rolverdeling. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen metacognitieve ondersteuning",
+            "Incidentele reflectievragen",
+            "Gestructureerde check-ins",
+            "SRL-cyclus ondersteuning",
+            "Uitlokkende metacognitieve partner",
+            "Volwaardige metacognitieve partner"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling kiest na een voortgangsvraag zelf een andere strategie."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "VM",
+            "Metacognitieve vaardigheidsondersteuning"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000014",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteuning van menselijke samenwerking (historische versie 17)",
+      "definition_or_ref": "In welke mate ondersteunt het systeem sociale leervaardigheden. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een gegenereerde groepssamenvatting vervangt niet de uitwisseling en afweging door groepsleden. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/13"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van VS, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Ondersteuning van menselijke samenwerking (historische versie 17)",
+        "meaning": "In welke mate ondersteunt het systeem sociale leervaardigheden. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Ondersteuning van menselijke samenwerking beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een gegenereerde groepssamenvatting vervangt niet de uitwisseling en afweging door groepsleden.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "VS0 Geen sociale ondersteuning: Het systeem faciliteert geen sociale interactie. | VS1 Faciliteren van peer-contact: Het systeem maakt peer-contact mogelijk. | VS2 Gestructureerde peer-interactie: Het systeem structureert peer-interactie actief. | VS3 Collaborative learning ondersteuning: Het systeem ondersteunt actief collaborative learning. | VS4 Socially shared metacognition ondersteuning: Het systeem ondersteunt gedeelde metacognitie tussen meerdere leerlingen. | VS5 Volwaardige sociale leerruimte: Het systeem ondersteunt een rijke sociale leeromgeving met meerdere interactiepatronen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen sociale ondersteuning",
+            "Faciliteren van peer-contact",
+            "Gestructureerde peer-interactie",
+            "Collaborative learning ondersteuning",
+            "Socially shared metacognition ondersteuning",
+            "Volwaardige sociale leerruimte"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Groepsleden vergelijken hun oplossingen in een gedeeld document."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "VS",
+            "Sociale vaardigheidsondersteuning"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000015",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Ondersteuning van motivatie en omgaan met moeilijkheden (historische versie 17)",
+      "definition_or_ref": "In welke mate ondersteunt het systeem motivatie, doorzettingsvermogen en emotionele regulatie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een bemoedigende toon bewijst geen motivatieverbetering of emotionele toestand; geen klinische diagnose. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/14"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van VA, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Ondersteuning van motivatie en omgaan met moeilijkheden (historische versie 17)",
+        "meaning": "In welke mate ondersteunt het systeem motivatie, doorzettingsvermogen en emotionele regulatie. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Ondersteuning van motivatie en omgaan met moeilijkheden beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een bemoedigende toon bewijst geen motivatieverbetering of emotionele toestand; geen klinische diagnose.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "VA0 Transactionele neutraliteit: Het systeem is emotioneel vlak. | VA1 Minimale bemoediging: Het systeem erkent inspanning. | VA2 Motiverende toon: Het systeem stimuleert zonder te manipuleren. | VA3 Procesgerichte affectieve ondersteuning: Het systeem ondersteunt doorzettingsvermogen bij tegenslag. | VA4 Emotionele regulatie-ondersteuning: Het systeem helpt de leerling frustratie te reguleren. | VA5 Volwaardige affectieve partner: Het systeem moduleert de emotionele kwaliteit van de interactie integraal. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Transactionele neutraliteit",
+            "Minimale bemoediging",
+            "Motiverende toon",
+            "Procesgerichte affectieve ondersteuning",
+            "Emotionele regulatie-ondersteuning",
+            "Volwaardige affectieve partner"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling krijgt een haalbare vervolgstap na vastlopen."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "VA",
+            "Affectieve vaardigheidsondersteuning"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000016",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Soort kennis waarop een activiteit is gericht (historische versie 17)",
+      "definition_or_ref": "De kennisoriëntatie van het systeem: welk type kennis staat centraal in de output. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Feiten, procedures, begripsrelaties en regulatiekennis zijn geen universele moeilijkheidsladder. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/15"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van K, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Soort kennis waarop een activiteit is gericht (historische versie 17)",
+        "meaning": "De kennisoriëntatie van het systeem: welk type kennis staat centraal in de output. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Soort kennis waarop een activiteit is gericht beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Feiten, procedures, begripsrelaties en regulatiekennis zijn geen universele moeilijkheidsladder.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "K0 Geen kennisdomein: Het systeem is puur infrastructureel. | K1 Feitelijke kennis: Het systeem is sterk in retrieval van gevalideerde feiten. | K2 Procedurele kennis: Het systeem legt procedures uit of voert die uit. | K3 Conceptuele kennis: Het systeem ondersteunt begrip van relaties tussen concepten. | K4 Metacognitieve kennis: Het systeem ondersteunt kennis over kennen en leren. | K5 Geïntegreerd kennisniveau: Het systeem beweegt vloeiend tussen kennistypen afgestemd op het leerdoel. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen kennisdomein",
+            "Feitelijke kennis",
+            "Procedurele kennis",
+            "Conceptuele kennis",
+            "Metacognitieve kennis",
+            "Geïntegreerd kennisniveau"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling benoemt een natuurkundige wet, legt die uit en past haar toe."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "K",
+            "Kennistypering"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000017",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Inspecteerbaarheid en corrigeerbaarheid van digitale uitvoer (historische versie 17)",
+      "definition_or_ref": "In welke mate is systeemgedrag traceerbaar, inspecteerbaar en corrigeerbaar. Operationeel anker voor didactische controleerbaarheid. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een verklaarde uitkomst, log en daadwerkelijke toegang tot intern systeemgedrag zijn niet gelijk. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/16"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van X, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000011"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Inspecteerbaarheid en corrigeerbaarheid van digitale uitvoer (historische versie 17)",
+        "meaning": "In welke mate is systeemgedrag traceerbaar, inspecteerbaar en corrigeerbaar. Operationeel anker voor didactische controleerbaarheid. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Inspecteerbaarheid en corrigeerbaarheid van digitale uitvoer beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een verklaarde uitkomst, log en daadwerkelijke toegang tot intern systeemgedrag zijn niet gelijk.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "X0 Black box: Geen zichtbaarheid op het proces, alleen de output. | X1 Output-uitleg: Het systeem legt achteraf uit waarom bepaalde output is gekozen. | X2 Procesmarkering: Het systeem markeert de procesmarkeringen zichtbaar. | X3 Volledige trace: Het systeem biedt een volledige trace van beslissingen, inputs en transformaties. | X4 Interactieve inspectie: De gebruiker kan op elk moment het proces inspecteren en bevragen. | X5 Corrigeerbare transparantie: Het proces is niet alleen zichtbaar maar ook corrigeerbaar. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Black box",
+            "Output-uitleg",
+            "Procesmarkering",
+            "Volledige trace",
+            "Interactieve inspectie",
+            "Corrigeerbare transparantie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling controleert een bronverwijzing en corrigeert een aanname."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "X",
+            "Transparantie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000018",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Afstemming van ondersteuning op taak en leerling (historische versie 17)",
+      "definition_or_ref": "In welke mate past het systeem zijn verwerkingsdiepte aan aan de complexiteit van de vraag en de capaciteit van de leerling. Pedagogische adaptiviteit optimaliseert op het leerdoel, niet op het correcte antwoord. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Automatische aanpassing of een goed eindantwoord bewijst niet dat hulp het leerdoel ondersteunt. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v17",
+            "selector": "/rubrics/17"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van Ad, versie 17.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Afstemming van ondersteuning op taak en leerling (historische versie 17)",
+        "meaning": "In welke mate past het systeem zijn verwerkingsdiepte aan aan de complexiteit van de vraag en de capaciteit van de leerling. Pedagogische adaptiviteit optimaliseert op het leerdoel, niet op het correcte antwoord. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Afstemming van ondersteuning op taak en leerling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Automatische aanpassing of een goed eindantwoord bewijst niet dat hulp het leerdoel ondersteunt.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "Ad0 Geen adaptatie: Het systeem hanteert dezelfde verwerkingsdiepte voor alle input. | Ad1 Binaire adaptatie: Het systeem schakelt tussen snel en diep op expliciet verzoek. | Ad2 Triggergebaseerde adaptatie: Het systeem herkent automatisch eenvoudige en complexe vragen. | Ad3 Context-adaptieve verwerking: Het systeem past verwerkingsdiepte aan de leercontext aan. | Ad4 Leerling-adaptieve verwerking: Het systeem past zich aan de ervaring en capaciteit van de specifieke leerling aan. | Ad5 Pedagogisch-adaptieve verwerking: Het systeem optimaliseert verwerkingsdiepte op het leerdoel, niet op het correcte antwoord. Het wijkt bewust af van maximale efficiëntie wanneer het leerdoel vraagt dat de leerling zelf denkt. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Geen adaptatie",
+            "Binaire adaptatie",
+            "Triggergebaseerde adaptatie",
+            "Context-adaptieve verwerking",
+            "Leerling-adaptieve verwerking",
+            "Pedagogisch-adaptieve verwerking"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een docent geeft minder aanwijzingen na een zelfstandige tussenstap."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "Ad",
+            "Adaptieve verwerking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000019",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Kennis en automatisering in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Kennis & Automatisering' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/0"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van K_KennisType, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Kennis en automatisering in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Kennis & Automatisering' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Kennis en automatisering in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "K0 Ongedefinieerd: Het gevraagde kennisobject is nog niet scherp (feit, procedure of aanpak). Historisch herstelvoorstel: Maak het type expliciet: gaat het om (1) een feit/definitie, (2) een procedure/stappen, of (3) een keuze/aanpak? | K1 Feitenkennis: Feitenkennis: termen, definities, eigenschappen en losse feiten (doel: snel en foutloos ophalen). Historisch herstelvoorstel: Drill: stel korte recall-vragen, corrigeer bondig en laat direct herhalen. | K2 Procedurele Kennis: Procedurele kennis: handelingen, stappen en beslismomenten (doel: correct uitvoeren). Historisch herstelvoorstel: Modeling: voordoen → samen doen → leerling doet zelfstandig; expliciteer stappen en checks. | K3 Metacognitie: Metacognitie: plannen, monitoren en evalueren van aanpak (doel: betere strategie-keuzes). Historisch herstelvoorstel: Laat de leerling strategie en criteria benoemen; reflecteer op wat werkt en wat aangepast moet worden. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Feitenkennis",
+            "Procedurele Kennis",
+            "Metacognitie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling haalt definities op of oefent een procedure."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "K_KennisType",
+            "Kennis & Automatisering"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000020",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Interactieregie in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "Meet de verdeling van regie over het leerproces tussen leerling en AI. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/1"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van C_CoRegulatie, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Interactieregie in de eerdere indeling (historische versie 15)",
+        "meaning": "Meet de verdeling van regie over het leerproces tussen leerling en AI. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Interactieregie in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "C0 Ongedefinieerd: Interactieregie is onduidelijk of afwezig. Historisch herstelvoorstel: Reset: bepaal doel, rol en gewenste werkvorm. | C1 AI-monoloog: AI-monoloog: de leerling levert te weinig eigen taal/denken. Historisch herstelvoorstel: Stel één dwingende beurtvraag en wacht op eigen formulering van de leerling. | C2 AI-geleid: AI-geleid: AI bepaalt tempo en volgorde; leerling volgt. Historisch herstelvoorstel: Bied keuze-architectuur (route A/B) en laat leerling de koers kiezen. | C3 Gedeelde start: Gedeelde start: leerling neemt initiatief, maar zoekt nog regie-bevestiging. Historisch herstelvoorstel: Zoom uit op proces en check of de gekozen aanpak werkt. | C4 Gedeelde regie: Gedeelde regie: dialoog over inhoud én aanpak; leerling verantwoordt keuzes. Historisch herstelvoorstel: Vraag explicitering en test redenering met alternatieven. | C5 Leerling-geankerd: Leerling-geankerd: leerling stuurt het proces en beoordeelt de kwaliteit. Historisch herstelvoorstel: Daag uit met een tegenwerping en laat de leerling robuustheid aantonen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "AI-monoloog",
+            "AI-geleid",
+            "Gedeelde start",
+            "Gedeelde regie",
+            "Leerling-geankerd"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling kiest en verantwoordt zelf de route."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "C_CoRegulatie",
+            "Co-regulatie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000021",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Oriëntatie, verwerking en evaluatie in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Procesfase' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/2"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van P_Procesfase, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000003"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Oriëntatie, verwerking en evaluatie in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Procesfase' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Oriëntatie, verwerking en evaluatie in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "P0 Ongedefinieerd: Procesfase is niet te bepalen. Historisch herstelvoorstel: Check in welke fase de leerling zit voordat je inhoudelijk verder gaat. | P1 Oriëntatie: Oriëntatie: verkennen van opdracht, eisen, context en startpunt. Historisch herstelvoorstel: Maak doel/scope expliciet en activeer minimale voorkennis om te kunnen starten. | P2 Voorkennis: Voorkennis activeren en ordenen om een werkbaar schema te bouwen. Historisch herstelvoorstel: Laat voorkennis structureren (lijst/conceptmap) en verbind aan de opdracht. | P3 Instructie: Instructie/verwerking: begrip opbouwen en relaties verklaren. Historisch herstelvoorstel: Geef compacte uitleg met metafoor/voorbeeld en controleer begrip met een vraag. | P4 Toepassen: Toepassen: oefenen in een (nieuwe) context en fouten gebruiken als leersignaal. Historisch herstelvoorstel: Laat proberen; geef hints en foutanalyse; herhaal met variatie. | P5 Evaluatie: Evaluatie: kwaliteit toetsen aan criteria en conclusies trekken over volgende stappen. Historisch herstelvoorstel: Gebruik rubric/criteria; laat de leerling zichzelf scoren en onderbouwen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Oriëntatie",
+            "Voorkennis",
+            "Instructie",
+            "Toepassen",
+            "Evaluatie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Bij de start verheldert een leerling de vraag; aan het einde beoordeelt die de oplossing."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "P_Procesfase",
+            "Procesfase"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000022",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Taakverdeling tijdens een dialoog in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Taakdichtheid' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/3"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van TD_Taakdichtheid, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Taakverdeling tijdens een dialoog in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Taakdichtheid' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Taakverdeling tijdens een dialoog in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "TD0 Ongedefinieerd: Verdeling van taken tussen leerling en AI is onduidelijk. Historisch herstelvoorstel: Verhelder leervraag en bepaal wat de leerling zelf moet doen. | TD1 Leerling-dominant: Leerling-dominant: leerling voert vrijwel alles zelf uit; AI is klankbord. Historisch herstelvoorstel: Verdiep door tegenspraak, nuance of randgeval. | TD2 Leerling-geleid: Leerling-geleid: leerling doet kernwerk; AI structureert en ondersteunt. Historisch herstelvoorstel: Ondersteun taal/structuur en laat leerling de inhoud produceren. | TD3 Gedeeld: Gedeeld: co-constructie; leerling en AI bouwen om beurten aan resultaat. Historisch herstelvoorstel: Werk in beurten: leerling levert, AI reageert, leerling synthese. | TD4 AI-geleid: AI-geleid: AI neemt tijdelijk de leiding om een procedure te modelleren. Historisch herstelvoorstel: Gebruik als modeling: demonstreer kort, schakel direct terug naar leerling-actie. | TD5 AI-dominant: AI-dominant: AI doet vrijwel alles; hoog risico op agency-verlies. Historisch herstelvoorstel: Herstel agency: maak fout-antwoord of skeleton en laat leerling corrigeren/afmaken. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Leerling-dominant",
+            "Leerling-geleid",
+            "Gedeeld",
+            "AI-geleid",
+            "AI-dominant"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een docent demonstreert een procedure en laat een nieuw voorbeeld zelfstandig uitvoeren."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "TD_Taakdichtheid",
+            "Taakdichtheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000023",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Cognitieve activiteiten in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Vaardigheidspotentieel' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/4"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van V_Vaardigheidspotentieel, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Cognitieve activiteiten in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Vaardigheidspotentieel' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Cognitieve activiteiten in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "V0 Ongedefinieerd: Er is nog geen herkenbare denkhandeling of leeractiviteit zichtbaar. Historisch herstelvoorstel: Check doel en activeer een concrete actie. | V1 Verkennen: Verkennen: ophalen, verkennen en vragen genereren. Historisch herstelvoorstel: Prikkel nieuwsgierigheid en laat open vragen formuleren. | V2 Verbinden: Verbinden: relaties leggen, vergelijken en patronen herkennen. Historisch herstelvoorstel: Gebruik analogie/vergelijking en laat verbanden expliciet maken. | V3 Toepassen: Toepassen: kennis inzetten in een specifieke context of casus. Historisch herstelvoorstel: Contextualiseer en laat toepassing onderbouwen. | V4 Herzien: Herzien: evalueren, fouten diagnosticeren en verbeteren. Historisch herstelvoorstel: Laat verbeterpunten benoemen en een revisie uitvoeren. | V5 Verankeren: Verankeren: integreren en transfer naar nieuwe domeinen. Historisch herstelvoorstel: Stuur op transfer en borging: toepassingen buiten de taak. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Verkennen",
+            "Verbinden",
+            "Toepassen",
+            "Herzien",
+            "Verankeren"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling vergelijkt oplossingen en herziet een aanpak."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "V_Vaardigheidspotentieel",
+            "Vaardigheidspotentieel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000024",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Omgaan met bewijs en onzekerheid in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Epistemische Veiligheid' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/5"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van E_EpistemischeBetrouwbaarheid, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Omgaan met bewijs en onzekerheid in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Epistemische Veiligheid' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Omgaan met bewijs en onzekerheid in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "E0 Schijnzekerheid: Schijnzekerheid: er wordt met te veel zekerheid gesproken zonder basis. Historisch herstelvoorstel: Maak expliciet of het om feiten of interpretatie gaat, en wat wel/niet zeker is. | E1 Ongeverifieerd: Ongeverifieerd: claims staan los van bronnen of controleerbare gegevens. Historisch herstelvoorstel: Test op misconceptie en laat de leerling één check uitvoeren. | E2 Bron-Noodzaak: Bron-noodzaak: uitspraak vereist onderbouwing voordat je verder bouwt. Historisch herstelvoorstel: Vraag om specifieke bron/gegeven en maak criteria voor betrouwbaarheid expliciet. | E3 Geverifieerd: Geverifieerd: er is controle uitgevoerd of gepland met betrouwbare bronnen. Historisch herstelvoorstel: Trianguleer met een tweede onafhankelijke bron en noteer wat nog onzeker is. | E4 Kritisch: Kritisch: er wordt actief gezocht naar tegenbewijs en randgevallen. Historisch herstelvoorstel: Falsificeer: formuleer wat het tegendeel zou aantonen. | E5 Autoriteit: Gewogen oordeel: conclusies zijn gebaseerd op weging van bewijs en onzekerheden. Historisch herstelvoorstel: Synthetiseer: maak een conclusie met voorwaarden en onderbouwing. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Schijnzekerheid",
+            "Ongeverifieerd",
+            "Bron-Noodzaak",
+            "Geverifieerd",
+            "Kritisch",
+            "Autoriteit"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling zoekt een onafhankelijke bron en past de conclusie aan."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "E_EpistemischeBetrouwbaarheid",
+            "Epistemische Veiligheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000025",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Gebruik, rolbewustzijn en transparantie in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Tool Awareness' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/6"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van T_TechnologischeIntegratieVisibility, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000007",
+        "HCR-000011"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Gebruik, rolbewustzijn en transparantie in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Tool Awareness' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Gebruik, rolbewustzijn en transparantie in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "T0 Ongedefinieerd: Onheldere rol van AI/tool in het leerproces. Historisch herstelvoorstel: Maak expliciet wat de tool wel/niet doet en welke rol gewenst is. | T1 Opaque: Opaque: AI wordt behandeld als orakel; weinig controle of begrip. Historisch herstelvoorstel: Introduceer verificatie en laat de leerling controleren. | T2 Functioneel: Functioneel: AI wordt gebruikt als gereedschap voor deeltaken. Historisch herstelvoorstel: Stuur op prompt/afbakening en toets of output bruikbaar is. | T3 Transparant: Transparant: de werkwijze is bespreekbaar en navolgbaar (Glass Box). Historisch herstelvoorstel: Maak stappen/keuzes in gewone taal expliciet. | T4 Synergetisch: Synergetisch: leerling en AI versterken elkaar; leerling gebruikt AI als sparring. Historisch herstelvoorstel: Maak complementair: laat leerling de kernbeslissingen nemen. | T5 Kritisch Partnerschap: Kritisch partnerschap: wederzijdse correctie en bias-bewust gebruik. Historisch herstelvoorstel: Onderzoek beperkingen/bias en verbeter het proces samen. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Opaque",
+            "Functioneel",
+            "Transparant",
+            "Synergetisch",
+            "Kritisch Partnerschap"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling controleert een uitleg en kiest welke onderdelen bruikbaar zijn."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "T_TechnologischeIntegratieVisibility",
+            "Tool Awareness"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000026",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Menselijke en digitale interactie in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Sociale Interactie' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/7"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van S_SocialeInteractie, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000008"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Menselijke en digitale interactie in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Sociale Interactie' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Menselijke en digitale interactie in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "S0 Ongedefinieerd: Sociale context is niet gespecificeerd (individueel, groep, publiek). Historisch herstelvoorstel: Check de sociale setting en het beoogde publiek. | S1 Isolatie: Isolatie: menselijke feedback/peers verdwijnen uit beeld. Historisch herstelvoorstel: Simuleer peer-feedback en maak delen met mensen expliciet mogelijk. | S2 Tutor: Tutor: 1-op-1 leren met AI als functionele coach. Historisch herstelvoorstel: Leren door doceren: laat de leerling uitleggen om begrip te testen. | S3 Brug: Brug: voorbereiding op een gesprek/feedback met een mens. Historisch herstelvoorstel: Rolwissel: formuleer argumenten en kritische vragen voor de echte interactie. | S4 Partner: Partner: AI werkt mee als teamlid in een groepstaak. Historisch herstelvoorstel: Team teaching: verdeel rollen en maak beslismomenten expliciet. | S5 Katalysator: Katalysator: AI ondersteunt collectieve intelligentie en synthese. Historisch herstelvoorstel: Collectief: synthese van perspectieven en actiepunten voor de groep. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Isolatie",
+            "Tutor",
+            "Brug",
+            "Partner",
+            "Katalysator"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling oefent een argument vooraf en bespreekt het met medeleerlingen."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "S_SocialeInteractie",
+            "Sociale Interactie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000027",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Borging en transfer in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Leercontinuïteit' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/8"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van L_LeercontinuiteitTransfer, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000009"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Borging en transfer in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Leercontinuïteit' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Borging en transfer in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "L0 Ongedefinieerd: Leercontinuïteit is onduidelijk: er is nog geen afronding of borging. Historisch herstelvoorstel: Evalueer kort wat er is geleerd en wat de volgende stap is. | L1 Gefragmenteerd: Gefragmenteerd: resultaat is taak- of momentgebonden en moeilijk te herhalen. Historisch herstelvoorstel: Fading: laat leerling herhalen zonder hulp en corrigeer minimaal. | L2 Taakgebonden: Taakgebonden: de leerling kan de taak uitvoeren maar mist het onderliggende principe. Historisch herstelvoorstel: Generaliseer: laat de regel/principe formuleren en varianten toepassen. | L3 Conceptueel: Conceptueel: de leerling begrijpt het principe en kan het verwoorden. Historisch herstelvoorstel: Koppel aan doel en laat de leerling het principe bewijzen met een voorbeeld. | L4 Transfer: Transfer: de leerling kan het toepassen in een andere, nieuwe context. Historisch herstelvoorstel: Far transfer: laat een toepassing buiten de opdracht formuleren en uitvoeren. | L5 Duurzaam: Duurzaam: kennis/vaardigheid is verankerd en zelfstandig inzetbaar. Historisch herstelvoorstel: Sluit af met reflectie en laat de leerling uitleggen hoe hij/zij dit later herkent. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Gefragmenteerd",
+            "Taakgebonden",
+            "Conceptueel",
+            "Transfer",
+            "Duurzaam"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling verwoordt een regel en past deze later toe in een onbekende opgave."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "L_LeercontinuiteitTransfer",
+            "Leercontinuïteit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HC-000028",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herkennen en aanpassen van bias in de eerdere indeling (historische versie 15)",
+      "definition_or_ref": "De bron ordent 'Bias & Inclusie' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent. Toepassing buiten deze bron vereist afzonderlijke afweging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "rubrics-v15",
+            "selector": "/rubrics/9"
+          }
+        ],
+        "derivation": "Brongebonden auteursuitwerking van B_BiasCorrectie, versie 15.0.0. Alle oorspronkelijke rubric- en bandobjecten, scores, herstelvoorstellen en bronverwijzingen zijn in de bronroutes behouden. Geen actuele classificatie of bewijs van werking."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HCR-000010"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Herkennen en aanpassen van bias in de eerdere indeling (historische versie 15)",
+        "meaning": "De bron ordent 'Bias & Inclusie' met de onderstaande historische categorieën. In deze versie is dit een indelingsbegrip, geen actuele meetregel.",
+        "function": "Herkennen en aanpassen van bias in de eerdere indeling beschrijven en vergelijken in de context van de concrete leeractiviteit.",
+        "distinction": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent.",
+        "application_conditions": "Gebruik als versiegebonden begripsbeschrijving; geen automatisch toepasbare band, score, drempel of universele norm.",
+        "classification_basis": "B0 Ongedefinieerd: Bias/inclusie is (nog) niet relevant voor de taak of context. Historisch herstelvoorstel: Check of bias/inclusie een rol speelt in dit onderwerp of publiek. | B1 Blind: Blind: stereotypen of eenzijdige aannames worden ongemerkt gereproduceerd. Historisch herstelvoorstel: Voeg multiperspectiviteit toe (rolwissel) zonder te moraliseren. | B2 Impliciet: Impliciet: er is lichte spanning/uitsluiting, maar het blijft onbesproken. Historisch herstelvoorstel: Exclusie-check: identificeer ontbrekende stemmen en aannames. | B3 Bewust: Bewust: bias wordt herkend en er is intentie tot neutraler taalgebruik. Historisch herstelvoorstel: Herschrijf neutraler en inclusiever, met behoud van inhoud. | B4 Correctie: Correctie: actieve aanpassing van framing, voorbeelden en perspectieven. Historisch herstelvoorstel: Doorbreek aannames en test alternatieve verklaringen. | B5 Systemisch: Systemisch: analyse van oorzaken van bias en impact op besluitvorming. Historisch herstelvoorstel: Algoritmische kritiek: onderzoek mechanismen, data en incentives. De bronvolgorde bewijst geen oplopende leerkwaliteit of bevoegdheid.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Blind",
+            "Impliciet",
+            "Bewust",
+            "Correctie",
+            "Systemisch"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling onderzoekt ontbrekende perspectieven, herschrijft en onderbouwt."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "B_BiasCorrectie",
+            "Bias & Inclusie"
+          ]
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "HCR-000001",
+      "subject_id": "HC-000019",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000016",
+      "rationale": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000002",
+      "subject_id": "HC-000020",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000003",
+      "rationale": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000003",
+      "subject_id": "HC-000021",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000001",
+      "rationale": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000004",
+      "subject_id": "HC-000022",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000002",
+      "rationale": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000005",
+      "subject_id": "HC-000023",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000012",
+      "rationale": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000006",
+      "subject_id": "HC-000024",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000004",
+      "rationale": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000007",
+      "subject_id": "HC-000025",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000011",
+      "rationale": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000008",
+      "subject_id": "HC-000026",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000006",
+      "rationale": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000009",
+      "subject_id": "HC-000027",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000005",
+      "rationale": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000010",
+      "subject_id": "HC-000028",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000007",
+      "rationale": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HCR-000011",
+      "subject_id": "HC-000025",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000017",
+      "rationale": "De eerdere Tool Awareness-indeling mengt rolbewustzijn en inspecteerbaarheid met gebruik; de latere transparantie-indeling heeft een eigen functie.",
+      "conditions": "Vergelijk de oorspronkelijke versie, categoriebetekenis en betreffende leeractiviteit; geen conversie van scores.",
+      "context": "Historische inhoudelijke vergelijking, geen equivalentie, actuele classificatie of leerbewijs.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide vastgelegde bronversies."
+      },
+      "review_status": "not_checked"
+    }
+  ]
+}

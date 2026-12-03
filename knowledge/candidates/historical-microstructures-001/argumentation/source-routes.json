@@ -1,0 +1,527 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000079",
+  "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+  "source_artifact_id": "ART-000530",
+  "scope": "Alle 32 geregistreerde vindplaatsen; exacte bronblokken en onderscheid tussen bronindeling en operatie.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001413",
+      "source_id": "SRC-000079",
+      "selector": "L12",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000001",
+      "source_entry": {
+        "id": "ARG-G1",
+        "label": "orient_and_position",
+        "group": null,
+        "raw_text": "  - id: ARG-G1\n    label: orient_and_position"
+      },
+      "basis": "Bronindeling ARG-G1 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001414",
+      "source_id": "SRC-000079",
+      "selector": "L14",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000002",
+      "source_entry": {
+        "id": "ARG-G2",
+        "label": "build_and_support",
+        "group": null,
+        "raw_text": "  - id: ARG-G2\n    label: build_and_support"
+      },
+      "basis": "Bronindeling ARG-G2 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001415",
+      "source_id": "SRC-000079",
+      "selector": "L16",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000003",
+      "source_entry": {
+        "id": "ARG-G3",
+        "label": "critically_test_and_respond",
+        "group": null,
+        "raw_text": "  - id: ARG-G3\n    label: critically_test_and_respond"
+      },
+      "basis": "Bronindeling ARG-G3 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001416",
+      "source_id": "SRC-000079",
+      "selector": "L18",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000004",
+      "source_entry": {
+        "id": "ARG-G4",
+        "label": "structure_and_conclude",
+        "group": null,
+        "raw_text": "  - id: ARG-G4\n    label: structure_and_conclude"
+      },
+      "basis": "Bronindeling ARG-G4 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001417",
+      "source_id": "SRC-000079",
+      "selector": "L20",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MC-000005",
+      "source_entry": {
+        "id": "ARG-G5",
+        "label": "justify_and_reflect",
+        "group": null,
+        "raw_text": "  - id: ARG-G5\n    label: justify_and_reflect"
+      },
+      "basis": "Bronindeling ARG-G5 als brongebonden handelingstype; bijbehorende operaties blijven afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001418",
+      "source_id": "SRC-000079",
+      "selector": "L24",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000001",
+      "source_entry": {
+        "id": "MS-ARG-01",
+        "label": "analyse_issue",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-01\n    group: ARG-G1\n    label: analyse_issue\n    description: Determine what the issue, question or disagreement is actually about.\n    ai_takeover_risk: The learner may skip problem and context analysis and reason about an AI-framed issue instead.\n    observable_signal: The learner cannot restate the issue or delimit what is being argued.\n    diagnostic_prompt: What is the issue exactly, in your own words?\n    remediation_hint: Remove the AI framing and require a new human problem description before continuing."
+      },
+      "basis": "Bronoperatie MS-ARG-01 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001419",
+      "source_id": "SRC-000079",
+      "selector": "L33",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000002",
+      "source_entry": {
+        "id": "MS-ARG-02",
+        "label": "distinguish_fact_and_opinion",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-02\n    group: ARG-G1\n    label: distinguish_fact_and_opinion\n    description: Distinguish factual claims from opinions or value statements.\n    ai_takeover_risk: AI labels claims for the learner, leaving the distinction unpractised.\n    observable_signal: The learner accepts labels but cannot explain the criterion used.\n    diagnostic_prompt: Which part is presented as fact and which as opinion, and how can you tell?\n    remediation_hint: Give fresh statements and require classification with justification."
+      },
+      "basis": "Bronoperatie MS-ARG-02 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001420",
+      "source_id": "SRC-000079",
+      "selector": "L42",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000003",
+      "source_entry": {
+        "id": "MS-ARG-03",
+        "label": "identify_standpoint",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-03\n    group: ARG-G1\n    label: identify_standpoint\n    description: Recognise or formulate the position that is being defended.\n    ai_takeover_risk: AI supplies the position, reducing ownership and the need to interpret the issue.\n    observable_signal: The learner cannot explain what the position commits them to.\n    diagnostic_prompt: What exactly is the position here?\n    remediation_hint: Require the learner to formulate the position again without the AI wording."
+      },
+      "basis": "Bronoperatie MS-ARG-03 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001421",
+      "source_id": "SRC-000079",
+      "selector": "L51",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000004",
+      "source_entry": {
+        "id": "MS-ARG-04",
+        "label": "formulate_explicit_thesis",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-04\n    group: ARG-G1\n    label: formulate_explicit_thesis\n    description: Formulate a clear and defensible thesis or claim.\n    ai_takeover_risk: AI converts a vague topic into the substantive claim the learner was expected to formulate.\n    observable_signal: The learner can repeat the thesis but cannot explain why this formulation was chosen.\n    diagnostic_prompt: Why did you formulate the thesis this way?\n    remediation_hint: Return to the issue and require two human formulations followed by a reasoned choice."
+      },
+      "basis": "Bronoperatie MS-ARG-04 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001422",
+      "source_id": "SRC-000079",
+      "selector": "L60",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000005",
+      "source_entry": {
+        "id": "MS-ARG-05",
+        "label": "distinguish_objective_and_subjective_language",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-05\n    group: ARG-G1\n    label: distinguish_objective_and_subjective_language\n    description: Recognise relevant differences between objective presentation, subjective judgement and personal valuation.\n    ai_takeover_risk: AI performs the interpretation and the learner merely accepts the classification.\n    observable_signal: The learner cannot point to language features that support the distinction.\n    diagnostic_prompt: What in the wording makes this more objective, subjective or evaluative?\n    remediation_hint: Use a new passage and require evidence from the wording."
+      },
+      "basis": "Bronoperatie MS-ARG-05 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001423",
+      "source_id": "SRC-000079",
+      "selector": "L69",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000006",
+      "source_entry": {
+        "id": "MS-ARG-06",
+        "label": "identify_implicit_assumption",
+        "group": "ARG-G1",
+        "raw_text": "  - id: MS-ARG-06\n    group: ARG-G1\n    label: identify_implicit_assumption\n    description: Make an unstated premise or assumption in a line of reasoning explicit.\n    ai_takeover_risk: AI reveals hidden assumptions before the learner searches for them.\n    observable_signal: The learner recognises an assumption after being shown it but cannot find one independently.\n    diagnostic_prompt: What has to be true for this reasoning to work?\n    remediation_hint: Present a fresh argument and require the learner to complete the missing premise."
+      },
+      "basis": "Bronoperatie MS-ARG-06 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001424",
+      "source_id": "SRC-000079",
+      "selector": "L78",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000007",
+      "source_entry": {
+        "id": "MS-ARG-07",
+        "label": "generate_main_argument",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-07\n    group: ARG-G2\n    label: generate_main_argument\n    description: Generate a reason that supports the chosen standpoint.\n    ai_takeover_risk: The substantive reasoning is produced by AI rather than the learner.\n    observable_signal: The learner cannot explain why the argument supports the standpoint or generate an alternative.\n    diagnostic_prompt: What is your strongest reason for this position, and why?\n    remediation_hint: Hide prior AI suggestions and require a new argument from source material or prior knowledge."
+      },
+      "basis": "Bronoperatie MS-ARG-07 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001425",
+      "source_id": "SRC-000079",
+      "selector": "L87",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000008",
+      "source_entry": {
+        "id": "MS-ARG-08",
+        "label": "determine_argument_relevance",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-08\n    group: ARG-G2\n    label: determine_argument_relevance\n    description: Judge whether an argument actually bears on the standpoint.\n    ai_takeover_risk: AI ranks or selects arguments, leaving the relevance judgement unpractised.\n    observable_signal: The learner treats all plausible-sounding reasons as equally relevant.\n    diagnostic_prompt: How does this reason support this specific position?\n    remediation_hint: Compare one relevant and one weakly related argument and require a criterion-based choice."
+      },
+      "basis": "Bronoperatie MS-ARG-08 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001426",
+      "source_id": "SRC-000079",
+      "selector": "L96",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000009",
+      "source_entry": {
+        "id": "MS-ARG-09",
+        "label": "identify_argument_indicator",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-09\n    group: ARG-G2\n    label: identify_argument_indicator\n    description: Recognise linguistic indicators that signal reasons, conclusions or argumentative relations.\n    ai_takeover_risk: AI parses the argument structure before the learner examines the text.\n    observable_signal: The learner cannot identify how the text signals reason or conclusion.\n    diagnostic_prompt: Which words or phrases show that a reason or conclusion is being introduced?\n    remediation_hint: Annotate a new short passage without AI assistance."
+      },
+      "basis": "Bronoperatie MS-ARG-09 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001427",
+      "source_id": "SRC-000079",
+      "selector": "L105",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000010",
+      "source_entry": {
+        "id": "MS-ARG-10",
+        "label": "distinguish_argument_type",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-10\n    group: ARG-G2\n    label: distinguish_argument_type\n    description: Distinguish relevant types of arguments or grounds used to support a standpoint.\n    ai_takeover_risk: AI supplies labels without the learner analysing what kind of support is being used.\n    observable_signal: The learner can name a type only after AI classification and cannot justify it.\n    diagnostic_prompt: What kind of support is this argument using, and what makes it that type?\n    remediation_hint: Classify fresh examples and require a short justification for each."
+      },
+      "basis": "Bronoperatie MS-ARG-10 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001428",
+      "source_id": "SRC-000079",
+      "selector": "L114",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000011",
+      "source_entry": {
+        "id": "MS-ARG-11",
+        "label": "identify_argumentation_structure",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-11\n    group: ARG-G2\n    label: identify_argumentation_structure\n    description: Determine how multiple arguments and subarguments relate to the standpoint and to each other.\n    ai_takeover_risk: AI maps the structure, leaving the learner unable to reconstruct the reasoning.\n    observable_signal: The learner cannot show which reason supports which claim.\n    diagnostic_prompt: Which claim does each reason support, directly or indirectly?\n    remediation_hint: Reconstruct the argument as a simple map from an unseen example."
+      },
+      "basis": "Bronoperatie MS-ARG-11 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001429",
+      "source_id": "SRC-000079",
+      "selector": "L123",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000012",
+      "source_entry": {
+        "id": "MS-ARG-12",
+        "label": "find_supporting_example",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-12\n    group: ARG-G2\n    label: find_supporting_example\n    description: Select or construct an example that meaningfully supports or illustrates an argument.\n    ai_takeover_risk: AI supplies polished examples that the learner cannot connect to the reasoning.\n    observable_signal: The learner gives an example but cannot explain its relevance.\n    diagnostic_prompt: What does this example show that strengthens your argument?\n    remediation_hint: Require a different example from the learner's own knowledge or context."
+      },
+      "basis": "Bronoperatie MS-ARG-12 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001430",
+      "source_id": "SRC-000079",
+      "selector": "L132",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000013",
+      "source_entry": {
+        "id": "MS-ARG-13",
+        "label": "evaluate_source_for_argument",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-13\n    group: ARG-G2\n    label: evaluate_source_for_argument\n    description: Judge whether a source is sufficiently reliable and relevant for the claim it is used to support.\n    ai_takeover_risk: AI selects or endorses sources without the learner evaluating them.\n    observable_signal: The learner cites a source but cannot explain why it is suitable for this claim.\n    diagnostic_prompt: Why is this source suitable evidence for this particular argument?\n    remediation_hint: Compare two sources and require a reasoned selection using explicit criteria."
+      },
+      "basis": "Bronoperatie MS-ARG-13 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001431",
+      "source_id": "SRC-000079",
+      "selector": "L141",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000014",
+      "source_entry": {
+        "id": "MS-ARG-14",
+        "label": "connect_evidence_to_standpoint",
+        "group": "ARG-G2",
+        "raw_text": "  - id: MS-ARG-14\n    group: ARG-G2\n    label: connect_evidence_to_standpoint\n    description: Make the inferential or causal link between information and the defended standpoint explicit.\n    ai_takeover_risk: AI writes the connecting reasoning, leaving evidence and conclusion merely adjacent in the learner's work.\n    observable_signal: The learner can provide evidence but cannot explain what follows from it.\n    diagnostic_prompt: How does this information lead to your position?\n    remediation_hint: Require a because-therefore explanation without reusing the AI sentence."
+      },
+      "basis": "Bronoperatie MS-ARG-14 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001432",
+      "source_id": "SRC-000079",
+      "selector": "L150",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000015",
+      "source_entry": {
+        "id": "MS-ARG-15",
+        "label": "recognise_counterargument",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-15\n    group: ARG-G3\n    label: recognise_counterargument\n    description: Identify a plausible reason against the current standpoint or reasoning.\n    ai_takeover_risk: AI generates opposition so the learner never practises perspective change.\n    observable_signal: The learner cannot generate a credible objection independently.\n    diagnostic_prompt: What would a well-informed opponent object to here?\n    remediation_hint: Use role reversal or peer perspective before allowing AI-generated counterarguments."
+      },
+      "basis": "Bronoperatie MS-ARG-15 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001433",
+      "source_id": "SRC-000079",
+      "selector": "L159",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000016",
+      "source_entry": {
+        "id": "MS-ARG-16",
+        "label": "weigh_multiple_perspectives",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-16\n    group: ARG-G3\n    label: weigh_multiple_perspectives\n    description: Consider materially different perspectives before settling or revising a judgement.\n    ai_takeover_risk: AI performs the balancing and presents a ready-made synthesis.\n    observable_signal: The learner lists perspectives but cannot explain how they affected the conclusion.\n    diagnostic_prompt: Which perspective changed or challenged your reasoning most, and why?\n    remediation_hint: Require an explicit comparison table followed by a human judgement."
+      },
+      "basis": "Bronoperatie MS-ARG-16 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001434",
+      "source_id": "SRC-000079",
+      "selector": "L168",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000017",
+      "source_entry": {
+        "id": "MS-ARG-17",
+        "label": "formulate_rebuttal",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-17\n    group: ARG-G3\n    label: formulate_rebuttal\n    description: Respond to a counterargument with a reasoned rebuttal rather than simple rejection.\n    ai_takeover_risk: AI supplies the substantive reply and the learner only selects it.\n    observable_signal: The learner cannot rebuild the rebuttal when the wording changes.\n    diagnostic_prompt: What exactly is weak or incomplete in the counterargument, and how do you respond?\n    remediation_hint: Remove the AI rebuttal and require a fresh response to a similar counterargument."
+      },
+      "basis": "Bronoperatie MS-ARG-17 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001435",
+      "source_id": "SRC-000079",
+      "selector": "L177",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000018",
+      "source_entry": {
+        "id": "MS-ARG-18",
+        "label": "recognise_fallacy_or_reasoning_error",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-18\n    group: ARG-G3\n    label: recognise_fallacy_or_reasoning_error\n    description: Detect a flaw in reasoning and explain why it weakens the argument.\n    ai_takeover_risk: AI flags an error without the learner understanding the failed reasoning relation.\n    observable_signal: The learner names a fallacy but cannot explain the defect.\n    diagnostic_prompt: What goes wrong in the reasoning, apart from its label?\n    remediation_hint: Present a new example and require explanation before naming the fallacy."
+      },
+      "basis": "Bronoperatie MS-ARG-18 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001436",
+      "source_id": "SRC-000079",
+      "selector": "L186",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000019",
+      "source_entry": {
+        "id": "MS-ARG-19",
+        "label": "test_assumption",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-19\n    group: ARG-G3\n    label: test_assumption\n    description: Examine whether a premise or assumption is warranted and what happens if it is false.\n    ai_takeover_risk: AI performs the challenge and alternative reasoning.\n    observable_signal: The learner does not test premises unless prompted with a ready-made objection.\n    diagnostic_prompt: What evidence supports this assumption, and what changes if it does not hold?\n    remediation_hint: Require one supporting and one disconfirming check from the learner."
+      },
+      "basis": "Bronoperatie MS-ARG-19 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001437",
+      "source_id": "SRC-000079",
+      "selector": "L195",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000020",
+      "source_entry": {
+        "id": "MS-ARG-20",
+        "label": "analyse_complex_reasoning",
+        "group": "ARG-G3",
+        "raw_text": "  - id: MS-ARG-20\n    group: ARG-G3\n    label: analyse_complex_reasoning\n    description: Decompose a multi-step or layered line of reasoning and judge how the parts interact.\n    ai_takeover_risk: AI compresses complex reasoning into a summary, bypassing analysis.\n    observable_signal: The learner understands the summary but cannot reconstruct the steps.\n    diagnostic_prompt: What are the reasoning steps, and where is the weakest link?\n    remediation_hint: Reconstruct a fresh complex argument step by step before using AI analysis."
+      },
+      "basis": "Bronoperatie MS-ARG-20 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001438",
+      "source_id": "SRC-000079",
+      "selector": "L204",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000021",
+      "source_entry": {
+        "id": "MS-ARG-21",
+        "label": "order_arguments_logically",
+        "group": "ARG-G4",
+        "raw_text": "  - id: MS-ARG-21\n    group: ARG-G4\n    label: order_arguments_logically\n    description: Arrange claims, reasons and responses in an order that makes the reasoning coherent.\n    ai_takeover_risk: AI supplies the argumentative architecture while the learner only fills or edits text.\n    observable_signal: The learner cannot justify the order of sections or reasoning steps.\n    diagnostic_prompt: Why does this argument come before the next one?\n    remediation_hint: Give the components unordered and require the learner to sequence and justify them."
+      },
+      "basis": "Bronoperatie MS-ARG-21 uitgewerkt als microbeslissing, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001439",
+      "source_id": "SRC-000079",
+      "selector": "L213",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000022",
+      "source_entry": {
+        "id": "MS-ARG-22",
+        "label": "draw_conclusion",
+        "group": "ARG-G4",
+        "raw_text": "  - id: MS-ARG-22\n    group: ARG-G4\n    label: draw_conclusion\n    description: Derive a conclusion that follows from the preceding reasoning and evidence.\n    ai_takeover_risk: AI supplies the conclusion, obscuring whether the learner can complete the reasoning.\n    observable_signal: The learner accepts a conclusion but cannot state what the evidence warrants.\n    diagnostic_prompt: What conclusion follows from your reasoning, and how strong can that conclusion be?\n    remediation_hint: Remove the AI ending and require a new conclusion from the preceding argument only."
+      },
+      "basis": "Bronoperatie MS-ARG-22 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001440",
+      "source_id": "SRC-000079",
+      "selector": "L222",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000023",
+      "source_entry": {
+        "id": "MS-ARG-23",
+        "label": "summarise_argumentation",
+        "group": "ARG-G4",
+        "raw_text": "  - id: MS-ARG-23\n    group: ARG-G4\n    label: summarise_argumentation\n    description: Compress the line of reasoning while preserving its essential structure.\n    ai_takeover_risk: AI summary hides whether the learner sees the structure of the argument.\n    observable_signal: The learner repeats the AI summary but cannot produce a short reasoning chain independently.\n    diagnostic_prompt: Can you state your reasoning in three steps without losing the logic?\n    remediation_hint: Require an oral or written three-step summary without AI access."
+      },
+      "basis": "Bronoperatie MS-ARG-23 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001441",
+      "source_id": "SRC-000079",
+      "selector": "L231",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000024",
+      "source_entry": {
+        "id": "MS-ARG-24",
+        "label": "motivate_personal_position",
+        "group": "ARG-G5",
+        "raw_text": "  - id: MS-ARG-24\n    group: ARG-G5\n    label: motivate_personal_position\n    description: Explain why the chosen position is endorsed after considering reasons and alternatives.\n    ai_takeover_risk: The final position is rhetorically polished by AI but not meaningfully owned by the learner.\n    observable_signal: The learner cannot distinguish personal judgement from AI-suggested wording.\n    diagnostic_prompt: Which consideration matters most to your own conclusion, and why?\n    remediation_hint: Require a brief first-person justification based on the learner's selected reasons."
+      },
+      "basis": "Bronoperatie MS-ARG-24 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001442",
+      "source_id": "SRC-000079",
+      "selector": "L240",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000025",
+      "source_entry": {
+        "id": "MS-ARG-25",
+        "label": "formulate_substantiated_value_judgement",
+        "group": "ARG-G5",
+        "raw_text": "  - id: MS-ARG-25\n    group: ARG-G5\n    label: formulate_substantiated_value_judgement\n    description: Reach and justify a value judgement after analysing relevant reasoning, evidence and perspectives.\n    ai_takeover_risk: AI produces a balanced judgement that the learner cannot defend.\n    observable_signal: The learner can repeat the judgement but cannot explain the criteria used.\n    diagnostic_prompt: What criteria did you use to reach this judgement?\n    remediation_hint: Require explicit criteria, weighting and a fresh judgement on a related case."
+      },
+      "basis": "Bronoperatie MS-ARG-25 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001443",
+      "source_id": "SRC-000079",
+      "selector": "L249",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000026",
+      "source_entry": {
+        "id": "MS-ARG-26",
+        "label": "explain_how_position_was_formed",
+        "group": "ARG-G5",
+        "raw_text": "  - id: MS-ARG-26\n    group: ARG-G5\n    label: explain_how_position_was_formed\n    description: Reconstruct the path from information and arguments to the final standpoint.\n    ai_takeover_risk: AI-generated coherence makes the process appear more deliberate than it was.\n    observable_signal: The learner cannot describe which information or objection changed the position.\n    diagnostic_prompt: How did your position develop from the first idea to the final conclusion?\n    remediation_hint: Reconstruct the decision path from notes, sources or a fresh related task."
+      },
+      "basis": "Bronoperatie MS-ARG-26 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001444",
+      "source_id": "SRC-000079",
+      "selector": "L258",
+      "source_blob_sha": "ccbac258820471fc5ca59de5a5d8736227bab2b5",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "MS-000027",
+      "source_entry": {
+        "id": "MS-ARG-27",
+        "label": "reflect_on_argumentation_process",
+        "group": "ARG-G5",
+        "raw_text": "  - id: MS-ARG-27\n    group: ARG-G5\n    label: reflect_on_argumentation_process\n    description: Evaluate the reasoning process, including difficulty, strategy, revision and remaining uncertainty.\n    ai_takeover_risk: AI generates generic reflection that gives no evidence of metacognitive activity.\n    observable_signal: Reflection contains plausible statements but no specific decision, difficulty or change.\n    diagnostic_prompt: Which reasoning step was hardest, what did you change, and why?\n    remediation_hint: Require a short AI-free reflection tied to concrete steps in the learner's own work."
+      },
+      "basis": "Bronoperatie MS-ARG-27 uitgewerkt als microhandeling, met actor, ouderhandeling, toepassingspositie, voorbeeld en afweging.",
+      "production_admitted": false
+    }
+  ]
+}

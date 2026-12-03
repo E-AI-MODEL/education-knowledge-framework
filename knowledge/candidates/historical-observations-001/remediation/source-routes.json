@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000085",
+  "source_artifact_id": "ART-000536",
+  "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+  "scope": "Alle elf herstelpatronen, met exacte bronblokken; twee zelfstandige herstelrecords en negen koppelingen aan bestaande verwante records.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000628",
+      "blob_sha": "ece1784c818537c7c0b81497e812bc81aadbed37"
+    },
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    },
+    {
+      "artifact_id": "ART-000659",
+      "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001532",
+      "source_id": "SRC-000085",
+      "selector": "L6",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "FIX-000007",
+      "source_entry": {
+        "id": "REM-01",
+        "label": "remove_answer_access",
+        "raw_text": "  - id: REM-01\n    label: remove_answer_access\n    purpose: Restore human execution after AI has supplied the substantive answer or reasoning.\n    pattern:\n      - hide_or_remove_prior_ai_output\n      - restate_goal\n      - require_human_reperformance\n      - collect_new_evidence"
+      },
+      "basis": "Stop overname van de doelhandeling, neem antwoordniveau-hulp weg, laat een nieuw eigen item uitvoeren en leg de eigen uitvoering afzonderlijk vast. De eerdere hersteluitwerking bevat deze operatie en grenzen; het buiten beeld houden van het eerdere antwoord is de bronvariant.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001533",
+      "source_id": "SRC-000085",
+      "selector": "L15",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000057",
+      "source_entry": {
+        "id": "REM-02",
+        "label": "reduce_support",
+        "raw_text": "  - id: REM-02\n    label: reduce_support\n    purpose: Test whether the human can continue with less assistance.\n    pattern:\n      - identify_current_support\n      - remove_one_support_layer\n      - reperform_target_action\n      - inspect_evidence"
+      },
+      "basis": "De bestaande activiteit benoemt de ondersteuning, verwijdert precies de relevante hulpvorm tijdelijk, laat dezelfde handeling opnieuw uitvoeren en beoordeelt het nieuwe bewijs. Geen extra herstelrecord voor dezelfde route.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001534",
+      "source_id": "SRC-000085",
+      "selector": "L24",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HRP-000001",
+      "source_entry": {
+        "id": "REM-03",
+        "label": "return_to_microstructure",
+        "raw_text": "  - id: REM-03\n    label: return_to_microstructure\n    purpose: Repair one failed operation without repeating the entire task.\n    pattern:\n      - identify_missing_or_displaced_microstructure\n      - isolate_microstructure\n      - practise_or_reconstruct\n      - reconnect_to_parent_action\n      - re_demonstrate"
+      },
+      "basis": "Afzonderlijk herstelpatroon voor één ontbrekende of overgenomen deelhandeling, inclusief terugkeer naar de grotere handeling; verschilt van alleen het signaleren of los oefenen van de stap.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001535",
+      "source_id": "SRC-000085",
+      "selector": "L34",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000060",
+      "source_entry": {
+        "id": "REM-04",
+        "label": "compare_then_reconstruct",
+        "raw_text": "  - id: REM-04\n    label: compare_then_reconstruct\n    purpose: Use AI output as contrast material while returning authorship of the operation to the human.\n    pattern:\n      - compare_human_and_ai_versions\n      - identify_difference\n      - justify_preference_or_rejection\n      - reconstruct_without_copying\n      - re_demonstrate"
+      },
+      "basis": "De werkvorm vergelijkt eigen en andere uitwerkingen langs een criterium, vraagt een gemotiveerde keuze, verwijdert de voorbeelden en laat de uitwerking zelfstandig opnieuw opbouwen.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001536",
+      "source_id": "SRC-000085",
+      "selector": "L44",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000058",
+      "source_entry": {
+        "id": "REM-05",
+        "label": "explain_before_continue",
+        "raw_text": "  - id: REM-05\n    label: explain_before_continue\n    purpose: Restore visible reasoning before further AI support is allowed.\n    pattern:\n      - pause_ai_progression\n      - require_human_explanation\n      - probe_unclear_step\n      - continue_only_after_relevant_action_is_visible"
+      },
+      "basis": "De werkvorm onderbreekt inhoudelijke hulp, lokt eigen uitleg en een gerichte herstelpoging uit en hervat begrensde hulp na de relevante reactie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001537",
+      "source_id": "SRC-000085",
+      "selector": "L53",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000059",
+      "source_entry": {
+        "id": "REM-06",
+        "label": "new_item_same_operation",
+        "raw_text": "  - id: REM-06\n    label: new_item_same_operation\n    purpose: Check whether the human can perform the same operation on a fresh item.\n    pattern:\n      - provide_new_item\n      - keep_target_operation_constant\n      - reduce_content_overlap\n      - observe_independent_execution"
+      },
+      "basis": "De werkvorm houdt de doelhandeling constant, beperkt inhoudelijke overlap met een nieuw item, verwijdert antwoordhulp en observeert nieuwe eigen uitvoering.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001538",
+      "source_id": "SRC-000085",
+      "selector": "L62",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000062",
+      "source_entry": {
+        "id": "REM-07",
+        "label": "delayed_reperformance",
+        "raw_text": "  - id: REM-07\n    label: delayed_reperformance\n    purpose: Check retention after support has been removed for a meaningful period.\n    pattern:\n      - schedule_or_select_later_attempt\n      - avoid_reusing_prior_answer\n      - require_human_execution\n      - record_retention_evidence"
+      },
+      "basis": "De werkvorm legt een betekenisvol interval vast, vermijdt onmiddellijke herhaling van het eerdere antwoord en registreert de latere uitvoering afzonderlijk.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001539",
+      "source_id": "SRC-000085",
+      "selector": "L71",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000063",
+      "source_entry": {
+        "id": "REM-08",
+        "label": "transfer_task",
+        "raw_text": "  - id: REM-08\n    label: transfer_task\n    purpose: Check whether the human can use the operation in a different context.\n    pattern:\n      - change_context_or_representation\n      - preserve_underlying_operation\n      - require_human_execution\n      - record_transfer_evidence"
+      },
+      "basis": "De werkvorm verandert de context of representatie, behoudt de handeling, vraagt eigen toepassing en legt het toepassingsbewijs apart vast.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001540",
+      "source_id": "SRC-000085",
+      "selector": "L80",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000092",
+      "source_entry": {
+        "id": "REM-09",
+        "label": "professional_reassessment",
+        "raw_text": "  - id: REM-09\n    label: professional_reassessment\n    purpose: Restore professional judgement after AI has proposed or performed interpretation.\n    applies_to: teacher_professional\n    pattern:\n      - separate_ai_recommendation_from_source_evidence\n      - require_professional_interpretation\n      - document_considered_information\n      - make_and_justify_decision"
+      },
+      "basis": "De werkvorm houdt extern advies tijdelijk buiten beeld, keert terug naar oorspronkelijke informatie en vraagt een eigen, onderbouwd professioneel oordeel vóór adviesvergelijking.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001541",
+      "source_id": "SRC-000085",
+      "selector": "L90",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "new_candidate_derivation",
+      "target_record_id": "HRP-000002",
+      "source_entry": {
+        "id": "REM-10",
+        "label": "pedagogical_reengagement",
+        "raw_text": "  - id: REM-10\n    label: pedagogical_reengagement\n    purpose: Restore direct human relational judgement where AI mediation obscured the learner's meaning or needs.\n    applies_to: teacher_professional\n    pattern:\n      - return_to_direct_human_interaction\n      - listen_or_observe_without_ai_interpretation\n      - check_understanding_with_learner\n      - make_pedagogical_judgement\n      - determine_follow_up"
+      },
+      "basis": "Afzonderlijke professionele herstelreactie wanneer bemiddeling de directe leerlingstem heeft verdrongen, met rechtstreeks gesprek, gecontroleerde interpretatie, pedagogische afweging en vervolgonderzoek; bestaande werkvorm voor interpretatiecontrole behandelt slechts een onderdeel.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001542",
+      "source_id": "SRC-000085",
+      "selector": "L101",
+      "source_blob_sha": "3de4e411b5dfe6e815b9075f8b41d391c256cbff",
+      "disposition": "related_existing_variant",
+      "target_record_id": "WF-000068",
+      "source_entry": {
+        "id": "REM-11",
+        "label": "return_regulatory_control",
+        "raw_text": "  - id: REM-11\n    label: return_regulatory_control\n    purpose: Restore learner regulation when AI has selected goals, plans, routes, strategies, checkpoints or adaptations that the learner is expected to regulate.\n    applies_to: learner\n    pattern:\n      - identify_displaced_regulatory_operation\n      - pause_or_hide_ai_routing_or_recommendation\n      - restate_learning_goal\n      - require_learner_plan_monitor_or_adjustment\n      - collect_process_evidence\n      - resume_ai_support_only_at_the_bounded_level_needed"
+      },
+      "basis": "De werkvorm benoemt eerder gestuurde keuzes, pauzeert routeadviezen, herneemt het doel, laat een eigen stap en controlecriterium kiezen en hervat alleen benodigde hulp.",
+      "production_admitted": false
+    }
+  ]
+}
