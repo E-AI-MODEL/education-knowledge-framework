@@ -1,6 +1,6 @@
 # Publicatiegegevens
 
-Peildatum van de inhoudelijke momentopname: 2 december 2026.
+Peildatum van de inhoudelijke momentopname: 3 december 2026.
 
 Het Education Knowledge Framework heeft een eigen Git-geschiedenis. De definities zijn overgebracht uit een vastgelegde ontwikkelversie. Het centrale register blijft de gezaghebbende definitie van de categorieën en relaties.
 

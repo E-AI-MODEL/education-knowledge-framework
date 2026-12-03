@@ -2,7 +2,7 @@
 
 De VO-kennisbank beschrijft onderwijskennis in afzonderlijke, aan elkaar gekoppelde records. Een record kan bijvoorbeeld een vakbegrip, leerdoel, handeling, opdracht, mogelijke misconceptie, feedbackvorm of beoordelingscriterium zijn. Door de relaties vast te leggen kan dezelfde kennis in verschillende onderwijscontexten worden gevonden en gebruikt.
 
-De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, leerwegen, vakken, profielen, beroepsgerichte programma's en afzonderlijke curriculumversies. De [visie](VISION.md) beschrijft de inhoudelijke opdracht.
+De kennisbank is ontworpen voor het gehele Nederlandse voortgezet onderwijs, inclusief schoolsoorten, leerwegen, vakken, profielen, beroepsgerichte programma's en afzonderlijke curriculumversies. De beschikbare vulling is nog niet landelijk volledig. Zie het [curriculumdekkingsregister](curriculum/coverage.json) en de [visie](VISION.md).
 
 ## Inhoud en vindroute
 
@@ -17,6 +17,10 @@ De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, 
 | [Plan voor uitbreiding en beheer](PLAN-VAN-AANPAK.md) | Werkwijze voor landelijke dekking, kwaliteit en onderhoud. |
 
 Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De zestien kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
+
+## Onderwijskennis vinden
+
+De [kenniscollecties per onderwerp](candidates/README.md) bieden toegang tot vakinhoud, menselijke handelingen, vaardigheden, didactische activiteiten, diagnostiek en begrippen. De [twee vakvoorbeelden](../docs/USE.md#twee-uitgewerkte-vakvoorbeelden) tonen de samenhang tussen deze gegevens.
 
 ## Gebruik
 

@@ -1,27 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" role="img" aria-labelledby="title description">
-<title id="title">Samenhang tussen framework, kennisbank en digitaal assistentonderzoek</title><desc id="description">Het framework en de kennisbank delen hetzelfde register en de gezamenlijke index. Het assistentonderzoek is afzonderlijk en nog niet gekoppeld.</desc>
-<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6Z" fill="#52657b"/></marker></defs>
-<rect width="960" height="386" fill="#f5f7fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" aria-labelledby="title description">
+<title id="title">Samenhang tussen framework, VO-kennisbank, gezamenlijke index en afzonderlijk onderzoek</title>
+<desc id="description">Het framework geeft de definities en contracten voor de VO-kennisbank. De index maakt de gegevens en bronnen vindbaar. Digitaal assistentonderzoek is afzonderlijk en geen vereiste voor gebruik.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M0 0L8 4L0 8Z" fill="#466582"/></marker></defs>
+<rect width="960" height="490" fill="#f5f7fa"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#18283c">
-<text x="24" y="34" fill="#37678e" font-size="14" font-weight="700">ONDERWIJSKENNIS EN DIGITALE ONDERSTEUNING</text>
-<rect x="24" y="54" width="512" height="104" rx="8" fill="#e6eff6" stroke="#37678e" stroke-width="1.5"/>
-<text x="44" y="86" font-size="24" font-weight="700">Onafhankelijk Didactisch Framework</text>
-<text x="44" y="114" font-size="17">14 families · 337 recordtypen · 66 relatietypen</text>
-<text x="44" y="139" font-size="15" fill="#52657b">Versiegebonden definities en contracten</text>
-<path d="M280 158V208" fill="none" stroke="#52657b" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="296" y="187" font-size="14" fill="#52657b">hetzelfde register</text>
-<rect x="24" y="212" width="512" height="148" rx="8" fill="#fff" stroke="#c6d2df"/>
-<text x="44" y="244" font-size="24" font-weight="700">VO-kennisbank</text>
-<text x="44" y="270" font-size="17">238 curriculumrecords · 364 bronsecties</text>
-<text x="44" y="296" font-size="17">979 kennisrecords · 1481 relaties</text>
-<text x="44" y="311" font-size="12" fill="#52657b">1068 binnen bestanden · 413 tussen bestanden</text>
-<rect x="44" y="314" width="472" height="29" rx="4" fill="#e6eff6"/>
-<text x="56" y="334" font-size="15" fill="#37678e" font-weight="700">Gezamenlijke index: bronnen, bestanden, relaties</text>
-<path d="M536 276H608" fill="none" stroke="#52657b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<text x="572" y="262" text-anchor="middle" font-size="13" fill="#52657b">optioneel</text>
-<rect x="608" y="212" width="328" height="148" rx="8" fill="#fff" stroke="#c6d2df"/>
-<text x="628" y="245" font-size="22" font-weight="700">Digitaal assistentonderzoek</text>
-<text x="628" y="273" font-size="16">Afzonderlijk technisch onderzoek</text>
-<text x="628" y="299" font-size="14" fill="#52657b">50 oorspronkelijke onderzoeksbestanden</text>
-<text x="628" y="327" font-size="14" fill="#52657b">Geen runtimekoppeling</text>
+<text x="28" y="34" fill="#37678e" font-size="15" font-weight="700">EDUCATION KNOWLEDGE FRAMEWORK</text>
+<rect x="28" y="58" width="584" height="125" rx="8" fill="#e6eff6" stroke="#37678e" stroke-width="1.5"/>
+<text x="48" y="90" font-size="24" font-weight="700">Onafhankelijk Didactisch Framework</text>
+<text x="48" y="119" font-size="17">Hoe onderwijskennis wordt beschreven</text>
+<text x="48" y="149" font-size="16">14 kennisfamilies · 337 recordtypen · 66 relatietypen</text>
+<path d="M320 184V226" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="336" y="210" font-size="14" fill="#52657b">definities en contracten</text>
+<rect x="28" y="230" width="584" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5"/>
+<text x="48" y="261" font-size="24" font-weight="700">VO-kennisbank</text>
+<text x="48" y="289" font-size="17">Vakinhoud, curriculum, didactiek en beoordeling</text>
+<text x="48" y="316" font-size="16">238 curriculumrecords · 364 wettelijke bronsecties</text>
+<text x="48" y="342" font-size="16">979 kennisrecords · 1481 relaties</text>
+<text x="48" y="364" font-size="12" fill="#52657b">1068 binnen bestanden · 413 tussen bestanden</text>
+<path d="M320 382V396" stroke="#466582" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="400" width="584" height="62" rx="8" fill="#dbe9f4" stroke="#37678e"/>
+<text x="48" y="426" font-size="19" font-weight="700">Gezamenlijke index</text>
+<text x="48" y="448" font-size="14">Vaste identiteiten, bronversies, vindplaatsen en relaties</text>
+<rect x="644" y="230" width="288" height="150" rx="8" fill="#fff" stroke="#c6d2df" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="664" y="258" font-size="14" font-weight="700" fill="#52657b">AFZONDERLIJK ONDERZOEK</text>
+<text x="664" y="287" font-size="21" font-weight="700">Digitale assistent</text>
+<text x="664" y="313" font-size="15">50 onderzoeksbestanden</text>
+<text x="664" y="339" font-size="14" fill="#52657b">Geen vereiste voor gebruik</text>
+<text x="644" y="409" font-size="14" fill="#52657b">Kennisrecords hebben kandidaatstatus.</text>
+<text x="644" y="431" font-size="14" fill="#52657b">Landelijke vulling is nog niet volledig.</text>
 </g></svg>
