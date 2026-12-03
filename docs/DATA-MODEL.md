@@ -40,6 +40,8 @@ Een relatie bevat eigen identiteit, `subject_id`, `predicate`, `object_id`, rede
 
 ## Import en onderhoud
 
+![Van de record-ID PP002-WI-K01 via catalogus en bestandsregister naar het record in wi.json.](illustraties/technische-vindroute.svg)
+
 De catalogus bevat onder andere record-ID, gegevenssoort, bestands-ID, JSON-pointer, bron-ID's en status. Een afnemer kan dit gebruiken om de gegevens in een eigen database onder te brengen. Onderstaand voorbeeld leest één werkelijk geregistreerd record, zonder extra softwarepakketten. Voer het uit vanaf de hoofdmap van een lokale kopie.
 
 ```python

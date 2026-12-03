@@ -1,64 +1,46 @@
 # Education Knowledge Framework
 
-Een onafhankelijk didactisch framework en een kennisbank voor het Nederlandse voortgezet onderwijs.
+Een zelfstandig didactisch framework en een kennisbank voor het Nederlandse voortgezet onderwijs.
 
-Het framework beschrijft soorten kennis, handelingen, doelen, criteria, opdrachten en observaties en hun onderlinge relaties. De kennisbank bevat concrete uitwerkingen volgens deze afspraken. De gegevens staan in JSON en Markdown, met eigen identiteiten en herleidbare bronnen. Ze zijn niet gebonden aan een onderwijsmodel, AI-systeem, leverancier of applicatie.
+Onderwijskennis wordt hier vastgelegd als afzonderlijke begrippen, handelingen, vaardigheden, doelen, taken, observaties en vormen van ondersteuning, met expliciete relaties en toepassingsvoorwaarden. Dezelfde structuur kan worden gebruikt voor verschillende vakken, didactische modellen en toepassingen, met of zonder AI. De gegevens zijn toegankelijk in JSON en Markdown; er is geen voorgeschreven applicatie nodig.
 
-[Framework](knowledge/framework/README.md) · [Kenniscollecties](knowledge/candidates/README.md) · [Curriculum](knowledge/curriculum/README.md) · [Gebruikershandleiding](docs/USE.md) · [Gebruikslicentie](LICENSE.md)
+[Framework](knowledge/framework/README.md) · [Kenniscollecties](knowledge/candidates/README.md) · [Curriculum](knowledge/curriculum/README.md) · [Gegevensmodel](docs/DATA-MODEL.md) · [Gebruikslicentie](LICENSE.md)
 
-## Hoe de repository in elkaar zit
+## Architectuur
 
-![Overzicht van het framework, de kennisbank, curriculum, index en afzonderlijk digitaal assistentonderzoek.](docs/illustraties/project-overzicht.svg)
+![Projectarchitectuur: zelfstandig framework, curriculum, kennisbank, index en herkomst, mogelijke toepassingen en afzonderlijk onderzoek.](docs/illustraties/project-overzicht.svg)
 
-| Onderdeel | Wat is vastgelegd? | Naar de inhoud |
-| --- | --- | --- |
-| Didactisch framework | 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 contracten. | [Definities en toepassing](knowledge/framework/README.md) |
-| Curriculum | 238 curriculumrecords en 364 wettelijke bronsecties, met versie en toepassingsvoorwaarden. | [Curriculum en dekking](knowledge/curriculum/README.md) |
-| VO-kennisbank | 979 kennisrecords en 1.481 relaties in en tussen zestien gegevensbestanden. De collecties zijn per onderwerp geordend. | [Kenniscollecties](knowledge/candidates/README.md) |
-| Index en register | 91 bronregistraties, 573 oorspronkelijke bestandidentiteiten en 1.695 historische vindplaatsen. | [Zoeken en herkomst volgen](knowledge/index/README.md) |
+Het [framework](knowledge/framework/README.md) is zelfstandig te gebruiken. Het masterregister bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De [kennisbank](knowledge/README.md) gebruikt die definities om concrete onderwijskennis vast te leggen. Het [curriculumregister](knowledge/curriculum/README.md) bewaart de verschillende wettelijke en vernieuwde programma's met hun toepassingsvoorwaarden. De [gezamenlijke index](knowledge/index/README.md) verbindt de gegevens met hun bestands- en bronidentiteiten, zonder de oorspronkelijke records te vervangen.
 
-Het [digitale assistentonderzoek](technical-research/README.md) bevat daarnaast 50 oorspronkelijke onderzoeksbestanden, specificaties, gebruikscasus en benchmarkprotocollen. Het onderzoek is afzonderlijk raadpleegbaar en geen technische voorwaarde voor gebruik van de kennisbank.
+Het [digitale assistentonderzoek](technical-research/README.md) is een afzonderlijk onderdeel met 50 oorspronkelijke onderzoeksbestanden, specificaties en benchmarkprotocollen. Een digitale assistent is een mogelijke afnemer van de kennisbank, geen vereiste voor het framework of de gegevens.
 
-## Een voorbeeld
+## Omvang en samenhang van de kennisbank
 
-Een trui kost €80, een jas €160. Beide krijgen 25% korting. Wat moet een leerling hiervoor kennen en kunnen? Wat zegt een antwoord van €25 bij beide bedragen over de gekozen referentiehoeveelheid?
+![Werkelijke verdeling van de 979 kennisrecords over veertien families en een relatiematrix met alle 1.481 inhoudelijke relaties.](docs/illustraties/kennisfamilies.svg)
 
-In de rekenbundel zijn het begrip, het leerdoel, de handeling, de diagnostische vraag en het criterium afzonderlijk beschreven en met relaties verbonden. Bij een mogelijk fout antwoord staan verschillende verklaringen, herstelhandelingen en een nieuwe taak zonder hulp. Een docent of ontwikkelaar kan deze onderdelen afzonderlijk raadplegen en combineren. De relaties leggen vast waarom onderdelen bij elkaar horen en onder welke voorwaarden. Ze schrijven geen vaste lesvolgorde of automatisch didactisch besluit voor.
+De zestien gegevensbestanden bevatten samen 979 kennisrecords en 1.068 relaties. Nog eens 413 relaties verbinden kennisrecords uit verschillende bestanden. De illustratie groepeert die gegevens per kennisfamilie. De matrix telt relaties tussen families, onafhankelijk van de richting; een relatie binnen dezelfde familie kan wel tussen bestanden lopen. De afzonderlijke records, richting, reden en voorwaarden blijven in de gegevens beschikbaar.
 
-![Zes bestaande kandidaatkennisrecords en vijf geselecteerde relaties uit het rekenvoorbeeld.](docs/illustraties/kennisrelaties.svg)
+De aantallen laten ook zien waar de kennisbank nog beperkt gevuld is. Dit is geen volledige landelijke dekking en geen telling van goedgekeurde onderwijsinhoud.
 
-[Volg het rekenvoorbeeld aan de hand van de werkelijke records](docs/USE.md#voorbeeld-1-procenten-en-verhoudingen).
+[Alle kenniscollecties per onderwerp](knowledge/candidates/README.md) · [De veertien families en hun definities](knowledge/framework/README.md#de-veertien-families) · [Identiteitsregistratie](knowledge/index/NORMALIZATION.md)
 
-De voorbeelden zijn ontworpen onderwijssituaties, geen verslagen van waargenomen leerlingprestaties of gemeten leereffecten.
+## Herkomst, versies en controle
 
-## Begin bij de vraag die u hebt
+![Verwerking van 1.695 historische vindplaatsen, met afzonderlijke kennisrecordkoppelingen, bronmetadata en historische modelvermeldingen.](docs/illustraties/bronverwerking.svg)
 
-| Ik wil… | Begin hier |
+Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming. Een bronkoppeling is niet automatisch een nieuw kennisrecord: bestaande records en verschillende uitwerkingen blijven afzonderlijk herkenbaar. De oorspronkelijke bronmomentopname omvat 573 bestandidentiteiten en is vanuit een volledige Git-kloon te reconstrueren.
+
+De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen onder meer gegevensstructuur, versies, verwijzingen en bronintegriteit. Ze toetsen niet of de inhoud onafhankelijk vakinhoudelijk is goedgekeurd of tot leerwinst leidt. De gegevens hebben kandidaatstatus; inhoudelijke toelating en onafhankelijke beoordeling staan nog open.
+
+[Broncollecties](knowledge/sources/README.md) · [Index en register](knowledge/index/README.md) · [Publicatiegegevens](docs/PUBLICATION.md)
+
+## Gebruik in een eigen omgeving
+
+| Doel | Documentatie |
 | --- | --- |
-| Onderwijskennis of didactische uitwerkingen bekijken | [Kenniscollecties per onderwerp](knowledge/candidates/README.md) |
-| Zien hoe de gegevens bij het ontwerpen van onderwijs kunnen helpen | [Uitgewerkte voorbeelden voor rekenen en schrijven](docs/USE.md#twee-uitgewerkte-vakvoorbeelden) |
-| Zelf gegevens lezen en opnemen in software | [Gegevensmodel en importvoorbeeld](docs/DATA-MODEL.md), [index](knowledge/index/README.md) en [technische hulpmiddelen](knowledge/engineering/README.md) |
-| Eigen onderwijskennis volgens het framework beschrijven | [Centraal register](knowledge/register/MASTER.md), [kennisopbouw](knowledge/research/PRODUCTION-METHOD.md) en [overdracht](docs/HANDOVER.md) |
-| De inhoud, bronnen, kwaliteit en rechten beoordelen | [Overdracht en beheer](docs/HANDOVER.md) en [publicatiegegevens](docs/PUBLICATION.md) |
+| Onderwijskennis raadplegen en lesmateriaal ontwerpen | [Kenniscollecties](knowledge/candidates/README.md) · [Uitgewerkte vakvoorbeelden](docs/USE.md#twee-uitgewerkte-vakvoorbeelden) |
+| Eigen onderwijskennis structureren en uitwerken | [Masterregister](knowledge/register/MASTER.md) · [Methode voor kennisopbouw](knowledge/research/PRODUCTION-METHOD.md) |
+| Gegevens importeren, doorzoeken en technisch valideren | [Gegevensmodel en importvoorbeeld](docs/DATA-MODEL.md) · [Technische hulpmiddelen](knowledge/engineering/README.md) |
+| De inhoud, bronnen, kwaliteit en rechten beoordelen | [Overdracht en beheer](docs/HANDOVER.md) · [Publicatiegegevens](docs/PUBLICATION.md) |
 
-## Een technische vindroute
-
-![Van de record-ID PP002-WI-K01 via catalogus en bestandsregister naar het record in wi.json.](docs/illustraties/technische-vindroute.svg)
-
-Het record `PP002-WI-K01` beschrijft de breuk als rationaal getal. In [catalog.json](knowledge/index/catalog.json) staat bij deze identiteit het bestands-ID `ART-000057` en de JSON-pointer `/records/0`. Het [register](knowledge/index/registry.json) koppelt dit bestands-ID aan het actuele publicatiepad en de bestandsversie. Het record zelf staat in [wi.json](knowledge/candidates/production-pilot-002/wi.json). De catalogus is een afgeleid overzicht; de inhoud en de definities blijven in hun eigen bestanden.
-
-Vanaf de hoofdmap van een lokale kopie kan dezelfde identiteit worden opgezocht met:
-
-```sh
-python3 knowledge/index/build_catalog.py --lookup PP002-WI-K01
-```
-
-De bronverwijzingen, relaties, kwaliteitsstatus en rechteninformatie horen bij het record. Bewaar deze bij import. Zie het [gegevensmodel](docs/DATA-MODEL.md) voor de complete leesroute en de betekenis van de verschillende identiteiten.
-
-## Herkomst, beoordeling en overdracht
-
-Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming: 1.465 kennisrecordkoppelingen, 113 bronmetadataregistraties en 117 historische modelvermeldingen. De geregistreerde momentopname van 573 oorspronkelijke bestanden is vanuit een volledige Git-kloon te herstellen. De actuele publicatie bevat waar nodig neutraal geredigeerde teksten; de oorspronkelijke bytes zijn in de vastgelegde geschiedenis bewaard.
-
-Het framework is ontworpen voor het gehele VO. De beschikbare vakuitwerkingen en curriculumdekking zijn nog niet landelijk volledig. De gegevens hebben kandidaatstatus. De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen structuur, bronintegriteit, versies en verwijzingen; zij vormen geen onafhankelijke vakinhoudelijke beoordeling of empirische toets van leereffecten. Formele toelating en onafhankelijke inhoudsbeoordeling staan nog open. Eigen materiaal mag worden gebruikt, aangepast en in eigen toepassingen worden opgenomen onder de [gebruikslicentie](LICENSE.md). De rechten van derden en afzonderlijke bronlicenties blijven gelden.
-
-De [overdrachtsdocumentatie](docs/HANDOVER.md) biedt iedere geïnteresseerde organisatie een vertrekpunt voor beoordeling, import en beheer. Het project is onafhankelijk en niet verbonden aan een specifieke aanbieder of ontvangende organisatie.
+Het project is onafhankelijk ontwikkeld. Eigen materiaal mag worden gebruikt, aangepast en in eigen toepassingen worden opgenomen onder de [gebruikslicentie](LICENSE.md), zonder overdracht van auteursrechten. De rechten van derden en afzonderlijke bronlicenties blijven gelden.

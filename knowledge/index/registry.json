@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "97a9cf5bceaf7d34bebd4ab63c72114c7486ad33",
+      "publication_blob_sha": "514fc4b9e89ae61c7b58ca91bb8a436b73fe63a5",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -478,7 +478,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "7ae43c2f6fe9e43a118ebd1735cd764c9e9b5da4",
+      "publication_blob_sha": "e3e7f9ca2904f40dfd2f8fdbdf29c1615b9dad13",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -6932,7 +6932,7 @@
       "id": "ART-000574",
       "origin": "publication_native",
       "publication_path": "docs/DATA-MODEL.md",
-      "publication_blob_sha": "c23a748378efc81d7879dd87e3f89c78f562e85e",
+      "publication_blob_sha": "ff51c435014490f9d3457ef8be04adcd00efd696",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/DATA-MODEL.md",
@@ -6968,7 +6968,7 @@
       "id": "ART-000577",
       "origin": "publication_native",
       "publication_path": "docs/USE.md",
-      "publication_blob_sha": "7eacc373919b8f82fbdb86339b8c4e9147dfc0e5",
+      "publication_blob_sha": "9c567873a1a8a6307865b87615bd5cfca15b657b",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/USE.md",
@@ -8441,6 +8441,42 @@
         "path": "docs/illustraties/technische-vindroute.svg",
         "blob_sha": "4cb6f3e7005ac645dc1babc6f9a5f81824e4c8d4",
         "byte_size": 4046
+      }
+    },
+    {
+      "id": "ART-000694",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_macro_illustration.py",
+      "publication_blob_sha": "03af2f95281c02509b706d22b75a5738cac0f1e0",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_macro_illustration.py",
+        "blob_sha": "03af2f95281c02509b706d22b75a5738cac0f1e0",
+        "byte_size": 2839
+      }
+    },
+    {
+      "id": "ART-000695",
+      "origin": "publication_native",
+      "publication_path": "docs/illustraties/kennisfamilies.svg",
+      "publication_blob_sha": "46f4843f78fbc9114eae2093c07f10d8768ab6c3",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/illustraties/kennisfamilies.svg",
+        "blob_sha": "46f4843f78fbc9114eae2093c07f10d8768ab6c3",
+        "byte_size": 31608
+      }
+    },
+    {
+      "id": "ART-000696",
+      "origin": "publication_native",
+      "publication_path": "docs/illustraties/bronverwerking.svg",
+      "publication_blob_sha": "762c39c0ae38f126b9f2e5458c734f9443065b4b",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/illustraties/bronverwerking.svg",
+        "blob_sha": "762c39c0ae38f126b9f2e5458c734f9443065b4b",
+        "byte_size": 4808
       }
     }
   ],
