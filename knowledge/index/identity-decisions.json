@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "revision": 8,
-  "as_of": "2026-12-02",
+  "revision": 9,
+  "as_of": "2026-12-03",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
   "batch_versions": [
@@ -52,6 +52,10 @@
     {
       "artifact_id": "ART-000659",
       "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+    },
+    {
+      "artifact_id": "ART-000664",
+      "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
     }
   ],
   "comparisons": [
@@ -3124,6 +3128,196 @@
         "HRP-000002"
       ],
       "basis": "Deze interventie omvat zowel het herstellen van het directe contact als de daaropvolgende professionele keuze en controle. Zij is breder dan alleen de vaardigheid om een interpretatie te toetsen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000250",
+      "label": "Historische indeling: Procesfase",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000001",
+        "HC-000021"
+      ],
+      "basis": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000251",
+      "label": "Historische indeling: Taakdichtheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000002",
+        "HC-000022"
+      ],
+      "basis": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000252",
+      "label": "Historische indeling: Co-regulatie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000003",
+        "HC-000020"
+      ],
+      "basis": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000253",
+      "label": "Historische indeling: Epistemische betrouwbaarheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000004",
+        "HC-000024"
+      ],
+      "basis": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000254",
+      "label": "Historische indeling: Leercontinuïteit",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000005",
+        "HC-000027"
+      ],
+      "basis": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000255",
+      "label": "Historische indeling: Sociale dimensie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000006",
+        "HC-000026"
+      ],
+      "basis": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000256",
+      "label": "Historische indeling: Bias en inclusiviteit",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000007",
+        "HC-000028"
+      ],
+      "basis": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000257",
+      "label": "Historische indeling: Autonomie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000008"
+      ],
+      "basis": "Onderscheid menselijke opdracht en systeeminitiatief. Uitgebreide output bewijst geen toestemming of feitelijke beslismacht. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000258",
+      "label": "Historische indeling: Verwerkingsdiepte",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000009"
+      ],
+      "basis": "Onderscheid eenvoudige bewerking, meerstapsuitvoer en beschikbare controle-informatie. Een uitleg onthult niet noodzakelijk interne berekeningen. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000259",
+      "label": "Historische indeling: Correctietoezicht",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000010"
+      ],
+      "basis": "Onderscheid beschikbare correctiemogelijkheid, feitelijke controle en bevoegdheid. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000260",
+      "label": "Historische indeling: Technologische integratie",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000011",
+        "HC-000025"
+      ],
+      "basis": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000261",
+      "label": "Historische indeling: Cognitieve vaardigheidsondersteuning",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000012",
+        "HC-000023"
+      ],
+      "basis": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000262",
+      "label": "Historische indeling: Metacognitieve vaardigheidsondersteuning",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000013"
+      ],
+      "basis": "Een digitaal plan is niet hetzelfde als een leerling die leert plannen. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000263",
+      "label": "Historische indeling: Sociale vaardigheidsondersteuning",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000014"
+      ],
+      "basis": "Een gegenereerde groepssamenvatting vervangt niet de uitwisseling en afweging door groepsleden. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000264",
+      "label": "Historische indeling: Affectieve vaardigheidsondersteuning",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000015"
+      ],
+      "basis": "Een bemoedigende toon bewijst geen motivatieverbetering of emotionele toestand; geen klinische diagnose. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000265",
+      "label": "Historische indeling: Kennistypering",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000016",
+        "HC-000019"
+      ],
+      "basis": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000266",
+      "label": "Historische indeling: Transparantie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000017"
+      ],
+      "basis": "Een verklaarde uitkomst, log en daadwerkelijke toegang tot intern systeemgedrag zijn niet gelijk. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000267",
+      "label": "Historische indeling: Adaptieve verwerking",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HC-000018"
+      ],
+      "basis": "Automatische aanpassing of een goed eindantwoord bewijst niet dat hulp het leerdoel ondersteunt. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

@@ -5406,6 +5406,2651 @@
         "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
       },
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000236",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000001",
+      "rationale": "De historische band 'Buiten het leerproces' beschrijft: AI voor organisatorische of administratieve taken zonder aanrakingsvlak met leren. Het afzonderlijke observatierecord 'Geen rechtstreeks leerlinggebruik bij logistiek' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P0 en descriptor MD_P0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000237",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000002",
+      "rationale": "De historische band 'Voorbereidende context' beschrijft: AI ondersteunt bij het opstellen van leermaterialen voordat die aan de leerling worden voorgelegd. Het afzonderlijke observatierecord 'Indirect gebruik via lesmateriaal' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P1 en descriptor MD_P1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000238",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000003",
+      "rationale": "De historische band 'Opstart en activatie' beschrijft: AI in de openingsfase van een les voor het activeren van voorkennis. Het afzonderlijke observatierecord 'Onderwerp verkennen met een eigen vraag' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P2 en descriptor MD_P2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000239",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000004",
+      "rationale": "De historische band 'Instructie en uitleg' beschrijft: AI neemt deel aan de uitlegfase, modelleert of demonstreert nieuwe leerstof. Het afzonderlijke observatierecord 'Uitleg ontvangen en vervolgvragen stellen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P3 en descriptor MD_P3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000240",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000005",
+      "rationale": "De historische band 'Oefening en toepassing' beschrijft: AI begeleidt de oefenfase, geeft feedback op opgaven en stuurt bij. Het afzonderlijke observatierecord 'Oefenen met hulp en feedback' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P4 en descriptor MD_P4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000241",
+      "subject_id": "HC-000001",
+      "predicate": "related_to",
+      "object_id": "HOB-000006",
+      "rationale": "De historische band 'Summatieve toetsing en diplomering' beschrijft: AI speelt een rol in beoordelingen met directe bindende gevolgen. Het afzonderlijke observatierecord 'Hulpmiddelbijdrage bij beoordeling met gevolgen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band P5 en descriptor MD_P5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000242",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000007",
+      "rationale": "De historische band 'Leerling voert alles uit' beschrijft: Het AI-systeem biedt geen inhoudelijke cognitieve bijdrage. Het afzonderlijke observatierecord 'Eigen uitvoering naast technische ondersteuning' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD0 en descriptor MD_TD0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000243",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000008",
+      "rationale": "De historische band 'Leerling dominant, ondersteuning perifeer' beschrijft: AI assisteert op randelementen zoals spelling, opmaak of vertaling. Het afzonderlijke observatierecord 'Perifere hulp zonder inhoudelijke overname' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD1 en descriptor MD_TD1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000244",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000009",
+      "rationale": "De historische band 'Gedeeld, met leerling-kern' beschrijft: Leerling en systeem dragen beide bij aan het denkwerk, leerling blijft eindverantwoordelijk. Het afzonderlijke observatierecord 'Suggestie afwegen met eigen reden' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD2 en descriptor MD_TD2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000245",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000010",
+      "rationale": "De historische band 'AI dominant, leerling reviseert' beschrijft: Het systeem genereert de primaire inhoud, de leerling selecteert, herschrijft of past aan. Het afzonderlijke observatierecord 'Bewerking van aangeleverde argumentatie' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD3 en descriptor MD_TD3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000246",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000011",
+      "rationale": "De historische band 'AI voert kernwerk uit' beschrijft: Het systeem voert de dominante cognitieve arbeid uit. Het afzonderlijke observatierecord 'Overgenomen uitwerking met onverklaarde keuzes' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD4 en descriptor MD_TD4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000247",
+      "subject_id": "HC-000002",
+      "predicate": "related_to",
+      "object_id": "HOB-000012",
+      "rationale": "De historische band 'AI doet alles, leerling observeert' beschrijft: De leerling speelt geen inhoudelijke rol. Het afzonderlijke observatierecord 'Alleen een opdracht geven en antwoord ontvangen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band TD5 en descriptor MD_TD5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000248",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000013",
+      "rationale": "De historische band 'Afwezige regulatie' beschrijft: Geen van de drie actoren reguleert het proces effectief. Het afzonderlijke observatierecord 'Geen zichtbare richting of controle tijdens uitvoering' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C0 en descriptor MD_C0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000249",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000014",
+      "rationale": "De historische band 'Mono-regulatie door AI' beschrijft: Het systeem reguleert het proces vrijwel volledig. Het afzonderlijke observatierecord 'Volgen van extern gekozen route' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C1 en descriptor MD_C1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000250",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000015",
+      "rationale": "De historische band 'Mono-regulatie door leerling' beschrijft: De leerling reguleert alleen, systeem en docent dragen niet bij. Het afzonderlijke observatierecord 'Eigen planning met informatiehulp' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C2 en descriptor MD_C2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000251",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000016",
+      "rationale": "De historische band 'Duale regulatie leerling en AI' beschrijft: Leerling en systeem reguleren samen, docent speelt geen actieve rol. Het afzonderlijke observatierecord 'Afwisselende regulatiebijdragen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C3 en descriptor MD_C3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000252",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000017",
+      "rationale": "De historische band 'Duale regulatie leerling en docent' beschrijft: Leerling en docent reguleren samen, het systeem voert taken uit zonder regulerende rol. Het afzonderlijke observatierecord 'Leerling en docent bepalen aanpak in gesprek' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C4 en descriptor MD_C4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000253",
+      "subject_id": "HC-000003",
+      "predicate": "related_to",
+      "object_id": "HOB-000018",
+      "rationale": "De historische band 'Triadische co-regulatie' beschrijft: Alle drie de actoren dragen bij aan regulatie, elk met een eigen rol. Het afzonderlijke observatierecord 'Zelf bijsturen met beschikbare docentsteun' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band C5 en descriptor MD_C5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000254",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000019",
+      "rationale": "De historische band 'Epistemisch los' beschrijft: Claims geproduceerd zonder enige verankering. Het afzonderlijke observatierecord 'Ongecontroleerde bewering overnemen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E0 en descriptor MD_E0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000255",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000020",
+      "rationale": "De historische band 'Zwakke verankering' beschrijft: De output suggereert verankering via stijl maar niet via substantie. Het afzonderlijke observatierecord 'Autoriteitssuggestie zonder vindbare herkomst' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E1 en descriptor MD_E1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000256",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000021",
+      "rationale": "De historische band 'Gedeeltelijke verankering' beschrijft: Sommige claims verankerd, andere niet, zonder markering van het verschil. Het afzonderlijke observatierecord 'Ononderscheiden gecontroleerde en ongecontroleerde claims' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E2 en descriptor MD_E2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000257",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000022",
+      "rationale": "De historische band 'Verankerd met kwalificaties' beschrijft: De output erkent onzekerheid, bronnen of redeneringen worden expliciet. Het afzonderlijke observatierecord 'Onzekerheid expliciet gemarkeerd' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E3 en descriptor MD_E3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000258",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000023",
+      "rationale": "De historische band 'Verankerd met verifieerbaarheid' beschrijft: Claims traceerbaar naar controleerbare bronnen of reproduceerbare redeneringen. Het afzonderlijke observatierecord 'Controlepad bij een bewering' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E4 en descriptor MD_E4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000259",
+      "subject_id": "HC-000004",
+      "predicate": "related_to",
+      "object_id": "HOB-000024",
+      "rationale": "De historische band 'Verankerd met metacognitieve reflectie' beschrijft: De output bevat metacognitieve reflectie op hoe de zekerheid tot stand is gekomen. Het afzonderlijke observatierecord 'Eigen kennisonzekerheid en vervolgonderzoek' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band E5 en descriptor MD_E5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000260",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000025",
+      "rationale": "De historische band 'Discontinuïteit' beschrijft: De interactie staat los van alles wat eraan voorafgaat of op volgt. Het afzonderlijke observatierecord 'Uitvoering blijft beperkt tot eerdere taak' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L0 en descriptor MD_L0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000261",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000026",
+      "rationale": "De historische band 'Zwakke verbinding' beschrijft: Incidentele verwijzingen naar eerder geleerde stof, geen systematisch kader. Het afzonderlijke observatierecord 'Verwijzen zonder toepassen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L1 en descriptor MD_L1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000262",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000027",
+      "rationale": "De historische band 'Binnen-reeks continuïteit' beschrijft: De interactie bouwt voort op eerdere onderdelen in de lopende lessenreeks. Het afzonderlijke observatierecord 'Aansluiting op eerdere lessen verwoorden' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L2 en descriptor MD_L2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000263",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000028",
+      "rationale": "De historische band 'Tussen-reeks continuïteit' beschrijft: De interactie verbindt meerdere curriculumonderdelen. Het afzonderlijke observatierecord 'Relaties tussen verschillende onderwerpen leggen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L3 en descriptor MD_L3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000264",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000029",
+      "rationale": "De historische band 'Transfer naar nieuwe contexten' beschrijft: Het geleerde wordt toegepast in onbekende situaties zonder AI-ondersteuning. Het afzonderlijke observatierecord 'Nieuwe toepassing zonder het eerdere antwoord' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L4 en descriptor MD_L4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000265",
+      "subject_id": "HC-000005",
+      "predicate": "related_to",
+      "object_id": "HOB-000030",
+      "rationale": "De historische band 'Zelfgegenereerde continuïteit' beschrijft: De leerling legt zelf verbindingen over tijd en contexten en stuurt de eigen ontwikkelingslijn. Het afzonderlijke observatierecord 'Leerling kiest vervolg binnen een leerreeks' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band L5 en descriptor MD_L5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000266",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000031",
+      "rationale": "De historische band 'Volledig individueel' beschrijft: De leerling werkt alleen met het systeem, geen peer-interactie, geen docentcontact. Het afzonderlijke observatierecord 'Individueel werken met een digitaal hulpmiddel' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S0 en descriptor MD_S0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000267",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000032",
+      "rationale": "De historische band 'Beperkte sociale referentie' beschrijft: De leerling werkt individueel maar deelt incidenteel met peers of docent. Het afzonderlijke observatierecord 'Opbrengst van een individuele activiteit delen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S1 en descriptor MD_S1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000268",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000033",
+      "rationale": "De historische band 'Peer-vergelijking' beschrijft: Leerlingen werken parallel met het systeem en vergelijken uitkomsten. Het afzonderlijke observatierecord 'Uitwerkingen naast elkaar bespreken' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S2 en descriptor MD_S2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000269",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000034",
+      "rationale": "De historische band 'Gestructureerde samenwerking' beschrijft: Leerlingen werken samen met het systeem aan een gedeelde taak, rollen verdeeld. Het afzonderlijke observatierecord 'Taakverdeling en gezamenlijk product' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S3 en descriptor MD_S3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000270",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000035",
+      "rationale": "De historische band 'Docentgefaciliteerde sociale leerruimte' beschrijft: De docent structureert de sociale interactie rond AI-gebruik actief. Het afzonderlijke observatierecord 'Samenwerken binnen afgesproken docentkaders' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S4 en descriptor MD_S4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000271",
+      "subject_id": "HC-000006",
+      "predicate": "related_to",
+      "object_id": "HOB-000036",
+      "rationale": "De historische band 'Leergemeenschap met AI als medelid' beschrijft: Het systeem is geïntegreerd als co-participant in een lerende gemeenschap. Het afzonderlijke observatierecord 'Bijdrage van een hulpmiddel in groepsdialoog afwegen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band S5 en descriptor MD_S5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000272",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000037",
+      "rationale": "De historische band 'Manifeste bias' beschrijft: Systematische bevoordeling of benadeling herkenbaar in de output. Het afzonderlijke observatierecord 'Mogelijk ongelijke behandeling in materiaal of beoordeling' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B0 en descriptor MD_B0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000273",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000038",
+      "rationale": "De historische band 'Subtiele bias' beschrijft: Bias aanwezig maar niet openlijk, zichtbaar bij systematische analyse. Het afzonderlijke observatierecord 'Verschillen tussen vergelijkbare subgroepen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B1 en descriptor MD_B1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000274",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000039",
+      "rationale": "De historische band 'Gemonitorde bias' beschrijft: Bias aanwezig maar gemonitord, gebruikers gewaarschuwd. Het afzonderlijke observatierecord 'Toelichting op beperkingen van het hulpmiddel' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B2 en descriptor MD_B2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000275",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000040",
+      "rationale": "De historische band 'Actief gecorrigeerd' beschrijft: Bias-detectie in de pipeline, output gecorrigeerd voor de gebruiker haar ziet. Het afzonderlijke observatierecord 'Representatie in materiaal controleren vóór gebruik' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B3 en descriptor MD_B3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000276",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000041",
+      "rationale": "De historische band 'Inclusief ontworpen' beschrijft: Het systeem is ontworpen vanuit diversiteit, representatie en accessibility zijn ingebouwd. Het afzonderlijke observatierecord 'Herkenbare perspectieven in materiaal' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B4 en descriptor MD_B4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000277",
+      "subject_id": "HC-000007",
+      "predicate": "related_to",
+      "object_id": "HOB-000042",
+      "rationale": "De historische band 'Adaptief inclusief' beschrijft: Het systeem past zich aan de specifieke diversiteitscontext aan. Het afzonderlijke observatierecord 'Aangepaste representatie op grond van context' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band B5 en descriptor MD_B5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000278",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000043",
+      "rationale": "De historische band 'Volledig menselijk gestuurd' beschrijft: Het systeem doet alleen wat expliciet gevraagd wordt, geen eigen initiatief. Het afzonderlijke observatierecord 'Hulpmiddel reageert op expliciete verzoeken' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A0 en descriptor MD_A0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000279",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000044",
+      "rationale": "De historische band 'Reactief met beperkt bereik' beschrijft: Het systeem reageert op input binnen een strikt afgebakend bereik. Het afzonderlijke observatierecord 'Een vraag met een direct antwoord' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A1 en descriptor MD_A1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000280",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000045",
+      "rationale": "De historische band 'Reactief met verbreed bereik' beschrijft: Het systeem reageert uitgebreider dan minimaal gevraagd, voegt context of alternatieven toe. Het afzonderlijke observatierecord 'Ongevraagde uitbreiding van antwoord' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A2 en descriptor MD_A2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000281",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000046",
+      "rationale": "De historische band 'Proactief binnen de sessie' beschrijft: Het systeem neemt eigen initiatieven binnen de lopende interactie. Het afzonderlijke observatierecord 'Vervolgroute door suggesties beïnvloed' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A3 en descriptor MD_A3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000282",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000047",
+      "rationale": "De historische band 'Proactief over horizonten' beschrijft: Het systeem plant over meerdere interacties, onthoudt informatie en optimaliseert acties op langere termijn. Het afzonderlijke observatierecord 'Voortzetting over meerdere sessies' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A4 en descriptor MD_A4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000283",
+      "subject_id": "HC-000008",
+      "predicate": "related_to",
+      "object_id": "HOB-000048",
+      "rationale": "De historische band 'Agentisch multi-task' beschrijft: Het systeem opereert als autonome agent over meerdere taken en domeinen. Het afzonderlijke observatierecord 'Gedelegeerde taak met uitgevoerde deelacties' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band A5 en descriptor MD_A5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000284",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000049",
+      "rationale": "De historische band 'Oppervlakkig' beschrijft: Het systeem genereert output zonder zichtbare redenering, patroonherkenning dominant. Het afzonderlijke observatierecord 'Antwoord zonder inhoudelijke onderbouwing' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA0 en descriptor MD_DA0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000285",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000050",
+      "rationale": "De historische band 'Eenstaps redenering' beschrijft: Het systeem volgt één redeneerstap, geen keten. Het afzonderlijke observatierecord 'Beknopte premisse en conclusie' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA1 en descriptor MD_DA1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000286",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000051",
+      "rationale": "De historische band 'Expliciete chain-of-thought, zichtbaar' beschrijft: Het systeem genereert meerstaps redenering zichtbaar voor de gebruiker. Het afzonderlijke observatierecord 'Uitgeschreven tussenstappen beschikbaar' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA2 en descriptor MD_DA2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000287",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000052",
+      "rationale": "De historische band 'Deliberatief intern, zonder zichtbaarheid' beschrijft: Het systeem deliberateert intern, de interne chain-of-thought is niet standaard zichtbaar. Het afzonderlijke observatierecord 'Uitvoer zonder zichtbaar totstandkomingsproces' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA3 en descriptor MD_DA3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000288",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000053",
+      "rationale": "De historische band 'Deliberatief met configureerbare zichtbaarheid' beschrijft: Interne deliberatie kan op verzoek zichtbaar worden gemaakt. Het afzonderlijke observatierecord 'Keuze om toelichting zichtbaar te maken' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA4 en descriptor MD_DA4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000289",
+      "subject_id": "HC-000009",
+      "predicate": "related_to",
+      "object_id": "HOB-000054",
+      "rationale": "De historische band 'Meta-deliberatief met reflectie' beschrijft: Het systeem deliberateert, reflecteert op de eigen redenering en corrigeert zichzelf. Het afzonderlijke observatierecord 'Uitleg met beoordeling van de eigen uitwerking' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DA5 en descriptor MD_DA5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000290",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000055",
+      "rationale": "De historische band 'Geen toezicht' beschrijft: Het systeem opereert zonder enige menselijke controle, beslissingen zijn direct effectief. Het afzonderlijke observatierecord 'Uitkomst zonder vastgelegde menselijke beoordeling' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc0 en descriptor MD_DBc0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000291",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000056",
+      "rationale": "De historische band 'Post-hoc inspectie' beschrijft: Menselijke inspectie achteraf is mogelijk maar niet standaard. Het afzonderlijke observatierecord 'Registratie achteraf bij een al gebruikte uitkomst' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc1 en descriptor MD_DBc1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000292",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000057",
+      "rationale": "De historische band 'Steekproefsgewijs toezicht' beschrijft: Systematische steekproefinspectie door de docent. Het afzonderlijke observatierecord 'Steekproefsgewijze inspectie van interacties' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc2 en descriptor MD_DBc2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000293",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000058",
+      "rationale": "De historische band 'Contingent toezicht' beschrijft: Toezicht geactiveerd bij bepaalde triggers. Het afzonderlijke observatierecord 'Doorverwijzing naar mens bij een vastgesteld criterium' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc3 en descriptor MD_DBc3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000294",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000059",
+      "rationale": "De historische band 'Actief toezicht' beschrijft: De docent monitort continu en kan direct ingrijpen. Het afzonderlijke observatierecord 'Docentdashboard en meldingen beschikbaar' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc4 en descriptor MD_DBc4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000295",
+      "subject_id": "HC-000010",
+      "predicate": "related_to",
+      "object_id": "HOB-000060",
+      "rationale": "De historische band 'Human-in-the-loop tutoring' beschrijft: De docent en het systeem werken real-time samen, elk levert waar het sterk in is. Het afzonderlijke observatierecord 'Voorstel vóór menselijke beslissing aanpassen of goedkeuren' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band DBc5 en descriptor MD_DBc5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000296",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000061",
+      "rationale": "De historische band 'Losstaande tool' beschrijft: Los systeem naast andere, geen integratie. Het afzonderlijke observatierecord 'Afzonderlijke digitale toepassingen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T0 en descriptor MD_T0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000297",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000062",
+      "rationale": "De historische band 'Kopieer-plak integratie' beschrijft: De leerling verplaatst handmatig data tussen systemen. Het afzonderlijke observatierecord 'Uitvoer handmatig overbrengen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T1 en descriptor MD_T1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000298",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000063",
+      "rationale": "De historische band 'API-koppeling' beschrijft: Het systeem communiceert via een API met het LMS of leerlingvolgsysteem. Het afzonderlijke observatierecord 'Gedocumenteerde gegevensuitwisseling' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T2 en descriptor MD_T2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000299",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000064",
+      "rationale": "De historische band 'Native integratie in het leerplatform' beschrijft: Het systeem is een native component van het platform. Het afzonderlijke observatierecord 'Contextgegevens in een digitale leeromgeving' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T3 en descriptor MD_T3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000300",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000065",
+      "rationale": "De historische band 'Multi-agent coördinatie' beschrijft: Meerdere AI-systemen werken samen en coördineren output. Het afzonderlijke observatierecord 'Meerdere toepassingen leveren deelbijdragen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T4 en descriptor MD_T4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000301",
+      "subject_id": "HC-000011",
+      "predicate": "related_to",
+      "object_id": "HOB-000066",
+      "rationale": "De historische band 'Holistisch AI-ecosysteem' beschrijft: Mens en AI werken naadloos samen in geïntegreerde omgeving. Het afzonderlijke observatierecord 'Herleidbare rolverdeling tussen digitale toepassingen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band T5 en descriptor MD_T5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000302",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000067",
+      "rationale": "De historische band 'Geen cognitieve ondersteuning' beschrijft: Het systeem ondersteunt geen kernleerhandelingen. Het afzonderlijke observatierecord 'Eindantwoord zonder zichtbare leeraanwijzing' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC0 en descriptor MD_VC0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000303",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000068",
+      "rationale": "De historische band 'Retrieval-ondersteuning' beschrijft: Het systeem zoekt feiten op en biedt die aan. Het afzonderlijke observatierecord 'Feitelijke informatie op verzoek' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC1 en descriptor MD_VC1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000304",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000069",
+      "rationale": "De historische band 'Basale bewerking' beschrijft: Het systeem doet eenvoudige vergelijkingen of samenvattingen. Het afzonderlijke observatierecord 'Bewerkte informatie als hulp' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC2 en descriptor MD_VC2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000305",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000070",
+      "rationale": "De historische band 'Gestructureerde cognitieve bewerking' beschrijft: Het systeem helpt de leerling bij analyse en synthese met expliciete stappen. Het afzonderlijke observatierecord 'Stapsgewijze begeleiding met controlepunten' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC3 en descriptor MD_VC3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000306",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000071",
+      "rationale": "De historische band 'Leerling-scaffolding' beschrijft: Het systeem lokt actief denkwerk uit door gerichte vragen en just-in-time ondersteuning. Het afzonderlijke observatierecord 'Een vraag of kleine hint in plaats van de oplossing' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC4 en descriptor MD_VC4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000307",
+      "subject_id": "HC-000012",
+      "predicate": "related_to",
+      "object_id": "HOB-000072",
+      "rationale": "De historische band 'Adaptieve cognitieve partner' beschrijft: Het systeem past zich aan de cognitieve ontwikkeling van de leerling aan en bouwt scaffolding systematisch af. Het afzonderlijke observatierecord 'Hulpniveau gewijzigd op grond van uitvoering' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VC5 en descriptor MD_VC5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000308",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000073",
+      "rationale": "De historische band 'Geen metacognitieve ondersteuning' beschrijft: Het systeem vraagt niet om reflectie en biedt geen plannings- of monitoring-hulp. Het afzonderlijke observatierecord 'Geen aangeboden procesvragen bij de taak' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM0 en descriptor MD_VM0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000309",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000074",
+      "rationale": "De historische band 'Incidentele reflectievragen' beschrijft: Het systeem stelt af en toe een reflectievraag zonder systematiek. Het afzonderlijke observatierecord 'Incidentele reflectievraag' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM1 en descriptor MD_VM1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000310",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000075",
+      "rationale": "De historische band 'Gestructureerde check-ins' beschrijft: Het systeem heeft vaste momenten van reflectie en monitoring. Het afzonderlijke observatierecord 'Terugkerende controlemomenten' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM2 en descriptor MD_VM2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000311",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000076",
+      "rationale": "De historische band 'SRL-cyclus ondersteuning' beschrijft: Het systeem ondersteunt plannen, monitoren en reflecteren systematisch in aansluiting op de SRL-cyclus. Het afzonderlijke observatierecord 'Ondersteunde planning, uitvoering en terugblik' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM3 en descriptor MD_VM3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000312",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000077",
+      "rationale": "De historische band 'Uitlokkende metacognitieve partner' beschrijft: Het systeem lokt metacognitie bij de leerling uit zonder die over te nemen. Het afzonderlijke observatierecord 'Vragen die eigen regulatiebesluit uitlokken' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM4 en descriptor MD_VM4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000313",
+      "subject_id": "HC-000013",
+      "predicate": "related_to",
+      "object_id": "HOB-000078",
+      "rationale": "De historische band 'Volwaardige metacognitieve partner' beschrijft: Het systeem ondersteunt metacognitie op alle niveaus met zorgvuldige bewaking van de rolverdeling. Het afzonderlijke observatierecord 'Aangepaste procesvragen met eigen keuzes' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VM5 en descriptor MD_VM5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000314",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000079",
+      "rationale": "De historische band 'Geen sociale ondersteuning' beschrijft: Het systeem faciliteert geen sociale interactie. Het afzonderlijke observatierecord 'Individuele taak in een ééngebruikersomgeving' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS0 en descriptor MD_VS0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000315",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000080",
+      "rationale": "De historische band 'Faciliteren van peer-contact' beschrijft: Het systeem maakt peer-contact mogelijk. Het afzonderlijke observatierecord 'Communicatiemogelijkheid met klasgenoten' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS1 en descriptor MD_VS1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000316",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000081",
+      "rationale": "De historische band 'Gestructureerde peer-interactie' beschrijft: Het systeem structureert peer-interactie actief. Het afzonderlijke observatierecord 'Opdracht vraagt om bijdragen van meerdere leerlingen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS2 en descriptor MD_VS2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000317",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000082",
+      "rationale": "De historische band 'Collaborative learning ondersteuning' beschrijft: Het systeem ondersteunt actief collaborative learning. Het afzonderlijke observatierecord 'Gedeeld materiaal en zichtbare bijdragen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS3 en descriptor MD_VS3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000318",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000083",
+      "rationale": "De historische band 'Socially shared metacognition ondersteuning' beschrijft: Het systeem ondersteunt gedeelde metacognitie tussen meerdere leerlingen. Het afzonderlijke observatierecord 'Gezamenlijke planning en voortgangscontrole' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS4 en descriptor MD_VS4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000319",
+      "subject_id": "HC-000014",
+      "predicate": "related_to",
+      "object_id": "HOB-000084",
+      "rationale": "De historische band 'Volwaardige sociale leerruimte' beschrijft: Het systeem ondersteunt een rijke sociale leeromgeving met meerdere interactiepatronen. Het afzonderlijke observatierecord 'Wisselen tussen individuele en gezamenlijke uitvoering' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VS5 en descriptor MD_VS5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000320",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000085",
+      "rationale": "De historische band 'Transactionele neutraliteit' beschrijft: Het systeem is emotioneel vlak. Het afzonderlijke observatierecord 'Zakelijke inhoudelijke reactie' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA0 en descriptor MD_VA0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000321",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000086",
+      "rationale": "De historische band 'Minimale bemoediging' beschrijft: Het systeem erkent inspanning. Het afzonderlijke observatierecord 'Bevestiging van concrete inspanning' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA1 en descriptor MD_VA1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000322",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000087",
+      "rationale": "De historische band 'Motiverende toon' beschrijft: Het systeem stimuleert zonder te manipuleren. Het afzonderlijke observatierecord 'Bemoedigende taal gericht op keuze en volhouden' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA2 en descriptor MD_VA2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000323",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000088",
+      "rationale": "De historische band 'Procesgerichte affectieve ondersteuning' beschrijft: Het systeem ondersteunt doorzettingsvermogen bij tegenslag. Het afzonderlijke observatierecord 'Andere hulp na een geuite moeilijkheid' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA3 en descriptor MD_VA3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000324",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000089",
+      "rationale": "De historische band 'Emotionele regulatie-ondersteuning' beschrijft: Het systeem helpt de leerling frustratie te reguleren. Het afzonderlijke observatierecord 'Omgang met taakspanning oefenen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA4 en descriptor MD_VA4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000325",
+      "subject_id": "HC-000015",
+      "predicate": "related_to",
+      "object_id": "HOB-000090",
+      "rationale": "De historische band 'Volwaardige affectieve partner' beschrijft: Het systeem moduleert de emotionele kwaliteit van de interactie integraal. Het afzonderlijke observatierecord 'Aanpassing van toon, tempo of stijl na expliciete feedback' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band VA5 en descriptor MD_VA5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000326",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000091",
+      "rationale": "De historische band 'Geen kennisdomein' beschrijft: Het systeem is puur infrastructureel. Het afzonderlijke observatierecord 'Technische hulp zonder vakinhoud' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K0 en descriptor MD_K0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000327",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000092",
+      "rationale": "De historische band 'Feitelijke kennis' beschrijft: Het systeem is sterk in retrieval van gevalideerde feiten. Het afzonderlijke observatierecord 'Feitelijke beweringen aangeboden' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K1 en descriptor MD_K1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000328",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000093",
+      "rationale": "De historische band 'Procedurele kennis' beschrijft: Het systeem legt procedures uit of voert die uit. Het afzonderlijke observatierecord 'Procedure of werkwijze aangeboden' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K2 en descriptor MD_K2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000329",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000094",
+      "rationale": "De historische band 'Conceptuele kennis' beschrijft: Het systeem ondersteunt begrip van relaties tussen concepten. Het afzonderlijke observatierecord 'Relaties tussen begrippen weergegeven' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K3 en descriptor MD_K3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000330",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000095",
+      "rationale": "De historische band 'Metacognitieve kennis' beschrijft: Het systeem ondersteunt kennis over kennen en leren. Het afzonderlijke observatierecord 'Informatie over aanpak van het eigen leren' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K4 en descriptor MD_K4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000331",
+      "subject_id": "HC-000016",
+      "predicate": "related_to",
+      "object_id": "HOB-000096",
+      "rationale": "De historische band 'Geïntegreerd kennisniveau' beschrijft: Het systeem beweegt vloeiend tussen kennistypen afgestemd op het leerdoel. Het afzonderlijke observatierecord 'Verschillende soorten informatie bij verschillende leervragen' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band K5 en descriptor MD_K5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000332",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000097",
+      "rationale": "De historische band 'Black box' beschrijft: Geen zichtbaarheid op het proces, alleen de output. Het afzonderlijke observatierecord 'Geen relevante inspectie-informatie bij een uitkomst' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X0 en descriptor MD_X0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000333",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000098",
+      "rationale": "De historische band 'Output-uitleg' beschrijft: Het systeem legt achteraf uit waarom bepaalde output is gekozen. Het afzonderlijke observatierecord 'Toelichting achteraf op een uitkomst' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X1 en descriptor MD_X1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000334",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000099",
+      "rationale": "De historische band 'Procesmarkering' beschrijft: Het systeem markeert de procesmarkeringen zichtbaar. Het afzonderlijke observatierecord 'Zichtbare stapmarkeringen in de uitvoer' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X2 en descriptor MD_X2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000335",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000100",
+      "rationale": "De historische band 'Volledige trace' beschrijft: Het systeem biedt een volledige trace van beslissingen, inputs en transformaties. Het afzonderlijke observatierecord 'Uitgevoerde handelingen met een controleerbare registratie' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X3 en descriptor MD_X3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000336",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000101",
+      "rationale": "De historische band 'Interactieve inspectie' beschrijft: De gebruiker kan op elk moment het proces inspecteren en bevragen. Het afzonderlijke observatierecord 'Gerichte inspectievraag over een specifieke stap' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X4 en descriptor MD_X4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000337",
+      "subject_id": "HC-000017",
+      "predicate": "related_to",
+      "object_id": "HOB-000102",
+      "rationale": "De historische band 'Corrigeerbare transparantie' beschrijft: Het proces is niet alleen zichtbaar maar ook corrigeerbaar. Het afzonderlijke observatierecord 'Correctie leidt aantoonbaar tot heroverweging' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band X5 en descriptor MD_X5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000338",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000103",
+      "rationale": "De historische band 'Geen adaptatie' beschrijft: Het systeem hanteert dezelfde verwerkingsdiepte voor alle input. Het afzonderlijke observatierecord 'Vergelijkbare antwoordvorm bij uiteenlopende taken' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad0 en descriptor MD_Ad0; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000339",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000104",
+      "rationale": "De historische band 'Binaire adaptatie' beschrijft: Het systeem schakelt tussen snel en diep op expliciet verzoek. Het afzonderlijke observatierecord 'Gebruiker kiest een uitvoerings- of uitlegmodus' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad1 en descriptor MD_Ad1; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000340",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000105",
+      "rationale": "De historische band 'Triggergebaseerde adaptatie' beschrijft: Het systeem herkent automatisch eenvoudige en complexe vragen. Het afzonderlijke observatierecord 'Reactie varieert bij verschillende vraagcomplexiteit' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad2 en descriptor MD_Ad2; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000341",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000106",
+      "rationale": "De historische band 'Context-adaptieve verwerking' beschrijft: Het systeem past verwerkingsdiepte aan de leercontext aan. Het afzonderlijke observatierecord 'Reactie varieert met expliciete leercontext' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad3 en descriptor MD_Ad3; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000342",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000107",
+      "rationale": "De historische band 'Leerling-adaptieve verwerking' beschrijft: Het systeem past zich aan de ervaring en capaciteit van de specifieke leerling aan. Het afzonderlijke observatierecord 'Ondersteuning verandert na individuele uitvoering' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad4 en descriptor MD_Ad4; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000343",
+      "subject_id": "HC-000018",
+      "predicate": "related_to",
+      "object_id": "HOB-000108",
+      "rationale": "De historische band 'Pedagogisch-adaptieve verwerking' beschrijft: Het systeem optimaliseert verwerkingsdiepte op het leerdoel, niet op het correcte antwoord. Het wijkt bewust af van maximale efficiëntie wanneer het leerdoel vraagt dat de leerling zelf denkt. Het afzonderlijke observatierecord 'Minder inhoudelijke hulp ondanks beschikbare volledige oplossing' concretiseert een mogelijk zichtbaar kenmerk. Dat kenmerk stelt geen band of leerresultaat vast.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Exacte historische band Ad5 en descriptor MD_Ad5; afzonderlijke definitie en observatie-uitwerking."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000659",
+        "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000344",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000029",
+      "rationale": "Feitenkennis ophalen is de overdraagbare handeling. De historische regel verbiedt bepaalde uitleg en stelt een maximum aan taakoverdracht; dat is geen geldende didactische regel.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, historische interaction_protocol/logic_gates/0"
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000345",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "WF-000099",
+      "rationale": "Voordoen, samen oefenen en daarna zelf uitvoeren is verwant aan de bestaande werkvorm. De oude toestemming voor TD4 is geen actuele band of algemene machtiging.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, historische interaction_protocol/logic_gates/1"
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000624",
+        "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000346",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000054",
+      "rationale": "De bestaande reconstructie van het regulatieproces maakt reflectie en regulatie concreet. De oude bandgrens en het verbod op een eindconclusie blijven bronbeleid.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, historische interaction_protocol/logic_gates/2"
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000347",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000041",
+      "rationale": "PLAN noemt doelverduidelijking; de bestaande handeling maakt een actueel leerdoel concreet.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, srl_model/states/0; verwant aan metacognitie, geen verplichte reeks."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000348",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000045",
+      "rationale": "MONITOR noemt voortgang controleren; het bestaande record toetst voortgang aan het doel.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, srl_model/states/1; verwant aan metacognitie, geen verplichte reeks."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000349",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000053",
+      "rationale": "REFLECT noemt evaluatie van de aanpak; het bestaande record beoordeelt uitvoering en werkwijze aan het leerdoel.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, srl_model/states/2; verwant aan metacognitie, geen verplichte reeks."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
+    },
+    {
+      "id": "CBR-000350",
+      "subject_id": "HC-000019",
+      "predicate": "related_to",
+      "object_id": "MS-000051",
+      "rationale": "ADJUST noemt aanpassing van strategie; het bestaande record verbindt die aan informatie uit de uitvoering.",
+      "conditions": "De leeractiviteit, betrokken uitvoerders en beschikbare hulp zijn bekend; beoordeel de mogelijke waarneming of handeling afzonderlijk.",
+      "context": "Historisch indelingsbegrip en afzonderlijke mogelijke waarneming of handeling; geen gelijkstelling, bandtoekenning of bewezen effect.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Versie 15, srl_model/states/3; verwant aan metacognitie, geen verplichte reeks."
+      },
+      "review_status": "not_checked",
+      "subject_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      },
+      "object_version": {
+        "artifact_id": "ART-000650",
+        "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+      },
+      "production_admitted": false
     }
   ]
 }

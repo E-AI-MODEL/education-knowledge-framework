@@ -1,6 +1,6 @@
 {
   "scope_id": "historical-750-001",
-  "status": "draft_partial",
+  "status": "draft_author_prepared",
   "base_commit": "f6c9470ed408f62f77f953ea27ad590e0b26d679",
   "requested_locator_count": 750,
   "source_groups": [
@@ -799,7 +799,7 @@
             "LOC-000512"
           ],
           "planned_count": 126,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     },
@@ -888,7 +888,7 @@
             "LOC-001185"
           ],
           "planned_count": 75,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         },
         {
           "source_id": "SRC-000058",
@@ -934,7 +934,7 @@
             "LOC-001110"
           ],
           "planned_count": 37,
-          "status": "pending_content_review"
+          "status": "metadata_only_review_prepared"
         },
         {
           "source_id": "SRC-000052",
@@ -961,16 +961,18 @@
             "LOC-000945"
           ],
           "planned_count": 18,
-          "status": "pending_content_review"
+          "status": "candidate_derivation_prepared"
         }
       ]
     }
   ],
-  "completed_locator_count": 494,
-  "pending_locator_count": 256,
+  "completed_locator_count": 750,
+  "pending_locator_count": 0,
   "notes": [
-    "Deze inventaris is een afgebakende werkvoorraad, geen claim van voltooide verwerking. Alleen werkelijk gekoppelde bronroutes tellen in de catalogus.",
+    "750 vindplaatsen door de auteur afgehandeld: 713 met een kennisrecordkoppeling en 37 afzonderlijke metadataregistraties. Alleen daadwerkelijke koppelingen tellen als bronroutes naar kennisrecords.",
     "Historische score-, systeem- en classificatiegegevens krijgen geen algemene onderwijsstatus op grond van hun aanwezigheid. Brongegevens blijven ongewijzigd en herleidbaar.",
     "Onafhankelijke inhoudsbeoordeling, effectonderzoek en externe hergebruikvrijgave zijn niet uitgevoerd."
-  ]
+  ],
+  "linked_locator_count": 713,
+  "metadata_only_locator_count": 37
 }

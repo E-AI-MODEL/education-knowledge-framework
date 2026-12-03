@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000052",
+  "source_artifact_id": "ART-000542",
+  "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+  "scope": "18 exact gecontroleerde registerverwijzingen",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000664",
+      "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-000928",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/0",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000001",
+      "source_entry": {
+        "id": "P",
+        "name": "Procesfase",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000387"
+    },
+    {
+      "locator_id": "LOC-000929",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/1",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000002",
+      "source_entry": {
+        "id": "TD",
+        "name": "Taakdichtheid",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000394"
+    },
+    {
+      "locator_id": "LOC-000930",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/2",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000003",
+      "source_entry": {
+        "id": "C",
+        "name": "Co-regulatie",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000401"
+    },
+    {
+      "locator_id": "LOC-000931",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/3",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000004",
+      "source_entry": {
+        "id": "E",
+        "name": "Epistemische betrouwbaarheid",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000408"
+    },
+    {
+      "locator_id": "LOC-000932",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/4",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000005",
+      "source_entry": {
+        "id": "L",
+        "name": "Leercontinuïteit",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000415"
+    },
+    {
+      "locator_id": "LOC-000933",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/5",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000006",
+      "source_entry": {
+        "id": "S",
+        "name": "Sociale dimensie",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000422"
+    },
+    {
+      "locator_id": "LOC-000934",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/6",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000007",
+      "source_entry": {
+        "id": "B",
+        "name": "Bias en inclusiviteit",
+        "perspective": "onderwijs",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000429"
+    },
+    {
+      "locator_id": "LOC-000935",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/7",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000008",
+      "source_entry": {
+        "id": "A",
+        "name": "Autonomie",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000436"
+    },
+    {
+      "locator_id": "LOC-000936",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/8",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000009",
+      "source_entry": {
+        "id": "DA",
+        "name": "Verwerkingsdiepte",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000443"
+    },
+    {
+      "locator_id": "LOC-000937",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/9",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000010",
+      "source_entry": {
+        "id": "DBc",
+        "name": "Correctietoezicht",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000450"
+    },
+    {
+      "locator_id": "LOC-000938",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/10",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000011",
+      "source_entry": {
+        "id": "T",
+        "name": "Technologische integratie",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000457"
+    },
+    {
+      "locator_id": "LOC-000939",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/11",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000012",
+      "source_entry": {
+        "id": "VC",
+        "name": "Cognitieve vaardigheidsondersteuning",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000464"
+    },
+    {
+      "locator_id": "LOC-000940",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/12",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000013",
+      "source_entry": {
+        "id": "VM",
+        "name": "Metacognitieve vaardigheidsondersteuning",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000471"
+    },
+    {
+      "locator_id": "LOC-000941",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/13",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000014",
+      "source_entry": {
+        "id": "VS",
+        "name": "Sociale vaardigheidsondersteuning",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000478"
+    },
+    {
+      "locator_id": "LOC-000942",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/14",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000015",
+      "source_entry": {
+        "id": "VA",
+        "name": "Affectieve vaardigheidsondersteuning",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000485"
+    },
+    {
+      "locator_id": "LOC-000943",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/15",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000016",
+      "source_entry": {
+        "id": "K",
+        "name": "Kennistypering",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000492"
+    },
+    {
+      "locator_id": "LOC-000944",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/16",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000017",
+      "source_entry": {
+        "id": "X",
+        "name": "Transparantie",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000499"
+    },
+    {
+      "locator_id": "LOC-000945",
+      "source_id": "SRC-000052",
+      "selector": "/rubric_registry/17",
+      "source_blob_sha": "9d245b068cfeac24c4066a1f1b13a65dc6dabce3",
+      "disposition": "historical_registry_route",
+      "target_record_id": "HC-000018",
+      "source_entry": {
+        "id": "Ad",
+        "name": "Adaptieve verwerking",
+        "perspective": "techniek",
+        "band_count": 6,
+        "module": "modules/ssot.rubrics.17.0.0.json",
+        "locked": true
+      },
+      "basis": "Rubricidentiteit, naam, perspectief, module en bandaantal komen overeen met versie 17; geen nieuw kennisrecord.",
+      "production_admitted": false,
+      "rubric_locator_id": "LOC-000506"
+    }
+  ]
+}
