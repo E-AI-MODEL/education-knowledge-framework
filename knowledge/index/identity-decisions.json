@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 10,
+  "revision": 11,
   "as_of": "2026-12-03",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -60,6 +60,10 @@
     {
       "artifact_id": "ART-000671",
       "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+    },
+    {
+      "artifact_id": "ART-000684",
+      "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
     }
   ],
   "comparisons": [
@@ -3140,9 +3144,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000001",
-        "HC-000021"
+        "HC-000021",
+        "HRV-000003",
+        "HRV-000012"
       ],
-      "basis": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering.",
+      "basis": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3152,9 +3158,11 @@
       "record_ids": [
         "HC-000002",
         "HC-000022",
-        "HG-000073"
+        "HG-000073",
+        "HRV-000004",
+        "HRV-000013"
       ],
-      "basis": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel.",
+      "basis": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3163,9 +3171,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000003",
-        "HC-000020"
+        "HC-000020",
+        "HRV-000002",
+        "HRV-000011"
       ],
-      "basis": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen.",
+      "basis": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3174,9 +3184,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000004",
-        "HC-000024"
+        "HC-000024",
+        "HRV-000006",
+        "HRV-000016"
       ],
-      "basis": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid.",
+      "basis": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3185,9 +3197,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000005",
-        "HC-000027"
+        "HC-000027",
+        "HRV-000009",
+        "HRV-000018"
       ],
-      "basis": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik.",
+      "basis": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3196,9 +3210,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000006",
-        "HC-000026"
+        "HC-000026",
+        "HRV-000008",
+        "HRV-000017"
       ],
-      "basis": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling.",
+      "basis": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3207,9 +3223,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000007",
-        "HC-000028"
+        "HC-000028",
+        "HRV-000010",
+        "HRV-000019"
       ],
-      "basis": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent.",
+      "basis": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3249,9 +3267,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000011",
-        "HC-000025"
+        "HC-000025",
+        "HRV-000007",
+        "HRV-000015"
       ],
-      "basis": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie.",
+      "basis": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3260,9 +3280,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000012",
-        "HC-000023"
+        "HC-000023",
+        "HRV-000005",
+        "HRV-000014"
       ],
-      "basis": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning.",
+      "basis": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3301,9 +3323,10 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000016",
-        "HC-000019"
+        "HC-000019",
+        "HRV-000001"
       ],
-      "basis": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels.",
+      "basis": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {

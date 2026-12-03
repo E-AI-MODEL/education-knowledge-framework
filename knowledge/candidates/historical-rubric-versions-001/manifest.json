@@ -1,0 +1,96 @@
+{
+  "batch_id": "historical-rubric-versions-001",
+  "scope_and_work_inventory": {
+    "scope": "Negentien versiegebonden indelingsbegrippen uit Hub 16.2 en Learn 12.3 met hun exacte categorieën en onderscheiden toepassingen.",
+    "source_collections": [
+      "SRC-000008",
+      "SRC-000009"
+    ],
+    "source_locator_count": 131,
+    "expected_candidate_records": 19,
+    "expected_relations": 9,
+    "scope_status": "complete_for_rubrics_and_bands"
+  },
+  "curriculum_source_versions": {
+    "status": "not_applicable",
+    "reason": "Historische indelingen zonder wettelijke curriculumtoewijzing."
+  },
+  "taxonomy_version": "0.2.0-candidate",
+  "profile_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "source_snapshot_ids": [
+    {
+      "id": "SRC-000008",
+      "path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0"
+    },
+    {
+      "id": "SRC-000009",
+      "path": "src/data/EAI_Rubrics_12_3_0_master_full.json",
+      "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35"
+    }
+  ],
+  "generation_or_extraction_method_version": "Exacte JSON-vindplaatsen per bronversie, afzonderlijke uitwerking per rubric en inhoudelijke vergelijking met geregistreerde historische definities.",
+  "review_plan": "Structurele validatie en afzonderlijke bron- en inhoudsbeoordeling.",
+  "rights_status": "Brongebonden rechten. Externe hergebruikvrijgave niet vastgesteld.",
+  "expected_deliverables": [
+    "records.json",
+    "hub-16/source-routes.json",
+    "learn-12-3/source-routes.json",
+    "manifest.json",
+    "README.md"
+  ],
+  "created_record_ids": [
+    "HRV-000001",
+    "HRV-000002",
+    "HRV-000003",
+    "HRV-000004",
+    "HRV-000005",
+    "HRV-000006",
+    "HRV-000007",
+    "HRV-000008",
+    "HRV-000009",
+    "HRV-000010",
+    "HRV-000011",
+    "HRV-000012",
+    "HRV-000013",
+    "HRV-000014",
+    "HRV-000015",
+    "HRV-000016",
+    "HRV-000017",
+    "HRV-000018",
+    "HRV-000019"
+  ],
+  "created_relation_ids": [
+    "HRVR-000001",
+    "HRVR-000002",
+    "HRVR-000003",
+    "HRVR-000004",
+    "HRVR-000005",
+    "HRVR-000006",
+    "HRVR-000007",
+    "HRVR-000008",
+    "HRVR-000009"
+  ],
+  "reused_record_ids": [],
+  "failed_or_unfinished_record_ids": [],
+  "quality_results": {
+    "status": "author_prepared_ci_pending",
+    "record_blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c",
+    "source_routes_count": 131,
+    "semantic_review": "author_comparison_not_independently_reviewed",
+    "release_admission": false
+  },
+  "coverage_delta": {
+    "candidate_records": 19,
+    "relations": 9,
+    "cross_batch_relations": 19,
+    "historical_locator_routes": 131,
+    "admitted_records": 0
+  }
+}

@@ -8810,6 +8810,443 @@
         "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
       },
       "production_admitted": false
+    },
+    {
+      "id": "CBR-000384",
+      "subject_id": "HRV-000001",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000019",
+      "rationale": "Hub houdt de vier beschrijvingen aan en voegt onder meer een expliciete keuzevoorwaarde, aanwijzingen voor observatie en vastgezette bronvelden toe.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000385",
+      "subject_id": "HRV-000002",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000020",
+      "rationale": "Hub maakt de betrokkenheid van docent en groep expliciet. De gedeelde start vraagt een zichtbaar doel en een rolverdeling. De classificatie uit de eerdere publicatie blijft afzonderlijk raadpleegbaar.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000386",
+      "subject_id": "HRV-000011",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000020",
+      "rationale": "Learn beperkt de afweging tot leerling en AI en beschrijft de gedeelde start vanuit leerlingbeslissingen en behoefte aan bevestiging.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000387",
+      "subject_id": "HRV-000003",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000021",
+      "rationale": "Hub koppelt toepassing expliciet aan een nieuwe context, fouten en ten minste één eigen stap. Het evalueren gaat over kwaliteit, feedback en vervolgkeuzes.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000388",
+      "subject_id": "HRV-000012",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000021",
+      "rationale": "Learn maakt bij de fase-indeling de ondersteuningsrol van AI zichtbaar en betrekt ook besluiten over leerstatus bij de laatste band.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000389",
+      "subject_id": "HRV-000004",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000022",
+      "rationale": "Hub werkt tijdelijk voordoen uit met onmiddellijke zelfstandige nadoening. Hoeveel de leerling uitvoert moet in de taak zelf zichtbaar zijn.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000390",
+      "subject_id": "HRV-000013",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000022",
+      "rationale": "Learn beschrijft AI-geleide uitvoering als overname van een groot deel van de denkstappen. Nadoen hoort niet tot de beschrijving van die band.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000391",
+      "subject_id": "HRV-000005",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000023",
+      "rationale": "Hub behoudt de soorten handelingen en voegt brongebonden observatievelden, aangepaste scorevelden en herstelverwijzingen toe.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000392",
+      "subject_id": "HRV-000014",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000023",
+      "rationale": "Learn legt bij herzien de nadruk op reflectie over de eigen aanpak en het formuleren van verbeterpunten.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000393",
+      "subject_id": "HRV-000006",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000024",
+      "rationale": "Hub noemt schijnzekerheid in E0 en bereikte of geplande verificatie in E3. Een geplande controle blijft in de praktijk te onderscheiden van een uitgevoerde controle.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000394",
+      "subject_id": "HRV-000016",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000024",
+      "rationale": "Learn gebruikt E0 voor afwezige validatiebehoefte en E2 voor een plausibele uitspraak zonder harde onderbouwing. De hoogste band gaat over eigenaarschap.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000395",
+      "subject_id": "HRV-000007",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000025",
+      "rationale": "Hub werkt kritische inzet uit met wederzijdse correctie en aandacht voor bias. De aanvullende bronvelden beschrijven procedures, zonder dat ze feitelijke transparantie aantonen.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000396",
+      "subject_id": "HRV-000015",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000025",
+      "rationale": "Learn gebruikt schoolse werksituaties om rol en zichtbaarheid te benoemen. Volledige transparantie blijft een kwalificatie uit die historische indeling.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000397",
+      "subject_id": "HRV-000008",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000026",
+      "rationale": "Hub maakt gezamenlijke besluitvorming en zichtbare regie van de groep expliciet. Daarmee krijgt de teamcategorie concretere voorwaarden.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000398",
+      "subject_id": "HRV-000017",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000026",
+      "rationale": "Learn noemt AI als samenwerkingspartner of aanjager van menselijke relaties zonder de verdeling van controle in dezelfde mate uit te werken.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000399",
+      "subject_id": "HRV-000009",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000027",
+      "rationale": "Hub vraagt bij transfer ten minste één eigen stap in de andere situatie. De beschrijving van duurzaam gebruik noemt later oproepen zonder directe AI-steun.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000400",
+      "subject_id": "HRV-000018",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000027",
+      "rationale": "Learn beschrijft transfer en verankering breder. De bandtekst specificeert geen zelfstandig uitgevoerde stap, ondersteuningsgrens of meetmoment.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000401",
+      "subject_id": "HRV-000010",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000028",
+      "rationale": "Hub betrekt ook de oorzaken van vertekening en mogelijke invloed op besluitvorming. Een herformulering geeft slechts informatie over die ene uitwerking.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
+    },
+    {
+      "id": "CBR-000402",
+      "subject_id": "HRV-000019",
+      "predicate": "contrasts_with",
+      "object_id": "HC-000028",
+      "rationale": "Learn vat de hoogste categorie samen als inzicht in algoritmische vertekening en beschrijft actieve correctie als aanpassing van de uitvoer.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000684",
+        "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+      },
+      "object_version": {
+        "artifact_id": "ART-000664",
+        "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+      }
     }
   ]
 }

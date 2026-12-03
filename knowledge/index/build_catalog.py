@@ -29,6 +29,7 @@ CONTEXT_VARIANT_TARGETS = {
     "/interaction_protocol/logic_gates/5": "HOB-000083",
     "/interaction_protocol/logic_gates/6": "MP-000002",
 }
+VERSIONED_RUBRIC_SOURCES = {"SRC-000008", "SRC-000009"}
 MODEL_REVIEW_SELECTORS = {
     "SRC-000053": r"/(?:hard_constraints|soft_constraints|synergies|legacy_relation_model_reference/edges|declared_relation_catalog)/[0-9]+",
     "SRC-000055": r"/delivery_guardrails/rules/[0-9]+",
@@ -386,7 +387,9 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             require(version["blob_sha"] == arts[bid]["publication_blob_sha"],
                     f"Stale route target batch: {bid}")
         rows = unique(doc["routes"], "locator_id", "source routes")
-        expected = {lid for lid, row in locators.items() if row["source_id"] == sid}
+        versioned_rubrics = sid in VERSIONED_RUBRIC_SOURCES
+        expected = {lid for lid, row in locators.items() if row["source_id"] == sid
+                    and (not versioned_rubrics or row.get("source_kind") in {"rubric", "rubric_band"})}
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
         micro_source = sid in MICROSTRUCTURE_SOURCES
@@ -464,6 +467,12 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                    or (not is_family
                                        and re.fullmatch(r"F03\.P0[1-6]\.C0[1-7]", target_type or "") is not None
                                        and kind in {"new_candidate_derivation", "related_existing_variant"})))
+            elif versioned_rubrics:
+                expected_route = ("new_candidate_derivation" if source_kind == "rubric"
+                                  else "historical_band_definition_route")
+                compatible = (loc["taxonomy_parent_ids"] == ["F14.P02"]
+                              and route.get("source_entry") == pointer(raw_source, loc["selector"])
+                              and kind == expected_route and target_type == "F14.P02.C02")
             elif sid == "SRC-000001" and source_kind in {"rubric", "rubric_band"}:
                 entry = pointer(raw_source, loc["selector"])
                 compatible = (route.get("source_entry") == entry and loc["family_ids"] == ["F14"]
@@ -583,13 +592,13 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         f"Invalid human-action source or target: {lid}")
             refs = [(aliases[(member["artifact_id"], ref["source_id"])]["source_id"], ref["selector"])
                     for ref in raw["provenance"]["source_refs"]]
-            if sid in {"SRC-000001", "SRC-000059", "SRC-000052"} and target_type == "F14.P02.C02":
+            if sid in VERSIONED_RUBRIC_SOURCES | {"SRC-000001", "SRC-000059", "SRC-000052"} and target_type == "F14.P02.C02":
                 require(raw.get("profile_id") == "definition" and not raw.get("classification_refs"),
                         f"Historical classification must remain a definition: {lid}")
             if kind == "new_candidate_derivation":
                 require((source_kind in {"workform", "flag", "intervention_mode", "command", "fix", "observation"} or human_action_source or skill_source or micro_source or remediation_source or dictionary_source
                          or (sid == "SRC-000007" and source_kind == "microdescriptor")
-                         or (sid == "SRC-000001" and source_kind == "rubric")
+                         or (sid in VERSIONED_RUBRIC_SOURCES | {"SRC-000001"} and source_kind == "rubric")
                          or (sid == "SRC-000059" and re.fullmatch(r"/rubrics/[0-9]+", loc["selector"]) is not None))
                         and (sid, loc["selector"]) in refs,
                         f"Unresolved derivation: {lid}")
@@ -684,7 +693,8 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
             elif kind == "historical_band_definition_route":
                 parent = registered_routes.get(route.get("rubric_locator_id"))
                 selector = loc["selector"].rsplit("/bands/", 1)[0]
-                require(sid == "SRC-000059" and parent is not None and parent["source_id"] == sid
+                require(sid in VERSIONED_RUBRIC_SOURCES | {"SRC-000059"}
+                        and parent is not None and parent["source_id"] == sid
                         and parent["selector"] == selector and parent["target_record_id"] == rid
                         and parent["disposition"] == "new_candidate_derivation"
                         and (sid, selector) in refs,

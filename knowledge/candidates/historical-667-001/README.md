@@ -15,4 +15,6 @@ De catalogus bevat ook 117 historische modelvermeldingen. Het gaat om zes harde 
 
 [Contextregels](context/source-routes.json) · [Voorwaarden en bronrelaties](model-constraints/model-review.json) · [Rapportageregels](reporting-rules/model-review.json).
 
-In deze werkvoorraad zijn 298 van de 667 vindplaatsen verwerkt. De twee eerdere bronversies met rubrics, observaties, herstelvoorstellen, instructies en flags bevatten de overige 369. De onafhankelijke inhoudsbeoordeling en eventuele externe hergebruikvrijgave staan nog open.
+De derde uitwerking bevat de [rubricversies Hub en Learn](../historical-rubric-versions-001/README.md). De tien Hub-rubrics en negen Learn-rubrics hebben elk een eigen versiegebonden definitie. De 112 historische bandvermeldingen zijn gekoppeld aan hun oorspronkelijke rubric. Negen vergelijkingen leggen het verschil tussen Hub en Learn vast. Negentien verdere vergelijkingen verbinden de rubrics met de al geregistreerde versie 15.
+
+In deze werkvoorraad zijn 429 van de 667 vindplaatsen verwerkt. De overige 238 betreffen 112 herstelvoorstellen, 106 instructies en 20 flags. De onafhankelijke inhoudsbeoordeling en eventuele externe hergebruikvrijgave staan nog open.

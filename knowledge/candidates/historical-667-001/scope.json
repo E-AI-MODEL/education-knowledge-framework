@@ -6,9 +6,9 @@
   "baseline_linked_locator_count": 991,
   "baseline_metadata_only_locator_count": 37,
   "planned_locator_count": 667,
-  "completed_locator_count": 298,
-  "pending_locator_count": 369,
-  "linked_locator_count": 105,
+  "completed_locator_count": 429,
+  "pending_locator_count": 238,
+  "linked_locator_count": 236,
   "metadata_only_locator_count": 76,
   "source_groups": [
     {
@@ -452,7 +452,7 @@
             "LOC-000715",
             "LOC-000716"
           ],
-          "status": "pending_content_review"
+          "status": "rubric_routes_prepared"
         },
         {
           "source_id": "SRC-000009",
@@ -625,7 +625,7 @@
             "LOC-000880",
             "LOC-000881"
           ],
-          "status": "pending_content_review"
+          "status": "rubric_routes_prepared"
         }
       ]
     },
