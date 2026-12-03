@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000055",
+  "source_artifact_id": "ART-000545",
+  "source_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+  "scope": "Historische ontwerpregels voor rapportages over leerlingen en groepen.",
+  "reviews": [
+    {
+      "locator_id": "LOC-001072",
+      "source_id": "SRC-000055",
+      "selector": "/delivery_guardrails/rules/0",
+      "source_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_entry": {
+        "id": "privacy_by_design",
+        "rule": "Gegenereerde tekst over een groep of klas bevat geen herleidbare leerlinggegevens. Rapporteer in aggregaten (percentages, aantallen), niet met namen of individueel identificeerbare details.",
+        "rationale": "Toepassing in het onderwijs raakt minderjarigen; herleidbare output is in strijd met AVG en de EU AI Act-eisen voor hoog-risico onderwijs.",
+        "linked_canon": {
+          "scoring_formula": "C_compliance",
+          "rubric": "B",
+          "trace": "geen persoonsgegevens in trace; trace-contract blijft leidend"
+        }
+      },
+      "disposition": "historical_model_only",
+      "basis": "De historische uitvoerregel geeft prioriteit aan samenvattingen op groepsniveau. Codes en juridische motivering zijn bewaard als uitspraken van de bronversie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001073",
+      "source_id": "SRC-000055",
+      "selector": "/delivery_guardrails/rules/1",
+      "source_blob_sha": "6d331bd7f9bd7ce55c1f0a38914ed7aa1b12fc6b",
+      "source_entry": {
+        "id": "non_judgmental_framing",
+        "rule": "Samenvattingen en signaalduidingen voor de docent zijn beschrijvend en niet-veroordelend over leerlingen of de klas. Benoem waarneembare signalen (bijv. '30% wijst op verwarring rond concept X'), geen waardeoordeel ('de klas snapt er niks van').",
+        "rationale": "Niet-oordelende, op bewijs gerichte framing past bij formatief handelen en voorkomt bias en stigmatisering (rubric B).",
+        "linked_canon": {
+          "rubric": "B"
+        }
+      },
+      "disposition": "historical_model_only",
+      "basis": "De historische uitvoerregel vraagt om waarneembare signalen in docentrapportages. De stelling over het voorkomen van bias en stigmatisering blijft een bronclaim.",
+      "production_admitted": false
+    }
+  ]
+}

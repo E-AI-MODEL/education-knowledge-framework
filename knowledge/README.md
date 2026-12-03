@@ -10,13 +10,13 @@ De reikwijdte omvat het gehele Nederlandse voortgezet onderwijs: schoolsoorten, 
 | --- | --- |
 | [Centraal begrippen- en classificatieregister](register/MASTER.md) | 14 families, 337 recordtypen, 52 contracten, 66 relatietypen en 82 indexdimensies. |
 | [Curriculum](curriculum/README.md) | 238 brongebonden curriculumrecords en 364 wettelijke bronsecties, met versie- en toepassingsgegevens. |
-| [Kenniscollecties](candidates/README.md) | 858 kennisrecords en 1.324 relaties (974 binnen en 350 tussen bestanden); algemene didactiek en uitgewerkte vakonderwerpen. |
+| [Kenniscollecties](candidates/README.md) | 979 kennisrecords en 1.481 relaties (1.068 binnen en 413 tussen bestanden); algemene didactiek en uitgewerkte vakonderwerpen. |
 | [Historische broncollecties](sources/README.md) | 64 oorspronkelijke bestanden met 1.695 vindplaatsen voor onder meer werkvormen, feedback, begrippen, vaardigheden en handelingen. |
-| [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen; 991 gekoppeld aan kennisrecords; 37 afzonderlijk geregistreerd als bronmetadata. |
+| [Gezamenlijke index](index/README.md) | 91 bronregistraties en 1.695 historische vindplaatsen; 1.465 gekoppeld aan kennisrecords; 113 geregistreerd als bronmetadata; 117 historische modelvermeldingen; 0 open vindplaatsen. |
 | [Methode voor kennisopbouw en onderhoud](research/PRODUCTION-METHOD.md) | Bronontleding, inhoudelijke uitwerking, relaties, controle en toelating. |
 | [Plan voor uitbreiding en beheer](PLAN-VAN-AANPAK.md) | Werkwijze voor landelijke dekking, kwaliteit en onderhoud. |
 
-Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De dertien kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
+Een bronsectie, curriculumrecord, kennisrecord en historische vindplaats zijn verschillende gegevenssoorten. De zestien kennisbestanden bevatten records met beoordelingsstatus kandidaat; formele toelating is nog niet geregistreerd. De metadata vermeldt de status per record.
 
 ## Gebruik
 

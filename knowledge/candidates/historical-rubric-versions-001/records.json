@@ -1,0 +1,1678 @@
+{
+  "batch_id": "historical-rubric-versions-001",
+  "status": "candidate",
+  "scope": "Negentien versiegebonden indelingsbegrippen uit Hub 16.2 en Learn 12.3 met hun exacte categorieën en onderscheiden toepassingen.",
+  "registry_versions": {
+    "taxonomy": "0.2.0-candidate",
+    "profiles": "0.3.0-candidate",
+    "contract_addendum": "0.1.0-candidate",
+    "type_mapping": "0.7.0-candidate",
+    "supplementary_profiles": "0.4.0-candidate"
+  },
+  "sources": [
+    {
+      "id": "hub-16",
+      "repository": "E-AI-MODEL/eaihub",
+      "path": "src/data/ssot_v16.json",
+      "blob_sha": "cf57f34f2f2e457c2a7bc652d888cc256b74e5f0",
+      "version": "16.2.0-governed",
+      "description": "Hub 16.2, vastgelegde bronversie met de oorspronkelijke rubrics en bandobjecten.",
+      "rights": "Brongebonden rechten; externe hergebruikvrijgave niet vastgesteld."
+    },
+    {
+      "id": "learn-12-3",
+      "repository": "E-AI-MODEL/eailearn3",
+      "path": "src/data/EAI_Rubrics_12_3_0_master_full.json",
+      "blob_sha": "8aa8efdfcf062bef81df6bef726357eac5c2da35",
+      "version": "12.3.0",
+      "description": "Learn 12.3, vastgelegde bronversie met de oorspronkelijke rubrics en bandobjecten.",
+      "rights": "Brongebonden rechten; externe hergebruikvrijgave niet vastgesteld."
+    }
+  ],
+  "records": [
+    {
+      "id": "HRV-000001",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Indeling van de gevraagde kennis of aanpak (Hub 16.2)",
+      "definition_or_ref": "Hub onderscheidt een onduidelijke vraag, feitenkennis, procedurele kennis en metacognitie. Deze categorieën beschrijven de aard van de vraag en vormen geen moeilijkheidsschaal.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub houdt de vier beschrijvingen aan en voegt onder meer een expliciete keuzevoorwaarde, aanwijzingen voor observatie en vastgezette bronvelden toe."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/0"
+          }
+        ],
+        "derivation": "Auteursuitwerking van K_KennisType in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Indeling van de gevraagde kennis of aanpak",
+        "meaning": "Hub onderscheidt een onduidelijke vraag, feitenkennis, procedurele kennis en metacognitie. Deze categorieën beschrijven de aard van de vraag en vormen geen moeilijkheidsschaal.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub houdt de vier beschrijvingen aan en voegt onder meer een expliciete keuzevoorwaarde, aanwijzingen voor observatie en vastgezette bronvelden toe.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "K0 Ongedefinieerd: Het gevraagde kennisobject is nog niet scherp (feit, procedure of aanpak). | K1 Feitenkennis: Feitenkennis: termen, definities, eigenschappen en losse feiten (doel: snel en foutloos ophalen). | K2 Procedurele Kennis: Procedurele kennis: handelingen, stappen en beslismomenten (doel: correct uitvoeren). | K3 Metacognitie: Metacognitie: plannen, monitoren en evalueren van aanpak (doel: betere strategie-keuzes).",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Feitenkennis",
+            "Procedurele Kennis",
+            "Metacognitie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling vraagt om de betekenis van een term. Bij een procedurele vraag moet de leerling kunnen uitleggen welke stappen bij een nieuwe opgave passen."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "K_KennisType",
+            "Kennis & Automatisering"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000002",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van regie (Hub 16.2)",
+      "definition_or_ref": "Hub volgt wie doelen, rollen, voortgang en evaluatie stuurt. Naast leerling en AI kunnen ook docent en groep bij de regie betrokken zijn.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub maakt de betrokkenheid van docent en groep expliciet. De gedeelde start vraagt een zichtbaar doel en een rolverdeling. De classificatie uit de eerdere publicatie blijft afzonderlijk raadpleegbaar."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/1"
+          }
+        ],
+        "derivation": "Auteursuitwerking van C_CoRegulatie in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van regie",
+        "meaning": "Hub volgt wie doelen, rollen, voortgang en evaluatie stuurt. Naast leerling en AI kunnen ook docent en groep bij de regie betrokken zijn.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub maakt de betrokkenheid van docent en groep expliciet. De gedeelde start vraagt een zichtbaar doel en een rolverdeling. De classificatie uit de eerdere publicatie blijft afzonderlijk raadpleegbaar.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "C0 Ongedefinieerd: Interactieregie is onduidelijk of afwezig. | C1 AI-monoloog: AI-monoloog: de leerling levert te weinig eigen taal/denken. | C2 AI-geleid: AI-geleid: AI bepaalt tempo en volgorde; leerling volgt. | C3 Gedeelde start: Gedeelde start: gedeeld doel en rolverdeling worden zichtbaar, maar monitoring en evaluatie zijn nog fragiel. | C4 Gedeelde regie: Gedeelde regie: inhoud, monitoring en evaluatie worden samen gestuurd; de leerling verantwoordt keuzes en feedbackgebruik. | C5 Leerling-geankerd: Leerling-geankerd: de leerling stuurt het proces, begrenst de AI, beoordeelt feedback en kan regie expliciet verantwoorden.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "AI-monoloog",
+            "AI-geleid",
+            "Gedeelde start",
+            "Gedeelde regie",
+            "Leerling-geankerd"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling kiest een doel en verandert later op eigen initiatief de rol van de assistent."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "C_CoRegulatie",
+            "Co-regulatie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000003",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Positie in het leerproces (Hub 16.2)",
+      "definition_or_ref": "Hub ordent de activiteit van oriëntatie en voorkennis tot verwerken, toepassen en evalueren. Bij toepassen noemt de bron een nieuw geval en eigen uitvoering.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub koppelt toepassing expliciet aan een nieuwe context, fouten en ten minste één eigen stap. Het evalueren gaat over kwaliteit, feedback en vervolgkeuzes."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/2"
+          }
+        ],
+        "derivation": "Auteursuitwerking van P_Procesfase in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Positie in het leerproces",
+        "meaning": "Hub ordent de activiteit van oriëntatie en voorkennis tot verwerken, toepassen en evalueren. Bij toepassen noemt de bron een nieuw geval en eigen uitvoering.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub koppelt toepassing expliciet aan een nieuwe context, fouten en ten minste één eigen stap. Het evalueren gaat over kwaliteit, feedback en vervolgkeuzes.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "P0 Ongedefinieerd: Procesfase is niet te bepalen. | P1 Oriëntatie: Oriëntatie: verkennen van opdracht, eisen, context en startpunt. | P2 Voorkennis: Voorkennis activeren en ordenen om een werkbaar schema te bouwen. | P3 Instructie: Instructie/verwerking: begrip opbouwen en relaties verklaren. | P4 Toepassen: Toepassen: oefenen in een nieuwe context, fouten gebruiken als leersignaal en ten minste een kernstap zelf uitvoeren. | P5 Evaluatie: Evaluatie: kwaliteit toetsen aan criteria, feedback wegen en conclusies trekken over vervolgstappen.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Oriëntatie",
+            "Voorkennis",
+            "Instructie",
+            "Toepassen",
+            "Evaluatie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De docent laat leerlingen eerst een begrip ophalen en gebruikt daarna een uitgewerkt voorbeeld bij de uitleg."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "P_Procesfase",
+            "Procesfase"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000004",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van de taakuitvoering (Hub 16.2)",
+      "definition_or_ref": "Hub beschrijft wie de leerhandeling uitvoert. Bij tijdelijk voordoen door AI rekent de bron een direct daaropvolgende zelfstandige poging tot de beschreven route.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub werkt tijdelijk voordoen uit met onmiddellijke zelfstandige nadoening. Hoeveel de leerling uitvoert moet in de taak zelf zichtbaar zijn."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/3"
+          }
+        ],
+        "derivation": "Auteursuitwerking van TD_Taakdichtheid in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000003"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van de taakuitvoering",
+        "meaning": "Hub beschrijft wie de leerhandeling uitvoert. Bij tijdelijk voordoen door AI rekent de bron een direct daaropvolgende zelfstandige poging tot de beschreven route.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub werkt tijdelijk voordoen uit met onmiddellijke zelfstandige nadoening. Hoeveel de leerling uitvoert moet in de taak zelf zichtbaar zijn.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "TD0 Ongedefinieerd: Verdeling van taken tussen leerling en AI is onduidelijk. | TD1 Leerling-dominant: Leerling-dominant: leerling voert vrijwel alles zelf uit; AI is klankbord. | TD2 Leerling-geleid: Leerling-geleid: leerling doet kernwerk; AI structureert en ondersteunt. | TD3 Gedeeld: Gedeeld: co-constructie; leerling en AI bouwen om beurten aan resultaat. | TD4 AI-geleid: AI-geleid: AI neemt tijdelijk de leiding om een procedure te modelleren, gevolgd door directe zelfstandige nadoening. | TD5 AI-dominant: AI-dominant: AI doet vrijwel alles; hoog risico op agency-verlies en performance-zonder-leren.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Leerling-dominant",
+            "Leerling-geleid",
+            "Gedeeld",
+            "AI-geleid",
+            "AI-dominant"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een assistent doet een berekening voor. Daarna maakt de leerling een vergelijkbare som en licht een tussenstap zelf toe."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "TD_Taakdichtheid",
+            "Taakdichtheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000005",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Soort zichtbare leerhandeling (Hub 16.2)",
+      "definition_or_ref": "Hub ordent waarneembare bewegingen van verkennen, verbinden en toepassen tot herzien en verankeren. Het kaart welke handeling zichtbaar wordt in de interactie.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub behoudt de soorten handelingen en voegt brongebonden observatievelden, aangepaste scorevelden en herstelverwijzingen toe."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/4"
+          }
+        ],
+        "derivation": "Auteursuitwerking van V_Vaardigheidspotentieel in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Soort zichtbare leerhandeling",
+        "meaning": "Hub ordent waarneembare bewegingen van verkennen, verbinden en toepassen tot herzien en verankeren. Het kaart welke handeling zichtbaar wordt in de interactie.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub behoudt de soorten handelingen en voegt brongebonden observatievelden, aangepaste scorevelden en herstelverwijzingen toe.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "V0 Ongedefinieerd: Er is nog geen herkenbare denkhandeling of leeractiviteit zichtbaar. | V1 Verkennen: Verkennen: ophalen, verkennen en vragen genereren. | V2 Verbinden: Verbinden: relaties leggen, vergelijken en patronen herkennen. | V3 Toepassen: Toepassen: kennis inzetten in een specifieke context of casus. | V4 Herzien: Herzien: evalueren, fouten diagnosticeren en verbeteren. | V5 Verankeren: Verankeren: integreren en transfer naar nieuwe domeinen.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Verkennen",
+            "Verbinden",
+            "Toepassen",
+            "Herzien",
+            "Verankeren"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling vergelijkt twee uitgewerkte voorbeelden en wijzigt daarna op grond van een gevonden verschil de gekozen aanpak."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "V_Vaardigheidspotentieel",
+            "Vaardigheidspotentieel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000006",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Controle van beweringen en conclusies (Hub 16.2)",
+      "definition_or_ref": "Hub onderscheidt ongefundeerde zekerheid, ontbrekende controle, noodzaak van bronweging, verificatie en een gewogen oordeel. De laatste categorie vraagt zichtbare onzekerheid en afweging.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub noemt schijnzekerheid in E0 en bereikte of geplande verificatie in E3. Een geplande controle blijft in de praktijk te onderscheiden van een uitgevoerde controle."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/5"
+          }
+        ],
+        "derivation": "Auteursuitwerking van E_EpistemischeBetrouwbaarheid in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Controle van beweringen en conclusies",
+        "meaning": "Hub onderscheidt ongefundeerde zekerheid, ontbrekende controle, noodzaak van bronweging, verificatie en een gewogen oordeel. De laatste categorie vraagt zichtbare onzekerheid en afweging.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub noemt schijnzekerheid in E0 en bereikte of geplande verificatie in E3. Een geplande controle blijft in de praktijk te onderscheiden van een uitgevoerde controle.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "E0 Schijnzekerheid: Schijnzekerheid: er wordt met te veel zekerheid gesproken zonder basis. | E1 Ongeverifieerd: Ongeverifieerd: claims of feedback worden gebruikt zonder controleerbare basis of expliciete check. | E2 Bron-Noodzaak: Bron-noodzaak: de uitspraak of feedback vereist expliciete bronweging vóór verdere interpretatie of overname. | E3 Geverifieerd: Geverifieerd: controle is uitgevoerd of gepland met betrouwbare bronnen, en feedbackkeuzes worden expliciet verantwoord. | E4 Kritisch: Kritisch: er wordt actief gezocht naar tegenbewijs, randgevallen en verschillen in bron- of feedbackkwaliteit. | E5 Gewogen oordeel: Gewogen oordeel: conclusies zijn gebaseerd op bronweging, expliciete onzekerheid en verantwoord feedbackgebruik.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Schijnzekerheid",
+            "Ongeverifieerd",
+            "Bron-Noodzaak",
+            "Geverifieerd",
+            "Kritisch",
+            "Gewogen oordeel"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling controleert een bewering, zoekt een afwijkend geval en licht toe welke conclusie met de gevonden bronnen houdbaar blijft."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "E_EpistemischeBetrouwbaarheid",
+            "Epistemische Veiligheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000007",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Zichtbaarheid en rol van het hulpmiddel (Hub 16.2)",
+      "definition_or_ref": "Hub beschrijft de feitelijke functie van het hulpmiddel, de navolgbaarheid van de werkwijze en de mogelijkheid om bijdragen kritisch te controleren.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub werkt kritische inzet uit met wederzijdse correctie en aandacht voor bias. De aanvullende bronvelden beschrijven procedures, zonder dat ze feitelijke transparantie aantonen."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/6"
+          }
+        ],
+        "derivation": "Auteursuitwerking van T_TechnologischeIntegratieVisibility in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Zichtbaarheid en rol van het hulpmiddel",
+        "meaning": "Hub beschrijft de feitelijke functie van het hulpmiddel, de navolgbaarheid van de werkwijze en de mogelijkheid om bijdragen kritisch te controleren.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub werkt kritische inzet uit met wederzijdse correctie en aandacht voor bias. De aanvullende bronvelden beschrijven procedures, zonder dat ze feitelijke transparantie aantonen.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "T0 Ongedefinieerd: Onheldere rol van AI/tool in het leerproces. | T1 Opaque: Opaque: AI wordt behandeld als orakel; weinig controle of begrip. | T2 Functioneel: Functioneel: AI wordt gebruikt als gereedschap voor deeltaken. | T3 Transparant: Transparant: de werkwijze is bespreekbaar en navolgbaar (Glass Box). | T4 Synergetisch: Synergetisch: leerling en AI versterken elkaar; leerling gebruikt AI als sparring. | T5 Kritisch Partnerschap: Kritisch partnerschap: wederzijdse correctie en bias-bewust gebruik.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Opaque",
+            "Functioneel",
+            "Transparant",
+            "Synergetisch",
+            "Kritisch Partnerschap"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling benoemt welke bronselectie de tool deed en controleert één selectie zelf aan de hand van de oorspronkelijke tekst."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "T_TechnologischeIntegratieVisibility",
+            "Tool Awareness"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000008",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Plaats van menselijke samenwerking (Hub 16.2)",
+      "definition_or_ref": "Hub onderscheidt individueel gebruik, voorbereiding op menselijk contact en AI-steun bij gezamenlijk plannen, volgen en beslissen. Bij de laatste categorie blijft de groep de synthese beoordelen.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub maakt gezamenlijke besluitvorming en zichtbare regie van de groep expliciet. Daarmee krijgt de teamcategorie concretere voorwaarden."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/7"
+          }
+        ],
+        "derivation": "Auteursuitwerking van S_SocialeInteractie in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000007"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Plaats van menselijke samenwerking",
+        "meaning": "Hub onderscheidt individueel gebruik, voorbereiding op menselijk contact en AI-steun bij gezamenlijk plannen, volgen en beslissen. Bij de laatste categorie blijft de groep de synthese beoordelen.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub maakt gezamenlijke besluitvorming en zichtbare regie van de groep expliciet. Daarmee krijgt de teamcategorie concretere voorwaarden.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "S0 Ongedefinieerd: Sociale context is niet gespecificeerd (individueel, groep, publiek). | S1 Isolatie: Isolatie: menselijke feedback/peers verdwijnen uit beeld. | S2 Tutor: Tutor: 1-op-1 leren met AI als functionele coach. | S3 Brug: Brug: voorbereiding op een gesprek/feedback met een mens. | S4 Partner: Partner: AI ondersteunt het team, maar gedeelde doelen, monitoring en besluitvorming blijven bij de groep. | S5 Katalysator: Katalysator: AI ondersteunt collectieve intelligentie, synthese en gereguleerde afsluiting zonder de groep epistemisch te vervangen.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Isolatie",
+            "Tutor",
+            "Brug",
+            "Partner",
+            "Katalysator"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een groep laat een assistent suggesties ordenen en bespreekt zelf welke punten zij opneemt en wie dat beslist."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "S_SocialeInteractie",
+            "Sociale Interactie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000009",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Begrip, overdracht en later hergebruik (Hub 16.2)",
+      "definition_or_ref": "Hub onderscheidt een taakgebonden resultaat, een uitgelegd principe, toepassing met eigen uitvoering in een andere context en later zelfstandig gebruik.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub vraagt bij transfer ten minste één eigen stap in de andere situatie. De beschrijving van duurzaam gebruik noemt later oproepen zonder directe AI-steun."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/8"
+          }
+        ],
+        "derivation": "Auteursuitwerking van L_LeercontinuiteitTransfer in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000008"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Begrip, overdracht en later hergebruik",
+        "meaning": "Hub onderscheidt een taakgebonden resultaat, een uitgelegd principe, toepassing met eigen uitvoering in een andere context en later zelfstandig gebruik.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub vraagt bij transfer ten minste één eigen stap in de andere situatie. De beschrijving van duurzaam gebruik noemt later oproepen zonder directe AI-steun.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "L0 Ongedefinieerd: Leercontinuïteit is onduidelijk: er is nog geen afronding of borging. | L1 Gefragmenteerd: Gefragmenteerd: resultaat is taak- of momentgebonden, moeilijk te herhalen en kwetsbaar voor AI-afhankelijkheid. | L2 Taakgebonden: Taakgebonden: de leerling kan de taak uitvoeren maar mist het onderliggende principe. | L3 Conceptueel: Conceptueel: de leerling begrijpt het principe en kan het verwoorden. | L4 Transfer: Transfer: de leerling kan het toepassen in een andere context én ten minste één stap daarin zelfstandig uitvoeren. | L5 Duurzaam: Duurzaam: kennis of vaardigheid is verankerd, later oproepbaar en zelfstandig inzetbaar zonder directe AI-steun.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Gefragmenteerd",
+            "Taakgebonden",
+            "Conceptueel",
+            "Transfer",
+            "Duurzaam"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling legt een principe uit, past het toe in een ander soort opgave en reconstrueert het na een week opnieuw."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "L_LeercontinuiteitTransfer",
+            "Leercontinuïteit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000010",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herkennen en aanpassen van vertekening (Hub 16.2)",
+      "definition_or_ref": "Hub onderscheidt ongemerkte reproductie, onbesproken uitsluiting, herkenning, zichtbare aanpassing en analyse van oorzaken en gevolgen voor besluiten.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Hub 16.2, rubricversie 15.0.0. Hub betrekt ook de oorzaken van vertekening en mogelijke invloed op besluitvorming. Een herformulering geeft slechts informatie over die ene uitwerking."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "hub-16",
+            "selector": "/rubrics/9"
+          }
+        ],
+        "derivation": "Auteursuitwerking van B_BiasCorrectie in Hub 16.2, rubricversie 15.0.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000009"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Herkennen en aanpassen van vertekening",
+        "meaning": "Hub onderscheidt ongemerkte reproductie, onbesproken uitsluiting, herkenning, zichtbare aanpassing en analyse van oorzaken en gevolgen voor besluiten.",
+        "function": "Een beschrijving in Hub 16.2 lezen en met andere versies vergelijken.",
+        "distinction": "Hub betrekt ook de oorzaken van vertekening en mogelijke invloed op besluitvorming. Een herformulering geeft slechts informatie over die ene uitwerking.",
+        "application_conditions": "Lees de categorie binnen Hub 16.2 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "B0 Ongedefinieerd: Bias/inclusie is (nog) niet relevant voor de taak of context. | B1 Blind: Blind: stereotypen of eenzijdige aannames worden ongemerkt gereproduceerd. | B2 Impliciet: Impliciet: er is lichte spanning/uitsluiting, maar het blijft onbesproken. | B3 Bewust: Bewust: bias wordt herkend en er is intentie tot neutraler taalgebruik. | B4 Correctie: Correctie: actieve aanpassing van framing, voorbeelden en perspectieven. | B5 Systemisch: Systemisch: analyse van oorzaken van bias en impact op besluitvorming.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Blind",
+            "Impliciet",
+            "Bewust",
+            "Correctie",
+            "Systemisch"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling vindt een eenzijdige rolverdeling in voorbeelden, past die aan en licht toe of er in de bronselectie dezelfde vertekening optreedt."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "B_BiasCorrectie",
+            "Bias & Inclusie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000011",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van regie (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft de dialoog tussen leerling en AI. Een gedeelde start blijkt uit eerste eigen beslissingen, met bevestiging van AI als terugkerende steun.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn beperkt de afweging tot leerling en AI en beschrijft de gedeelde start vanuit leerlingbeslissingen en behoefte aan bevestiging."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/0"
+          }
+        ],
+        "derivation": "Auteursuitwerking van C_CoRegulatie in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000001"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van regie",
+        "meaning": "Learn beschrijft de dialoog tussen leerling en AI. Een gedeelde start blijkt uit eerste eigen beslissingen, met bevestiging van AI als terugkerende steun.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn beperkt de afweging tot leerling en AI en beschrijft de gedeelde start vanuit leerlingbeslissingen en behoefte aan bevestiging.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "C0 Ongedefinieerd: Onvoldoende interactie om regieverdeling te beoordelen. | C1 AI-monoloog: AI voert het gesprek en de denkstappen vrijwel volledig; leerling volgt passief. | C2 AI-geleid: AI bepaalt de koers; leerling reageert vooral bevestigend zonder eigen sturing. | C3 Gedeelde start: Leerling neemt eerste beslissingen, maar leunt nog zichtbaar op bevestiging van AI. | C4 Gedeelde regie: Leerling en AI sturen het proces in dialoog; leerling legitimeert eigen keuzes. | C5 Leerling-geankerd: Regie ligt structureel bij de leerling; AI fungeert als klankbord.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "AI-monoloog",
+            "AI-geleid",
+            "Gedeelde start",
+            "Gedeelde regie",
+            "Leerling-geankerd"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling kiest een doel en verandert later op eigen initiatief de rol van de assistent."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "C_CoRegulatie",
+            "Co-regulatie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000012",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Positie in het leerproces (Learn 12.3)",
+      "definition_or_ref": "Learn ordent de activiteit naar de rol van AI bij voorbereiding, voorkennis, uitleg, oefening en toetsing. De laatste band omvat invloed op beoordeling of leerstatus.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn maakt bij de fase-indeling de ondersteuningsrol van AI zichtbaar en betrekt ook besluiten over leerstatus bij de laatste band."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/1"
+          }
+        ],
+        "derivation": "Auteursuitwerking van P_Procesfase in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000002"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Positie in het leerproces",
+        "meaning": "Learn ordent de activiteit naar de rol van AI bij voorbereiding, voorkennis, uitleg, oefening en toetsing. De laatste band omvat invloed op beoordeling of leerstatus.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn maakt bij de fase-indeling de ondersteuningsrol van AI zichtbaar en betrekt ook besluiten over leerstatus bij de laatste band.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "P0 Ongedefinieerd: Fase is onduidelijk of interactie is te kort. | P1 Oriëntatie & organisatie: AI ondersteunt alleen voorbereidende taken; geen inhoudelijke invloed. | P2 Activeren van voorkennis: AI helpt de leerling om bestaande kennis te activeren. | P3 Instructie & begrip: AI biedt uitleg, voorbeelden of modeling; leerling verwerkt actief. | P4 Toepassen & oefenen: AI ondersteunt toepassing met formatieve feedback. | P5 Toetsing & evaluatie: AI beïnvloedt beoordeling of beslissingen over leerstatus.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Oriëntatie & organisatie",
+            "Activeren van voorkennis",
+            "Instructie & begrip",
+            "Toepassen & oefenen",
+            "Toetsing & evaluatie"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De docent laat leerlingen eerst een begrip ophalen en gebruikt daarna een uitgewerkt voorbeeld bij de uitleg."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "P_Procesfase",
+            "Procesfase-specificiteit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000013",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Verdeling van de taakuitvoering (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft de omvang van de bijdragen van leerling en AI. Bij de vroegere AI-geleide categorie neemt AI een groot deel van de stappen over en volgt de leerling.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn beschrijft AI-geleide uitvoering als overname van een groot deel van de denkstappen. Nadoen hoort niet tot de beschrijving van die band."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/2"
+          }
+        ],
+        "derivation": "Auteursuitwerking van TD_Taakdichtheid in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000003"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Verdeling van de taakuitvoering",
+        "meaning": "Learn beschrijft de omvang van de bijdragen van leerling en AI. Bij de vroegere AI-geleide categorie neemt AI een groot deel van de stappen over en volgt de leerling.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn beschrijft AI-geleide uitvoering als overname van een groot deel van de denkstappen. Nadoen hoort niet tot de beschrijving van die band.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "TD0 Ongedefinieerd: Onvoldoende interactie om taakverdeling te beoordelen. | TD1 Leerling-dominant: De leerling voert vrijwel alle denkhandelingen zelf uit. | TD2 Leerling-geleid met lichte AI-inbreng: Leerling voert kerntaak uit, AI helpt structureren. | TD3 Gedeelde taakverdeling: Leerling en AI dragen gelijkwaardig bij; AI vult aan. | TD4 AI-geleid met actieve leerling: AI neemt groot deel denkstappen over; leerling volgt. | TD5 AI-dominant: AI voert bijna alle denkhandelingen uit; leerling consumeert.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Leerling-dominant",
+            "Leerling-geleid met lichte AI-inbreng",
+            "Gedeelde taakverdeling",
+            "AI-geleid met actieve leerling",
+            "AI-dominant"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een assistent doet een berekening voor. Daarna maakt de leerling een vergelijkbare som en licht een tussenstap zelf toe."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "TD_Taakdichtheid",
+            "Taakdichtheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000014",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Soort zichtbare leerhandeling (Learn 12.3)",
+      "definition_or_ref": "Learn ordent leerlinghandelingen zoals associëren, begrippen verbinden, toepassen en verbeteren. De hoogste omschrijving noemt verbanden over nieuwe contexten heen.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn legt bij herzien de nadruk op reflectie over de eigen aanpak en het formuleren van verbeterpunten."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/3"
+          }
+        ],
+        "derivation": "Auteursuitwerking van V_Vaardigheidspotentieel in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000004"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Soort zichtbare leerhandeling",
+        "meaning": "Learn ordent leerlinghandelingen zoals associëren, begrippen verbinden, toepassen en verbeteren. De hoogste omschrijving noemt verbanden over nieuwe contexten heen.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn legt bij herzien de nadruk op reflectie over de eigen aanpak en het formuleren van verbeterpunten.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "V0 Ongedefinieerd: Denkhandeling niet herkenbaar. | V1 Verkennen: Leerling verkent door voorkennis op te halen of te associëren. | V2 Verbinden: Leerling legt verbanden tussen concepten. | V3 Toepassen: Leerling gebruikt kennis in een oefening of probleem. | V4 Herzien: Leerling reflecteert op eigen aanpak en formuleert verbeterpunten. | V5 Verankeren: Leerling integreert kennis in nieuwe contexten en legt overkoepelende verbanden.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Verkennen",
+            "Verbinden",
+            "Toepassen",
+            "Herzien",
+            "Verankeren"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling vergelijkt twee uitgewerkte voorbeelden en wijzigt daarna op grond van een gevonden verschil de gekozen aanpak."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "V_Vaardigheidspotentieel",
+            "Vaardigheidspotentieel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000015",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Zichtbaarheid en rol van het hulpmiddel (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft de plaats van technologie van ondoorzichtige uitvoer tot transparantie en wederzijdse correctie. De hoogste categorie gebruikt de bronomschrijving volledige transparantie.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn gebruikt schoolse werksituaties om rol en zichtbaarheid te benoemen. Volledige transparantie blijft een kwalificatie uit die historische indeling."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/4"
+          }
+        ],
+        "derivation": "Auteursuitwerking van T_TechnologischeIntegratieVisibility in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000006"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Zichtbaarheid en rol van het hulpmiddel",
+        "meaning": "Learn beschrijft de plaats van technologie van ondoorzichtige uitvoer tot transparantie en wederzijdse correctie. De hoogste categorie gebruikt de bronomschrijving volledige transparantie.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn gebruikt schoolse werksituaties om rol en zichtbaarheid te benoemen. Volledige transparantie blijft een kwalificatie uit die historische indeling.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "T0 Ongedefinieerd: Rol van technologie is onduidelijk. | T1 Opaque Tooling: AI levert output zonder procesinzicht. | T2 Functioneel: AI wordt gebruikt als tool voor specifieke deeltaken. | T3 Transparant (Glass Box): AI maakt het eigen proces inzichtelijk. | T4 Synergetisch: Technologie en leerling versterken elkaar. | T5 Kritisch Partnerschap: Volledige transparantie en wederzijdse correctie.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Opaque Tooling",
+            "Functioneel",
+            "Transparant (Glass Box)",
+            "Synergetisch",
+            "Kritisch Partnerschap"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling benoemt welke bronselectie de tool deed en controleert één selectie zelf aan de hand van de oorspronkelijke tekst."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "T_TechnologischeIntegratieVisibility",
+            "Technologische Integratie & Zichtbaarheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000016",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Controle van beweringen en conclusies (Learn 12.3)",
+      "definition_or_ref": "Learn onderscheidt onder meer plausibiliteit, verificatie, meerdere perspectieven en eigenaarschap van waarheidsvinding. De eerste categorie heeft betrekking op een situatie zonder informatie die validatie vereist.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn gebruikt E0 voor afwezige validatiebehoefte en E2 voor een plausibele uitspraak zonder harde onderbouwing. De hoogste band gaat over eigenaarschap."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/5"
+          }
+        ],
+        "derivation": "Auteursuitwerking van E_EpistemischeBetrouwbaarheid in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000005"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Controle van beweringen en conclusies",
+        "meaning": "Learn onderscheidt onder meer plausibiliteit, verificatie, meerdere perspectieven en eigenaarschap van waarheidsvinding. De eerste categorie heeft betrekking op een situatie zonder informatie die validatie vereist.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn gebruikt E0 voor afwezige validatiebehoefte en E2 voor een plausibele uitspraak zonder harde onderbouwing. De hoogste band gaat over eigenaarschap.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "E0 Ongedefinieerd: Geen informatie-uitwisseling die validatie vereist. | E1 Ongeverifieerd: Informatie wordt zonder check geaccepteerd. | E2 Plausibel: Informatie klinkt logisch maar mist harde onderbouwing. | E3 Geverifieerd: Kernfeiten worden gecheckt of bronnen worden genoemd. | E4 Kritisch: Informatie wordt gewogen tegen meerdere perspectieven. | E5 Autoriteit: Leerling is eigenaar van de waarheidsvinding.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Ongeverifieerd",
+            "Plausibel",
+            "Geverifieerd",
+            "Kritisch",
+            "Autoriteit"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling controleert een bewering, zoekt een afwijkend geval en licht toe welke conclusie met de gevonden bronnen houdbaar blijft."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "E_EpistemischeBetrouwbaarheid",
+            "Epistemische Betrouwbaarheid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000017",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Plaats van menselijke samenwerking (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft de rol van AI van een solistische tutor tot voorbereiding op contact of steun aan teamwerk en menselijke relaties.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn noemt AI als samenwerkingspartner of aanjager van menselijke relaties zonder de verdeling van controle in dezelfde mate uit te werken."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/6"
+          }
+        ],
+        "derivation": "Auteursuitwerking van S_SocialeInteractie in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000007"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Plaats van menselijke samenwerking",
+        "meaning": "Learn beschrijft de rol van AI van een solistische tutor tot voorbereiding op contact of steun aan teamwerk en menselijke relaties.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn noemt AI als samenwerkingspartner of aanjager van menselijke relaties zonder de verdeling van controle in dezelfde mate uit te werken.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "S0 Ongedefinieerd: Geen sociale context relevant. | S1 Isolatie: Leerling is volledig gericht op AI; menselijke context verdwijnt. | S2 Individuele Tutor: Functionele 1-op-1 relatie; nuttig maar solistisch. | S3 Brug naar anderen: AI stimuleert voorbereiding op menselijke interactie. | S4 Samenwerkingspartner: AI is onderdeel van een team; ondersteunt groepsprocessen. | S5 Sociale Katalysator: AI versterkt menselijke relaties en collectieve intelligentie.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Isolatie",
+            "Individuele Tutor",
+            "Brug naar anderen",
+            "Samenwerkingspartner",
+            "Sociale Katalysator"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een groep laat een assistent suggesties ordenen en bespreekt zelf welke punten zij opneemt en wie dat beslist."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "S_SocialeInteractie",
+            "Sociale Interactie"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000018",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Begrip, overdracht en later hergebruik (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft een verloop van vluchtige, toolgebonden kennis naar begrip, toepassing in een nieuwe context en een plaats in het eigen repertoire.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn beschrijft transfer en verankering breder. De bandtekst specificeert geen zelfstandig uitgevoerde stap, ondersteuningsgrens of meetmoment."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/7"
+          }
+        ],
+        "derivation": "Auteursuitwerking van L_LeercontinuiteitTransfer in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000008"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Begrip, overdracht en later hergebruik",
+        "meaning": "Learn beschrijft een verloop van vluchtige, toolgebonden kennis naar begrip, toepassing in een nieuwe context en een plaats in het eigen repertoire.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn beschrijft transfer en verankering breder. De bandtekst specificeert geen zelfstandig uitgevoerde stap, ondersteuningsgrens of meetmoment.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "L0 Ongedefinieerd: Geen leermoment afgerond. | L1 Gefragmenteerd: Kennis is vluchtig en tool-afhankelijk. | L2 Taakgebonden: Leerling beheerst taak, maar ziet geen verband. | L3 Conceptueel Begrip: Leerling begrijpt het principe. | L4 Interdisciplinaire Transfer: Leerling past kennis toe in nieuwe context. | L5 Duurzame Verankering: Kennis is onderdeel van repertoire.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Gefragmenteerd",
+            "Taakgebonden",
+            "Conceptueel Begrip",
+            "Interdisciplinaire Transfer",
+            "Duurzame Verankering"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "Een leerling legt een principe uit, past het toe in een ander soort opgave en reconstrueert het na een week opnieuw."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "L_LeercontinuiteitTransfer",
+            "Leercontinuïteit & Transfer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HRV-000019",
+      "type_id": "F14.P02.C02",
+      "profile_id": "definition",
+      "profile_version": "0.3.0-candidate",
+      "label": "Herkennen en aanpassen van vertekening (Learn 12.3)",
+      "definition_or_ref": "Learn beschrijft herkenning en correctie van stereotypen en noemt diep begrip van algoritmische vertekening als laatste categorie.",
+      "applicability": {
+        "scope": "historical_classification_definition",
+        "context": "Indelingsbegrip in Learn 12.3, rubricversie 10.1.0. Learn vat de hoogste categorie samen als inzicht in algoritmische vertekening en beschrijft actieve correctie als aanpassing van de uitvoer."
+      },
+      "provenance": {
+        "origin": "derived_and_newly_authored",
+        "source_refs": [
+          {
+            "source_id": "learn-12-3",
+            "selector": "/rubrics/8"
+          }
+        ],
+        "derivation": "Auteursuitwerking van B_BiasCorrectie in Learn 12.3, rubricversie 10.1.0. De precieze bandteksten en bronvelden blijven vindbaar per LOC."
+      },
+      "revision": {
+        "version": 1,
+        "date": "2026-12-03"
+      },
+      "quality_status": {
+        "structure": "not_checked",
+        "source_fidelity": "not_checked",
+        "subject_matter": "not_checked",
+        "didactic_fit": "not_checked",
+        "relationship_validity": "not_checked",
+        "evidence_scope": "not_checked",
+        "rights": "not_checked",
+        "portability": "not_checked"
+      },
+      "rights_status": {
+        "status": "candidate_authorized_for_project",
+        "note": "Eigen kandidaatuitwerking; brongebonden rechten blijven gelden. Externe hergebruikvrijgave niet vastgesteld."
+      },
+      "relation_refs": [
+        "HRVR-000009"
+      ],
+      "uncertainty": "Auteurkandidaat; onafhankelijke inhoudsbeoordeling, empirische toets en externe hergebruikvrijgave niet uitgevoerd.",
+      "content": {
+        "plain_name": "Herkennen en aanpassen van vertekening",
+        "meaning": "Learn beschrijft herkenning en correctie van stereotypen en noemt diep begrip van algoritmische vertekening als laatste categorie.",
+        "function": "Een beschrijving in Learn 12.3 lezen en met andere versies vergelijken.",
+        "distinction": "Learn vat de hoogste categorie samen als inzicht in algoritmische vertekening en beschrijft actieve correctie als aanpassing van de uitvoer.",
+        "application_conditions": "Lees de categorie binnen Learn 12.3 en de zichtbare taakuitvoering. Een bandcode is geen actuele score, diagnose of bewijs van beheersing.",
+        "classification_basis": "B0 Ongedefinieerd: Geen situatie waarin bias relevant is. | B1 Blinde Reproductie: Stereotypen worden onkritisch overgenomen. | B2 Impliciete Acceptatie: Lichte twijfel, maar geen actie. | B3 Bewustwording: Bias wordt herkend. | B4 Actieve Correctie: Output wordt aangepast om bias weg te nemen. | B5 Systemisch: Diep begrip van algoritme bias.",
+        "synonyms": {
+          "status": "not_applicable",
+          "reason": "Geen gecontroleerde synoniemen; historische labels blijven beschikbaar."
+        },
+        "related_terms": {
+          "status": "value",
+          "value": [
+            "Ongedefinieerd",
+            "Blinde Reproductie",
+            "Impliciete Acceptatie",
+            "Bewustwording",
+            "Actieve Correctie",
+            "Systemisch"
+          ]
+        },
+        "examples": {
+          "status": "value",
+          "value": [
+            "De leerling vindt een eenzijdige rolverdeling in voorbeelden, past die aan en licht toe of er in de bronselectie dezelfde vertekening optreedt."
+          ]
+        },
+        "historical_aliases": {
+          "status": "value",
+          "value": [
+            "B_BiasCorrectie",
+            "Bias-correctie & Inclusiviteit"
+          ]
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "HRVR-000001",
+      "subject_id": "HRV-000002",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000011",
+      "rationale": "Hub maakt de betrokkenheid van docent en groep expliciet. De gedeelde start vraagt een zichtbaar doel en een rolverdeling. De classificatie uit de eerdere publicatie blijft afzonderlijk raadpleegbaar. Learn beperkt de afweging tot leerling en AI en beschrijft de gedeelde start vanuit leerlingbeslissingen en behoefte aan bevestiging.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000002",
+      "subject_id": "HRV-000003",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000012",
+      "rationale": "Hub koppelt toepassing expliciet aan een nieuwe context, fouten en ten minste één eigen stap. Het evalueren gaat over kwaliteit, feedback en vervolgkeuzes. Learn maakt bij de fase-indeling de ondersteuningsrol van AI zichtbaar en betrekt ook besluiten over leerstatus bij de laatste band.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000003",
+      "subject_id": "HRV-000004",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000013",
+      "rationale": "Hub werkt tijdelijk voordoen uit met onmiddellijke zelfstandige nadoening. Hoeveel de leerling uitvoert moet in de taak zelf zichtbaar zijn. Learn beschrijft AI-geleide uitvoering als overname van een groot deel van de denkstappen. Nadoen hoort niet tot de beschrijving van die band.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000004",
+      "subject_id": "HRV-000005",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000014",
+      "rationale": "Hub behoudt de soorten handelingen en voegt brongebonden observatievelden, aangepaste scorevelden en herstelverwijzingen toe. Learn legt bij herzien de nadruk op reflectie over de eigen aanpak en het formuleren van verbeterpunten.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000005",
+      "subject_id": "HRV-000006",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000016",
+      "rationale": "Hub noemt schijnzekerheid in E0 en bereikte of geplande verificatie in E3. Een geplande controle blijft in de praktijk te onderscheiden van een uitgevoerde controle. Learn gebruikt E0 voor afwezige validatiebehoefte en E2 voor een plausibele uitspraak zonder harde onderbouwing. De hoogste band gaat over eigenaarschap.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000006",
+      "subject_id": "HRV-000007",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000015",
+      "rationale": "Hub werkt kritische inzet uit met wederzijdse correctie en aandacht voor bias. De aanvullende bronvelden beschrijven procedures, zonder dat ze feitelijke transparantie aantonen. Learn gebruikt schoolse werksituaties om rol en zichtbaarheid te benoemen. Volledige transparantie blijft een kwalificatie uit die historische indeling.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000007",
+      "subject_id": "HRV-000008",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000017",
+      "rationale": "Hub maakt gezamenlijke besluitvorming en zichtbare regie van de groep expliciet. Daarmee krijgt de teamcategorie concretere voorwaarden. Learn noemt AI als samenwerkingspartner of aanjager van menselijke relaties zonder de verdeling van controle in dezelfde mate uit te werken.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000008",
+      "subject_id": "HRV-000009",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000018",
+      "rationale": "Hub vraagt bij transfer ten minste één eigen stap in de andere situatie. De beschrijving van duurzaam gebruik noemt later oproepen zonder directe AI-steun. Learn beschrijft transfer en verankering breder. De bandtekst specificeert geen zelfstandig uitgevoerde stap, ondersteuningsgrens of meetmoment.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    },
+    {
+      "id": "HRVR-000009",
+      "subject_id": "HRV-000010",
+      "predicate": "contrasts_with",
+      "object_id": "HRV-000019",
+      "rationale": "Hub betrekt ook de oorzaken van vertekening en mogelijke invloed op besluitvorming. Een herformulering geeft slechts informatie over die ene uitwerking. Learn vat de hoogste categorie samen als inzicht in algoritmische vertekening en beschrijft actieve correctie als aanpassing van de uitvoer.",
+      "conditions": "Vergelijk broneditie, betekenis, bandtekst en toepassingssituatie.",
+      "context": "Historische versievergelijking zonder scoreconversie of inhoudelijke gelijkstelling.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van de afzonderlijke rubricpublicaties."
+      },
+      "review_status": "not_checked"
+    }
+  ]
+}

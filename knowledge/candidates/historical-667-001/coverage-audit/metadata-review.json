@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000077",
+  "source_artifact_id": "ART-000523",
+  "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+  "scope": "Historische herkomst- en dekkingsadministratie; geen actuele status, nieuwe onderwijsregel of kennisrecord.",
+  "reviews": [
+    {
+      "locator_id": "LOC-001390",
+      "source_id": "SRC-000077",
+      "selector": "L233",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-ARGUMENTATION",
+        "start_line": 233,
+        "end_line": 242,
+        "text": "  - id: REG-MS-ARGUMENTATION\n    path: registries/microstructures/argumentation.yaml\n    microstructure_count: 27\n    strengths: [rich_action_descriptions, ai_takeover_risk, observable_signal, diagnostic_prompt, remediation_hint]\n    gaps:\n      - per-item actor is not recorded even though the registry is learner-scoped\n      - evidence_types are not linked per microstructure\n      - no explicit contributes_to relation to LSK-025 is stored in the registry itself\n      - legacy top-level version field is ambiguous under the 0.4 versioning policy\n    priority: high"
+      },
+      "basis": "Historische registratie van de auditdekking van een bronregister; de toenmalige dekking is geen actuele kwaliteits- of effectmeting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001391",
+      "source_id": "SRC-000077",
+      "selector": "L244",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-LEARNER-RETRIEVAL",
+        "start_line": 244,
+        "end_line": 251,
+        "text": "  - id: REG-MS-LEARNER-RETRIEVAL\n    path: registries/microstructures/learner-retrieval-and-independent-performance.yaml\n    microstructure_count: 12\n    strengths: [actor_explicit, evidence_types, contributes_to_relations, handback-and-evidence_focus]\n    gaps:\n      - top-level skill id is a registry-focus identifier rather than an id from registries/skills/learner.yaml\n      - legacy top-level version field is ambiguous under the 0.4 versioning policy\n    priority: medium"
+      },
+      "basis": "Historische registratie van de auditdekking van een bronregister; de toenmalige dekking is geen actuele kwaliteits- of effectmeting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001392",
+      "source_id": "SRC-000077",
+      "selector": "L253",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-DIAGNOSTIC",
+        "start_line": 253,
+        "end_line": 260,
+        "text": "  - id: REG-MS-TEACHER-DIAGNOSTIC\n    path: registries/microstructures/teacher-diagnostic-judgement.yaml\n    microstructure_count: 13\n    strengths: [actor_explicit, evidence_types, contributes_to_relations, observation-inference-separation]\n    gaps:\n      - top-level skill id is a registry-focus identifier rather than an id from registries/skills/teacher.yaml\n      - legacy top-level version field is ambiguous under the 0.4 versioning policy\n    priority: medium"
+      },
+      "basis": "Historische registratie van de auditdekking van een bronregister; de toenmalige dekking is geen actuele kwaliteits- of effectmeting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001393",
+      "source_id": "SRC-000077",
+      "selector": "L262",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-SCAFFOLD",
+        "start_line": 262,
+        "end_line": 269,
+        "text": "  - id: REG-MS-TEACHER-SCAFFOLD\n    path: registries/microstructures/teacher-scaffolding-and-feedback.yaml\n    microstructure_count: 12\n    strengths: [actor_explicit, evidence_types, contributes_to_relations, support-fading-handback]\n    gaps:\n      - top-level skill id is a registry-focus identifier rather than an id from registries/skills/teacher.yaml\n      - legacy top-level version field is ambiguous under the 0.4 versioning policy\n    priority: medium"
+      },
+      "basis": "Historische registratie van de auditdekking van een bronregister; de toenmalige dekking is geen actuele kwaliteits- of effectmeting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001394",
+      "source_id": "SRC-000077",
+      "selector": "L271",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-PEDAGOGICAL",
+        "start_line": 271,
+        "end_line": 279,
+        "text": "  - id: REG-MS-TEACHER-PEDAGOGICAL\n    path: registries/microstructures/teacher-pedagogical-judgement.yaml\n    microstructure_count: 13\n    strengths: [actor_explicit, evidence_types, contributes_to_relations, direct-human-contact-and-bounded-inference]\n    gaps:\n      - semantic coverage clearly extends to TSK-066, TSK-067 and TSK-068 but these relations are not currently declared\n      - top-level skill id is a registry-focus identifier rather than an id from registries/skills/teacher.yaml\n      - legacy top-level version field is ambiguous under the 0.4 versioning policy\n    priority: high"
+      },
+      "basis": "Historische registratie van de auditdekking van een bronregister; de toenmalige dekking is geen actuele kwaliteits- of effectmeting.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001395",
+      "source_id": "SRC-000077",
+      "selector": "L282",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F01",
+        "start_line": 282,
+        "end_line": 285,
+        "text": "  - id: COV-F01\n    finding: >-\n      The primary teacher and learner skill inventories are broad, but deep microstructure coverage is selective rather than comprehensive.\n    implication: The repository must not describe all skills as fully decomposed."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001396",
+      "source_id": "SRC-000077",
+      "selector": "L287",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F02",
+        "start_line": 287,
+        "end_line": 290,
+        "text": "  - id: COV-F02\n    finding: >-\n      A dedicated microstructure registry should not be created for every skill automatically.\n    implication: Reusable cross-skill microstructures are preferred where the same operation appears across skills."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001397",
+      "source_id": "SRC-000077",
+      "selector": "L292",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F03",
+        "start_line": 292,
+        "end_line": 295,
+        "text": "  - id: COV-F03\n    finding: >-\n      The current top-level `skill` object in microstructure registry files sometimes names a registry focus bundle rather than a canonical skill id.\n    implication: The reference semantics of that field should be clarified before registry-level validation is made strict."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001398",
+      "source_id": "SRC-000077",
+      "selector": "L297",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F04",
+        "start_line": 297,
+        "end_line": 300,
+        "text": "  - id: COV-F04\n    finding: >-\n      The argumentation registry is structurally older than the four newer deep registries.\n    implication: It should be upgraded to the same metadata profile before being treated as a template for new registries."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001399",
+      "source_id": "SRC-000077",
+      "selector": "L302",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F05",
+        "start_line": 302,
+        "end_line": 305,
+        "text": "  - id: COV-F05\n    finding: >-\n      The AI-interaction skill registry currently has no dedicated microstructure registry and should primarily reuse human-action microstructures instead of creating a parallel AI-literacy decomposition for every skill.\n    implication: Add dedicated AI-interaction microstructures only where a genuinely new human operation remains after reuse."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001400",
+      "source_id": "SRC-000077",
+      "selector": "L307",
+      "source_blob_sha": "0dbf3405a7887d911fadc5c0459b774e4f5e795f",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-F06",
+        "start_line": 307,
+        "end_line": 310,
+        "text": "  - id: COV-F06\n    finding: >-\n      No dedicated JSON Schema currently validates complete skill registry entries to the same degree that `schemas/microstructure.schema.json` validates individual microstructure items.\n    implication: A skill registry schema or a more general registry-item schema is needed before executable registry conformance."
+      },
+      "basis": "Historische auditbevinding over opbouw of dekking van de bronregisters. De inhoud blijft exact raadpleegbaar; geen actuele acceptatieregel, gemeten onderwijsuitkomst of zelfstandig kennisrecord.",
+      "production_admitted": false
+    }
+  ]
+}

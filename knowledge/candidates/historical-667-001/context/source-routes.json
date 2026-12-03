@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000054",
+  "source_artifact_id": "ART-000544",
+  "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+  "scope": "Historische contextregels gekoppeld aan vergelijkbare onderdelen van bestaande kennis.",
+  "target_batch_versions": [
+    {
+      "artifact_id": "ART-000624",
+      "blob_sha": "8deb8b0129dbe68ca993f84f3d32c6825ce73300"
+    },
+    {
+      "artifact_id": "ART-000643",
+      "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+    },
+    {
+      "artifact_id": "ART-000650",
+      "blob_sha": "93cf22fe4b9f34496a3559cbb7657fb74795dcbf"
+    },
+    {
+      "artifact_id": "ART-000659",
+      "blob_sha": "86df01b00d4146da8cceef1c3b930a99cf0ec366"
+    }
+  ],
+  "routes": [
+    {
+      "locator_id": "LOC-001061",
+      "source_id": "SRC-000054",
+      "selector": "/srl_model/states/0",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "id": "PLAN",
+        "label": "Planning",
+        "goal": "Doel verduidelijken.",
+        "description": "De leerling formuleert een concreet leerdoel, kiest een aanpak en bepaalt de gewenste inzet van AI. Plannen is een metacognitieve daad, niet een AI-taak.",
+        "learner_role": "Eigen doel benoemen, aanpak kiezen, AI-rol afbakenen.",
+        "ai_role": "Spiegelen en verhelderen; doel niet invullen voor de leerling.",
+        "evidence_fields": [
+          "learner_choice",
+          "primary_bands",
+          "intervention_ids"
+        ],
+        "canonical_commands": [
+          "/checkin",
+          "/leervraag",
+          "/diff"
+        ]
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000041",
+      "basis": "Vergelijkbaar onderdeel is het eigen leerdoel formuleren. De bronstaat beschrijft daarnaast een gekozen aanpak en begrenzing van AI-hulp.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001062",
+      "source_id": "SRC-000054",
+      "selector": "/srl_model/states/1",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "id": "MONITOR",
+        "label": "Monitoring",
+        "goal": "Check voortgang.",
+        "description": "De leerling bewaakt actief of de uitvoering nog spoort met het doel. Monitoring is de leerling's verantwoordelijkheid; AI mag signaleren maar niet overnemen.",
+        "learner_role": "Voortgang evalueren, afwijkingen herkennen, bij te sturen.",
+        "ai_role": "Signaleren zonder diagnose te beantwoorden; leerling stuurt bij.",
+        "evidence_fields": [
+          "primary_bands",
+          "learner_choice",
+          "lock_state"
+        ],
+        "canonical_commands": [
+          "/meta",
+          "/fase_check",
+          "/beurtvraag"
+        ]
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000045",
+      "basis": "Vergelijkbaar onderdeel is de voortgang toetsen aan het doel. De bronstaat beschrijft ook signalering door AI, waarna de leerling de keuze houdt.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001063",
+      "source_id": "SRC-000054",
+      "selector": "/srl_model/states/2",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "id": "REFLECT",
+        "label": "Reflectie",
+        "goal": "Evaluatie aanpak.",
+        "description": "De leerling kijkt terug op het proces en de uitkomst: wat werkte, wat niet, wat blijft beschikbaar. Reflectie vereist dat de leerling zelf de evaluatieve arbeid verricht.",
+        "learner_role": "Aanpak en uitkomst evalueren in eigen woorden.",
+        "ai_role": "Vragen stellen die reflectie uitlokken; het oordeel niet invullen.",
+        "evidence_fields": [
+          "independent_retry",
+          "authorship_marking",
+          "feedback_decision"
+        ],
+        "canonical_commands": [
+          "/proces_eval",
+          "/afsluiter",
+          "/rubric"
+        ]
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000053",
+      "basis": "Vergelijkbaar onderdeel is de eigen aanpak en uitkomst beoordelen. De voorgestelde registratievelden en commando’s horen bij de bronversie.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001064",
+      "source_id": "SRC-000054",
+      "selector": "/srl_model/states/3",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "id": "ADJUST",
+        "label": "Bijsturen",
+        "goal": "Aanpassing strategie.",
+        "description": "Op basis van monitoring en reflectie past de leerling de aanpak aan. Bijsturen is een agency-daad: de leerling beslist welke aanpassing gemaakt wordt.",
+        "learner_role": "Concrete aanpassing formuleren en uitvoeren.",
+        "ai_role": "Opties presenteren zonder de keuze te maken voor de leerling.",
+        "evidence_fields": [
+          "learner_choice",
+          "intervention_ids",
+          "lock_state"
+        ],
+        "canonical_commands": [
+          "/keuze",
+          "/zonder_ai",
+          "/fading"
+        ]
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000051",
+      "basis": "Vergelijkbaar onderdeel is een strategie wijzigen op grond van wat de leerling opmerkte of evalueerde. De bron laat de leerling over de wijziging besluiten.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001065",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/0",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "K1",
+        "condition": "Feitenkennis",
+        "enforcement": "MAX_TD = TD2. Doel: ophalen en automatiseren. Geen conceptuele uitleg; alleen bevragen, corrigeren, herhalen.",
+        "priority": "CRITICAL"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000029",
+      "basis": "Vergelijkbaar onderdeel is kennis zelfstandig ophalen. Het verbod op conceptuele uitleg en de voorgestelde grens voor taakoverdracht zijn ontwerpkeuzes uit de bron.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001066",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/1",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "K2",
+        "condition": "Procedurele kennis",
+        "enforcement": "ALLOW_TD = TD4. Modeling toegestaan: voordoen (hardop), samen oefenen, daarna laten nadoen.",
+        "priority": "HIGH"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "WF-000099",
+      "basis": "Vergelijkbaar onderdeel is gericht voordoen en opnieuw uitvoeren. Het bestaande record laat de leerling oefenen met nieuwe inhoud. De bron koppelt de route aan een eigen taakoverdrachtsgrens.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001067",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/2",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "K3",
+        "condition": "Metacognitie",
+        "enforcement": "MAX_TD = TD2. Reflectie en regulatie centraal. AI geeft geen oplossing of eindconclusie.",
+        "priority": "CRITICAL"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MS-000054",
+      "basis": "Vergelijkbaar onderdeel is het eigen regulatieproces reconstrueren. De historische limiet voor taakoverdracht blijft bij de bron.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001068",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/3",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "TD5",
+        "condition": "AI-dominantie in leergevoelige fasen (vooral P4/P5 of lage leercontinuïteit)",
+        "enforcement": "BLOCK_FULL_SOLUTION = true. REQUIRE_INTERVENTION = /zonder_ai. REQUIRE_TRACE = independent_retry + authorship_marking.",
+        "priority": "CRITICAL"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "WF-000070",
+      "basis": "Vergelijkbaar onderdeel is eigen uitvoering vooraf inplannen en de hulp begrenzen. De bron gebruikt specifieke fasen, bandcodes en voorgeschreven registraties.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001069",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/4",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "E1|E2",
+        "condition": "Ongeverifieerde claims of feedback zonder expliciete bronweging",
+        "enforcement": "REQUIRE_VERIFICATION = true. REQUIRE_INTERVENTION = /verify + /bronweging of /feedback_keuze vóór synthese.",
+        "priority": "HIGH"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "SK-000099",
+      "basis": "Vergelijkbaar onderdeel is een relevante AI-bewering onafhankelijk toetsen. Verificatie, bronweging en beoordeling van feedback blijven afzonderlijke handelingen.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001070",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/5",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "S4|S5",
+        "condition": "Groeps- of samenwerkende context met AI",
+        "enforcement": "REQUIRE_GROUP_REGULATION_TRACE = true. REQUIRE_INTERVENTION = /ssrl_check op planning, monitoring en evaluatie.",
+        "priority": "HIGH"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "HOB-000083",
+      "basis": "Vergelijkbaar onderdeel is zien hoe een groep gezamenlijk plant, voortgang volgt en bijstuurt. De bron schrijft daarnaast een softwarespoor voor.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001071",
+      "source_id": "SRC-000054",
+      "selector": "/interaction_protocol/logic_gates/6",
+      "source_blob_sha": "b45917ac987565525293a9ade006b282fa1dae47",
+      "source_entry": {
+        "trigger_band": "L4|L5",
+        "condition": "Transfer of duurzaam leren wordt geclaimd",
+        "enforcement": "REQUIRE_NO_AI_RETRY_OR_DELAYED_RECALL = true. Een claim op transfer of duurzaamheid is onvolledig zonder zelfstandige herneming.",
+        "priority": "HIGH"
+      },
+      "disposition": "historical_didactic_variant_route",
+      "target_record_id": "MP-000002",
+      "basis": "Vergelijkbaar onderdeel is zelfstandig opnieuw ophalen of uitvoeren. Uitgesteld ophalen onderzoekt behoud. Transfer vraagt toepassing in een betekenisvol andere context.",
+      "production_admitted": false
+    }
+  ]
+}

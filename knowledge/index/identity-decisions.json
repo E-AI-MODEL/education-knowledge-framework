@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 9,
+  "revision": 12,
   "as_of": "2026-12-03",
   "status": "author_comparison_not_independently_reviewed",
   "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
@@ -56,6 +56,18 @@
     {
       "artifact_id": "ART-000664",
       "blob_sha": "3f456f106f285054c5e3bf7e9f44320c54cf45d2"
+    },
+    {
+      "artifact_id": "ART-000671",
+      "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+    },
+    {
+      "artifact_id": "ART-000684",
+      "blob_sha": "c102cea8b87cdab3934caef8a7414f80501c7c9c"
+    },
+    {
+      "artifact_id": "ART-000689",
+      "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
     }
   ],
   "comparisons": [
@@ -819,9 +831,11 @@
         "SK-000028",
         "SK-000030",
         "SK-000052",
-        "SK-000099"
+        "SK-000099",
+        "HIV-000006",
+        "HIV-000007"
       ],
-      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen. Kennisoordelen en signalen over onderbouwing verschillen van concrete broncontrole, tegenproef en synthese. Geen onafhankelijke beoordeling of verplichte volgorde. Aanvullende afzonderlijke uitwerkingen: Bronnen naar geschiktheid wegen (command); De bewijsverbinding expliciet controleren (command); Een passende controleactie aanwijzen en uitvoeren (command); Een tweede onafhankelijke controlelijn gebruiken (command); Vanuit een geloofwaardig ander standpunt redeneren (workform); Een mogelijke ontkrachtende bevinding formuleren (command); Een te snel gekozen verklaring met tegenbewijs en alternatieven onderzoeken (fix); Een conclusie wordt in haar eigen onderbouwing herhaald (observation_pattern); Een uitspraak gebruikt een onbeperkte kwantificering (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een ander perspectief onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een ander standpunt of perspectief zo nauwkeurig mogelijk reconstrueren en daarvanuit redeneren zonder het eigen perspectief ermee te verwarren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een bron beoordelen voor een specifieke claim' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De herkomst, betrouwbaarheid, context en relevantie van een bron beoordelen in relatie tot een specifieke vraag of bewering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een tegenvoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een contrasterend geval kiezen dat de grens van een begrip, regel of kwaliteitscriterium zichtbaar maakt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een relevante AI-bewering onafhankelijk verifiëren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een relevante door AI geformuleerde bewering toetsen aan geschikte onafhankelijke informatie of een geldige controlemethode. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Bewerkingen verschillen: plausibele onjuiste uitspraak weerleggen, controleerbare bewering onderscheiden van oordeel, positie onderbouwen en bronbewijs verbinden aan een bewering. Geen gelijkstelling van taak of bewijs. Broncontrole, brongeschiktheid, impliciete aannames, bewijsverbinding, tegenargument, perspectiefweging, nieuwe weerlegging en conclusiesterkte richten zich op verschillende onderdelen van argumentatie. De eerdere stelling- en beweringsvormen blijven afzonderlijke toepassingen. Kennisoordelen en signalen over onderbouwing verschillen van concrete broncontrole, tegenproef en synthese. Geen onafhankelijke beoordeling of verplichte volgorde. Aanvullende afzonderlijke uitwerkingen: Bronnen naar geschiktheid wegen (command); De bewijsverbinding expliciet controleren (command); Een passende controleactie aanwijzen en uitvoeren (command); Een tweede onafhankelijke controlelijn gebruiken (command); Vanuit een geloofwaardig ander standpunt redeneren (workform); Een mogelijke ontkrachtende bevinding formuleren (command); Een te snel gekozen verklaring met tegenbewijs en alternatieven onderzoeken (fix); Een conclusie wordt in haar eigen onderbouwing herhaald (observation_pattern); Een uitspraak gebruikt een onbeperkte kwantificering (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een ander perspectief onderzoeken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een ander standpunt of perspectief zo nauwkeurig mogelijk reconstrueren en daarvanuit redeneren zonder het eigen perspectief ermee te verwarren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een bron beoordelen voor een specifieke claim' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De herkomst, betrouwbaarheid, context en relevantie van een bron beoordelen in relatie tot een specifieke vraag of bewering. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een tegenvoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een contrasterend geval kiezen dat de grens van een begrip, regel of kwaliteitscriterium zichtbaar maakt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een relevante AI-bewering onafhankelijk verifiëren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een relevante door AI geformuleerde bewering toetsen aan geschikte onafhankelijke informatie of een geldige controlemethode. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000006 beschrijft: De historische instructie zoekt expliciet bevestiging. Dat is niet hetzelfde als een toets die de bewering ook kan ontkrachten; de aanvullende tegencontrole is een auteursvoorwaarde, geen bronclaim. De afzonderlijke historische uitwerking HIV-000007 beschrijft: Vergelijking met één studieboek of website is niet automatisch onafhankelijke triangulatie of bewijs van juistheid.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -888,9 +902,10 @@
         "WF-000110",
         "WF-000114",
         "SK-000007",
-        "SK-000051"
+        "SK-000051",
+        "HIV-000001"
       ],
-      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip. Aanvullende afzonderlijke uitwerkingen: Een eigen analogie of visualisatie maken en begrenzen (workform); Vakbegrippen in een eigen inhoudelijke formulering gebruiken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een begrip vormen uit voorbeelden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit voorbeelden, tegenvoorbeelden en uitleg de onderscheidende kenmerken en relaties van een begrip opbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een instructievoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorbeeld selecteren omdat het een relevante eigenschap, relatie of uitvoering van de beoogde kennis zichtbaar kan maken of laten oefenen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Sorteren gebruikt groepscriteria; conceptmap gebruikt benoemde verbindingen en richting. Beide leveren verschillende informatie over begrip. Aanvullende afzonderlijke uitwerkingen: Een eigen analogie of visualisatie maken en begrenzen (workform); Vakbegrippen in een eigen inhoudelijke formulering gebruiken (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een begrip vormen uit voorbeelden' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit voorbeelden, tegenvoorbeelden en uitleg de onderscheidende kenmerken en relaties van een begrip opbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een instructievoorbeeld kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorbeeld selecteren omdat het een relevante eigenschap, relatie of uitvoering van de beoogde kennis zichtbaar kan maken of laten oefenen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000001 beschrijft: De bron beschrijft aangereikte uitleg, niet een door de leerling ontworpen analogie. Een bevestigend antwoord op de vraag of het beeld helpt is geen bewijs van begrip.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -928,9 +943,12 @@
         "SK-000056",
         "SK-000057",
         "SK-000058",
-        "SK-000059"
+        "SK-000059",
+        "HIV-000002",
+        "HIV-000003",
+        "HIV-000011"
       ],
-      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Beginsituatie onderbouwd interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare leerlingresponsen en contextinformatie een begrensde interpretatie vormen van relevante voorkennis, mogelijkheden en behoeften. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Mogelijke misconcepties en fouten voorzien' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele en doelrelevante misconcepties of uitvoeringsfouten vooraf benoemen en mogelijkheden plannen om deze te onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Begrip tijdens instructie controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens instructie bruikbare leerlingresponsen verzamelen en interpreteren voordat een vervolgstap wordt gekozen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onderscheidende diagnostische informatie uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag, taak of interactie kiezen die tussen concrete plausibele interpretaties van leerlinguitvoering helpt onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het eerste relevante vastlooppunt lokaliseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Terugvolgen waar in een leerlinguitvoering een eerste relevante stap, keuze of begripsrelatie onvoldoende blijkt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere verklaringen voor een leerlingrespons formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Meerdere bij de beschikbare leerlingrespons passende verklaringen formuleren en verbinden met relevante aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een diagnostische hypothese toetsen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige diagnostische verklaring confronteren met gerichte aanvullende informatie die haar kan ondersteunen, verzwakken of onderscheiden van alternatieven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Beginsituatie onderbouwd interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare leerlingresponsen en contextinformatie een begrensde interpretatie vormen van relevante voorkennis, mogelijkheden en behoeften. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Mogelijke misconcepties en fouten voorzien' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele en doelrelevante misconcepties of uitvoeringsfouten vooraf benoemen en mogelijkheden plannen om deze te onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Begrip tijdens instructie controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens instructie bruikbare leerlingresponsen verzamelen en interpreteren voordat een vervolgstap wordt gekozen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onderscheidende diagnostische informatie uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag, taak of interactie kiezen die tussen concrete plausibele interpretaties van leerlinguitvoering helpt onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het eerste relevante vastlooppunt lokaliseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Terugvolgen waar in een leerlinguitvoering een eerste relevante stap, keuze of begripsrelatie onvoldoende blijkt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere verklaringen voor een leerlingrespons formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Meerdere bij de beschikbare leerlingrespons passende verklaringen formuleren en verbinden met relevante aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een diagnostische hypothese toetsen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige diagnostische verklaring confronteren met gerichte aanvullende informatie die haar kan ondersteunen, verzwakken of onderscheiden van alternatieven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000002 beschrijft: Vragen ontwerpen en vragen beantwoorden zijn verschillende handelingen. Een door AI gemaakte quiz of een geslaagde ondersteunde respons bewijst geen zelfstandig vragenontwerp of duurzame beheersing. De afzonderlijke historische uitwerking HIV-000003 beschrijft: De oorspronkelijke tekst legt geen uitvoerder vast. Dit kandidaatvoorstel maakt de ontbrekende afspraak expliciet en stelt Hub niet gelijk aan AI-ontwerp in Learn of leerlingontwerp in versie 17. De afzonderlijke historische uitwerking HIV-000011 beschrijft: Learn E1 benoemt de fout vooraf; Learn TD5 vraagt de leerling een fout in een gegenereerd antwoord zelf te vinden. De eerste respons toont niet noodzakelijk zelfstandig foutdetectievermogen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -946,9 +964,10 @@
         "WF-000074",
         "WF-000112",
         "WF-000116",
-        "SK-000023"
+        "SK-000023",
+        "HIV-000004"
       ],
-      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage. Aanvullende afzonderlijke uitwerkingen: Per criterium een eigen kwaliteitsoordeel met reden geven (workform); Een passend moeilijkheidsniveau kiezen en toetsen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Eigen resultaat en aanpak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De kwaliteit van het eigen product én de gevolgde aanpak toetsen aan relevante criteria en concrete aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Stoplicht en duimpeiling zijn signaalvormen; oefentoets vergelijkt eigen antwoorden met referentie, schaalinschatting vraagt ankers en onderbouwing. Zelfrapportage is niet gelijk aan prestatie. Een verse eigen prestatie naast zelfvertrouwen leggen verschilt van een zelfgekozen controlecriterium tijdens uitvoering; beide gaan verder dan alleen zelfrapportage. Aanvullende afzonderlijke uitwerkingen: Per criterium een eigen kwaliteitsoordeel met reden geven (workform); Een passend moeilijkheidsniveau kiezen en toetsen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Eigen resultaat en aanpak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De kwaliteit van het eigen product én de gevolgde aanpak toetsen aan relevante criteria en concrete aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000004 beschrijft: Een uitlegvariant genereren verschilt van een leerling die zelf een passende taakvariant kiest. De niveaukeuze is geen bewijs van vaardigheid of van juiste taakdichtheid.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -975,9 +994,10 @@
         "WF-000058",
         "INS-000006",
         "WF-000125",
-        "OBS-000004"
+        "OBS-000004",
+        "HIV-000008"
       ],
-      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden. Het pauzeren van hulp voor een eigen verklaring is een specifieke variant van verwoorde uitvoering; het is geen volledige procedurebeschrijving of hardopdenkprotocol. Aanvullende afzonderlijke uitwerkingen: Een beschreven werkwijze aan de uitvoering toetsen (command); Een procedure met genummerde stappen en controles uitvoeren (workform); Twee beschreven taakstappen lijken inhoudelijk niet samen te hangen (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting.",
+      "basis": "Een procedure beschrijven en door een ander laten volgen verschilt van tijdens de eigen uitvoering relevante gedachten verwoorden; geen volledig beeld van het denken afleiden. Het pauzeren van hulp voor een eigen verklaring is een specifieke variant van verwoorde uitvoering; het is geen volledige procedurebeschrijving of hardopdenkprotocol. Aanvullende afzonderlijke uitwerkingen: Een beschreven werkwijze aan de uitvoering toetsen (command); Een procedure met genummerde stappen en controles uitvoeren (workform); Twee beschreven taakstappen lijken inhoudelijk niet samen te hangen (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De afzonderlijke historische uitwerking HIV-000008 beschrijft: De Learn-tekst spreekt over een denkproces. Een modelverklaring achteraf is geen rechtstreeks bewijs van de werkelijke interne modelberekening of feitelijke gevolgde route.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1032,9 +1052,10 @@
         "INS-000007",
         "WF-000109",
         "SK-000068",
-        "SK-000107"
+        "SK-000107",
+        "HIV-000010"
       ],
-      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen. Eigen keuzes zijn een positieve aanwijzing; reflectie en heroriëntatie zijn voorwaardelijke interventies. De werkvormen voor eigen planning en bijsturing blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Een eigen keuze of aanname verantwoorden (command); Twee haalbare uitvoeringsroutes wegen (workform); De bruikbaarheid van een lopende aanpak beoordelen (command); De huidige taakfase benoemen en de aanpak daarop afstemmen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Zelfregulatie begeleiden zonder de keuzes over te nemen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling met vragen, aanwijzingen of tijdelijke structuur ondersteunen bij eigen planning, monitoring of evaluatie zonder die regelbeslissingen onnodig over te nemen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI- en menselijke alternatieven vergelijken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-voorstel en een menselijk voorstel op dezelfde taakrelevante criteria vergelijken en een eigen aanvaarding, aanpassing of afwijzing onderbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Het stopmoment maakt de actuele stand tijdens de taak zichtbaar; de volgende-stapvorm legt een uitvoerbaar plan en controlemoment vast. Regie hernemen, zelfstandig plannen en een strategie op grond van werk wijzigen zijn onderscheiden keuzes tijdens of voor uitvoering. Een stopmoment en volgende-stapvorm blijven aparte werkvormen. Eigen keuzes zijn een positieve aanwijzing; reflectie en heroriëntatie zijn voorwaardelijke interventies. De werkvormen voor eigen planning en bijsturing blijven afzonderlijk. Aanvullende afzonderlijke uitwerkingen: Een eigen keuze of aanname verantwoorden (command); Twee haalbare uitvoeringsroutes wegen (workform); De bruikbaarheid van een lopende aanpak beoordelen (command); De huidige taakfase benoemen en de aanpak daarop afstemmen (workform). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Zelfregulatie begeleiden zonder de keuzes over te nemen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling met vragen, aanwijzingen of tijdelijke structuur ondersteunen bij eigen planning, monitoring of evaluatie zonder die regelbeslissingen onnodig over te nemen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI- en menselijke alternatieven vergelijken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-voorstel en een menselijk voorstel op dezelfde taakrelevante criteria vergelijken en een eigen aanvaarding, aanpassing of afwijzing onderbouwen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000010 beschrijft: Learn V4 beschrijft het aanbieden en kiezen van reflectievragen, niet noodzakelijk het verklaren van één eigen strategie of het uitvoeren van revisie. Eén antwoord bewijst geen algemene hogere-ordevaardigheid.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1214,9 +1235,10 @@
         "WF-000105",
         "WF-000119",
         "FIX-000011",
-        "SK-000088"
+        "SK-000088",
+        "HIV-000009"
       ],
-      "basis": "Een signaal over participatie verschilt van samenwerking met zichtbare bijdragen, gezamenlijk plannen en bijsturen, en een concrete reactie op onduidelijke verantwoordelijkheden. Aanvullende afzonderlijke uitwerkingen: Een gedeeld doel, rollen en controlepunten afspreken (workform); Groepssynthese met overeenstemming en open punten (workform); Samenwerkingsvorm en publiek van de taak verduidelijken (workform); Een gezamenlijk ondersteunde conclusie door de groep laten bevestigen en hernemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Professioneel handelen met collega's afstemmen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Professionele bijdragen, benodigde informatie en vervolgverantwoordelijkheden met betrokken collega's afstemmen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Een signaal over participatie verschilt van samenwerking met zichtbare bijdragen, gezamenlijk plannen en bijsturen, en een concrete reactie op onduidelijke verantwoordelijkheden. Aanvullende afzonderlijke uitwerkingen: Een gedeeld doel, rollen en controlepunten afspreken (workform); Groepssynthese met overeenstemming en open punten (workform); Samenwerkingsvorm en publiek van de taak verduidelijken (workform); Een gezamenlijk ondersteunde conclusie door de groep laten bevestigen en hernemen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Professioneel handelen met collega's afstemmen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Professionele bijdragen, benodigde informatie en vervolgverantwoordelijkheden met betrokken collega's afstemmen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000009 beschrijft: Een uitspraak over groepsnut is geen collectieve synthese, gedeeld oordeel of bewijs dat alle groepsleden hetzelfde begrijpen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1235,9 +1257,10 @@
         "SK-000104",
         "SK-000108",
         "SK-000109",
-        "SK-000117"
+        "SK-000117",
+        "HIV-000005"
       ],
-      "basis": "De toereikendheid van informatie is een beschrijvende toestand; mogelijk onjuist vertrouwen in een hulpmiddel is een afzonderlijk waarschuwingssignaal. Aanvullende afzonderlijke uitwerkingen: Een digitaal hulpmiddel beschrijven en een noodzakelijke controle kiezen (workform); Een aanname of mogelijke vertekening onderzoeken (command); De specifieke herkomst van een bewering opvragen (command); Een mogelijk vertekenend hulpmiddelproces gericht aanpassen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'AI-uitvoer inhoudelijk inspecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-uitvoer vóór gebruik onderzoeken op relevante inhoud, beweringen, ontbrekende informatie en onzekerheden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Geschiktheid van AI-uitvoer voor de taak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De inhoudelijke geschiktheid van AI-uitvoer beoordelen aan de hand van het concrete doel, de context en de benodigde menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Relevante beperkingen van een AI-model herkennen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voor de taak relevante onzekerheid, beperking, mogelijke fabricatie of vertekening van een AI-model herkennen en de consequentie voor gebruik onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Automatisch gezag aan AI-uitvoer tegengaan' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-suggestie niet alleen op grond van systeemgezag, rangschikking of formulering accepteren maar alternatieven en onafhankelijke aanwijzingen onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De mate van vertrouwen in AI passend kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De mate van afhankelijkheid van AI afstemmen op de gevolgen van fouten, beschikbare verificatiemogelijkheden en de betekenis van de menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een AI-antwoord inhoudelijk bevragen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-antwoord inhoudelijk bevragen door naar gronden te vragen, aannames te onderzoeken of een relevant tegenvoorbeeld te construeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "De toereikendheid van informatie is een beschrijvende toestand; mogelijk onjuist vertrouwen in een hulpmiddel is een afzonderlijk waarschuwingssignaal. Aanvullende afzonderlijke uitwerkingen: Een digitaal hulpmiddel beschrijven en een noodzakelijke controle kiezen (workform); Een aanname of mogelijke vertekening onderzoeken (command); De specifieke herkomst van een bewering opvragen (command); Een mogelijk vertekenend hulpmiddelproces gericht aanpassen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'AI-uitvoer inhoudelijk inspecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-uitvoer vóór gebruik onderzoeken op relevante inhoud, beweringen, ontbrekende informatie en onzekerheden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Geschiktheid van AI-uitvoer voor de taak beoordelen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De inhoudelijke geschiktheid van AI-uitvoer beoordelen aan de hand van het concrete doel, de context en de benodigde menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Relevante beperkingen van een AI-model herkennen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voor de taak relevante onzekerheid, beperking, mogelijke fabricatie of vertekening van een AI-model herkennen en de consequentie voor gebruik onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Automatisch gezag aan AI-uitvoer tegengaan' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-suggestie niet alleen op grond van systeemgezag, rangschikking of formulering accepteren maar alternatieven en onafhankelijke aanwijzingen onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'De mate van vertrouwen in AI passend kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. De mate van afhankelijkheid van AI afstemmen op de gevolgen van fouten, beschikbare verificatiemogelijkheden en de betekenis van de menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een AI-antwoord inhoudelijk bevragen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een AI-antwoord inhoudelijk bevragen door naar gronden te vragen, aannames te onderzoeken of een relevant tegenvoorbeeld te construeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000005 beschrijft: De bron laat AI spreken; een algemene disclaimer of zelfbeschrijving is geen bewezen AI-geletterdheid. Hub noemt externe controle, Learn formuleert vooral de aard van het taalmodel.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3136,9 +3159,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000001",
-        "HC-000021"
+        "HC-000021",
+        "HRV-000003",
+        "HRV-000012"
       ],
-      "basis": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering.",
+      "basis": "P0 betekent onbekende fase, niet buiten het leerproces; P5 betekent evaluatie, niet noodzakelijk diplomering. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3147,9 +3172,12 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000002",
-        "HC-000022"
+        "HC-000022",
+        "HG-000073",
+        "HRV-000004",
+        "HRV-000013"
       ],
-      "basis": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17.",
+      "basis": "TD4 betekent hier tijdelijk modelleren, niet noodzakelijk overname van de beoogde handeling zoals in versie 17. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3158,9 +3186,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000003",
-        "HC-000020"
+        "HC-000020",
+        "HRV-000002",
+        "HRV-000011"
       ],
-      "basis": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen.",
+      "basis": "Versie 15 richt zich vooral op leerling en hulpmiddel; versie 17 onderscheidt ook de docent. Gelijke codes hebben verschillende betekenissen. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3169,9 +3199,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000004",
-        "HC-000024"
+        "HC-000024",
+        "HRV-000006",
+        "HRV-000016"
       ],
-      "basis": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid.",
+      "basis": "Geplande verificatie is geen voltooide verificatie; het label autoriteit bewijst geen waarheid. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3180,9 +3212,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000005",
-        "HC-000027"
+        "HC-000027",
+        "HRV-000009",
+        "HRV-000018"
       ],
-      "basis": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik.",
+      "basis": "Een huidige oefenprestatie of reflectie is geen bewijs van duurzaam zelfstandig hergebruik. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3191,9 +3225,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000006",
-        "HC-000026"
+        "HC-000026",
+        "HRV-000008",
+        "HRV-000017"
       ],
-      "basis": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling.",
+      "basis": "Individuele tutorrol, menselijk contact en gezamenlijk product zijn verschillende processen; geen gemeten sociale ontwikkeling. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3202,19 +3238,22 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000007",
-        "HC-000028"
+        "HC-000028",
+        "HRV-000010",
+        "HRV-000019"
       ],
-      "basis": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent.",
+      "basis": "Versie 15 beschrijft ethisch bewustzijn; versie 17 ook inclusief ontwerp en ondersteuning. Gelijke nummers zijn niet equivalent. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000257",
       "label": "Historische indeling: Autonomie",
-      "disposition": "distinct_content",
+      "disposition": "preserve_variants",
       "record_ids": [
-        "HC-000008"
+        "HC-000008",
+        "HG-000012"
       ],
-      "basis": "Onderscheid menselijke opdracht en systeeminitiatief. Uitgebreide output bewijst geen toestemming of feitelijke beslismacht. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "basis": "Onderscheid menselijke opdracht en systeeminitiatief. Uitgebreide output bewijst geen toestemming of feitelijke beslismacht. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3243,9 +3282,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000011",
-        "HC-000025"
+        "HC-000025",
+        "HRV-000007",
+        "HRV-000015"
       ],
-      "basis": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie.",
+      "basis": "Versie 15 mengt rolbewustzijn, technische inzet en inspecteerbaarheid; versie 17 onderscheidt integratie en transparantie. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3254,9 +3295,11 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000012",
-        "HC-000023"
+        "HC-000023",
+        "HRV-000005",
+        "HRV-000014"
       ],
-      "basis": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning.",
+      "basis": "Verkennen, verbinden, toepassen, herzien en verankeren zijn geen gevalideerde oplopende vaardigheidsschaal; versie 17 splitst vormen van ondersteuning. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3295,29 +3338,848 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HC-000016",
-        "HC-000019"
+        "HC-000019",
+        "HRV-000001"
       ],
-      "basis": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels.",
+      "basis": "De vier categorieën uit versie 15 verschillen van de zes uit versie 17; oude taakoverdrachtgrenzen zijn geen actuele instructieregels. Hub 16.2 en waar aanwezig Learn 12.3 zijn als afzonderlijke historische uitwerkingen toegevoegd. Bandcodes blijven bij de bronversie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000266",
       "label": "Historische indeling: Transparantie",
-      "disposition": "distinct_content",
+      "disposition": "preserve_variants",
       "record_ids": [
-        "HC-000017"
+        "HC-000017",
+        "HG-000076"
       ],
-      "basis": "Een verklaarde uitkomst, log en daadwerkelijke toegang tot intern systeemgedrag zijn niet gelijk. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "basis": "Een verklaarde uitkomst, log en daadwerkelijke toegang tot intern systeemgedrag zijn niet gelijk. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
       "id": "CMP-000267",
       "label": "Historische indeling: Adaptieve verwerking",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HC-000018",
+        "HG-000003"
+      ],
+      "basis": "Automatische aanpassing of een goed eindantwoord bewijst niet dat hulp het leerdoel ondersteunt. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming. De woordenboekdefinitie blijft een afzonderlijke beschrijvende betekenis; de historische rubric is een versiegebonden indeling en geen actuele meetregel.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000268",
+      "label": "De handeling van het leren",
       "disposition": "distinct_content",
       "record_ids": [
-        "HC-000018"
+        "HG-000001"
       ],
-      "basis": "Automatische aanpassing of een goed eindantwoord bewijst niet dat hulp het leerdoel ondersteunt. Brongebonden indelingsbegrip, geen menselijke vaardigheid of feitelijke waarneming.",
+      "basis": "De bron onderscheidt of benadrukt: AI kan het product verbeteren terwijl juist de handelingen waardoor leren ontstaat minder zichtbaar worden of verdwijnen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000269",
+      "label": "Handeling",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000002"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een systeemhandeling is geen bewijs dat de overeenkomstige menselijke handeling heeft plaatsgevonden. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000270",
+      "label": "Agency",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000004"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Hetzelfde woord kan menselijk handelingsvermogen en technische handelingsruimte aanduiden. Als die worden samengevoegd verdwijnen verschillen in verantwoordelijkheid en leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000271",
+      "label": "AI-agent",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000005"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Meer technische handelingsruimte bepaalt niet welke onderwijshandelingen zouden moeten worden gedelegeerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000272",
+      "label": "AI-drift",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000006"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Kleine verschuivingen in AI-gebruik kunnen zich opstapelen totdat de activiteit onderwijskundig iets anders is geworden dan oorspronkelijk ontworpen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000273",
+      "label": "AI-ondersteuning",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000007"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Niet de hoeveelheid hulp bepaalt of iets ondersteuning is. De functie van die hulp ten opzichte van de kernhandeling doet dat. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000274",
+      "label": "Alignment / afstemming",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000008"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Beide gaan over “alignment”, maar wat wordt afgestemd en welk bewijs nodig is verschilt fundamenteel. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000275",
+      "label": "Tijdperk van de antwoordmachine",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000009"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Wanneer antwoorden verschijnen voordat een leerling het probleem zelf heeft opgemerkt, kan iets belangrijks verdwijnen voordat het onderdeel van leren wordt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000276",
+      "label": "Aandacht",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000010"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Transformer attention is geen menselijke aandacht, ook al wordt hetzelfde woord gebruikt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000277",
+      "label": "Bevoegdheid",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HG-000011",
+        "HG-000082"
+      ],
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Een bredere veldterm dan een vastgelegd overzicht van systeemrechten of een enkele beslissing.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000278",
+      "label": "Vermogen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000013"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Vermogen is geen taakverdeling. Dat AI iets kan, bepaalt niet wie het moet doen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000279",
+      "label": "Closure Bias",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000014"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Closure Bias gaat over het afsluitende effect van een afgerond antwoord; Illusie van volledigheid over de indruk dat de inhoud zelf volledig is. Een afgerond antwoord kan het onderzoek sluiten voordat de leerling heeft ontdekt wat nog ontbreekt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000280",
+      "label": "Cognitieve verplaatsing",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000015"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Cognitive offloading kan functioneel zijn; cognitieve verplaatsing wordt onderwijskundig relevant wanneer juist het verplaatste werk onderdeel is van wat geleerd moet worden. Efficiëntie is niet neutraal wanneer juist het werk verdwijnt dat de leerling moet ontwikkelen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000281",
+      "label": "Cognitieve uitbesteding",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000016"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Uitbesteding kan functioneel zijn; de onderwijskundige vraag is of juist de uitbestede handeling ontwikkeld moet worden. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000282",
+      "label": "Zekerheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000017"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Modelconfidence is geen leerlingzekerheid, en geen van beide is automatisch bewijs van juistheid. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000283",
+      "label": "Context",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000018"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Meer systeemcontext betekent niet meer begrip of een rijkere onderwijscontext voor de leerling. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000284",
+      "label": "Contextvenster",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000019"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een contextvenster is een technische capaciteit, geen menselijk geheugen, begrip of retentie. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000285",
+      "label": "Gecontroleerde ontkoppeling",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000020"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Presteren met ondersteuning laat niet zien wat zonder die ondersteuning zelfstandig beschikbaar blijft. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000286",
+      "label": "Kernhandeling",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000021"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: De kernhandeling is niet automatisch de moeilijkste, langste of meest zichtbare stap. Zonder kernhandeling blijft “AI mag ondersteunen maar niet overnemen” een lege regel, omdat niet duidelijk is wat niet mag worden overgenomen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000287",
+      "label": "Creativiteit",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000022"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Nieuwe output en een menselijk creatief proces zijn niet hetzelfde construct. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000288",
+      "label": "Besluitvorming",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000023"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Geautomatiseerde selectie is niet automatisch professionele besluitvorming. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000289",
+      "label": "Didactische controleerbaarheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000024"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Wanneer de relevante menselijke handeling uit beeld verdwijnt, kan een docent niet meer betrouwbaar interpreteren wat een AI-ondersteund product over leren zegt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000290",
+      "label": "Didactische vervorming",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000025"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: De opdracht kan er hetzelfde uitzien terwijl AI stilletjes heeft veranderd wat de leerling feitelijk oefent. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000291",
+      "label": "Onderwijs in de beslislus (EITL)",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000026"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een mens in de beslislus is niet genoeg wanneer de onderwijslogica zelf nooit onderdeel van het systeemontwerp was. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000292",
+      "label": "Evaluatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000027"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een evaluator kan een score of kritiek produceren zonder professioneel oordeel in menselijke zin. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000293",
+      "label": "Verschuiving van de bewijsfunctie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000028"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een product kan uitstekend blijven terwijl de gevolgtrekking “dus de leerling heeft het denkwerk gedaan” minder houdbaar wordt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000294",
+      "label": "Uitlegbaarheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000029"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een uitleg kan het systeem begrijpelijker maken zonder te laten zien of de leerling het bedoelde denkwerk heeft uitgevoerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000295",
+      "label": "Feedback",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000030"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: De twee betekenissen delen een woord maar verschillen in doel, actor en bewijs van effect. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000296",
+      "label": "Generalisatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000031"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Modelgeneralisatie is geen bewijs van leertransfer of generalisatie bij de leerling. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000297",
+      "label": "Doel",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000032"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een systeem kan zijn doel optimaliseren en tegelijk het leerdoel omzeilen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000298",
+      "label": "Hallucinatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000033"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Hallucinatie is een systeemoutputprobleem; of het een leerprobleem wordt hangt af van hoe de output wordt gebruikt en gecontroleerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000299",
+      "label": "Mens in de beslislus (HITL)",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000034"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Menselijke aanwezigheid in een workflow betekent niet automatisch dat de onderwijsbedoeling de workflow stuurt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000300",
+      "label": "Mens-AI-samenwerking",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000035"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Samenwerking is hier een relationeel construct: het kan niet alleen vanuit de mens of alleen vanuit het systeem worden gedefinieerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000301",
+      "label": "Illusie van volledigheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000036"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Vorm kan volledigheid suggereren terwijl de onderliggende kennis onvolledig is. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000302",
+      "label": "Bewijs van zelfstandige beheersing",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000037"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Ondersteunde prestatie en zelfstandige beschikbaarheid zijn verschillende claims en vragen om verschillend bewijs. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000303",
+      "label": "Gevolgtrekking",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000038"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Modelinference en menselijke gevolgtrekking delen een woord, niet hetzelfde cognitieve construct. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000304",
+      "label": "Intelligentie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000039"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Het gedeelde woord kan taakprestatie laten lijken op bewijs van hetzelfde soort onderliggende intelligentie. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000305",
+      "label": "Oordeel",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HG-000040",
+        "HG-000084",
+        "HG-000085"
+      ],
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Omvat verschillende vormen, zoals pedagogisch, diagnostisch en beoordelend oordeel; geen synoniem voor één daarvan. Een specifieke vorm van professioneel oordeel; verschilt van een uitsluitend diagnostische of beoordelende conclusie.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000306",
+      "label": "Verantwoordingsmapping",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000041"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een promptlog toont interactie, maar nog niet de afweging of het eigenaarschap achter de uiteindelijke keuzes. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000307",
+      "label": "Kennis",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000042"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Opgeslagen of opgehaalde informatie is niet hetzelfde construct als menselijke kennis. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000308",
+      "label": "Leren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000043"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Dat een systeem “leert” is geen bewijs dat een leerling leert; hetzelfde werkwoord verwijst naar fundamenteel verschillende processen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000309",
+      "label": "Bewijs van leren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000044"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: AI maakt het makkelijker om bewijs van een product te verwarren met bewijs van leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000310",
+      "label": "Beheersing",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HG-000045",
+        "HG-000086"
+      ],
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Een eigenschap van leerlinguitvoering, niet hetzelfde als het bewijs waarmee die eigenschap wordt onderzocht.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000311",
+      "label": "Betekenis geven versus toevoegen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000046"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: “De leerling heeft iets toegevoegd” is een zwak criterium wanneer de betekenisvolle beslissing al door AI was genomen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000312",
+      "label": "Geheugen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000047"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Persistente opslag is niet hetzelfde construct als menselijke retentie. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000313",
+      "label": "Metacognitie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000048"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeemzelfcontrole kan metacognitie ondersteunen, maar is niet zelf de metacognitie van de leerling. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000314",
+      "label": "Waarneming",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000049"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeemdetectie is niet hetzelfde construct als menselijke waarneming. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000315",
+      "label": "Outputbewijs",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000050"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: De bewijsgrens van een product wordt extra belangrijk wanneer AI hetzelfde zichtbare resultaat kan produceren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000316",
+      "label": "Overondersteuning",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000051"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Ondersteuning houdt op ondersteuning te zijn wanneer zij juist de handeling gaat dragen die de leerling moet ontwikkelen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000317",
+      "label": "Eigenaarschap",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HG-000052",
+        "HG-000088"
+      ],
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. De bron behandelt de sectorterm als verwant aan de woordenboekbetekenis maar niet als formele classificatie of bewijs van feitelijke bevoegdheid.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000318",
+      "label": "Prestatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000053"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeemprestatie en leerlingprestatie zijn verschillende objecten, en leerlingprestatie is niet automatisch leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000319",
+      "label": "Personalisering",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000054"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Personalisering krijgt pas onderwijskundige betekenis wanneer de aanpassing een leerdoel dient en niet alleen gemak of betrokkenheid verhoogt. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000320",
+      "label": "Plannen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000055"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een systeemplan kan precies het planningswerk wegnemen dat een leerling moet ontwikkelen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000321",
+      "label": "Cognitieve aanwezigheid versus prestatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000056"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een betere uitkomst betekent niet automatisch meer leren of meer denkwerk van de leerling. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000322",
+      "label": "Probleemoplossen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000057"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een opgelost probleem laat niet zien dat de leerling het probleemoplossende werk heeft uitgevoerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000323",
+      "label": "Procesbewijs",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000058"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Wanneer AI uitkomsten kan verbeteren, wordt bewijs uit het proces belangrijker voor uitspraken over leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000324",
+      "label": "Prompt",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000059"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Promptkwaliteit kan systeemoutput verbeteren zonder het inhoudelijke begrip van de leerling te verbeteren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000325",
+      "label": "Schijncomplexiteit",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000060"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Pseudo-Complexity gaat over de schijn van diepgang; Illusie van volledigheid over de schijn van volledigheid. Generatieve AI kan werk intellectueel rijp laten ogen voordat die rijpheid in het begrip van de leerling aanwezig is. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000326",
+      "label": "Het ontstaan van de vraag",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000061"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Soms zit het leren niet in het beantwoorden van een vraag, maar in het leren opmerken dat die vraag bestaat. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000327",
+      "label": "Redeneren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000062"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Functionele gelijkenis in output maakt de onderliggende menselijke en systeemconstructen niet gelijkwaardig. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000328",
+      "label": "Reflectie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000063"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een model dat eigen output controleert is geen bewijs van metacognitie of menselijke reflectie bij de leerling. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000329",
+      "label": "Reflectieve herintreding",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000064"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: AI kan het proces zo versnellen dat de leerling bij een antwoord uitkomt zonder nog een traceerbaar pad door de redenering te hebben. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000330",
+      "label": "Verantwoordelijkheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000065"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeempermissies, autonomie of uitvoerrechten creëren geen menselijke verantwoordelijkheid. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000331",
+      "label": "Retentie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000066"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeempersistentie is geen menselijke retentie. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000332",
+      "label": "Retrieval-Augmented Generation (RAG)",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000067"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Retrieval kan grounding verbeteren, maar een bron ophalen is niet hetzelfde als een leerling die bron vinden, beoordelen of begrijpen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000333",
+      "label": "Reverse Scaffolding",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000068"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Ondersteuning die zou moeten afnemen kan juist krachtiger, toegankelijker en dieper ingebed raken. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000334",
+      "label": "Scaffolding",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000069"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: De onderwijskundige logica van scaffolding wordt bepaald door de ontwikkeling van de leerling, niet door hoeveel ondersteuning technologie kan bieden. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000335",
+      "label": "Zelfregulatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000070"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een regellus die een systeem stuurt is niet een leerling die het eigen leren reguleert. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000336",
+      "label": "Grens tussen ondersteunen en overnemen",
+      "disposition": "preserve_variants",
+      "record_ids": [
+        "HG-000071",
+        "HG-000087"
+      ],
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Breder dan de brongebonden, leerlingspecifieke grens bij AI-ondersteuning; de beoordeling hangt af van het doel en de uitvoerder.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000337",
+      "label": "Meegaande voltooiing",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000072"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een systeem kan een zwakke gedachtegang sterker laten voelen door haar vloeiend af te maken in plaats van te bevragen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000338",
+      "label": "Terugtraceerprompting",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000074"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Een eindproduct verbergt vaak de reeks AI- en menselijke keuzes die eraan voorafging. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000339",
+      "label": "Transfer",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000075"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Systeemtransfer en leertransfer zijn geen bewijs voor elkaar. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000340",
+      "label": "Waarheidsapathie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000077"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Bij Closure Bias sluit één antwoord te vroeg af; bij Truth Apathy wordt het zoeken zelf minder vanzelfsprekend. Het risico is niet alleen een fout antwoord geloven, maar de gewoonte verliezen om door te blijven zoeken naar wat werkelijk waar is. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000341",
+      "label": "Onzekerheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000078"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Modelonzekerheid en twijfel bij de leerling kunnen onafhankelijk van elkaar veranderen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000342",
+      "label": "Begrip",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000079"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Succesvol systeemgedrag is geen bewijs van leerlingbegrip en beide betekenissen mogen niet worden samengevoegd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000343",
+      "label": "Verificatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000080"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Geautomatiseerde controle kan verificatie ondersteunen zonder te laten zien dat de leerling iets heeft geverifieerd. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000344",
+      "label": "Zichtbaar denkwerk",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000081"
+      ],
+      "basis": "De bron onderscheidt of benadrukt: Wanneer het proces onzichtbaar wordt, worden uitspraken over het denken van de leerling moeilijker te onderbouwen. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000345",
+      "label": "menselijk toezicht",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000083"
+      ],
+      "basis": "Menselijk toezicht is niet hetzelfde als zelf uitvoeren; een wettelijke toepassing vereist afzonderlijke toetsing van de actuele context. De term blijft een afzonderlijke beschrijvende ingang.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000346",
+      "label": "zorgplicht",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000089"
+      ],
+      "basis": "Geen wetenschappelijke effectclaim en geen onderwijsregel uit de broncollectie zelf; rechtsgrond en actuele toepassing moeten afzonderlijk worden vastgesteld. De term blijft een afzonderlijke beschrijvende ingang.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000347",
+      "label": "AI-geletterdheid",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000090"
+      ],
+      "basis": "Breder dan de geregistreerde vaardigheden voor interactie met AI; de bron verwijst ook naar een wettelijke term, zonder hier toepasselijkheid vast te stellen. De term blijft een afzonderlijke beschrijvende ingang.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000348",
+      "label": "formatief handelen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "HG-000091"
+      ],
+      "basis": "Brede veldterm, niet beperkt tot de fasenamen van één formatieve-toetscyclus en geen toetsvorm of effectclaim op zichzelf. De term blijft een afzonderlijke beschrijvende ingang.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

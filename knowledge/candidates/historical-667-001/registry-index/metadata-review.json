@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000078",
+  "source_artifact_id": "ART-000529",
+  "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+  "scope": "Historische herkomst- en dekkingsadministratie; geen actuele status, nieuwe onderwijsregel of kennisrecord.",
+  "reviews": [
+    {
+      "locator_id": "LOC-001401",
+      "source_id": "SRC-000078",
+      "selector": "L6",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-SKILL-TEACHER",
+        "start_line": 6,
+        "end_line": 8,
+        "text": "  - id: REG-SKILL-TEACHER\n    actor: teacher_professional\n    path: skills/teacher.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001402",
+      "source_id": "SRC-000078",
+      "selector": "L9",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-SKILL-LEARNER",
+        "start_line": 9,
+        "end_line": 11,
+        "text": "  - id: REG-SKILL-LEARNER\n    actor: learner\n    path: skills/learner.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001403",
+      "source_id": "SRC-000078",
+      "selector": "L12",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-SKILL-AI-INTERACTION",
+        "start_line": 12,
+        "end_line": 15,
+        "text": "  - id: REG-SKILL-AI-INTERACTION\n    actor: cross_cutting\n    applies_to: [teacher_professional, learner]\n    path: skills/ai-interaction.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001404",
+      "source_id": "SRC-000078",
+      "selector": "L18",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-ARGUMENTATION",
+        "start_line": 18,
+        "end_line": 21,
+        "text": "  - id: REG-MS-ARGUMENTATION\n    actor: learner\n    skill: argumentation\n    path: microstructures/argumentation.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001405",
+      "source_id": "SRC-000078",
+      "selector": "L22",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-LEARNER-SELFREG",
+        "start_line": 22,
+        "end_line": 25,
+        "text": "  - id: REG-MS-LEARNER-SELFREG\n    actor: learner\n    skills: [LSK-040, LSK-041, LSK-042, LSK-043, LSK-044, LSK-045, LSK-046, LSK-047, LSK-048]\n    path: microstructures/learner-self-regulation-and-metacognition.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001406",
+      "source_id": "SRC-000078",
+      "selector": "L26",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-DIAGNOSTIC",
+        "start_line": 26,
+        "end_line": 29,
+        "text": "  - id: REG-MS-TEACHER-DIAGNOSTIC\n    actor: teacher_professional\n    skill: diagnostic_professional_judgement\n    path: microstructures/teacher-diagnostic-judgement.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001407",
+      "source_id": "SRC-000078",
+      "selector": "L30",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-SCAFFOLD",
+        "start_line": 30,
+        "end_line": 33,
+        "text": "  - id: REG-MS-TEACHER-SCAFFOLD\n    actor: teacher_professional\n    skill: scaffolding_and_feedback_regulation\n    path: microstructures/teacher-scaffolding-and-feedback.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001408",
+      "source_id": "SRC-000078",
+      "selector": "L34",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-TEACHER-PEDAGOGICAL",
+        "start_line": 34,
+        "end_line": 37,
+        "text": "  - id: REG-MS-TEACHER-PEDAGOGICAL\n    actor: teacher_professional\n    skill: pedagogical_relational_judgement\n    path: microstructures/teacher-pedagogical-judgement.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001409",
+      "source_id": "SRC-000078",
+      "selector": "L38",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-MS-LEARNER-RETRIEVAL",
+        "start_line": 38,
+        "end_line": 41,
+        "text": "  - id: REG-MS-LEARNER-RETRIEVAL\n    actor: learner\n    skill: retrieval_and_independent_reperformance\n    path: microstructures/learner-retrieval-and-independent-performance.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001410",
+      "source_id": "SRC-000078",
+      "selector": "L44",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-HUMAN-ACTION-MAP-NL",
+        "start_line": 44,
+        "end_line": 50,
+        "text": "  - id: REG-HUMAN-ACTION-MAP-NL\n    actor: learner\n    language: nl\n    status: candidate\n    path: human-actions/\n    purpose: >-\n      Non-hierarchical semantic map for identifying and precisely formulating a possible learner core learning action in context."
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001411",
+      "source_id": "SRC-000078",
+      "selector": "L53",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "REG-REM-INTERVENTIONS",
+        "start_line": 53,
+        "end_line": 54,
+        "text": "  - id: REG-REM-INTERVENTIONS\n    path: remediation/interventions.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001412",
+      "source_id": "SRC-000078",
+      "selector": "L57",
+      "source_blob_sha": "45b11a84ac89462cdc84c9347cafc718f5f3461b",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "AUDIT-SKILL-MS-COVERAGE-001",
+        "start_line": 57,
+        "end_line": 63,
+        "text": "  - id: AUDIT-SKILL-MS-COVERAGE-001\n    path: coverage/skill-microstructure-coverage.yaml\n    status: candidate_audit\n    purpose: >-\n      Makes current skill-to-microstructure coverage and priority gaps explicit without treating absence of a dedicated decomposition as a conformance failure.\n    resolution_log: coverage/resolution-log.yaml\n    current_status: coverage/current-status.yaml"
+      },
+      "basis": "Historische indexvermelding met bronpad, actor en eventuele vaardigheden; de oorspronkelijke registeridentiteit blijft beschikbaar zonder fictief kennisrecord of claim over huidige software.",
+      "production_admitted": false
+    }
+  ]
+}

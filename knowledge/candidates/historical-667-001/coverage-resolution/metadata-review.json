@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-000076",
+  "source_artifact_id": "ART-000522",
+  "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+  "scope": "Historische herkomst- en dekkingsadministratie; geen actuele status, nieuwe onderwijsregel of kennisrecord.",
+  "reviews": [
+    {
+      "locator_id": "LOC-001383",
+      "source_id": "SRC-000076",
+      "selector": "L9",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-RES-001",
+        "start_line": 9,
+        "end_line": 18,
+        "text": "  - id: COV-RES-001\n    source_audit: AUDIT-SKILL-MS-COVERAGE-001\n    finding: >-\n      The teacher pedagogical judgement microstructure registry semantically covered interpret_behaviour_in_context, make_pedagogical_judgement and determine_pedagogical_follow_up but did not declare those contributes_to relations.\n    action: >-\n      Added explicit contributes_to relations for TSK-066, TSK-067 and TSK-068. Related links to evidence discussion, documentation and effect monitoring were also made explicit where the current registry already contains the relevant operations.\n    files_changed:\n      - registries/microstructures/teacher-pedagogical-judgement.yaml\n    effect_on_audit: >-\n      TSK-066, TSK-067 and TSK-068 move from partial to deep candidate coverage in the current status view."
+      },
+      "basis": "Historische registratie van een beschreven repositorycorrectie en de toen gerapporteerde dekking; de genoemde verandering en aantallen zijn geen actuele controle of leerbewijs.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001384",
+      "source_id": "SRC-000076",
+      "selector": "L20",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-RES-002",
+        "start_line": 20,
+        "end_line": 33,
+        "text": "  - id: COV-RES-002\n    source_audit: AUDIT-SKILL-MS-COVERAGE-001\n    finding: >-\n      Learner self-regulation and metacognition were the highest-priority uncovered allocation domain because visible task execution can remain human while AI takes over goal setting, planning, monitoring, routing and adjustment.\n    action: >-\n      Added a sixteen-item learner self-regulation and metacognition microstructure registry covering goal orientation, planning, strategy selection, monitoring, impasse detection, help regulation, resumption of regulatory control, strategy adjustment, effort regulation, self-evaluation and reflection.\n    files_changed:\n      - registries/microstructures/learner-self-regulation-and-metacognition.yaml\n      - registries/index.yaml\n      - registries/coverage/current-status.yaml\n      - evidence/construct-map.yaml\n      - registries/remediation/interventions.yaml\n    effect_on_audit: >-\n      LSK-040 through LSK-048 move to deep candidate coverage. The learner deep-coverage count rises from 4 to 13, and the microstructure count rises from 77 to 93."
+      },
+      "basis": "Historische registratie van een beschreven repositorycorrectie en de toen gerapporteerde dekking; de genoemde verandering en aantallen zijn geen actuele controle of leerbewijs.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001385",
+      "source_id": "SRC-000076",
+      "selector": "L36",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-OPEN-001",
+        "start_line": 36,
+        "end_line": 37,
+        "text": "  - id: COV-OPEN-001\n    finding: Argumentation registry metadata is older and less uniform than the newer deep registries."
+      },
+      "basis": "Historisch openstaand punt in de repositoryadministratie; de oorspronkelijke status blijft zichtbaar, maar is geen uitspraak over de huidige kennisbank.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001386",
+      "source_id": "SRC-000076",
+      "selector": "L38",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-OPEN-002",
+        "start_line": 38,
+        "end_line": 39,
+        "text": "  - id: COV-OPEN-002\n    finding: Several deep registries use a bundle/focus identifier in the top-level skill object rather than a direct skill-registry id."
+      },
+      "basis": "Historisch openstaand punt in de repositoryadministratie; de oorspronkelijke status blijft zichtbaar, maar is geen uitspraak over de huidige kennisbank.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001387",
+      "source_id": "SRC-000076",
+      "selector": "L40",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-OPEN-003",
+        "start_line": 40,
+        "end_line": 41,
+        "text": "  - id: COV-OPEN-003\n    finding: No strict schema currently validates complete skill-registry entries."
+      },
+      "basis": "Historisch openstaand punt in de repositoryadministratie; de oorspronkelijke status blijft zichtbaar, maar is geen uitspraak over de huidige kennisbank.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001388",
+      "source_id": "SRC-000076",
+      "selector": "L42",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-OPEN-004",
+        "start_line": 42,
+        "end_line": 43,
+        "text": "  - id: COV-OPEN-004\n    finding: Registry version metadata still needs full migration to the 0.4 publication policy."
+      },
+      "basis": "Historisch openstaand punt in de repositoryadministratie; de oorspronkelijke status blijft zichtbaar, maar is geen uitspraak over de huidige kennisbank.",
+      "production_admitted": false
+    },
+    {
+      "locator_id": "LOC-001389",
+      "source_id": "SRC-000076",
+      "selector": "L44",
+      "source_blob_sha": "72e469a62944322e6174b1c485c8056b6dc49f01",
+      "disposition": "historical_metadata_only",
+      "source_entry": {
+        "id": "COV-OPEN-005",
+        "start_line": 44,
+        "end_line": 45,
+        "text": "  - id: COV-OPEN-005\n    finding: Teacher assessment and evidence judgement is now the highest-priority deep-coverage gap."
+      },
+      "basis": "Historisch openstaand punt in de repositoryadministratie; de oorspronkelijke status blijft zichtbaar, maar is geen uitspraak over de huidige kennisbank.",
+      "production_admitted": false
+    }
+  ]
+}
