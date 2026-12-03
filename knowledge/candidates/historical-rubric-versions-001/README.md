@@ -7,3 +7,5 @@ Bij epistemische betrouwbaarheid betekent E0 in Learn bijvoorbeeld dat de situat
 [Records en vergelijkingen](records.json) · [Hub 16.2](hub-16/source-routes.json) · [Learn 12.3](learn-12-3/source-routes.json) · [Manifest](manifest.json).
 
 De bandbeschrijvingen gelden binnen hun bronversie. De historische scores krijgen geen rol in actuele beoordeling. De auteur heeft de oorspronkelijke teksten en verschillen vergeleken. Onafhankelijke inhoudsbeoordeling en eventuele externe hergebruikvrijgave staan open.
+
+De 58 herstelvoorstellen en twintig meta-flags uit Hub 16.2 zijn gekoppeld aan bestaande kandidaatrecords. Bij herstelvoorstellen zijn de rubric-ID, band-ID, tekst, instructieverwijzing en het didactische principe exact vergeleken met versie 17. De bronroute verwijst tevens naar de bijbehorende Hub-band en de oorspronkelijke Hub-instructievindplaats. De volledige flagdefinitie is exact vergeleken. De instructieteksten zelf en de 54 Learn-herstelvoorstellen staan nog open.

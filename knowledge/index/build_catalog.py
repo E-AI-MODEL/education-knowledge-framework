@@ -389,7 +389,9 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
         rows = unique(doc["routes"], "locator_id", "source routes")
         versioned_rubrics = sid in VERSIONED_RUBRIC_SOURCES
         expected = {lid for lid, row in locators.items() if row["source_id"] == sid
-                    and (not versioned_rubrics or row.get("source_kind") in {"rubric", "rubric_band"})}
+                    and (not versioned_rubrics or row.get("source_kind") in
+                         ({"rubric", "rubric_band", "fix", "flag"} if sid == "SRC-000008"
+                          else {"rubric", "rubric_band"}))}
         require(set(rows) == expected, f"Incomplete source-route coverage: {sid}")
         skill_source = sid in {"SRC-000086", "SRC-000087", "SRC-000088"}
         micro_source = sid in MICROSTRUCTURE_SOURCES
@@ -467,6 +469,13 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                                    or (not is_family
                                        and re.fullmatch(r"F03\.P0[1-6]\.C0[1-7]", target_type or "") is not None
                                        and kind in {"new_candidate_derivation", "related_existing_variant"})))
+            elif sid == "SRC-000008" and source_kind in {"fix", "flag"}:
+                prior = registered_routes.get(route.get("prior_locator_id"))
+                compatible = (prior is not None and prior["target_record_id"] == rid
+                              and ((source_kind == "fix" and loc["taxonomy_parent_ids"] == ["F10.P03"]
+                                    and kind == "historical_exact_fix_route" and prior["source_id"] == "SRC-000004")
+                                   or (source_kind == "flag" and loc["taxonomy_parent_ids"] == ["F09.P05"]
+                                       and kind == "historical_exact_flag_route" and prior["source_id"] == "SRC-000003")))
             elif versioned_rubrics:
                 expected_route = ("new_candidate_derivation" if source_kind == "rubric"
                                   else "historical_band_definition_route")
@@ -666,6 +675,32 @@ def build_source_routes(reg, arts, sources, locators, known, aliases, read_artif
                         and instruction["selector"] == "/command_library/command_profiles/~1" + command[1:]
                         and instruction["target_record_id"] == rid,
                         f"Historical fix does not match registered instruction: {lid}")
+            elif kind in {"historical_exact_fix_route", "historical_exact_flag_route"}:
+                prior = registered_routes[route["prior_locator_id"]]
+                previous = pointer(read_artifact(sources[prior["source_id"]]["snapshot_artifact_id"]),
+                                   prior["selector"])
+                if kind == "historical_exact_fix_route":
+                    band = registered_routes.get(route.get("rubric_band_locator_id"))
+                    instruction = locators.get(route.get("instruction_locator_id"))
+                    rubric = pointer(raw_source, loc["selector"].rsplit("/bands/", 1)[0])
+                    fields = dict(fix_text=original["fix"], command=original["fix_ref"],
+                                  didactic_principle=original["didactic_principle"])
+                    require(previous.get("legacy_rubric_id") == rubric["rubric_id"]
+                            and previous.get("legacy_band_id") == original["band_id"]
+                            and all(previous.get(k) == v for k, v in fields.items())
+                            and route.get("source_entry") == fields
+                            and band is not None and band["source_id"] == sid
+                            and band["selector"] == loc["selector"]
+                            and band["disposition"] == "historical_band_definition_route"
+                            and instruction is not None and instruction["source_id"] == sid
+                            and instruction["source_kind"] == "command"
+                            and instruction["selector"] == "/command_library/commands/~1" + fields["command"][1:]
+                            and isinstance(pointer(raw_source, instruction["selector"]), str),
+                            f"Historical exact fix does not match source and versioned links: {lid}")
+                else:
+                    require(prior["selector"] == loc["selector"] and previous == original
+                            and route.get("source_entry") == original,
+                            f"Historical exact flag does not match source: {lid}")
             elif kind == "historical_dictionary_scope_route":
                 parent = registered_routes.get(route.get("dictionary_locator_id"))
                 same_meaning = {"kernhandeling": "core_learning_action",

@@ -8974,7 +8974,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000002"
+        "LOC-000002",
+        "LOC-000517"
       ]
     },
     {
@@ -9034,7 +9035,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000133"
+        "LOC-000133",
+        "LOC-000713"
       ]
     },
     {
@@ -9076,7 +9078,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000009"
+        "LOC-000009",
+        "LOC-000532"
       ]
     },
     {
@@ -12222,7 +12225,8 @@
       "historical_locator_ids": [
         "LOC-000163",
         "LOC-000099",
-        "LOC-000029"
+        "LOC-000029",
+        "LOC-000576"
       ]
     },
     {
@@ -12439,7 +12443,8 @@
       "historical_locator_ids": [
         "LOC-000173",
         "LOC-000073",
-        "LOC-000043"
+        "LOC-000043",
+        "LOC-000606"
       ]
     },
     {
@@ -12569,7 +12574,8 @@
         "LOC-000179",
         "LOC-000206",
         "LOC-000083",
-        "LOC-000013"
+        "LOC-000013",
+        "LOC-000541"
       ]
     },
     {
@@ -12618,7 +12624,8 @@
         "LOC-000181",
         "LOC-000210",
         "LOC-000095",
-        "LOC-000026"
+        "LOC-000026",
+        "LOC-000569"
       ]
     },
     {
@@ -12727,7 +12734,8 @@
       "historical_locator_ids": [
         "LOC-000187",
         "LOC-000078",
-        "LOC-000006"
+        "LOC-000006",
+        "LOC-000526"
       ]
     },
     {
@@ -13055,7 +13063,8 @@
       "historical_locator_ids": [
         "LOC-000218",
         "LOC-000097",
-        "LOC-000039"
+        "LOC-000039",
+        "LOC-000597"
       ]
     },
     {
@@ -13207,7 +13216,8 @@
         "LOC-000225",
         "LOC-000062",
         "LOC-000048",
-        "LOC-001533"
+        "LOC-001533",
+        "LOC-000617"
       ]
     },
     {
@@ -13322,7 +13332,8 @@
         "LOC-000230",
         "LOC-000063",
         "LOC-000052",
-        "LOC-001538"
+        "LOC-001538",
+        "LOC-000625"
       ]
     },
     {
@@ -13350,7 +13361,9 @@
         "LOC-000070",
         "LOC-000028",
         "LOC-000051",
-        "LOC-001539"
+        "LOC-001539",
+        "LOC-000573",
+        "LOC-000623"
       ]
     },
     {
@@ -13415,7 +13428,8 @@
       "historical_locator_ids": [
         "LOC-000236",
         "LOC-000075",
-        "LOC-000037"
+        "LOC-000037",
+        "LOC-000593"
       ]
     },
     {
@@ -14245,7 +14259,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000117"
+        "LOC-000117",
+        "LOC-000697"
       ]
     },
     {
@@ -14265,7 +14280,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000118"
+        "LOC-000118",
+        "LOC-000698"
       ]
     },
     {
@@ -14285,7 +14301,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000119"
+        "LOC-000119",
+        "LOC-000699"
       ]
     },
     {
@@ -14305,7 +14322,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000120"
+        "LOC-000120",
+        "LOC-000700"
       ]
     },
     {
@@ -14325,7 +14343,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000121"
+        "LOC-000121",
+        "LOC-000701"
       ]
     },
     {
@@ -14345,7 +14364,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000122"
+        "LOC-000122",
+        "LOC-000702"
       ]
     },
     {
@@ -14365,7 +14385,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000123"
+        "LOC-000123",
+        "LOC-000703"
       ]
     },
     {
@@ -14385,7 +14406,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000124"
+        "LOC-000124",
+        "LOC-000704"
       ]
     },
     {
@@ -14408,7 +14430,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000125"
+        "LOC-000125",
+        "LOC-000705"
       ]
     },
     {
@@ -14428,7 +14451,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000126"
+        "LOC-000126",
+        "LOC-000706"
       ]
     },
     {
@@ -14451,7 +14475,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000127"
+        "LOC-000127",
+        "LOC-000707"
       ]
     },
     {
@@ -14475,7 +14500,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000128"
+        "LOC-000128",
+        "LOC-000708"
       ]
     },
     {
@@ -14495,7 +14521,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000129"
+        "LOC-000129",
+        "LOC-000709"
       ]
     },
     {
@@ -14518,7 +14545,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000130"
+        "LOC-000130",
+        "LOC-000710"
       ]
     },
     {
@@ -14538,7 +14566,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000131"
+        "LOC-000131",
+        "LOC-000711"
       ]
     },
     {
@@ -14558,7 +14587,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000132"
+        "LOC-000132",
+        "LOC-000712"
       ]
     },
     {
@@ -14578,7 +14608,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000134"
+        "LOC-000134",
+        "LOC-000714"
       ]
     },
     {
@@ -14598,7 +14629,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000135"
+        "LOC-000135",
+        "LOC-000715"
       ]
     },
     {
@@ -14621,7 +14653,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000136"
+        "LOC-000136",
+        "LOC-000716"
       ]
     },
     {
@@ -14642,7 +14675,8 @@
       },
       "historical_locator_ids": [
         "LOC-000137",
-        "LOC-000012"
+        "LOC-000012",
+        "LOC-000539"
       ]
     },
     {
@@ -14664,7 +14698,8 @@
       "historical_locator_ids": [
         "LOC-000138",
         "LOC-000069",
-        "LOC-000010"
+        "LOC-000010",
+        "LOC-000534"
       ]
     },
     {
@@ -14932,7 +14967,8 @@
       },
       "historical_locator_ids": [
         "LOC-000060",
-        "LOC-000031"
+        "LOC-000031",
+        "LOC-000580"
       ]
     },
     {
@@ -14954,7 +14990,9 @@
       "historical_locator_ids": [
         "LOC-000061",
         "LOC-000008",
-        "LOC-000045"
+        "LOC-000045",
+        "LOC-000530",
+        "LOC-000610"
       ]
     },
     {
@@ -14998,7 +15036,8 @@
       },
       "historical_locator_ids": [
         "LOC-000065",
-        "LOC-000034"
+        "LOC-000034",
+        "LOC-000586"
       ]
     },
     {
@@ -15023,7 +15062,9 @@
       "historical_locator_ids": [
         "LOC-000066",
         "LOC-000030",
-        "LOC-000036"
+        "LOC-000036",
+        "LOC-000578",
+        "LOC-000591"
       ]
     },
     {
@@ -15044,7 +15085,8 @@
       },
       "historical_locator_ids": [
         "LOC-000067",
-        "LOC-000032"
+        "LOC-000032",
+        "LOC-000582"
       ]
     },
     {
@@ -15131,7 +15173,8 @@
       },
       "historical_locator_ids": [
         "LOC-000076",
-        "LOC-000038"
+        "LOC-000038",
+        "LOC-000595"
       ]
     },
     {
@@ -15153,7 +15196,9 @@
       "historical_locator_ids": [
         "LOC-000077",
         "LOC-000005",
-        "LOC-000023"
+        "LOC-000023",
+        "LOC-000524",
+        "LOC-000563"
       ]
     },
     {
@@ -15174,7 +15219,8 @@
       },
       "historical_locator_ids": [
         "LOC-000079",
-        "LOC-000007"
+        "LOC-000007",
+        "LOC-000528"
       ]
     },
     {
@@ -15195,7 +15241,8 @@
       },
       "historical_locator_ids": [
         "LOC-000080",
-        "LOC-000004"
+        "LOC-000004",
+        "LOC-000521"
       ]
     },
     {
@@ -15216,7 +15263,8 @@
       },
       "historical_locator_ids": [
         "LOC-000081",
-        "LOC-000011"
+        "LOC-000011",
+        "LOC-000537"
       ]
     },
     {
@@ -15277,7 +15325,8 @@
       },
       "historical_locator_ids": [
         "LOC-000086",
-        "LOC-000016"
+        "LOC-000016",
+        "LOC-000547"
       ]
     },
     {
@@ -15298,7 +15347,8 @@
       },
       "historical_locator_ids": [
         "LOC-000088",
-        "LOC-000018"
+        "LOC-000018",
+        "LOC-000552"
       ]
     },
     {
@@ -15339,7 +15389,8 @@
       },
       "historical_locator_ids": [
         "LOC-000090",
-        "LOC-000020"
+        "LOC-000020",
+        "LOC-000556"
       ]
     },
     {
@@ -15380,7 +15431,8 @@
       },
       "historical_locator_ids": [
         "LOC-000093",
-        "LOC-000024"
+        "LOC-000024",
+        "LOC-000565"
       ]
     },
     {
@@ -15401,7 +15453,8 @@
       },
       "historical_locator_ids": [
         "LOC-000094",
-        "LOC-000025"
+        "LOC-000025",
+        "LOC-000567"
       ]
     },
     {
@@ -15422,7 +15475,8 @@
       },
       "historical_locator_ids": [
         "LOC-000096",
-        "LOC-000035"
+        "LOC-000035",
+        "LOC-000589"
       ]
     },
     {
@@ -15509,7 +15563,8 @@
       },
       "historical_locator_ids": [
         "LOC-000102",
-        "LOC-000041"
+        "LOC-000041",
+        "LOC-000602"
       ]
     },
     {
@@ -15530,7 +15585,8 @@
       },
       "historical_locator_ids": [
         "LOC-000103",
-        "LOC-000042"
+        "LOC-000042",
+        "LOC-000604"
       ]
     },
     {
@@ -15552,7 +15608,9 @@
       "historical_locator_ids": [
         "LOC-000104",
         "LOC-000044",
-        "LOC-000054"
+        "LOC-000054",
+        "LOC-000608",
+        "LOC-000630"
       ]
     },
     {
@@ -15573,7 +15631,8 @@
       },
       "historical_locator_ids": [
         "LOC-000105",
-        "LOC-000047"
+        "LOC-000047",
+        "LOC-000615"
       ]
     },
     {
@@ -15594,7 +15653,8 @@
       },
       "historical_locator_ids": [
         "LOC-000107",
-        "LOC-000049"
+        "LOC-000049",
+        "LOC-000619"
       ]
     },
     {
@@ -15675,7 +15735,8 @@
       },
       "historical_locator_ids": [
         "LOC-000111",
-        "LOC-000056"
+        "LOC-000056",
+        "LOC-000634"
       ]
     },
     {
@@ -15699,7 +15760,8 @@
       },
       "historical_locator_ids": [
         "LOC-000112",
-        "LOC-000055"
+        "LOC-000055",
+        "LOC-000632"
       ]
     },
     {
@@ -15720,7 +15782,8 @@
       },
       "historical_locator_ids": [
         "LOC-000113",
-        "LOC-000058"
+        "LOC-000058",
+        "LOC-000638"
       ]
     },
     {
@@ -15783,7 +15846,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000001"
+        "LOC-000001",
+        "LOC-000515"
       ]
     },
     {
@@ -15804,7 +15868,9 @@
       },
       "historical_locator_ids": [
         "LOC-000003",
-        "LOC-000021"
+        "LOC-000021",
+        "LOC-000519",
+        "LOC-000558"
       ]
     },
     {
@@ -15824,7 +15890,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000014"
+        "LOC-000014",
+        "LOC-000543"
       ]
     },
     {
@@ -15847,7 +15914,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000015"
+        "LOC-000015",
+        "LOC-000545"
       ]
     },
     {
@@ -15867,7 +15935,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000017"
+        "LOC-000017",
+        "LOC-000550"
       ]
     },
     {
@@ -15887,7 +15956,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000019"
+        "LOC-000019",
+        "LOC-000554"
       ]
     },
     {
@@ -15912,7 +15982,8 @@
       },
       "historical_locator_ids": [
         "LOC-000022",
-        "LOC-001532"
+        "LOC-001532",
+        "LOC-000560"
       ]
     },
     {
@@ -15932,7 +16003,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000027"
+        "LOC-000027",
+        "LOC-000571"
       ]
     },
     {
@@ -15953,7 +16025,9 @@
       },
       "historical_locator_ids": [
         "LOC-000033",
-        "LOC-000057"
+        "LOC-000057",
+        "LOC-000584",
+        "LOC-000636"
       ]
     },
     {
@@ -15976,7 +16050,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000040"
+        "LOC-000040",
+        "LOC-000599"
       ]
     },
     {
@@ -15996,7 +16071,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000046"
+        "LOC-000046",
+        "LOC-000612"
       ]
     },
     {
@@ -16016,7 +16092,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000050"
+        "LOC-000050",
+        "LOC-000621"
       ]
     },
     {
@@ -16039,7 +16116,8 @@
         "identity_id": null
       },
       "historical_locator_ids": [
-        "LOC-000053"
+        "LOC-000053",
+        "LOC-000628"
       ]
     },
     {
@@ -58562,6 +58640,552 @@
       "disposition": "historical_band_definition_route",
       "artifact_id": "ART-000685",
       "pointer": "/routes/67"
+    },
+    {
+      "locator_id": "LOC-000515",
+      "target_record_id": "FIX-000001",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/68"
+    },
+    {
+      "locator_id": "LOC-000517",
+      "target_record_id": "DK-000002",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/69"
+    },
+    {
+      "locator_id": "LOC-000519",
+      "target_record_id": "FIX-000002",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/70"
+    },
+    {
+      "locator_id": "LOC-000521",
+      "target_record_id": "INS-000007",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/71"
+    },
+    {
+      "locator_id": "LOC-000524",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/72"
+    },
+    {
+      "locator_id": "LOC-000526",
+      "target_record_id": "WF-000034",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/73"
+    },
+    {
+      "locator_id": "LOC-000528",
+      "target_record_id": "WF-000108",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/74"
+    },
+    {
+      "locator_id": "LOC-000530",
+      "target_record_id": "WF-000103",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/75"
+    },
+    {
+      "locator_id": "LOC-000532",
+      "target_record_id": "DK-000007",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/76"
+    },
+    {
+      "locator_id": "LOC-000534",
+      "target_record_id": "INT-000002",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/77"
+    },
+    {
+      "locator_id": "LOC-000537",
+      "target_record_id": "WF-000109",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/78"
+    },
+    {
+      "locator_id": "LOC-000539",
+      "target_record_id": "INT-000001",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/79"
+    },
+    {
+      "locator_id": "LOC-000541",
+      "target_record_id": "WF-000027",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/80"
+    },
+    {
+      "locator_id": "LOC-000543",
+      "target_record_id": "FIX-000003",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/81"
+    },
+    {
+      "locator_id": "LOC-000545",
+      "target_record_id": "FIX-000004",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/82"
+    },
+    {
+      "locator_id": "LOC-000547",
+      "target_record_id": "WF-000112",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/83"
+    },
+    {
+      "locator_id": "LOC-000550",
+      "target_record_id": "FIX-000005",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/84"
+    },
+    {
+      "locator_id": "LOC-000552",
+      "target_record_id": "WF-000113",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/85"
+    },
+    {
+      "locator_id": "LOC-000554",
+      "target_record_id": "FIX-000006",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/86"
+    },
+    {
+      "locator_id": "LOC-000556",
+      "target_record_id": "WF-000115",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/87"
+    },
+    {
+      "locator_id": "LOC-000558",
+      "target_record_id": "FIX-000002",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/88"
+    },
+    {
+      "locator_id": "LOC-000560",
+      "target_record_id": "FIX-000007",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/89"
+    },
+    {
+      "locator_id": "LOC-000563",
+      "target_record_id": "WF-000107",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/90"
+    },
+    {
+      "locator_id": "LOC-000565",
+      "target_record_id": "WF-000117",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/91"
+    },
+    {
+      "locator_id": "LOC-000567",
+      "target_record_id": "INS-000008",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/92"
+    },
+    {
+      "locator_id": "LOC-000569",
+      "target_record_id": "WF-000029",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/93"
+    },
+    {
+      "locator_id": "LOC-000571",
+      "target_record_id": "FIX-000008",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/94"
+    },
+    {
+      "locator_id": "LOC-000573",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/95"
+    },
+    {
+      "locator_id": "LOC-000576",
+      "target_record_id": "WF-000011",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/96"
+    },
+    {
+      "locator_id": "LOC-000578",
+      "target_record_id": "INS-000003",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/97"
+    },
+    {
+      "locator_id": "LOC-000580",
+      "target_record_id": "INS-000001",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/98"
+    },
+    {
+      "locator_id": "LOC-000582",
+      "target_record_id": "INS-000004",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/99"
+    },
+    {
+      "locator_id": "LOC-000584",
+      "target_record_id": "FIX-000009",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/100"
+    },
+    {
+      "locator_id": "LOC-000586",
+      "target_record_id": "INS-000002",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/101"
+    },
+    {
+      "locator_id": "LOC-000589",
+      "target_record_id": "WF-000118",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/102"
+    },
+    {
+      "locator_id": "LOC-000591",
+      "target_record_id": "INS-000003",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/103"
+    },
+    {
+      "locator_id": "LOC-000593",
+      "target_record_id": "WF-000066",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/104"
+    },
+    {
+      "locator_id": "LOC-000595",
+      "target_record_id": "INS-000006",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/105"
+    },
+    {
+      "locator_id": "LOC-000597",
+      "target_record_id": "WF-000050",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/106"
+    },
+    {
+      "locator_id": "LOC-000599",
+      "target_record_id": "FIX-000010",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/107"
+    },
+    {
+      "locator_id": "LOC-000602",
+      "target_record_id": "WF-000119",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/108"
+    },
+    {
+      "locator_id": "LOC-000604",
+      "target_record_id": "WF-000120",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/109"
+    },
+    {
+      "locator_id": "LOC-000606",
+      "target_record_id": "WF-000021",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/110"
+    },
+    {
+      "locator_id": "LOC-000608",
+      "target_record_id": "WF-000121",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/111"
+    },
+    {
+      "locator_id": "LOC-000610",
+      "target_record_id": "WF-000103",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/112"
+    },
+    {
+      "locator_id": "LOC-000612",
+      "target_record_id": "FIX-000011",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/113"
+    },
+    {
+      "locator_id": "LOC-000615",
+      "target_record_id": "INS-000012",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/114"
+    },
+    {
+      "locator_id": "LOC-000617",
+      "target_record_id": "WF-000057",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/115"
+    },
+    {
+      "locator_id": "LOC-000619",
+      "target_record_id": "INS-000013",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/116"
+    },
+    {
+      "locator_id": "LOC-000621",
+      "target_record_id": "FIX-000012",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/117"
+    },
+    {
+      "locator_id": "LOC-000623",
+      "target_record_id": "WF-000063",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/118"
+    },
+    {
+      "locator_id": "LOC-000625",
+      "target_record_id": "WF-000062",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/119"
+    },
+    {
+      "locator_id": "LOC-000628",
+      "target_record_id": "FIX-000013",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/120"
+    },
+    {
+      "locator_id": "LOC-000630",
+      "target_record_id": "WF-000121",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/121"
+    },
+    {
+      "locator_id": "LOC-000632",
+      "target_record_id": "INS-000016",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/122"
+    },
+    {
+      "locator_id": "LOC-000634",
+      "target_record_id": "WF-000123",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/123"
+    },
+    {
+      "locator_id": "LOC-000636",
+      "target_record_id": "FIX-000009",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/124"
+    },
+    {
+      "locator_id": "LOC-000638",
+      "target_record_id": "WF-000124",
+      "disposition": "historical_exact_fix_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/125"
+    },
+    {
+      "locator_id": "LOC-000697",
+      "target_record_id": "SIG-000001",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/126"
+    },
+    {
+      "locator_id": "LOC-000698",
+      "target_record_id": "SIG-000002",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/127"
+    },
+    {
+      "locator_id": "LOC-000699",
+      "target_record_id": "SIG-000003",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/128"
+    },
+    {
+      "locator_id": "LOC-000700",
+      "target_record_id": "SIG-000004",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/129"
+    },
+    {
+      "locator_id": "LOC-000701",
+      "target_record_id": "SIG-000005",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/130"
+    },
+    {
+      "locator_id": "LOC-000702",
+      "target_record_id": "SIG-000006",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/131"
+    },
+    {
+      "locator_id": "LOC-000703",
+      "target_record_id": "SIG-000007",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/132"
+    },
+    {
+      "locator_id": "LOC-000704",
+      "target_record_id": "SIG-000008",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/133"
+    },
+    {
+      "locator_id": "LOC-000705",
+      "target_record_id": "SIG-000009",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/134"
+    },
+    {
+      "locator_id": "LOC-000706",
+      "target_record_id": "SIG-000010",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/135"
+    },
+    {
+      "locator_id": "LOC-000707",
+      "target_record_id": "SIG-000011",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/136"
+    },
+    {
+      "locator_id": "LOC-000708",
+      "target_record_id": "SIG-000012",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/137"
+    },
+    {
+      "locator_id": "LOC-000709",
+      "target_record_id": "SIG-000013",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/138"
+    },
+    {
+      "locator_id": "LOC-000710",
+      "target_record_id": "SIG-000014",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/139"
+    },
+    {
+      "locator_id": "LOC-000711",
+      "target_record_id": "SIG-000015",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/140"
+    },
+    {
+      "locator_id": "LOC-000712",
+      "target_record_id": "SIG-000016",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/141"
+    },
+    {
+      "locator_id": "LOC-000713",
+      "target_record_id": "DK-000005",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/142"
+    },
+    {
+      "locator_id": "LOC-000714",
+      "target_record_id": "SIG-000017",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/143"
+    },
+    {
+      "locator_id": "LOC-000715",
+      "target_record_id": "SIG-000018",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/144"
+    },
+    {
+      "locator_id": "LOC-000716",
+      "target_record_id": "SIG-000019",
+      "disposition": "historical_exact_flag_route",
+      "artifact_id": "ART-000685",
+      "pointer": "/routes/145"
     },
     {
       "locator_id": "LOC-000717",

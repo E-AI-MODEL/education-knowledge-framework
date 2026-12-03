@@ -6,9 +6,9 @@
   "baseline_linked_locator_count": 991,
   "baseline_metadata_only_locator_count": 37,
   "planned_locator_count": 667,
-  "completed_locator_count": 429,
-  "pending_locator_count": 238,
-  "linked_locator_count": 236,
+  "completed_locator_count": 507,
+  "pending_locator_count": 160,
+  "linked_locator_count": 314,
   "metadata_only_locator_count": 76,
   "source_groups": [
     {
@@ -452,7 +452,7 @@
             "LOC-000715",
             "LOC-000716"
           ],
-          "status": "rubric_routes_prepared"
+          "status": "rubric_fix_flag_routes_prepared"
         },
         {
           "source_id": "SRC-000009",

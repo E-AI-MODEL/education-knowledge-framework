@@ -49,7 +49,7 @@ class WorkformSourceTests(unittest.TestCase):
         rows = self.routes(self.doc)
         first_rows = [r for r in rows if r["artifact_id"] == self.route_aid]
         self.assertEqual(len(first_rows), 64)
-        self.assertEqual(len(rows), 1227)
+        self.assertEqual(len(rows), 1305)
         self.assertEqual(rows, self.stored["source_routes"])
         self.assertEqual(len(self.batch["records"]), 47)
         self.assertEqual(len(self.batch["relations"]), 13)
@@ -90,13 +90,13 @@ class WorkformSourceTests(unittest.TestCase):
                   if r["disposition"] != "new_candidate_derivation"}
         self.assertEqual(reused, {"LOC-000233": "WF-000028", "LOC-000234": "DK-000008"})
         self.assertTrue(all(not r["production_admitted"] for r in doc["routes"]))
-        self.assertEqual(len({r["locator_id"] for r in rows}), 1227)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 1305)
 
     def test_four_didactic_sources_complete(self):
         from collections import Counter
         rows = self.routes(self.doc)
         self.assertEqual(rows, self.stored["source_routes"])
-        self.assertEqual(len(rows), 1227)
+        self.assertEqual(len(rows), 1305)
         expected = {"ART-000629": ("SRC-000003", 35),
                     "ART-000630": ("SRC-000002", 58),
                     "ART-000631": ("SRC-000004", 58),
@@ -120,7 +120,7 @@ class WorkformSourceTests(unittest.TestCase):
         self.assertEqual(Counter(r["disposition"] for r in fix_rows),
                          {"new_candidate_derivation": 15, "existing_source_derivation": 2,
                           "related_existing_variant": 1, "historical_instruction_route": 40})
-        self.assertEqual(len({r["locator_id"] for r in rows}), 1227)
+        self.assertEqual(len({r["locator_id"] for r in rows}), 1305)
 
     def test_didactic_manifest_deliverables_match_registered_files(self):
         manifest_path = REPO / self.arts["ART-000633"]["publication_path"]
@@ -141,7 +141,7 @@ class WorkformSourceTests(unittest.TestCase):
                     "ART-000637": ("SRC-000071", 26),
                     "ART-000638": ("SRC-000072", 26),
                     "ART-000639": ("SRC-000073", 25)}
-        self.assertEqual(len(rows), 1227)
+        self.assertEqual(len(rows), 1305)
         for aid, (sid, count) in expected.items():
             selected = [r for r in rows if r["artifact_id"] == aid]
             self.assertEqual(len(selected), count)
@@ -349,9 +349,10 @@ class WorkformSourceTests(unittest.TestCase):
                     self.assertTrue(ids <= metadata)
                 elif s["status"] == "model_only_review_prepared":
                     self.assertTrue(ids <= model)
-                elif s["status"] == "rubric_routes_prepared":
-                    rubric_ids = {lid for lid in ids
-                                  if self.locators[lid]["source_kind"] in {"rubric", "rubric_band"}}
+                elif s["status"] in {"rubric_routes_prepared", "rubric_fix_flag_routes_prepared"}:
+                    kinds = ({"rubric", "rubric_band", "fix", "flag"}
+                             if s["status"] == "rubric_fix_flag_routes_prepared" else {"rubric", "rubric_band"})
+                    rubric_ids = {lid for lid in ids if self.locators[lid]["source_kind"] in kinds}
                     self.assertEqual(ids & disposed, rubric_ids)
                     self.assertTrue(rubric_ids <= linked)
                 else:
@@ -379,6 +380,20 @@ class WorkformSourceTests(unittest.TestCase):
         learn = self.read_artifact("ART-000686")
         self.assertTrue({r["target_record_id"] for r in hub["routes"]}.isdisjoint(
                         r["target_record_id"] for r in learn["routes"]))
+        fixes = [r for r in hub["routes"] if r["disposition"] == "historical_exact_fix_route"]
+        flags = [r for r in hub["routes"] if r["disposition"] == "historical_exact_flag_route"]
+        self.assertEqual((len(fixes), len(flags)), (58, 20))
+        for field in ("rubric_band_locator_id", "instruction_locator_id"):
+            invalid = copy.deepcopy(hub)
+            wrong = next(r for r in invalid["routes"] if r["locator_id"] == fixes[0]["locator_id"])
+            wrong[field] = "LOC-000513"
+            with self.assertRaisesRegex(ValueError, "Historical exact fix"):
+                self.routes(invalid, route_aid="ART-000685")
+        invalid = copy.deepcopy(hub)
+        wrong = next(r for r in invalid["routes"] if r["locator_id"] == flags[0]["locator_id"])
+        wrong["source_entry"]["meaning"] = "Onjuiste betekenis"
+        with self.assertRaisesRegex(ValueError, "Historical exact flag"):
+            self.routes(invalid, route_aid="ART-000685")
 
     def test_human_action_wrong_target_rejected(self):
         aid = "ART-000636"
