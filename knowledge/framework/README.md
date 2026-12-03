@@ -9,7 +9,7 @@ Het Onafhankelijk Didactisch Framework is een verzameling definities, categorie√
 | Product | Wat wordt geleverd? |
 | --- | --- |
 | Didactisch framework | Definities, indelingen, relatiebetekenissen, inhoudelijke contracten, profielgrenzen, gebruiks- en kwaliteitsafspraken. Geen concrete curriculum- of kennisrecords nodig. |
-| Landelijke VO-kennisbank | Dezelfde structuur, gevuld met zelfstandige algemene didactische kennis, vakinhoud, curriculumversies, toepassingen, onderbouwingen en gekwalificeerde relaties. |
+| VO-kennisbank | Dezelfde structuur, gevuld met zelfstandige algemene didactische kennis, vakinhoud, curriculumversies, toepassingen, onderbouwingen en gekwalificeerde relaties. |
 
 Het framework blijft bruikbaar zonder de kennisbank. De kennisbank gebruikt het framework. Een onderwijsinstelling, uitgever, onderzoeker of softwareontwikkelaar kan eigen inhoud toevoegen, zonder dat de begrippen daardoor een andere betekenis krijgen. Teacher Assistant is slechts een mogelijke afnemer. Geen verplicht projectgebonden model, AI-gebruik, rubric, slashcommand, lesfasering, leverancier, database of applicatie.
 
