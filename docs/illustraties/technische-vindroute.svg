@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title description">
+  <title id="title">Van record-ID naar kennisrecord</title>
+  <desc id="description">Het record PP002-WI-K01 staat in catalog.json bij ART-000057 en JSON-pointer /records/0. Het bestandsregister registry.json koppelt ART-000057 aan knowledge/candidates/production-pilot-002/wi.json. Het record bevat de definitie Breuk als rationaal getal, context, relaties en herkomst.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#718596"/></marker></defs>
+  <rect width="960" height="620" rx="18" fill="#f3f6f8"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#18334a">
+    <text x="28" y="39" font-size="14" font-weight="700" letter-spacing="1.7" fill="#436b86">TECHNISCHE VINDROUTE / WERKELIJK RECORD</text>
+    <text x="28" y="80" font-size="34" font-weight="700">Van ID naar onderwijskennis</text>
+    <text x="28" y="108" font-size="19" fill="#536979">Een zoekroute door bestaande JSON-bestanden, zonder verplichte applicatie</text>
+    <g data-record-id="PP002-WI-K01">
+      <rect x="28" y="140" width="424" height="178" rx="12" fill="#e6eff6" stroke="#c6d6e0"/>
+      <text x="48" y="174" font-size="15" font-weight="700" fill="#426f91">01 / RECORD-ID</text>
+      <text x="48" y="224" font-family="monospace" font-size="32" font-weight="700">PP002-WI-K01</text>
+      <text x="48" y="258" font-size="20">Zoek deze vaste identiteit.</text>
+      <text x="48" y="289" font-size="16" fill="#536979">Het ID verwijst naar één geregistreerd record.</text>
+    </g>
+    <path d="M452 228H503" stroke="#718596" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g data-artifact-id="ART-000057" data-pointer="/records/0">
+      <rect x="508" y="140" width="424" height="178" rx="12" fill="#fff" stroke="#d9cdb6"/>
+      <text x="528" y="174" font-size="15" font-weight="700" fill="#916328">02 / CATALOGUS</text>
+      <text x="528" y="209" font-family="monospace" font-size="26" font-weight="700">catalog.json</text>
+      <text x="528" y="251" font-family="monospace" font-size="19">artifact_id: ART-000057</text>
+      <text x="528" y="282" font-family="monospace" font-size="19">pointer:     /records/0</text>
+    </g>
+    <path d="M720 318V365" stroke="#718596" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g data-artifact-id="ART-000057" data-publication-path="knowledge/candidates/production-pilot-002/wi.json">
+      <rect x="508" y="370" width="424" height="178" rx="12" fill="#fff" stroke="#d9cdb6"/>
+      <text x="528" y="403" font-size="15" font-weight="700" fill="#916328">03 / BESTANDSREGISTER</text>
+      <text x="528" y="438" font-family="monospace" font-size="26" font-weight="700">registry.json</text>
+      <text x="528" y="466" font-size="16" fill="#536979">publication_path van ART-000057:</text>
+      <text x="528" y="492" font-family="monospace" font-size="17">knowledge/candidates/</text>
+      <text x="528" y="520" font-family="monospace" font-size="17">production-pilot-002/wi.json</text>
+    </g>
+    <path d="M508 459H457" stroke="#718596" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g data-record-id="PP002-WI-K01" data-pointer="/records/0">
+      <rect x="28" y="370" width="424" height="178" rx="12" fill="#e2f0eb" stroke="#b9d5cd"/>
+      <text x="48" y="403" font-size="15" font-weight="700" fill="#247b6a">04 / GEGEVENSBESTAND</text>
+      <text x="48" y="438" font-family="monospace" font-size="26" font-weight="700">wi.json → records[0]</text>
+      <text x="48" y="477" font-size="24" font-weight="700">Breuk als rationaal getal</text>
+      <text x="48" y="505" font-size="17">Definitie, context, relaties, bronnen</text>
+      <text x="48" y="527" font-size="17">en beoordelingsstatus.</text>
+    </g>
+    <text x="28" y="586" font-size="17" fill="#536979">De catalogus bevat verwijzingen. De inhoud blijft in de kennisbestanden.</text>
+  </g>
+</svg>

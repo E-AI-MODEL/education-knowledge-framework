@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "7a41c541f963bcf9d03bf2a9703142e1ec1f033b",
+      "publication_blob_sha": "97a9cf5bceaf7d34bebd4ab63c72114c7486ad33",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -478,7 +478,7 @@
     {
       "id": "ART-000038",
       "publication_path": "docs/illustraties/project-overzicht.svg",
-      "publication_blob_sha": "1557c7fbf7f9691330727d6da282077618b77707",
+      "publication_blob_sha": "7ae43c2f6fe9e43a118ebd1735cd764c9e9b5da4",
       "availability": "local_revised",
       "provenance": {
         "path": "docs/illustraties/project-overzicht.svg",
@@ -8429,6 +8429,18 @@
         "path": "LICENSE.md",
         "blob_sha": "4d57e9559f27a0fef531d59e4a92a686e116f88a",
         "byte_size": 3904
+      }
+    },
+    {
+      "id": "ART-000693",
+      "origin": "publication_native",
+      "publication_path": "docs/illustraties/technische-vindroute.svg",
+      "publication_blob_sha": "4cb6f3e7005ac645dc1babc6f9a5f81824e4c8d4",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/illustraties/technische-vindroute.svg",
+        "blob_sha": "4cb6f3e7005ac645dc1babc6f9a5f81824e4c8d4",
+        "byte_size": 4046
       }
     }
   ],
