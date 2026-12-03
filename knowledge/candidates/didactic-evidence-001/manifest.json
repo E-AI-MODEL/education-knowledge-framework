@@ -28,16 +28,16 @@
     {
       "id": "SRC-000092",
       "path": "knowledge/candidates/didactic-evidence-001/source-notes.json",
-      "blob_sha": "6ba9fa7feb5fa4678236e7e526a8f9dd433e5809"
+      "blob_sha": "e12cfca0ca6bfb39e4f7b89af6d3abe2ebfebcb0"
     },
     {
       "id": "SRC-000093",
       "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-      "blob_sha": "c908211d7f78e3a438edf9ef5a2de09e8508f275"
+      "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811"
     }
   ],
   "generation_or_extraction_method_version": "Bronnotities uit openbare overzichtspagina's; expliciete kandidaatcontracten, auteursuitwerking en vergelijking met bestaande records. Geen volledige literatuurreview.",
-  "review_plan": "Structurele validatie, bronvergelijking, afzonderlijke vakinhoudelijke beoordeling en praktische toetsing.",
+  "review_plan": "Uitgevoerde AI-ondersteunde tegenlezing op oorspronkelijke PR-head; gerichte reparatie en regressiecontrole op nieuwe versie. CI, afzonderlijke vakinhoudelijke beoordeling, praktische toetsing en overdrachtstoets onderscheiden.",
   "rights_status": "Eigen auteursuitwerking; bronrechten afzonderlijk, geen integrale bronkopieën.",
   "expected_deliverables": [
     "source-notes.json",
@@ -161,9 +161,15 @@
   "reused_record_ids": [],
   "failed_or_unfinished_record_ids": [],
   "quality_results": {
-    "status": "author_prepared_ci_pending",
-    "record_blob_sha": "23b60f65beb74ec717cee66f81a3770764fe3372",
-    "semantic_review": "author_comparison_not_independently_reviewed",
+    "status": "author_repaired_ci_pending",
+    "record_blob_sha": "c8ff0e4306f4397471d7a75cd46bb1e91e675322",
+    "semantic_review": "ai_assisted_review_and_author_repair_not_independently_reviewed",
+    "previous_validation": {
+      "head": "947365f278ba6095016fb1a6530be4d4333b7da5",
+      "run_id": 47202077290,
+      "conclusion": "success"
+    },
+    "review_reference": "https://github.com/E-AI-MODEL/education-knowledge-framework/pull/17#pullrequestreview-6179116044",
     "release_admission": false
   },
   "coverage_delta": {
@@ -173,5 +179,16 @@
     "cross_batch_relations": 19,
     "historical_locator_routes": 0,
     "admitted_records": 0
-  }
+  },
+  "reference_set_version": {
+    "status": "not_available",
+    "reason": "Geen bevroren onafhankelijk beoordeelde referentieset. Vergelijking met 25 oudere kandidaatuitwerkingen uit acht gedeelde profielen; geen formele gelijkwaardigheid of productietoelating."
+  },
+  "revision_log": [
+    {
+      "version": "1.1-candidate",
+      "previous_commit": "947365f278ba6095016fb1a6530be4d4333b7da5",
+      "changes": "Bronvindplaatsen, afbakening en taakontwerp gecorrigeerd; deelcheck en volledig criterium onderscheiden; reflectie en daadwerkelijk herstel gescheiden; vervolgtaak gevarieerd; expliciete vijf fasen; enkelvoudige groepen als registratie beschreven; negatieve regressiegevallen toegevoegd. 55 records, 53 interne en 19 intercollectierelaties behouden."
+    }
+  ]
 }

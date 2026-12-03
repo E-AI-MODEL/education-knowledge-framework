@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "revision": 13,
+  "revision": 14,
   "as_of": "2026-12-03",
   "status": "author_comparison_not_independently_reviewed",
-  "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
+  "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking. Een enkelvoudige groep is registratie en vindbaarheid, geen uitgevoerde vergelijking tussen meerdere records. Typeverschil alleen bewijst geen inhoudelijke uniciteit.",
   "batch_versions": [
     {
       "artifact_id": "ART-000044",
@@ -71,7 +71,7 @@
     },
     {
       "artifact_id": "ART-000699",
-      "blob_sha": "23b60f65beb74ec717cee66f81a3770764fe3372"
+      "blob_sha": "c8ff0e4306f4397471d7a75cd46bb1e91e675322"
     }
   ],
   "comparisons": [
@@ -4212,7 +4212,7 @@
       "record_ids": [
         "DID001-M02"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C01; Docent en leerlingen onderzoeken wat het leerdoel betekent en welke kwaliteit daarbij herkenbaar is. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Docent en leerlingen onderzoeken wat het leerdoel betekent en welke kwaliteit daarbij herkenbaar is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4222,7 +4222,7 @@
       "record_ids": [
         "DID001-M03"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C01; Selecteer een activiteit die informatie oplevert over het afgesproken doel. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Selecteer een activiteit die informatie oplevert over het afgesproken doel. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4232,7 +4232,7 @@
       "record_ids": [
         "DID001-M04"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C01; Vergelijk informatie over de uitvoering met het doel en onderzoek of een vervolgkeuze gerechtvaardigd is. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Vergelijk informatie over de uitvoering met het doel en onderzoek of een vervolgkeuze gerechtvaardigd is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4242,7 +4242,7 @@
       "record_ids": [
         "DID001-M05"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C01; Bespreek wat de uitvoering ten opzichte van het doel laat zien en welke verbetering aan de orde is. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Bespreek wat de uitvoering ten opzichte van het doel laat zien en welke verbetering aan de orde is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4252,7 +4252,7 @@
       "record_ids": [
         "DID001-M06"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C01; Kies een vervolghandeling die past bij de informatie over de uitvoering. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Kies een vervolghandeling die past bij de informatie over de uitvoering. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4262,7 +4262,7 @@
       "record_ids": [
         "DID001-M07"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C03; Beslis of de reacties de beoogde conclusie en vervolgstap voldoende ondersteunen. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Beslis of de reacties de beoogde conclusie en vervolgstap voldoende ondersteunen. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4272,7 +4272,7 @@
       "record_ids": [
         "DID001-M08"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C04; Een vervolgactie wordt gekozen op basis van informatie die de betreffende leerbehoefte voldoende afbakent. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Een vervolgactie wordt gekozen op basis van informatie die de betreffende leerbehoefte voldoende afbakent. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4282,7 +4282,7 @@
       "record_ids": [
         "DID001-M09"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C05; De docent kiest doelrelevante activiteiten, duidt informatie en past onderwijs aan. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: De docent kiest doelrelevante activiteiten, duidt informatie en past onderwijs aan. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4292,7 +4292,7 @@
       "record_ids": [
         "DID001-M10"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P02.C06; De leerling draagt bij aan het begrijpen van verwachtingen, voert taken uit, onderzoekt reacties en gebruikt terugkoppeling. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: De leerling draagt bij aan het begrijpen van verwachtingen, voert taken uit, onderzoekt reacties en gebruikt terugkoppeling. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4302,7 +4302,7 @@
       "record_ids": [
         "DID001-P03"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P03.C04; Plan een nieuwe ontmoeting met belangrijke kennis of handeling na een relevant tijdsinterval. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Plan een nieuwe ontmoeting met belangrijke kennis of handeling na een relevant tijdsinterval. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4312,7 +4312,7 @@
       "record_ids": [
         "DID001-P04"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P03.C05; Wissel uitgewerkte oplossingsvoorbeelden af met opgaven waarin de leerling dezelfde relevante operatie zelf uitvoert. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Wissel uitgewerkte oplossingsvoorbeelden af met opgaven waarin de leerling dezelfde relevante operatie zelf uitvoert. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4322,7 +4322,7 @@
       "record_ids": [
         "DID001-P08"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P04.C01; Laat de leerling een relevante relatie of verklaring verwoorden met een inhoudelijk aanknopingspunt. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Laat de leerling een relevante relatie of verklaring verwoorden met een inhoudelijk aanknopingspunt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4332,7 +4332,7 @@
       "record_ids": [
         "DID001-P10"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F06.P04.C06; Laat de leerling overeenkomende elementen in twee representaties benoemen en verklaren waarom die overeenkomst geldt. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Laat de leerling overeenkomende elementen in twee representaties benoemen en verklaren waarom die overeenkomst geldt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4342,7 +4342,7 @@
       "record_ids": [
         "DID001-S01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P01.C01; Onderzoek welke prestatie de taak vraagt en maak duidelijk waarop de eigen aanpak moet zijn gericht. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens human_action: Onderzoek welke prestatie de taak vraagt en maak duidelijk waarop de eigen aanpak moet zijn gericht. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4352,7 +4352,7 @@
       "record_ids": [
         "DID001-S05"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P01.C06; Vergelijk de gevolgde aanpak en de uitkomst met de bedoeling en bepaal wat bij een volgende taak behouden of veranderd wordt. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens human_action: Vergelijk de gevolgde aanpak en de uitkomst met de bedoeling en bepaal wat bij een volgende taak behouden of veranderd wordt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4362,7 +4362,7 @@
       "record_ids": [
         "DID001-S06"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P02.C01; Taakkennis omvat kenmerken van de opdracht die bepalend zijn voor een passende aanpak, zoals de gevraagde prestatie, bewijsbasis en toegestane hulp. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Taakkennis omvat kenmerken van de opdracht die bepalend zijn voor een passende aanpak, zoals de gevraagde prestatie, bewijsbasis en toegestane hulp. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4372,7 +4372,7 @@
       "record_ids": [
         "DID001-S07"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P02.C02; Strategiekennis omvat de werking en verschillen van beschikbare aanpakken voor een taak. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Strategiekennis omvat de werking en verschillen van beschikbare aanpakken voor een taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4382,7 +4382,7 @@
       "record_ids": [
         "DID001-S08"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P02.C03; Een leerling kan kennis over de eigen huidige uitvoering opbouwen door voorspellingen, pogingen en gecontroleerde uitkomsten te vergelijken. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Een leerling kan kennis over de eigen huidige uitvoering opbouwen door voorspellingen, pogingen en gecontroleerde uitkomsten te vergelijken. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4392,7 +4392,7 @@
       "record_ids": [
         "DID001-S09"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F12.P02.C04; Voorwaardelijke strategiekennis verbindt een aanpak aan kenmerken van een taak en aan de kennis die de leerling al beschikbaar heeft. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Voorwaardelijke strategiekennis verbindt een aanpak aan kenmerken van een taak en aan de kennis die de leerling al beschikbaar heeft. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4402,7 +4402,7 @@
       "record_ids": [
         "DID001-G01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F04.P01.C03; De leerling kiest zelf een passend gegeven uit een korte bron en onderbouwt een standpunt met dat gegeven en een inhoudelijke reden. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens goal: De leerling kiest zelf een passend gegeven uit een korte bron en onderbouwt een standpunt met dat gegeven en een inhoudelijke reden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4412,7 +4412,7 @@
       "record_ids": [
         "DID001-C01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F04.P03.C04; Een standpunt is onderbouwd wanneer een correct geïnterpreteerd relevant gegeven met een navolgbare reden aan het standpunt is verbonden. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens criterion: Een standpunt is onderbouwd wanneer een correct geïnterpreteerd relevant gegeven met een navolgbare reden aan het standpunt is verbonden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4422,7 +4422,7 @@
       "record_ids": [
         "DID001-C02"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F04.P03.C06; De leerling verricht de selectie en inhoudelijke onderbouwing zelf onder vastgelegde hulpvoorwaarden. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens criterion: De leerling verricht de selectie en inhoudelijke onderbouwing zelf onder vastgelegde hulpvoorwaarden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4432,7 +4432,7 @@
       "record_ids": [
         "DID001-T01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F08.P01.C03; Een fictieve school peilt 30 leerlingen. 18 geven aan soms geen rustige werkplek te vinden; 12 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '60% van alle leerlingen heeft geen rustige werkplek.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld? Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school vraagt 20 deelnemende leerlingen naar fietsenstalling. 9 geven aan soms geen plek voor hun fiets te vinden; 11 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '45% van alle leerlingen kan geen plek voor de fiets vinden.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld? De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4442,7 +4442,7 @@
       "record_ids": [
         "DID001-T02"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F08.P01.C06; Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je nu zou wijzigen of behouden. Gebruik het criterium en je eigen tekst. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je wilt wijzigen of behouden. Gebruik het criterium, de oorspronkelijke bron en je eigen tekst. Leg eerst je afweging vast. Voer een gekozen wijziging vervolgens zelf uit, of leg uit waarom je de tekst behoudt; bewaar beide versies. Benoem bij een wijziging of de fout al door iemand anders is aangewezen. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4452,7 +4452,7 @@
       "record_ids": [
         "DID001-T03"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F08.P04.C01; Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 antwoordden van niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 antwoordden van niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4462,7 +4462,7 @@
       "record_ids": [
         "DID001-T04"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F08.P04.C03; Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 24 soms vragen stellen na school; 16 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4472,7 +4472,7 @@
       "record_ids": [
         "DID001-E02"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P03.C02; De leerling kan in eigen woorden verklaren waarom een peiling niet zonder meer geldt voor alle leerlingen. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling kan in eigen woorden verklaren waarom 45% van de respondenten die soms een probleem ervaren niet gelijkstaat aan 45% van alle leerlingen met een blijvend probleem. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4482,7 +4482,7 @@
       "record_ids": [
         "DID001-E04"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P03.C05; De leerling herstelt een zelf vastgestelde of aangereikte fout in de broninterpretatie. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling herstelt een zelf vastgestelde of aangereikte fout in de broninterpretatie. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4492,7 +4492,7 @@
       "record_ids": [
         "DID001-E05"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P03.C06; De leerling kan de afgebakende argumentatieve operatie opnieuw uitvoeren in een vergelijkbare taak. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling kan de afgebakende argumentatieve operatie opnieuw uitvoeren in een vergelijkbare taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4502,7 +4502,7 @@
       "record_ids": [
         "DID001-I01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P06.C01; Een juiste tekst met passende reden kan de afgebakende claim ondersteunen wanneer de relevante operatie aantoonbaar zelf is uitgevoerd. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Een juiste tekst met passende reden kan de afgebakende claim ondersteunen wanneer de relevante operatie aantoonbaar zelf is uitgevoerd. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4512,7 +4512,7 @@
       "record_ids": [
         "DID001-I02"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P06.C02; Dezelfde tekst kan ontstaan door eigen redenering of door het overnemen van een aangeboden argument. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Dezelfde tekst kan ontstaan door eigen redenering of door het overnemen van een aangeboden argument. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4522,7 +4522,7 @@
       "record_ids": [
         "DID001-I03"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P06.C03; Een geslaagde vergelijkbare nieuwe uitvoering ondersteunt hoogstens een begrensde uitspraak over deze argumentatieve operatie onder de vastgelegde voorwaarden. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Een geslaagde vergelijkbare nieuwe uitvoering ondersteunt hoogstens een begrensde uitspraak over deze argumentatieve operatie onder de vastgelegde voorwaarden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4532,7 +4532,7 @@
       "record_ids": [
         "DID001-I04"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P06.C04; Dit kan wijzen op verwarring over representativiteit, maar de precieze verklaring is niet vastgesteld. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Dit kan wijzen op verwarring over representativiteit, verlies van de tijdsnuance of beide; de precieze verklaring is niet vastgesteld. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4542,7 +4542,7 @@
       "record_ids": [
         "DID001-I05"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P06.C05; De huidige taken bieden onvoldoende informatie over behoud over tijd. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: De huidige taken bieden onvoldoende informatie over behoud over tijd. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4552,7 +4552,7 @@
       "record_ids": [
         "DID001-A01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F11.P01.C02; Een samenhangend instrument met een inhoudscheck, eigen uitvoering en gerichte vervolgkeuze voor het lokaal ontworpen doel. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens assessment_instrument: Een samenhangend instrument met een inhoudscheck, eigen uitvoering en gerichte vervolgkeuze voor het lokaal ontworpen doel. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4562,7 +4562,7 @@
       "record_ids": [
         "DID001-H01"
       ],
-      "basis": "Afzonderlijk kandidaatrecord met voorheen ongevuld type F13.P02.C02; De docent laat op andere gegevens zien hoe een onderbouwing wordt gemaakt; de leerling verricht selectie en redenering bij de eigen taak. Geen gelijkstelling of samenvoeging met een bestaande definitie of werkvorm.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens action_allocation: De docent laat op andere gegevens zien hoe een onderbouwing wordt gemaakt; de leerling verricht selectie en redenering bij de eigen taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

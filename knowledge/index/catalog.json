@@ -45342,7 +45342,7 @@
       "pointer": "/relations/31",
       "subject_id": "DID001-T01",
       "object_id": "DID001-C01",
-      "predicate": "assesses",
+      "predicate": "related_to",
       "source_relation_type": null,
       "status": "not_checked",
       "production_admitted": false
@@ -52601,7 +52601,7 @@
   ],
   "normalization": {
     "artifact_id": "ART-000616",
-    "revision": 13,
+    "revision": 14,
     "comparison_ids": [
       "CMP-000001",
       "CMP-000002",

@@ -1,5 +1,5 @@
 {
-  "version": "1.0-candidate",
+  "version": "1.1-candidate",
   "retrieved": "2026-12-03",
   "method": "Auteursparafrases van openbare websamenvattingen, geen integrale kopie of onafhankelijke literatuurreview. Ontwerpvoorbeelden in de kennisbatch zijn nieuw en worden niet aan de bronnen toegeschreven.",
   "entries": [
@@ -30,11 +30,12 @@
         "Gespreide terugkeer naar leerstof (matig bewijs, aanbeveling 1).",
         "Afwisselen van uitgewerkte voorbeelden en eigen opgaven (matig, 2).",
         "Verbinden van abstracte en concrete representaties (matig, 4).",
-        "Ophaalvragen over eerder behandelde inhoud (sterk, 5b); voorafgaande vragen bij introductie hebben een andere bewijsbasis (minimaal, 5a).",
+        "Quizzen over eerder aangeboden kerninhoud (sterk bewijs, aanbeveling 5b); voorafgaande vragen bij introductie van een nieuw onderwerp (minimaal bewijs, 5a). De tweede aanbeveling is niet specifiek bewijs voor voorkennis ophalen.",
         "Diepgaande verklarende vragen (sterk, 7).",
         "Leerlingen helpen bepalen wat nog studie vraagt (minimaal, 6a/6b)."
       ],
-      "limit": "Bewijslabels zijn die van de gids uit 2007; geen effectschatting voor Nederlandse scholen of de nieuwe recorduitwerkingen."
+      "limit": "Bewijslabels zijn die van de gids uit 2007; geen effectschatting voor Nederlandse scholen of de nieuwe recorduitwerkingen.",
+      "locator": "Recommendations 1, 2, 4, 5a, 5b, 6a/6b, 7; separate evidence ratings on the overview page."
     },
     {
       "id": "eef-meta",
@@ -60,9 +61,11 @@
       "points": [
         "Leer metacognitieve strategieën expliciet binnen de gebruikelijke vaklessen.",
         "Modelleer de eigen afwegingen als docent en bied oefening en reflectie.",
-        "Help leerlingen doelen, voortgang, sterke punten en mogelijke veranderingen van aanpak te onderzoeken."
+        "Help leerlingen doelen, voortgang, sterke punten en mogelijke veranderingen van aanpak te onderzoeken.",
+        "Laat leerlingen doelen bepalen en relevante voorkennis activeren; EEF Toolkit, onderdeel How could you implement in your setting?"
       ],
-      "limit": "Het gemiddelde effect in de Toolkit wordt niet overgenomen als effect van een losse handeling."
+      "limit": "Het gemiddelde effect in de Toolkit wordt niet overgenomen als effect van een losse handeling.",
+      "locator": "How could you implement in your setting?; Key findings."
     },
     {
       "id": "eef-feedback",
@@ -78,5 +81,10 @@
       ],
       "limit": "Geen automatische generalisatie naar AI-feedback, individuele interventies of gemeten leerwinst."
     }
-  ]
+  ],
+  "revision": {
+    "previous_commit": "947365f278ba6095016fb1a6530be4d4333b7da5",
+    "previous_blob_sha": "6ba9fa7feb5fa4678236e7e526a8f9dd433e5809",
+    "note": "Bronvindplaatsen verduidelijkt; oorspronkelijke websamenvattingen en beperkingen behouden."
+  }
 }

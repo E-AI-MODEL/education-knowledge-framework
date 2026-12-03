@@ -61,3 +61,55 @@ class DidacticEvidenceExpansionTests(unittest.TestCase):
         manifest = load(DIR / "manifest.json")
         self.assertEqual(set(manifest["created_record_ids"]), {r["id"] for r in batch["records"]})
         self.assertEqual(set(manifest["created_relation_ids"]), {r["id"] for r in batch["relations"]})
+
+    def test_quality_repair_diagnostic_boundaries(self):
+        batch = load(DIR / "records.json")
+        design = load(DIR / "design-notes.json")
+        records = {r["id"]: r["content"] for r in batch["records"]}
+        t1 = records["DID001-T01"]
+        t3 = records["DID001-T03"]
+        t4 = records["DID001-T04"]
+        self.assertEqual(t1["task_text"], design["scenario"]["diagnostic"])
+        self.assertEqual(t4["task_text"], design["scenario"]["repeat"])
+        self.assertIn("9/20 = 45%", t1["reference_response"])
+        self.assertIn("soms", t1["reference_response"])
+        self.assertIn("respondenten", t1["reference_response"])
+        self.assertIn("Alleen de populatiegrens corrigeren is niet volledig juist", t1["scoring"]["value"])
+        self.assertEqual(t1["response_patterns"]["status"], "value")
+        self.assertIn("18 van de 30", t3["task_text"])
+        self.assertIn("26 van 40", t4["task_text"])
+        self.assertIn("65%", t4["reference_response"])
+        self.assertNotEqual(18 / 30, 26 / 40)
+        r32 = next(e for e in batch["relations"] if e["id"] == "DID001-R032")
+        self.assertEqual(r32["predicate"], "related_to")
+        self.assertIn("deelcheck", r32["conditions"])
+        components = records["DID001-A01"]["instrument_components"]
+        self.assertEqual(components[0]["criterion_scope"], "partial")
+        self.assertEqual(components[1]["criterion_scope"], "full")
+        self.assertEqual(components[2]["criterion_scope"], "reflection_and_conditional_repair")
+
+    def test_quality_repair_reflection_and_model(self):
+        batch = load(DIR / "records.json")
+        records = {r["id"]: r["content"] for r in batch["records"]}
+        t2 = records["DID001-T02"]
+        self.assertEqual(t2["materials"]["status"], "value")
+        self.assertIn("Voer een gekozen wijziging vervolgens zelf uit", t2["task_text"])
+        self.assertIn("voornemen", records["DID001-E03"]["interpretation_limits"])
+        self.assertIn("daadwerkelijk gecorrigeerde formulering", records["DID001-E04"]["required_information"])
+        administration = records["DID001-A01"]["administration_conditions"]
+        for phase in range(1, 6):
+            self.assertIn(f"Fase {phase}:", administration)
+        for key in ("DID001-M07", "DID001-M08"):
+            self.assertEqual(records[key]["actor_role"]["status"], "value")
+        self.assertIn("voorafgaande vragen bij introductie", records["DID001-P01"]["evidence_scope"])
+
+    def test_review_status_and_singleton_registration(self):
+        decisions = load(REPO / "knowledge/index/identity-decisions.json")
+        new_groups = [g for g in decisions["comparisons"] if int(g["id"].split("-")[1]) > 348]
+        self.assertEqual(len(new_groups), 36)
+        self.assertTrue(all(len(g["record_ids"]) == 1 for g in new_groups))
+        self.assertTrue(all("geen vergelijking tussen twee records" in g["basis"] for g in new_groups))
+        manifest = load(DIR / "manifest.json")
+        self.assertFalse(manifest["quality_results"]["release_admission"])
+        self.assertEqual(manifest["quality_results"]["previous_validation"]["head"],
+                         "947365f278ba6095016fb1a6530be4d4333b7da5")

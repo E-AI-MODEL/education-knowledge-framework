@@ -14,8 +14,8 @@
       "id": "research-notes",
       "repository": "E-AI-MODEL/education-knowledge-framework",
       "path": "knowledge/candidates/didactic-evidence-001/source-notes.json",
-      "blob_sha": "6ba9fa7feb5fa4678236e7e526a8f9dd433e5809",
-      "version": "1.0-candidate",
+      "blob_sha": "e12cfca0ca6bfb39e4f7b89af6d3abe2ebfebcb0",
+      "version": "1.1-candidate",
       "description": "Auteursparafrases van vijf geraadpleegde openbare bronpagina's, met bron-URL, datum, scope en beperking.",
       "rights": "Eigen bronnotities; oorspronkelijke publicaties behouden hun eigen rechten."
     },
@@ -23,8 +23,8 @@
       "id": "design-notes",
       "repository": "E-AI-MODEL/education-knowledge-framework",
       "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-      "blob_sha": "c908211d7f78e3a438edf9ef5a2de09e8508f275",
-      "version": "1.0-candidate",
+      "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
+      "version": "1.1-candidate",
       "description": "Nieuwe fictieve taakcontext, lokaal ontworpen doel en vergelijkbare vervolgtaak.",
       "rights": "Eigen ontwerpvoorstel onder de projectlicentie voor zover rechthebbende."
     }
@@ -52,7 +52,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -111,8 +111,8 @@
           "value": "De bron onderscheidt vijf fasen; bij onvoldoende informatie in fase 3 wordt verder informatie verzameld."
         },
         "variants": {
-          "status": "not_applicable",
-          "reason": "Deze uitwerking houdt de op de geraadpleegde SLO-pagina beschreven cyclus vast; andere versies zijn niet vergeleken."
+          "status": "value",
+          "value": "Deze versie volgt de SLO-beschrijving; andere bronversies zijn niet onderzocht. Er wordt geen uitspraak gedaan over hun bestaan of gelijkwaardigheid."
         }
       }
     },
@@ -478,7 +478,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -519,8 +519,8 @@
           ]
         },
         "actor_role": {
-          "status": "not_applicable",
-          "reason": "De beschreven functie is niet uitsluitend aan één actor toegewezen."
+          "status": "value",
+          "value": "De docent beoordeelt of informatie toereikend is voor een onderwijsbesluit; leerling en docent kunnen aanvullende informatie leveren of samen de volgende stap verduidelijken. De verantwoordelijkheid hangt af van het beoogde besluit."
         }
       }
     },
@@ -546,7 +546,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -577,15 +577,15 @@
         "limits": "Geen vaste tijdsgrens of universele afkapscore.",
         "entry_exit": {
           "status": "value",
-          "value": "De bron stelt als voorwaarde dat de docent voldoende weet over waar leerlingen ten opzichte van het doel staan."
+          "value": "Voldoende doelrelevante informatie over de huidige uitvoering voor de beoogde vervolgactie; bij onvoldoende informatie aanvullende reacties verzamelen."
         },
         "decision_options": {
           "status": "not_applicable",
           "reason": "Dit onderdeel beschrijft een functie of actorbijdrage, geen afzonderlijke keuze tussen vaste opties."
         },
         "actor_role": {
-          "status": "not_applicable",
-          "reason": "De beschreven functie is niet uitsluitend aan één actor toegewezen."
+          "status": "value",
+          "value": "De docent verantwoordt de onderwijsaanpassing; de leerling kan een eigen vervolgstap bepalen op grond van doelgerichte informatie. Geen universele verdeling opgelegd."
         }
       }
     },
@@ -743,7 +743,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -766,8 +766,8 @@
         "principle_statement": "Laat leerlingen vóór een nieuwe taak relevante eerder behandelde kennis beschikbaar maken.",
         "target_process": "Beschikbaar maken van begrippen of procedures die bij de nieuwe uitleg nodig zijn.",
         "application_conditions": "Selecteer vooraf kennis die werkelijk nodig of behulpzaam is; onderscheid een aanwijzing van een vastgestelde afhankelijkheid.",
-        "mechanism_rationale": "De docent krijgt informatie over wat beschikbaar is en kan daarop voortbouwen.",
-        "evidence_scope": "WWC 2007, aanbeveling 5a over voorafgaande vragen: minimaal bewijs; EEF Toolkit noemt het activeren van voorkennis in metacognitieve aanpakken.",
+        "mechanism_rationale": "De leerling brengt relevante eerdere kennis beschikbaar en de docent kan aan de eigen respons zien waarop verdere instructie kan aansluiten. Dit is een ontwerpredenering, geen afzonderlijk gemeten effect.",
+        "evidence_scope": "EEF Toolkit, onderdeel 'How could you implement in your setting?': leerlingen aansporen doelen te stellen en voorkennis te activeren. De eigen ophaalhandeling is een auteursuitwerking. WWC 2007 aanbeveling 5a gaat over voorafgaande vragen bij introductie van een nieuw onderwerp (minimaal bewijs); 5b over quizzen bij hernieuwde blootstelling aan kerninhoud (sterk bewijs). Geen afzonderlijke effectschatting voor dit ontwerp.",
         "limitations": "Een willekeurige opwarmvraag of succesvolle herhaling bewijst niet dat voorkennis bij elke nieuwe taak beschikbaar is.",
         "application_examples": {
           "status": "value",
@@ -2370,7 +2370,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -2393,7 +2393,7 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "source_goal_ref": "DES-001, design-notes.json versie 1.0-candidate /goal",
+        "source_goal_ref": "DES-001, design-notes.json versie 1.1-candidate /goal",
         "original_statement": "De leerling kiest zelf een passend gegeven uit een korte bron en onderbouwt een standpunt met dat gegeven en een inhoudelijke reden.",
         "clarified_statement": "Kies een relevant feit uit de fictieve peiling, leg uit waarom dit het standpunt ondersteunt of beperkt en houd de reikwijdte van het gegeven in het oog.",
         "context": "Lokaal ontworpen onderbouw-VO-taak; geen officiële curriculumtoewijzing of individueel behaalde prestatie.",
@@ -2418,7 +2418,7 @@
           "status": "not_applicable",
           "reason": "Lokaal oorspronkelijk ontwerp; geen afleiding uit een wettelijk doel."
         },
-        "goal_origin": "Eigen bewaard ontwerp DES-001, 1.0-candidate."
+        "goal_origin": "Eigen bewaard ontwerp DES-001, 1.1-candidate."
       }
     },
     {
@@ -2570,7 +2570,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Checkvraag: wie betreft een peiling?",
-      "definition_or_ref": "Een fictieve school peilt 30 leerlingen. 18 geven aan soms geen rustige werkplek te vinden; 12 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '60% van alle leerlingen heeft geen rustige werkplek.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld?",
+      "definition_or_ref": "Een fictieve school vraagt 20 deelnemende leerlingen naar fietsenstalling. 9 geven aan soms geen plek voor hun fiets te vinden; 11 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '45% van alle leerlingen kan geen plek voor de fiets vinden.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld?",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -2594,7 +2594,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -2617,15 +2617,15 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "task_text": "Een fictieve school peilt 30 leerlingen. 18 geven aan soms geen rustige werkplek te vinden; 12 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '60% van alle leerlingen heeft geen rustige werkplek.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld?",
-        "requested_performance": "Onderscheid een berekend percentage onder respondenten van een uitspraak over alle leerlingen.",
+        "task_text": "Een fictieve school vraagt 20 deelnemende leerlingen naar fietsenstalling. 9 geven aan soms geen plek voor hun fiets te vinden; 11 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '45% van alle leerlingen kan geen plek voor de fiets vinden.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld?",
+        "requested_performance": "Onderscheid juiste berekening, populatiegrens en de nuance 'soms' afzonderlijk.",
         "target_refs": [
           "DID001-G01",
           "DID001-C01"
         ],
-        "reference_response": "18/30 = 60% van de respondenten; selectie en representativiteit zijn niet vastgesteld. De uitspraak over alle leerlingen volgt niet.",
-        "conditions": "Geen hints over representativiteit vooraf; doel en gegeven tekst zijn beschikbaar.",
-        "function": "Formatieve inhoudscheck vóór argumentatie.",
+        "reference_response": "9/20 = 45% van de respondenten geeft aan soms geen plek voor de fiets te vinden. Noch alle leerlingen, noch een voortdurend gebrek aan plek is vastgesteld; selectie en representativiteit zijn onbekend.",
+        "conditions": "Geen inhoudelijke hint vooraf. De fictieve peiling staat in de taak; registreer latere feedback. Gebruik andere gegevens dan bij T03 en T04.",
+        "function": "Formatieve deelcheck van broninterpretatie vóór argumentatie; geen volledige toets van het samengestelde criterium C01.",
         "materials": {
           "status": "not_applicable",
           "reason": "Alle noodzakelijke fictieve brongegevens staan in de taak; geen externe bron vereist."
@@ -2633,17 +2633,22 @@
         "solution_routes": {
           "status": "value",
           "value": [
-            "Reken 18/30 om en benoem de populatiegrens.",
-            "Gebruik de aantallen om dezelfde beperking uit te leggen."
+            "Bereken 9/20 = 45% en benoem beide betekenisgrenzen.",
+            "Redeneer vanuit de aantallen: 9 van 20 respondenten, soms geen plek; onbekende selectie."
           ]
         },
         "response_patterns": {
-          "status": "not_applicable",
-          "reason": "Geen waargenomen responsen; eventuele mogelijke antwoorden staan bij de beoordelingsbasis."
+          "status": "value",
+          "value": [
+            "Volledig passend: 45% van de respondenten geeft soms gebrek aan plek aan; selectie onbekend.",
+            "Deels passend: 45% van de respondenten kan geen plek vinden; de nuance 'soms' ontbreekt.",
+            "Deels passend: 45% van alle leerlingen kan soms geen plek vinden; populatiegrens ontbreekt.",
+            "Rekenfout: 9/20 wordt niet als 45% geïnterpreteerd, los van beide betekenisgrenzen. Dit zijn verwachte voorbeelden, geen waargenomen responsen."
+          ]
         },
         "scoring": {
           "status": "value",
-          "value": "Onderscheid correcte berekening en juiste reikwijdte; bij onduidelijkheid gericht doorvragen."
+          "value": "Beoordeel drie onderdelen afzonderlijk: 9/20 = 45%, respondenten in plaats van alle leerlingen, en 'soms' in plaats van een ongekwalificeerde uitspraak. Alleen de populatiegrens corrigeren is niet volledig juist. Bij onzekerheid gerichte vervolgvraag per onderdeel; geen beheersing van C01 afleiden."
         }
       }
     },
@@ -2653,7 +2658,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Reflectievraag bij een eigen bronargument",
-      "definition_or_ref": "Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je nu zou wijzigen of behouden. Gebruik het criterium en je eigen tekst.",
+      "definition_or_ref": "Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je wilt wijzigen of behouden. Gebruik het criterium, de oorspronkelijke bron en je eigen tekst. Leg eerst je afweging vast. Voer een gekozen wijziging vervolgens zelf uit, of leg uit waarom je de tekst behoudt; bewaar beide versies. Benoem bij een wijziging of de fout al door iemand anders is aangewezen.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -2677,7 +2682,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -2700,18 +2705,23 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "task_text": "Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je nu zou wijzigen of behouden. Gebruik het criterium en je eigen tekst.",
-        "requested_performance": "Evalueer de eigen bronselectie en reden; motiveer behoud of wijziging.",
+        "task_text": "Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je wilt wijzigen of behouden. Gebruik het criterium, de oorspronkelijke bron en je eigen tekst. Leg eerst je afweging vast. Voer een gekozen wijziging vervolgens zelf uit, of leg uit waarom je de tekst behoudt; bewaar beide versies. Benoem bij een wijziging of de fout al door iemand anders is aangewezen.",
+        "requested_performance": "Eigen afweging over bronselectie en reden; leg eerst het besluit vast en voer een gekozen wijziging zelf uit of verantwoord behoud afzonderlijk.",
         "target_refs": [
           "DID001-G01",
           "DID001-C01"
         ],
-        "reference_response": "Een concrete verwijzing naar het gebruikte gegeven en de eigen reden, met passende vergelijking met het criterium; een inhoudelijk gerechtvaardigde wijziging of gemotiveerd behoud.",
-        "conditions": "Eigen oorspronkelijke tekst en criterium beschikbaar; geen voorgeschreven wijziging.",
-        "function": "Reflectie op de eigen aanpak na uitvoering.",
+        "reference_response": "Concrete passage, gebruikte bron, eigen reden en vergelijking met het criterium; daarna een inhoudelijk passende eigen wijziging in een nieuwe versie of een gemotiveerde behoudskeuze. Een voorgenomen correctie zonder uitgevoerde wijziging is alleen reflectie.",
+        "conditions": "Eigen oorspronkelijke tekst, oorspronkelijke bron en criterium beschikbaar; geen voorgeschreven wijziging. Registreer hulp en of de fout al was aangewezen.",
+        "function": "Reflectie op de eigen aanpak, gevolgd door afzonderlijk vastgelegd herstel indien nodig; geen volledige nieuwe argumentatietoets.",
         "materials": {
-          "status": "not_applicable",
-          "reason": "Alle noodzakelijke fictieve brongegevens staan in de taak; geen externe bron vereist."
+          "status": "value",
+          "value": [
+            "Eigen oorspronkelijke tekst uit T03",
+            "De oorspronkelijke peiling uit T03",
+            "C01 en C02 als criteria",
+            "Mogelijkheid om de eindversie te bewaren"
+          ]
         },
         "solution_routes": {
           "status": "value",
@@ -2721,12 +2731,17 @@
           ]
         },
         "response_patterns": {
-          "status": "not_applicable",
-          "reason": "Geen waargenomen responsen; eventuele mogelijke antwoorden staan bij de beoordelingsbasis."
+          "status": "value",
+          "value": [
+            "Gemotiveerd behoud: brongegeven en beperking kloppen; geen herstelprestatie geclaimd.",
+            "Voorgenomen herstel zonder nieuwe versie: reflectie, nog geen uitgevoerde correctie.",
+            "Uitgevoerd eigen herstel met reden en opgeslagen versie; leg vast wie de fout opmerkte.",
+            "Overgenomen correctie: geen bewijs van zelfstandig herstel. Verwachte patronen, geen waarnemingen."
+          ]
         },
         "scoring": {
           "status": "value",
-          "value": "Beoordeel de kwaliteit van de afweging afzonderlijk van de kwaliteit van de oorspronkelijke tekst."
+          "value": "Beoordeel de eigen afweging, het werkelijk uitgevoerde herstel indien nodig en foutdetectie afzonderlijk. Een voornemen of andermans oplossing telt niet als eigen herstel; gemotiveerd behoud kan een geldige reflectie zijn."
         }
       }
     },
@@ -2760,7 +2775,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -2793,7 +2808,7 @@
           "DID001-C02"
         ],
         "reference_response": "Bijvoorbeeld voor een proef: 18 van de 30 respondenten missen soms een rustige plek, wat een reden kan zijn om beschikbaarheid te onderzoeken; de selectie is onbekend en het effect van een proef is niet gemeten. Een goed onderbouwd tegenstandpunt is ook geldig.",
-        "conditions": "Bron, opdracht en criteria beschikbaar. Geen modelantwoord, inhoudelijke hints of generatieve AI tijdens de poging.",
+        "conditions": "Bron, opdracht en criteria beschikbaar. Geen modelantwoord, inhoudelijke hints of generatieve AI tijdens de poging. Registreer voorafgaande instructie/feedback, waaronder T01 op andere gegevens; de claim betreft uitvoering op deze taak na de beschreven voorbereiding.",
         "function": "Zelfstandige uitvoering van bronselectie en onderbouwing.",
         "materials": {
           "status": "not_applicable",
@@ -2802,8 +2817,8 @@
         "solution_routes": {
           "status": "value",
           "value": [
-            "Standpunt voor een beperkte proef met expliciete bronbeperking",
-            "Standpunt tegen brede invoering met correcte duiding van de peiling"
+            "Voor een beperkte proef met expliciete bronbeperking",
+            "Tegen een proef, bijvoorbeeld omdat de onbekende selectie onvoldoende grond biedt om nu een proef te starten; maak duidelijk dat de peiling geen bewijs tegen werkzaamheid is."
           ]
         },
         "response_patterns": {
@@ -2823,7 +2838,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Nieuwe eigen onderbouwing bij een vergelijkbare peiling",
-      "definition_or_ref": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 24 soms vragen stellen na school; 16 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
+      "definition_or_ref": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -2847,7 +2862,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -2871,14 +2886,14 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "task_text": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 24 soms vragen stellen na school; 16 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
+        "task_text": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
         "requested_performance": "Voer opnieuw zelfstandig de bronselectie en onderbouwing uit onder dezelfde relevante voorwaarden.",
         "target_refs": [
           "DID001-G01",
           "DID001-C01",
           "DID001-C02"
         ],
-        "reference_response": "Bijvoorbeeld voor een proef: 24 van 40 respondenten willen soms vragen stellen, wat aanleiding geeft om een spreekuur uit te proberen; representativiteit en werkzaamheid zijn niet vastgesteld. Een onderbouwd tegenstandpunt is geldig.",
+        "reference_response": "Bijvoorbeeld voor een proef: 26 van 40 respondenten (65%) willen soms na school vragen stellen; dat geeft aanleiding een spreekuur uit te proberen. Selectie en werkzaamheid zijn niet vastgesteld. Een onderbouwd tegenstandpunt is geldig.",
         "conditions": "Nieuwe fictieve bron; geen voorbeeld of inhoudelijke hulp tijdens de poging; registreer datum en vergelijkbaarheid met T03.",
         "function": "Herhaalde vergelijkbare uitvoering; nog geen retentie- of transferclaim.",
         "materials": {
@@ -2888,7 +2903,7 @@
         "solution_routes": {
           "status": "value",
           "value": [
-            "Gebruik absolute aantallen of 60% van de respondenten.",
+            "Gebruik absolute aantallen of 65% van de respondenten.",
             "Kies een voorwaardelijk standpunt passend bij de gegevens."
           ]
         },
@@ -2900,7 +2915,7 @@
           "status": "value",
           "value": "Gebruik dezelfde criteria als T03; beoordeel verschillen met kennis van de hulpvoorwaarden en timing."
         },
-        "comparison_basis": "DID001-T03: dezelfde argumentatieve operatie, vergelijkbare peilingstructuur, andere context en aantallen; geen vooraf vastgelegde vertraging."
+        "comparison_basis": "DID001-T03: dezelfde argumentatieve operatie, vergelijkbare peilingstructuur, andere context, aantallen én verhouding (60% versus 65%); geen vooraf vastgelegde vertraging."
       }
     },
     {
@@ -2981,7 +2996,7 @@
       "profile_id": "evidence_design",
       "profile_version": "0.3.0-candidate",
       "label": "Mondelinge verklaring van een bronbeperking",
-      "definition_or_ref": "De leerling kan in eigen woorden verklaren waarom een peiling niet zonder meer geldt voor alle leerlingen.",
+      "definition_or_ref": "De leerling kan in eigen woorden verklaren waarom 45% van de respondenten die soms een probleem ervaren niet gelijkstaat aan 45% van alle leerlingen met een blijvend probleem.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -3005,7 +3020,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3027,11 +3042,11 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "claim_kind": "De leerling kan in eigen woorden verklaren waarom een peiling niet zonder meer geldt voor alle leerlingen.",
-        "required_information": "Een eigen uitleg over selectie, respondenten en reikwijdte van de conclusie.",
+        "claim_kind": "De leerling kan in eigen woorden verklaren waarom 45% van de respondenten die soms een probleem ervaren niet gelijkstaat aan 45% van alle leerlingen met een blijvend probleem.",
+        "required_information": "Eigen uitleg over berekening, selectie en respondenten, én het verschil tussen 'soms' en een ongekwalificeerde uitspraak.",
         "task_ref": "DID001-T01",
         "support_conditions": "Neem T01 mondeling af; docent mag de vraag verduidelijken zonder de inhoudelijke beperking voor te zeggen.",
-        "interpretation_limits": "Een herhaalde uitleg van de docent is geen bewijs van een eigen verklaring; de uitleg bewijst geen algemene onderzoeksvaardigheid.",
+        "interpretation_limits": "Een herhaalde uitleg van de docent is geen bewijs van een eigen verklaring; de uitleg bewijst geen algemene onderzoeksvaardigheid. Een antwoord dat slechts één van de twee betekenisgrenzen noemt, ondersteunt uitsluitend dat onderdeel.",
         "delay": {
           "status": "not_applicable",
           "reason": "Geen vooraf vastgesteld uitstelinterval; niet bedoeld als retentiemeting."
@@ -3076,7 +3091,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3097,10 +3112,10 @@
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
         "claim_kind": "De leerling heeft bij eigen werk een relevante bron- of revisiebeslissing onderzocht.",
-        "required_information": "Oorspronkelijke tekst, concrete aangewezen passage, reden voor behouden of wijzigen en uiteindelijke versie.",
+        "required_information": "Oorspronkelijke tekst, passage en eigen reden voor behoud of wijziging; bij gekozen wijziging ook de werkelijk uitgevoerde eindversie. Reflectie en gerealiseerd herstel afzonderlijk registreren.",
         "task_ref": "DID001-T02",
         "support_conditions": "Eigen werk en criterium beschikbaar; registreer eventuele feedback en wat daardoor werd aangereikt.",
-        "interpretation_limits": "Een tijdstempel of verschil tussen versies toont niet wie de wijziging bedacht.",
+        "interpretation_limits": "Een tijdstempel of verschil tussen versies toont niet wie de wijziging bedacht. Een voornemen zonder gewijzigde versie toont geen uitgevoerd herstel.",
         "delay": {
           "status": "not_applicable",
           "reason": "Geen vooraf vastgesteld uitstelinterval; niet bedoeld als retentiemeting."
@@ -3145,7 +3160,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3166,10 +3181,10 @@
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
         "claim_kind": "De leerling herstelt een zelf vastgestelde of aangereikte fout in de broninterpretatie.",
-        "required_information": "Oorspronkelijke formulering, informatie over wie de fout opmerkte, eigen reden en gecorrigeerde formulering.",
+        "required_information": "Oorspronkelijke formulering, wie de fout opmerkte, eigen reden en een daadwerkelijk gecorrigeerde formulering in de eindversie.",
         "task_ref": "DID001-T02",
-        "support_conditions": "Gebruik T02 bij een aanwezige te ruime conclusie. Stel zo nodig een gerichte vraag zonder kant-en-klare vervanging; leg vast of de fout al is benoemd.",
-        "interpretation_limits": "Corrigeren nadat de fout is aangewezen is niet hetzelfde als zelfstandig de fout ontdekken.",
+        "support_conditions": "Gebruik T02 bij een aanwezige te ruime conclusie. Vraag na de reflectie om een werkelijk uitgevoerde eigen correctie en bewaar de eindversie; registreer of de fout al benoemd was. Geen kant-en-klare vervanging.",
+        "interpretation_limits": "Corrigeren nadat de fout is aangewezen is niet hetzelfde als zelfstandig de fout ontdekken. Een gemotiveerde behoudskeuze of alleen een correctievoornemen is geen uitgevoerde correctie.",
         "delay": {
           "status": "not_applicable",
           "reason": "Geen vooraf vastgesteld uitstelinterval; niet bedoeld als retentiemeting."
@@ -3214,7 +3229,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3238,7 +3253,7 @@
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
         "claim_kind": "De leerling kan de afgebakende argumentatieve operatie opnieuw uitvoeren in een vergelijkbare taak.",
-        "required_information": "Eigen responsen T03 en T04, criteria, hulpvoorwaarden, datum en verschil in broncontext.",
+        "required_information": "Eigen responsen T03 en T04, criteria, hulpvoorwaarden, datum en verschillen in context en verhouding (18/30 = 60%; 26/40 = 65%).",
         "task_ref": "DID001-T04",
         "support_conditions": "Bij beide taken dezelfde relevante hulpgrenzen.",
         "interpretation_limits": "Een nieuwe vergelijkbare uitvoering is geen bewijs van langdurig behoud of brede transfer; verschil kan samenhangen met taakmoeilijkheid.",
@@ -3252,7 +3267,7 @@
         },
         "comparison": {
           "status": "value",
-          "value": "Vergelijk T03 en T04 op bronselectie, reden en begrenzing; houd de hulpvoorwaarden gelijk."
+          "value": "Vergelijk T03 en T04 op bronselectie, reden en begrenzing; houd de hulpvoorwaarden gelijk. Andere context, aantallen en percentages beperken simpele herhaling; geen bewijs van retentie of brede transfer."
         }
       }
     },
@@ -3491,7 +3506,7 @@
       "profile_id": "evidence_interpretation",
       "profile_version": "0.2.0-candidate",
       "label": "Onzekerheid bij een te ruime bronconclusie",
-      "definition_or_ref": "Dit kan wijzen op verwarring over representativiteit, maar de precieze verklaring is niet vastgesteld.",
+      "definition_or_ref": "Dit kan wijzen op verwarring over representativiteit, verlies van de tijdsnuance of beide; de precieze verklaring is niet vastgesteld.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -3515,7 +3530,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3538,11 +3553,11 @@
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
         "claim_ref": "Aard van het probleem in de interpretatie van een peiling",
-        "information_scope": "Een tekst waarin 60% van de respondenten wordt gelijkgesteld aan 60% van alle leerlingen.",
-        "interpretation": "Dit kan wijzen op verwarring over representativiteit, maar de precieze verklaring is niet vastgesteld.",
-        "conditions": "Vraag gericht wie de respondenten zijn en welke informatie over selectie ontbreekt.",
-        "alternatives": "Onzorgvuldig geformuleerd ondanks juiste begrip; vergissing bij lezen of rekenen.",
-        "uncertainty": "Of het probleem de statistische betekenis of alleen de formulering betreft.",
+        "information_scope": "Fictieve respons op T01: 45% van alle leerlingen kan geen plek voor de fiets vinden, terwijl 9 van 20 respondenten aangeven soms geen plek te vinden.",
+        "interpretation": "Dit kan wijzen op verwarring over representativiteit, verlies van de tijdsnuance of beide; de precieze verklaring is niet vastgesteld.",
+        "conditions": "Vraag afzonderlijk wie is bevraagd, wat selectie betekent en wat 'soms' verandert aan de uitspraak.",
+        "alternatives": "Onzorgvuldig geformuleerd ondanks juist begrip; verlies van tijdsnuance; vergissing bij lezen of rekenen.",
+        "uncertainty": "Of populatiegrens, tijdsnuance, berekening of alleen formulering het probleem is.",
         "evidence_refs": {
           "status": "value",
           "value": [
@@ -3555,7 +3570,7 @@
         },
         "needed_information": {
           "status": "value",
-          "value": "Laat de leerling de populatiegrens in eigen woorden uitleggen en een nieuwe peiling interpreteren."
+          "value": "Laat de leerling beide betekenisgrenzen in eigen woorden uitleggen en een nieuwe peiling interpreteren."
         }
       }
     },
@@ -3659,7 +3674,7 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
+        "version": 2,
         "date": "2026-12-03"
       },
       "quality_status": {
@@ -3693,9 +3708,10 @@
             "criterion_refs": [
               "DID001-C01"
             ],
-            "reference_basis": "Onderscheid 60% respondenten van alle leerlingen",
+            "reference_basis": "9/20 = 45% van respondenten; selectie onbekend; behoud van 'soms'",
             "support": "Geen inhoudelijke hint",
-            "decision": "Bij onduidelijkheid vragen wie is bevraagd en wat selectie betekent."
+            "decision": "Beoordeel berekening, populatiegrens en tijdsnuance afzonderlijk; T01 onderzoekt uitsluitend de interpretatiecomponent van C01, niet het gehele criterium.",
+            "criterion_scope": "partial"
           },
           {
             "task_id": "DID001-T03",
@@ -3705,20 +3721,22 @@
             ],
             "reference_basis": "Correct gegeven, relevante reden en expliciete bronbeperking",
             "support": "Eigen poging zonder modelantwoord",
-            "decision": "Kies gerichte vervolgactie op het vastgestelde verschil."
+            "decision": "Vergelijk brongegeven, reden en beperking met C01/C02; bespreek bevindingen met de leerling en bepaal samen een gerichte vervolgactie.",
+            "criterion_scope": "full"
           },
           {
             "task_id": "DID001-T02",
             "criterion_refs": [
               "DID001-C01"
             ],
-            "reference_basis": "Eigen afweging over het gekozen gegeven of een concrete wijziging",
+            "reference_basis": "Eigen afweging; bij gekozen wijziging daadwerkelijk uitgevoerde eindversie; bij behoud een reden.",
             "support": "Eigen tekst en criterium",
-            "decision": "Vraag een nieuwe vergelijkbare uitvoering als zelfstandigheid of herstel nog onduidelijk is."
+            "decision": "Leg reflectie en uitgevoerd herstel apart vast. Laat waar nodig op T04 een nieuwe eigen uitvoering zien.",
+            "criterion_scope": "reflection_and_conditional_repair"
           }
         ],
-        "assessment_basis": "Beoordeel afzonderlijk broninterpretatie, inhoudelijke verbinding en relevante eigen uitvoering; extra informatie bij twijfel. Geen optelling tot een totaalscore.",
-        "administration_conditions": "Gebruik de afgebakende fictieve taken, registreer hulp per taak en geef gelegenheid voor vervolghandelen.",
+        "assessment_basis": "Beoordeel broninterpretatie, inhoudelijke verbinding en relevante eigen uitvoering afzonderlijk. T01 is alleen een deelcheck van C01; T02 reflectie en eventueel herstel; uitsluitend T03 of T04 onderzoekt het volledige bronargument. Geen optelling tot totaalscore.",
+        "administration_conditions": "Fase 1: docent en leerlingen bespreken het doel en C01/C02 aan de hand van andere voorbeelden zonder de oplossingen voor T01/T03/T04 te geven. Fase 2: verzamel eigen responsen T01 en T03, met hulpregistratie. Fase 3: duid per criterium en vraag zo nodig aanvullende informatie. Fase 4: bespreek bevindingen en vervolgmogelijkheden met de leerling. Fase 5: kies een passende aanpassing, laat de leerling T02 of gerichte instructie uitvoeren, controleer daadwerkelijk herstel waar aan de orde en bied T04 zo nodig als nieuwe eigen uitvoering aan. Registreer voorbereiding, hulp en vervolg.",
         "interpretation_limits": "Dit instrument is een ontwerp, niet afgenomen of empirisch gevalideerd; geen algemene vaardigheids- of effectclaim.",
         "scoring_aggregation": {
           "status": "not_applicable",
@@ -4471,10 +4489,10 @@
     {
       "id": "DID001-R032",
       "subject_id": "DID001-T01",
-      "predicate": "assesses",
+      "predicate": "related_to",
       "object_id": "DID001-C01",
-      "rationale": "De checkvraag onderzoekt de interpretatiegrens van het brongegeven.",
-      "conditions": "Uitsluitend bij passende respons en vastgelegde uitvoeringsvoorwaarden.",
+      "rationale": "T01 onderzoekt alleen de interpretatiecomponent van C01 (berekening, populatiegrens en tijdsnuance); het volledige standpunt met reden en beperking wordt door T03/T04 onderzocht.",
+      "conditions": "Geen zelfstandigheids- of volledige C01-claim uit deze deelcheck.",
       "context": "Algemene didactische kandidaatkennis en lokaal ontworpen bewijs- of taakcontext; geen universele voorschriften.",
       "provenance": {
         "origin": "derived",
@@ -4571,7 +4589,7 @@
       "subject_id": "DID001-T02",
       "predicate": "implements",
       "object_id": "DID001-S05",
-      "rationale": "De leerling vergelijkt het eigen werk met het doel en kiest een volgende aanpak.",
+      "rationale": "De reflectievraag maakt evaluatie van de eigen aanpak mogelijk; alleen een daadwerkelijk uitgevoerde wijziging levert informatie over uitgevoerd herstel.",
       "conditions": "Geen voorgeschreven wijziging.",
       "context": "Algemene didactische kandidaatkennis en lokaal ontworpen bewijs- of taakcontext; geen universele voorschriften.",
       "provenance": {
@@ -4613,8 +4631,8 @@
       "subject_id": "DID001-A01",
       "predicate": "implements",
       "object_id": "DID001-M01",
-      "rationale": "Het instrument operationaliseert informatieverzameling, interpretatie en vervolghandelen bij een lokaal doel.",
-      "conditions": "Verhelder het doel vooraf en bespreek bevindingen; het instrument is niet de volledige cyclus zonder uitvoering.",
+      "rationale": "Het instrument beschrijft alle vijf formatieve functies: verwachtingen verhelderen, reacties verzamelen, duiden, bespreken en daadwerkelijke vervolghandelingen kiezen en uitvoeren.",
+      "conditions": "Voorgesteld instrument, uitvoering en feedback niet waargenomen; iedere fase moet in de praktijk worden geregistreerd.",
       "context": "Algemene didactische kandidaatkennis en lokaal ontworpen bewijs- of taakcontext; geen universele voorschriften.",
       "provenance": {
         "origin": "derived",
@@ -4655,7 +4673,7 @@
       "subject_id": "DID001-E02",
       "predicate": "related_to",
       "object_id": "DID001-I04",
-      "rationale": "De eigen verklaring helpt onzekerheid over de broninterpretatie te onderzoeken.",
+      "rationale": "De eigen verklaring helpt onzekerheid over populatiegrens en tijdsnuance afzonderlijk te onderzoeken.",
       "conditions": "Bewijsontwerp, geen gerealiseerde waarneming.",
       "context": "Algemene didactische kandidaatkennis en lokaal ontworpen bewijs- of taakcontext; geen universele voorschriften.",
       "provenance": {
@@ -4669,7 +4687,7 @@
       "subject_id": "DID001-E05",
       "predicate": "related_to",
       "object_id": "DID001-I03",
-      "rationale": "De vergelijkbare uitvoering begrenst de reikwijdte van de uitspraak.",
+      "rationale": "De vergelijkbare uitvoering met andere context, aantallen en verhouding begrenst de uitspraak tot de onderzochte operatie.",
       "conditions": "Bewijsontwerp, geen gerealiseerde waarneming.",
       "context": "Algemene didactische kandidaatkennis en lokaal ontworpen bewijs- of taakcontext; geen universele voorschriften.",
       "provenance": {

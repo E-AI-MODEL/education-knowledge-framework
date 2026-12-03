@@ -1,5 +1,5 @@
 {
-  "version": "1.0-candidate",
+  "version": "1.1-candidate",
   "date": "2026-12-03",
   "status": "new_author_design_not_observed",
   "goal": {
@@ -10,8 +10,15 @@
   "scenario": {
     "context": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 van de 30 antwoordden van niet. Er is niet vastgesteld hoe de 30 leerlingen zijn geselecteerd.",
     "task": "Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling.",
-    "repeat": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 24 soms vragen stellen na school; 16 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
-    "limitations": "Fictieve gegevens. Een geldig standpunt kan voor of tegen zijn; gegevens tonen voorkeur onder respondenten, geen effect van de maatregel of representativiteit. Er zijn geen waargenomen prestaties."
+    "repeat": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
+    "limitations": "Fictieve gegevens. Een geldig standpunt kan voor of tegen zijn; gegevens tonen voorkeur onder respondenten, geen effect van de maatregel of representativiteit. Er zijn geen waargenomen prestaties.",
+    "diagnostic": "Een fictieve school vraagt 20 deelnemende leerlingen naar fietsenstalling. 9 geven aan soms geen plek voor hun fiets te vinden; 11 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '45% van alle leerlingen kan geen plek voor de fiets vinden.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld?",
+    "reflection": "Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je wilt wijzigen of behouden. Gebruik het criterium, de oorspronkelijke bron en je eigen tekst. Leg eerst je afweging vast. Voer een gekozen wijziging vervolgens zelf uit, of leg uit waarom je de tekst behoudt; bewaar beide versies. Benoem bij een wijziging of de fout al door iemand anders is aangewezen."
   },
-  "design_conditions": "Eigen tekst en onderbouwing zonder modelantwoord, hints of inhoudelijke AI-feedback tijdens de zelfstandige taak. Bij instructie kan de docent voorbeeldredeneringen op andere gegevens voordoen."
+  "design_conditions": "Eigen tekst en onderbouwing zonder modelantwoord, hints of inhoudelijke AI-feedback tijdens de zelfstandige taak. Bij instructie kan de docent voorbeeldredeneringen op andere gegevens voordoen. Gebruik de diagnostische peiling over fietsenstalling los van de zelfstandige bronargumentatie; registreer eerdere instructie, feedback, prompts en hulp per taak. T04 gebruikt 26 van 40 (65%), niet dezelfde verhouding als T03 (18 van 30, 60%). Voor een herstelclaim moet de correctie daadwerkelijk uitgevoerd zijn.",
+  "revision": {
+    "previous_commit": "947365f278ba6095016fb1a6530be4d4333b7da5",
+    "previous_blob_sha": "c908211d7f78e3a438edf9ef5a2de09e8508f275",
+    "note": "Afzonderlijke diagnostische peiling en gevarieerde vervolgpeiling; reflectie en daadwerkelijk herstel onderscheiden."
+  }
 }
