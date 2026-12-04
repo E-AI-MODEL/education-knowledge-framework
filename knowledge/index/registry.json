@@ -8586,6 +8586,18 @@
         "blob_sha": "99da5a3bc7fa4b9cd1815f3234ea702438d37ee6",
         "byte_size": 1638
       }
+    },
+    {
+      "id": "ART-000706",
+      "origin": "publication_native",
+      "publication_path": "docs/plan-van-aanpak.md",
+      "publication_blob_sha": "03c18bc88f500e9df7d3472e61e03433d3d3c782",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/plan-van-aanpak.md",
+        "blob_sha": "03c18bc88f500e9df7d3472e61e03433d3d3c782",
+        "byte_size": 4306
+      }
     }
   ],
   "sources": [
