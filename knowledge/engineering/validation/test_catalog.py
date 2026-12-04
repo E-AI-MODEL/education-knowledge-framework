@@ -28,10 +28,29 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(len(actual["source_locator_ids"]), 1695)
         self.assertGreater(status["local_pointer_resolved"], 0)
         self.assertEqual(status["local_line_resolved"], 375)
-        self.assertGreater(status["not_locally_resolved"], 0)
+        self.assertEqual(status["legacy_pilot_selector_resolved"], 16)
+        self.assertEqual(status.get("not_locally_resolved", 0), 0)
         self.assertEqual(status["archive_json_pointer_resolved"], 1288)
         self.assertEqual(status["archive_line_resolved"], 407)
         self.assertEqual(status.get("archive_unresolved", 0), 0)
+
+    def test_legacy_pilot_selector_rejects_missing_ambiguous_and_unknown_targets(self):
+        verify = catalog.verify_legacy_pilot_selector
+        verify({"command_library": {"command_profiles": {"/flits": {}}}},
+               "SRC-000002", "command_library.command_profiles./flits")
+        verify({"legacy_band_fix_defaults": [
+            {"legacy_rubric_id": "K_KennisType", "legacy_band_id": "K1"},
+            {"legacy_rubric_id": "K_KennisType", "legacy_band_id": "K2"},
+        ]}, "SRC-000004", "legacy_band_fix_defaults[legacy_rubric_id=K_KennisType,legacy_band_id=K1]")
+        with self.assertRaisesRegex(ValueError, "Unresolved legacy pilot selector"):
+            verify({"command_library": {"command_profiles": {}}},
+                   "SRC-000002", "command_library.command_profiles./flits")
+        with self.assertRaisesRegex(ValueError, "Ambiguous legacy pilot selector"):
+            verify({"workforms": [{"slug": "feedback-redo"}, {"slug": "feedback-redo"}]},
+                   "SRC-000010", "workforms[slug=feedback-redo]")
+        with self.assertRaisesRegex(ValueError, "Unsupported legacy pilot selector"):
+            verify({"workforms": [{"id": "feedback-redo"}]},
+                   "SRC-000010", "workforms[id=feedback-redo]")
 
     def test_cross_batch_relations_are_version_bound_and_bidirectional(self):
         aid = self.reg["inputs"]["cross_batch_relation_artifact_id"]
