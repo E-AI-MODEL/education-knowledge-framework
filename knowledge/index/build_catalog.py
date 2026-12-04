@@ -227,6 +227,43 @@ def historical_skill_entry(text, selector):
         require("observable_examples" in entry, f"Missing skill source examples: {selector}")
     return entry
 
+LEGACY_PILOT_SELECTORS = {
+    "SRC-000002": (("command_library", "command_profiles"), r"(/[a-z_]+)", ()),
+    "SRC-000003": (("flag_model", "meta_flag_definitions"), r"([A-Z][A-Z0-9_]*)", ()),
+    "SRC-000004": (("legacy_band_fix_defaults",),
+                   r"\[legacy_rubric_id=([A-Za-z0-9_]+),legacy_band_id=([A-Za-z0-9_]+)\]",
+                   ("legacy_rubric_id", "legacy_band_id")),
+    "SRC-000005": (("workforms",), r"\[id=([A-Za-z0-9_-]+)\]", ("id",)),
+    "SRC-000010": (("workforms",), r"\[slug=([A-Za-z0-9_-]+)\]", ("slug",)),
+}
+
+
+def verify_legacy_pilot_selector(document, source_id, selector):
+    """Check the original pilot selector against its registered local source."""
+    path, suffix, fields = LEGACY_PILOT_SELECTORS[source_id]
+    pattern = re.escape(".".join(path)) + (suffix if fields else r"\." + suffix)
+    match = re.fullmatch(pattern, selector)
+    require(match is not None, f"Unsupported legacy pilot selector: {source_id} {selector}")
+
+    value = document
+    for part in path:
+        require(isinstance(value, dict) and part in value,
+                f"Unresolved legacy pilot selector: {source_id} {selector}")
+        value = value[part]
+
+    if not fields:
+        key = match.group(1)
+        require(isinstance(value, dict) and key in value and isinstance(value[key], dict),
+                f"Unresolved legacy pilot selector: {source_id} {selector}")
+        return
+    require(isinstance(value, list), f"Unresolved legacy pilot selector: {source_id} {selector}")
+    criteria = dict(zip(fields, match.groups()))
+    matches = [row for row in value if isinstance(row, dict)
+               and all(row.get(field) == expected for field, expected in criteria.items())]
+    require(matches, f"Unresolved legacy pilot selector: {source_id} {selector}")
+    require(len(matches) == 1, f"Ambiguous legacy pilot selector: {source_id} {selector}")
+
+
 MICROSTRUCTURE_SOURCES = {"SRC-000079": "ARG", "SRC-000080": "LRI",
                           "SRC-000081": "LSR", "SRC-000082": "TDJ",
                           "SRC-000083": "TPJ", "SRC-000084": "TSF"}
@@ -1068,6 +1105,9 @@ def build(reg, archive, root=ROOT, check_hashes=True):
                 elif snap and source["availability"] == "local" and sid in {"SRC-000067", "SRC-000068"}:
                     historical_yaml_record(local_artifact(snap).read_text(encoding="utf-8"), selector)
                     source_ref_status["local_line_resolved"] += 1
+                elif snap and source["availability"] == "local" and sid in LEGACY_PILOT_SELECTORS:
+                    verify_legacy_pilot_selector(read_artifact(snap), sid, selector)
+                    source_ref_status["legacy_pilot_selector_resolved"] += 1
                 else:
                     source_ref_status["not_locally_resolved"] += 1
             require(ss, f"Missing candidate source provenance: {x['id']}")
