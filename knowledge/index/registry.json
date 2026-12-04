@@ -26,7 +26,7 @@
     {
       "id": "ART-000002",
       "publication_path": "README.md",
-      "publication_blob_sha": "8221c5209ac4126dca138633c981575073ee4bef",
+      "publication_blob_sha": "b0bc28cde2992c5725c3672a35e4ebc1110ffc4e",
       "availability": "local_revised",
       "provenance": {
         "path": "README.md",
@@ -8549,6 +8549,42 @@
         "path": "knowledge/engineering/validation/test_didactic_evidence_expansion.py",
         "blob_sha": "9349f9a50b7e82625203169d5f3d80f3db05bb81",
         "byte_size": 3407
+      }
+    },
+    {
+      "id": "ART-000703",
+      "origin": "publication_native",
+      "publication_path": "docs/INTEGRATION-TRIAL.md",
+      "publication_blob_sha": "d9bf0014708bc8cc81e4afbdf471b629775b51b3",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "docs/INTEGRATION-TRIAL.md",
+        "blob_sha": "d9bf0014708bc8cc81e4afbdf471b629775b51b3",
+        "byte_size": 4215
+      }
+    },
+    {
+      "id": "ART-000704",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/export_trial.py",
+      "publication_blob_sha": "788749cd4b87f11af739a0dcda725a189c47a896",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/export_trial.py",
+        "blob_sha": "788749cd4b87f11af739a0dcda725a189c47a896",
+        "byte_size": 5465
+      }
+    },
+    {
+      "id": "ART-000705",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_trial_export.py",
+      "publication_blob_sha": "99da5a3bc7fa4b9cd1815f3234ea702438d37ee6",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_trial_export.py",
+        "blob_sha": "99da5a3bc7fa4b9cd1815f3234ea702438d37ee6",
+        "byte_size": 1638
       }
     }
   ],
