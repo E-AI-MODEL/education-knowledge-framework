@@ -20,6 +20,7 @@ Kies een nieuwe uitvoermap waarvan de bovenliggende map bestaat. Laat de uitvoer
 
 - **records.jsonl** en **relations.jsonl** bevatten alle kandidaatkennis en de geregistreerde kennisrelaties. De oorspronkelijke gegevens staan in **data**; **index** en **repository_path** behouden de vindroute. Richting, bewijsstatus, toepassingsvoorwaarden en rechten blijven ongewijzigd.
 - **curriculum.jsonl**, **sources.jsonl** en **register/** bewaren curriculumversies, bronmetadata en definities apart. Gebruik het bronarchief via de repo; voeg de oorspronkelijke bronbestanden niet blind toe aan de zoekindex.
+- **trial_cases.jsonl** bevat de [Frans-proefkaart](../knowledge/candidates/french-havo2-trial/README.md) met fase-, hulp- en bewijsregels; de kaart verwijst naar kennisrecords uit dezelfde export.
 - **manifest.json** geeft aantallen en hashes. Vergelijk bij import de aantallen per bestand met het manifest. Bewaar rechten en kandidaatstatus bij gebruik. Het pakket geeft geen aanvullende distributierechten; controleer rechten en toepasselijkheid voordat je de uitvoer buiten je eigen testomgeving verspreidt of in productie opneemt.
 
 ## 2. Laad naast je eigen materiaal

@@ -1,0 +1,210 @@
+{
+  "schema": "ekf-phase-trial/1",
+  "id": "EKF-FR-HAVO2-001",
+  "revision": 1,
+  "status": "candidate",
+  "title": "Futur proche: van begeleiding naar eigen toepassing",
+  "scope": "Frans, havo 2. Ontwerpcasus, geen wettelijke curriculumtoewijzing of gevalideerde beoordelingsregel.",
+  "goal": "De leerling kiest zelf de juiste persoonsvorm van aller bij het onderwerp en combineert die met een infinitief in eigen plannen.",
+  "sources": {
+    "original_case": "https://github.com/E-AI-MODEL/EAI-teacher-assistent/blob/4805dd82398d06e344db67d61080119bfce7c218/curriculum/french-havo2/USE-CASE.md",
+    "edi_comparison": "https://github.com/E-AI-MODEL/EAI-standard/blob/d176da11a76e1cc6ce0472099c6b62134db73df7/adapters/edi-2.0/mappings.yaml"
+  },
+  "source_note": "De vijf lesdelen volgen de oorspronkelijke casus. EDI 2.0 is vergelijkingsbron voor begeleid oefenen en zelfstandige uitvoering; deze lesreeks is geen EDI-adapter.",
+  "task_ids": [
+    "FR-ACT-01",
+    "FR-GUI-01",
+    "FR-APP-01",
+    "FR-REV-01",
+    "FR-IND-01"
+  ],
+  "observations": [
+    "no_attempt",
+    "known_agreement_error",
+    "ambiguous",
+    "target_correct",
+    "help_requested"
+  ],
+  "messages": {
+    "ask_subject": {
+      "text": "Welk onderwerp hoort bij de vorm van aller in jouw zin?",
+      "substantive": true
+    },
+    "cue_agreement": {
+      "text": "Welke vorm van aller hoort bij je? Pas die toe in je eigen zin.",
+      "substantive": true
+    },
+    "offer_reference": {
+      "text": "Kijk in je lesmateriaal bij de persoonsvormen van aller. Kies zelf de vorm en probeer opnieuw.",
+      "substantive": true
+    },
+    "note_target_only": {
+      "text": "De constructie die we oefenen klopt in deze poging.",
+      "substantive": true
+    },
+    "note_revision_only": {
+      "text": "De doelconstructie klopt in je herziening. Daarmee is nog niet vastgesteld dat je dit zonder hulp kunt.",
+      "substantive": true
+    },
+    "keep_trying": {
+      "text": "Maak de opdracht zonder inhoudelijke hulp af. Laat staan wat je zelf kunt.",
+      "substantive": false
+    },
+    "no_feedback_yet": {
+      "text": "Bewaar je antwoord. Je krijgt nu geen inhoudelijke terugkoppeling.",
+      "substantive": false
+    },
+    "teacher_review": {
+      "text": "Laat de docent deze reactie beoordelen zonder er een denkfout uit af te leiden.",
+      "substantive": false
+    }
+  },
+  "common_precedence": "Onafhankelijke taak: nooit inhoudelijke hulp. Buiten die taak is een signaal een waarneming, geen diagnose. Bij twijfel geen specifieke herstelhint.",
+  "phases": [
+    {
+      "id": "activate",
+      "label": "Activeren",
+      "teacher_action": "Haalt voorkennis op over onderwerp en persoonsvorm.",
+      "learner_action": "Kiest bij verschillende onderwerpen een vorm van aller.",
+      "evidence": "Een eigen keuze per onderwerp; geen bewijs van zelfstandig zinnen schrijven.",
+      "knowledge_refs": [
+        "DID001-P01",
+        "DID001-P02"
+      ],
+      "next_phase": "guided",
+      "advance_on": "teacher_confirmed",
+      "task": {
+        "id": "FR-ACT-01",
+        "prompt": "Kies een vorm van aller bij je, nous en ils."
+      },
+      "support_policy": "Feedback op de gekozen vorm, zonder de volgende opgave voor te doen.",
+      "routes": {
+        "no_attempt": "keep_trying",
+        "known_agreement_error": "ask_subject",
+        "ambiguous": "ask_subject",
+        "target_correct": "note_target_only",
+        "help_requested": "ask_subject"
+      },
+      "content_support_allowed": true
+    },
+    {
+      "id": "guided",
+      "label": "Begeleid oefenen",
+      "teacher_action": "Regelt de kleinste hulp op basis van de concrete poging.",
+      "learner_action": "Kiest zelf de ontbrekende of te herzien vorm en combineert die met een infinitief.",
+      "evidence": "Een nieuwe eigen poging na een gerichte vraag. De hulp wordt geregistreerd.",
+      "knowledge_refs": [
+        "DID001-P06",
+        "DID001-P07",
+        "DID001-M07"
+      ],
+      "next_phase": "apply",
+      "advance_on": "teacher_confirmed",
+      "task": {
+        "id": "FR-GUI-01",
+        "prompt": "Maak deze zin over een plan voor zaterdag af: Samedi, je … jouer au foot."
+      },
+      "support_policy": "Eerste herkenbare fout: een vraag. Bij herhaling na die vraag: verwijzing naar bestaand lesmateriaal, geen ingevuld antwoord.",
+      "routes": {
+        "no_attempt": "keep_trying",
+        "known_agreement_error": "cue_agreement",
+        "ambiguous": "ask_subject",
+        "target_correct": "note_target_only",
+        "help_requested": "ask_subject",
+        "known_agreement_error_after_cue": "offer_reference"
+      },
+      "content_support_allowed": true
+    },
+    {
+      "id": "apply",
+      "label": "Toepassen",
+      "teacher_action": "Geeft feedback op de doelconstructie en niet op elk incidenteel taalpunt.",
+      "learner_action": "Schrijft vijf eigen zinnen over weekendplannen.",
+      "evidence": "Eigen zinnen; eventuele hulp en oorspronkelijke poging blijven herkenbaar.",
+      "knowledge_refs": [
+        "DID001-P05",
+        "DID001-P06"
+      ],
+      "next_phase": "revise",
+      "advance_on": "teacher_confirmed",
+      "task": {
+        "id": "FR-APP-01",
+        "prompt": "Schrijf zelf vijf zinnen in het Frans over je weekendplannen."
+      },
+      "support_policy": "Alleen noodzakelijke feedback op de doelconstructie; geen voorbeeldzin over hetzelfde plan.",
+      "routes": {
+        "no_attempt": "keep_trying",
+        "known_agreement_error": "cue_agreement",
+        "ambiguous": "teacher_review",
+        "target_correct": "note_target_only",
+        "help_requested": "ask_subject"
+      },
+      "content_support_allowed": true
+    },
+    {
+      "id": "revise",
+      "label": "Herzien",
+      "teacher_action": "Controleert de nieuwe poging, zonder beheersing af te leiden uit een verbetering met hulp.",
+      "learner_action": "Verbetert de eigen formulering na feedback.",
+      "evidence": "Een eigen herziening met geregistreerde ondersteuning; geen zelfstandig bewijs.",
+      "knowledge_refs": [
+        "DID001-P09",
+        "DID001-P07"
+      ],
+      "next_phase": "independent",
+      "advance_on": "teacher_confirmed",
+      "task": {
+        "id": "FR-REV-01",
+        "prompt": "Herzie je eigen weekendzinnen op basis van de feedback."
+      },
+      "support_policy": "Zichtbare fout signaleren, zonder de verbeterde zin te schrijven.",
+      "routes": {
+        "no_attempt": "keep_trying",
+        "known_agreement_error": "ask_subject",
+        "ambiguous": "teacher_review",
+        "target_correct": "note_revision_only",
+        "help_requested": "ask_subject"
+      },
+      "content_support_allowed": true
+    },
+    {
+      "id": "independent",
+      "label": "Zelfstandig vervolg",
+      "teacher_action": "Biedt nieuwe inhoud aan en beoordeelt de afgeronde poging achteraf.",
+      "learner_action": "Schrijft nieuwe zinnen zonder inhoudelijke hulp of aangereikte vorm.",
+      "evidence": "Alleen een nieuwe, afgeronde, niet inhoudelijk ondersteunde poging kan ter beoordeling als zelfstandig bewijs worden voorgelegd. Eén poging is geen bewijs van duurzame beheersing.",
+      "knowledge_refs": [
+        "DID001-P07",
+        "DID001-L01",
+        "DID001-M07"
+      ],
+      "next_phase": null,
+      "advance_on": null,
+      "task": {
+        "id": "FR-IND-01",
+        "prompt": "Schrijf zelf in het Frans vijf zinnen over plannen voor een vakantie."
+      },
+      "support_policy": "Geen hints, inhoudelijke feedback, uitleg of uitwerking tijdens de poging.",
+      "routes": {
+        "no_attempt": "keep_trying",
+        "known_agreement_error": "no_feedback_yet",
+        "ambiguous": "no_feedback_yet",
+        "target_correct": "no_feedback_yet",
+        "help_requested": "keep_trying"
+      },
+      "content_support_allowed": false
+    }
+  ],
+  "observation_boundary": "known_agreement_error geldt hier alleen bij de afgebakende fout in de je-vorm; vrije leerlingtekst of meer dan één mogelijke verklaring vraagt interpretatie. Geen automatische diagnose.",
+  "evidence_rules": {
+    "independent_phase": "independent",
+    "independent_task": "FR-IND-01",
+    "required": [
+      "fresh_task",
+      "complete_submission",
+      "no_substantive_help",
+      "teacher_review_pending"
+    ],
+    "claim_ceiling": "candidate_observation_not_mastery"
+  }
+}

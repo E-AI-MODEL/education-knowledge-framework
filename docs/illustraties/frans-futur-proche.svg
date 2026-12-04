@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="686" viewBox="0 0 900 686" role="img" aria-labelledby="title description" xml:lang="nl">
+  <title id="title">Futur proche: wat doet de leerling zelf?</title>
+  <desc id="description">Een proefreeks Frans voor havo 2. De leerling haalt voorkennis op, oefent met gerichte hulp, schrijft eigen zinnen, herziet en maakt een nieuwe taak zonder inhoudelijke hulp. Een geholpen herziening is geen zelfstandig bewijs. De docent bepaalt de overgang naar de volgende stap.</desc>
+  <rect x="1" y="1" width="898" height="684" rx="26" fill="#fbf8f2" stroke="#ded5c7" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#24251f">
+    <text x="50" y="59" font-size="17" font-weight="700" fill="#5b594b">FRANS  •  HAVO 2</text>
+    <text x="50" y="111" font-size="39" font-weight="720">Futur proche: zelf de juiste vorm kiezen</text>
+    <text x="50" y="147" font-size="20">Van oefenen met hulp naar een nieuwe poging zonder hulp.</text>
+    <text x="108" y="201" font-size="16" font-weight="650" fill="#5b594b">LEERLING</text>
+    <text x="493" y="201" font-size="16" font-weight="650" fill="#5b594b">HULP EN BEWIJS</text>
+    <g fill="#f3ede1">
+      <rect x="49" y="214" width="802" height="71" rx="12"/>
+      <rect x="49" y="296" width="802" height="71" rx="12"/>
+      <rect x="49" y="378" width="802" height="71" rx="12"/>
+      <rect x="49" y="460" width="802" height="71" rx="12"/>
+    </g>
+    <rect x="49" y="542" width="802" height="78" rx="12" fill="#dae9df"/>
+    <g font-size="17" font-weight="650" fill="#625539">
+      <text x="71" y="255">1</text><text x="71" y="337">2</text><text x="71" y="419">3</text>
+      <text x="71" y="501">4</text><text x="71" y="586" fill="#214f39">5</text>
+    </g>
+    <g font-size="21" font-weight="680">
+      <text x="108" y="242">Voorkennis ophalen</text>
+      <text x="108" y="324">Begeleid oefenen</text>
+      <text x="108" y="406">Toepassen</text>
+      <text x="108" y="488">Herzien</text>
+      <text x="108" y="570">Zelfstandig proberen</text>
+    </g>
+    <g font-size="17">
+      <text x="108" y="267">Kiest een vorm bij het onderwerp.</text>
+      <text x="108" y="349">Verbetert zelf de vorm van aller.</text>
+      <text x="108" y="431">Schrijft eigen weekendzinnen.</text>
+      <text x="108" y="513">Past de eigen tekst aan.</text>
+      <text x="108" y="598">Schrijft nieuwe zinnen over vakantie.</text>
+      <text x="493" y="255">Feedback op de gekozen vorm.</text>
+      <text x="493" y="337">Een vraag, niet de ingevulde vorm.</text>
+      <text x="493" y="419">Alleen hulp bij de doelconstructie.</text>
+      <text x="493" y="501">Een correcte herziening is geen</text>
+      <text x="493" y="521">zelfstandig bewijs als er hulp was.</text>
+      <text x="493" y="571" font-weight="650">Geen inhoudelijke hulp.</text>
+      <text x="493" y="597">De docent beoordeelt de nieuwe poging.</text>
+    </g>
+    <text x="50" y="654" font-size="17" fill="#5b594b">De docent bepaalt wanneer de leerling verdergaat.</text>
+  </g>
+</svg>
