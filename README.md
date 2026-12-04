@@ -8,9 +8,9 @@ Onderwijskennis wordt hier vastgelegd als afzonderlijke begrippen, handelingen, 
 
 ## Start met de hele kennisbank
 
-[**Download de repo (ZIP)**](https://github.com/E-AI-MODEL/education-knowledge-framework/archive/refs/heads/main.zip) · [**Bekijk de GitHub-controles**](https://github.com/E-AI-MODEL/education-knowledge-framework/actions/workflows/framework-validation.yml) · [**Laad en test in je eigen omgeving**](docs/INTEGRATION-TRIAL.md)
+[**Download de repo (ZIP)**](https://github.com/E-AI-MODEL/education-knowledge-framework/archive/refs/heads/main.zip) · [**Bekijk de GitHub-controles**](https://github.com/E-AI-MODEL/education-knowledge-framework/actions/workflows/framework-validation.yml) · [**Open de laad- en testinstructie**](docs/INTEGRATION-TRIAL.md)
 
-De ZIP bevat de huidige hoofdbranch. Voor een herhaalbare proef gebruik je één vastgelegde commit. De lokale importcontrole leest de hele geïndexeerde kennisbank, heeft geen API-sleutel nodig en doet geen modelaanroepen. De [instructie](docs/INTEGRATION-TRIAL.md) beschrijft ook hoe je in je eigen assistent meet of gebruik van de kennisbank tokens bespaart bij gelijkblijvende antwoordkwaliteit.
+**Download** haalt een ZIP van de huidige hoofdbranch op. **GitHub-controles** opent de bestaande testruns. **Laad- en testinstructie** opent de stappen om de hele kennisbank lokaal te laden en in je eigen assistent te testen. Je voert het commando zelf uit; er wordt niets automatisch gekoppeld of verstuurd. Gebruik voor een herhaalbare proef één vastgelegde commit.
 
 ## Architectuur
 
