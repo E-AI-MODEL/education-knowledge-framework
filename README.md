@@ -18,29 +18,21 @@ Onderwijskennis wordt hier vastgelegd als afzonderlijke begrippen, handelingen, 
 
 Het [framework](knowledge/framework/README.md) is zelfstandig te gebruiken. Het masterregister bevat 14 kennisfamilies, 337 recordtypen, 66 relatietypen, 82 indexdimensies en 52 inhoudelijke contracten. De [kennisbank](knowledge/README.md) gebruikt die definities om concrete onderwijskennis vast te leggen. Het [curriculumregister](knowledge/curriculum/README.md) bewaart de verschillende wettelijke en vernieuwde programma's met hun toepassingsvoorwaarden. De [gezamenlijke index](knowledge/index/README.md) verbindt de gegevens met hun bestands- en bronidentiteiten, zonder de oorspronkelijke records te vervangen.
 
-Het [digitale assistentonderzoek](technical-research/README.md) is een afzonderlijk onderdeel met 50 oorspronkelijke onderzoeksbestanden, specificaties en benchmarkprotocollen. Een digitale assistent is een mogelijke afnemer van de kennisbank, geen vereiste voor het framework of de gegevens.
+Het [onderzoek naar digitale assistenten](technical-research/README.md) staat los van de kennisbank. Je hebt geen assistent nodig om de gegevens te gebruiken.
 
-## Omvang en samenhang van de kennisbank
+## De kennisbank
 
-![Werkelijke verdeling van de 1.034 kennisrecords over veertien families en een relatiematrix met alle 1.553 inhoudelijke relaties.](docs/illustraties/kennisfamilies.svg)
+![Verdeling van de kandidaatrecords en relaties over de 14 kennisfamilies.](docs/illustraties/kennisfamilies.svg)
 
-De zeventien gegevensbestanden bevatten samen 1.034 kennisrecords en 1.121 relaties. Nog eens 432 relaties verbinden kennisrecords uit verschillende bestanden. De illustratie groepeert die gegevens per kennisfamilie. De matrix telt relaties tussen families, onafhankelijk van de richting; een relatie binnen dezelfde familie kan wel tussen bestanden lopen. De afzonderlijke records, richting, reden en voorwaarden blijven in de gegevens beschikbaar.
+**1.034 kandidaatrecords · 1.553 relaties · 152 van 337 recordtypen vertegenwoordigd.** De recordtypen geven aan welke soorten kennis aanwezig zijn, niet hoe volledig de inhoud per type is. De kandidaatinhoud is nog niet onafhankelijk vakinhoudelijk beoordeeld.
 
-De eerste doelgerichte uitbreiding na verwerking van het historische archief voegt 55 kennisrecords toe in 51 voorheen ongevulde recordtypen. De 53 interne en 19 intercollectierelaties zijn afzonderlijk geregistreerd. De kennisbank bevat nu kandidaatuitwerkingen in 152 van de 337 recordtypen. Dit is een telling van vertegenwoordigde typen, geen bewijs van volledige inhoud per type. [Nieuwe collectie didactiek, zelfregulatie en bewijs](knowledge/candidates/didactic-evidence-001/README.md).
+[Blader door de kenniscollecties](knowledge/candidates/README.md) · [Bekijk de 14 kennisfamilies](knowledge/framework/README.md#de-veertien-families)
 
-De aantallen laten ook zien waar de kennisbank nog beperkt gevuld is. Dit is geen volledige landelijke dekking en geen telling van goedgekeurde onderwijsinhoud.
+## Herkomst en controle
 
-[Alle kenniscollecties per onderwerp](knowledge/candidates/README.md) · [De veertien families en hun definities](knowledge/framework/README.md#de-veertien-families) · [Identiteitsregistratie](knowledge/index/NORMALIZATION.md)
+De [index](knowledge/index/README.md) koppelt records aan hun bronnen en versies. De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen structuur, verwijzingen en bestandsintegriteit.
 
-## Herkomst, versies en controle
-
-![Verwerking van 1.695 historische vindplaatsen, met afzonderlijke kennisrecordkoppelingen, bronmetadata en historische modelvermeldingen.](docs/illustraties/bronverwerking.svg)
-
-Alle 1.695 historische vindplaatsen uit 64 oorspronkelijke kennisbestanden hebben een geregistreerde bestemming. Een bronkoppeling is niet automatisch een nieuw kennisrecord: bestaande records en verschillende uitwerkingen blijven afzonderlijk herkenbaar. De oorspronkelijke bronmomentopname omvat 573 bestandidentiteiten en is vanuit een volledige Git-kloon te reconstrueren.
-
-De [automatische controles](https://github.com/E-AI-MODEL/education-knowledge-framework/actions) toetsen onder meer gegevensstructuur, versies, verwijzingen en bronintegriteit. Ze toetsen niet of de inhoud onafhankelijk vakinhoudelijk is goedgekeurd of tot leerwinst leidt. De gegevens hebben kandidaatstatus; inhoudelijke toelating en onafhankelijke beoordeling staan nog open.
-
-[Broncollecties](knowledge/sources/README.md) · [Index en register](knowledge/index/README.md) · [Publicatiegegevens](docs/PUBLICATION.md)
+[Bronarchief](knowledge/sources/README.md) · [Overzicht van de bronherkomst](docs/illustraties/bronverwerking.svg) · [Publicatiegegevens](docs/PUBLICATION.md)
 
 ## Gebruik in een eigen omgeving
 
