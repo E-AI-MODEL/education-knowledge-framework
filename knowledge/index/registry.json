@@ -7511,7 +7511,7 @@
       "id": "ART-000616",
       "origin": "publication_native",
       "publication_path": "knowledge/index/identity-decisions.json",
-      "publication_blob_sha": "9cad59fa7cdeb1fe3cc4b98ec49a600c916f4453",
+      "publication_blob_sha": "a62595e644f7f2869d4b8a83f7baa8e6f7e0630c",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/identity-decisions.json",
@@ -7907,7 +7907,7 @@
       "id": "ART-000649",
       "origin": "publication_native",
       "publication_path": "knowledge/index/cross-batch-relations.json",
-      "publication_blob_sha": "19312d022578a062f8d08d67c05655e74aa14f12",
+      "publication_blob_sha": "afeb330544e9082d087898f8bb8b8ba1ed21d698",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/index/cross-batch-relations.json",
@@ -8495,19 +8495,19 @@
       "id": "ART-000698",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-      "publication_blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
+      "publication_blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770",
       "availability": "local_exact",
       "provenance": {
         "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-        "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
-        "byte_size": 3157
+        "blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770",
+        "byte_size": 3293
       }
     },
     {
       "id": "ART-000699",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/didactic-evidence-001/records.json",
-      "publication_blob_sha": "c8ff0e4306f4397471d7a75cd46bb1e91e675322",
+      "publication_blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/didactic-evidence-001/records.json",
@@ -8519,7 +8519,7 @@
       "id": "ART-000700",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/didactic-evidence-001/manifest.json",
-      "publication_blob_sha": "8c199aa2792722ef8de461274c54e87888d85a3e",
+      "publication_blob_sha": "ad381a8b313985cddd912fa8d76c35222864cc47",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/didactic-evidence-001/manifest.json",
@@ -8531,7 +8531,7 @@
       "id": "ART-000701",
       "origin": "publication_native",
       "publication_path": "knowledge/candidates/didactic-evidence-001/README.md",
-      "publication_blob_sha": "22c939be03b3478fbc21da1d82d71d9f466b2bc7",
+      "publication_blob_sha": "56becff427403d76cb983063b6623098d98d91df",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/candidates/didactic-evidence-001/README.md",
@@ -8543,7 +8543,7 @@
       "id": "ART-000702",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/validation/test_didactic_evidence_expansion.py",
-      "publication_blob_sha": "0a150e25f0be9dcc4429f0a9aa37511d9e3d0564",
+      "publication_blob_sha": "b0ef471aa147f5bf79f91cebc15fa053e71c4ff1",
       "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/validation/test_didactic_evidence_expansion.py",
@@ -10672,7 +10672,7 @@
     {
       "id": "SRC-000093",
       "kind": "derived_dataset",
-      "source_version": "1.1-candidate",
+      "source_version": "1.2-candidate",
       "snapshot_artifact_id": "ART-000698",
       "manifest_artifact_id": null,
       "availability": "local",
@@ -10687,7 +10687,7 @@
         "repository": "E-AI-MODEL/education-knowledge-framework",
         "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
         "url": null,
-        "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
+        "blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770",
         "manifest_artifact_id": null,
         "index_artifact_id": null
       }
@@ -11139,8 +11139,8 @@
       "batch_artifact_id": "ART-000699",
       "alias": "design-notes",
       "source_id": "SRC-000093",
-      "source_blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
-      "source_version_as_recorded": "1.1-candidate",
+      "source_blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770",
+      "source_version_as_recorded": "1.2-candidate",
       "source_repository_as_recorded": "E-AI-MODEL/education-knowledge-framework",
       "source_path_as_recorded": "knowledge/candidates/didactic-evidence-001/design-notes.json"
     }

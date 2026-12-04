@@ -23,8 +23,8 @@
       "id": "design-notes",
       "repository": "E-AI-MODEL/education-knowledge-framework",
       "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-      "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811",
-      "version": "1.1-candidate",
+      "blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770",
+      "version": "1.2-candidate",
       "description": "Nieuwe fictieve taakcontext, lokaal ontworpen doel en vergelijkbare vervolgtaak.",
       "rights": "Eigen ontwerpvoorstel onder de projectlicentie voor zover rechthebbende."
     }
@@ -2521,8 +2521,8 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 1,
-        "date": "2026-12-03"
+        "version": 2,
+        "date": "2026-12-04"
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2545,8 +2545,8 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "observable_performance": "Een door de leerling zelf gekozen brongegeven, een eigen reden en een eigen bronbeperking.",
-        "quality_condition": "De beoogde selectie en betekenisverbinding komen niet uit een voorgeschreven of automatisch gegenereerd antwoord.",
+        "observable_performance": "Een zelf gekozen gegeven, een eigen reden, een zelf opgemerkte relevante bronbeperking en uitleg van het gevolg voor het standpunt.",
+        "quality_condition": "Selectie, reden en bronbeperking komen niet uit een voorgeschreven of automatisch gegenereerd antwoord. Een aangereikte bronbeperking kan wel aanleiding zijn om de uitleg te beoordelen, niet het zelf opmerken.",
         "goal_ref": "DID001-G01",
         "acceptable_variants": [
           "Handgeschreven of getypte eigen tekst",
@@ -2751,7 +2751,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Eigen onderbouwd standpunt bij een schoolmaatregel",
-      "definition_or_ref": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 antwoordden van niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling.",
+      "definition_or_ref": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. De peiling vroeg: vind je soms geen rustige plek tijdens de lunch? Peiling: deelnemers 30; ja 18; nee 12. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven. Benoem zelf één beperking van de bron en leg uit wat die voor je standpunt betekent.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -2775,8 +2775,8 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 2,
-        "date": "2026-12-03"
+        "version": 3,
+        "date": "2026-12-04"
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2800,8 +2800,8 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "task_text": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 antwoordden van niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling.",
-        "requested_performance": "Kies zelfstandig een relevant brongegeven, formuleer een standpunt en motiveer de betekenis van het gegeven.",
+        "task_text": "Een fictieve school overweegt een stille werkruimte tijdens de lunch. De peiling vroeg: vind je soms geen rustige plek tijdens de lunch? Peiling: deelnemers 30; ja 18; nee 12. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven. Benoem zelf één beperking van de bron en leg uit wat die voor je standpunt betekent.",
+        "requested_performance": "Kies zelfstandig een relevant brongegeven, benoem een niet-aangereikte beperking en leg uit wat die betekent voor het standpunt.",
         "target_refs": [
           "DID001-G01",
           "DID001-C01",
@@ -2827,9 +2827,9 @@
         },
         "scoring": {
           "status": "value",
-          "value": "Beoordeel brongebruik, inhoudelijke reden en beperking; zelfstandigheidsuitspraak alleen bij geregistreerde hulpvoorwaarden."
+          "value": "Beoordeel afzonderlijk brongebruik, inhoudelijke reden, het zelf benoemen van een relevante beperking en de uitleg van de consequentie voor het standpunt. Leid zelfstandig signaleren niet af uit een voorgezegde beperking."
         },
-        "independence_boundary": "De leerling kiest zelf het gegeven, de reden en de bronbeperking."
+        "independence_boundary": "De leerling kiest het gegeven, identificeert de bronbeperking en legt de consequentie zelf uit. Geen vooraf benoemde beperking."
       }
     },
     {
@@ -2838,7 +2838,7 @@
       "profile_id": "task",
       "profile_version": "0.3.0-candidate",
       "label": "Nieuwe eigen onderbouwing bij een vergelijkbare peiling",
-      "definition_or_ref": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
+      "definition_or_ref": "Een fictieve school overweegt een extra spreekuur na schooltijd. De peiling vroeg: wil je soms na schooltijd vragen stellen? Peiling: deelnemers 40; ja 26; nee 14. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven. Benoem zelf één beperking van de bron en leg uit wat die voor je standpunt betekent.",
       "applicability": {
         "scope": "general_didactic_knowledge",
         "context": "Algemene didactische kandidaatkennis voor het VO, toe te passen binnen afgebakende vak- en taakcontext."
@@ -2862,8 +2862,8 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 2,
-        "date": "2026-12-03"
+        "version": 3,
+        "date": "2026-12-04"
       },
       "quality_status": {
         "structure": "not_checked",
@@ -2886,15 +2886,15 @@
       ],
       "uncertainty": "Auteurkandidaat; onafhankelijke vakinhoudelijke beoordeling en toetsing van de concrete toepassing staan open.",
       "content": {
-        "task_text": "Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking.",
-        "requested_performance": "Voer opnieuw zelfstandig de bronselectie en onderbouwing uit onder dezelfde relevante voorwaarden.",
+        "task_text": "Een fictieve school overweegt een extra spreekuur na schooltijd. De peiling vroeg: wil je soms na schooltijd vragen stellen? Peiling: deelnemers 40; ja 26; nee 14. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven. Benoem zelf één beperking van de bron en leg uit wat die voor je standpunt betekent.",
+        "requested_performance": "Kies zelfstandig een relevant brongegeven, benoem een niet-aangereikte beperking en leg uit wat die betekent voor het standpunt.",
         "target_refs": [
           "DID001-G01",
           "DID001-C01",
           "DID001-C02"
         ],
         "reference_response": "Bijvoorbeeld voor een proef: 26 van 40 respondenten (65%) willen soms na school vragen stellen; dat geeft aanleiding een spreekuur uit te proberen. Selectie en werkzaamheid zijn niet vastgesteld. Een onderbouwd tegenstandpunt is geldig.",
-        "conditions": "Nieuwe fictieve bron; geen voorbeeld of inhoudelijke hulp tijdens de poging; registreer datum en vergelijkbaarheid met T03.",
+        "conditions": "Nieuwe fictieve bron; geen voorbeeld of inhoudelijke hulp tijdens de poging; registreer datum en vergelijkbaarheid met T03. De leerling kiest het gegeven, identificeert de bronbeperking en legt de consequentie zelf uit. Geen vooraf benoemde beperking.",
         "function": "Herhaalde vergelijkbare uitvoering; nog geen retentie- of transferclaim.",
         "materials": {
           "status": "not_applicable",
@@ -2913,7 +2913,7 @@
         },
         "scoring": {
           "status": "value",
-          "value": "Gebruik dezelfde criteria als T03; beoordeel verschillen met kennis van de hulpvoorwaarden en timing."
+          "value": "Beoordeel afzonderlijk brongebruik, inhoudelijke reden, het zelf benoemen van een relevante beperking en de uitleg van de consequentie voor het standpunt. Leid zelfstandig signaleren niet af uit een voorgezegde beperking."
         },
         "comparison_basis": "DID001-T03: dezelfde argumentatieve operatie, vergelijkbare peilingstructuur, andere context, aantallen én verhouding (60% versus 65%); geen vooraf vastgelegde vertraging."
       }
@@ -3674,8 +3674,8 @@
         "derivation": "Bronnotities geven de inhoudelijke aanleiding; de afbakening, voorbeelden en toepassings- of bewijsvoorwaarden zijn afzonderlijke auteursuitwerking. Geen verslag van gemeten leerlingprestaties."
       },
       "revision": {
-        "version": 2,
-        "date": "2026-12-03"
+        "version": 3,
+        "date": "2026-12-04"
       },
       "quality_status": {
         "structure": "not_checked",
@@ -3721,7 +3721,7 @@
             ],
             "reference_basis": "Correct gegeven, relevante reden en expliciete bronbeperking",
             "support": "Eigen poging zonder modelantwoord",
-            "decision": "Vergelijk brongegeven, reden en beperking met C01/C02; bespreek bevindingen met de leerling en bepaal samen een gerichte vervolgactie.",
+            "decision": "Noteer apart welke bronbeperking de leerling zelf heeft opgemerkt en hoe de leerling de consequentie voor het standpunt uitlegt. Een aangereikte beperking telt alleen mee voor de uitleg.",
             "criterion_scope": "full"
           },
           {
@@ -3735,8 +3735,8 @@
             "criterion_scope": "reflection_and_conditional_repair"
           }
         ],
-        "assessment_basis": "Beoordeel broninterpretatie, inhoudelijke verbinding en relevante eigen uitvoering afzonderlijk. T01 is alleen een deelcheck van C01; T02 reflectie en eventueel herstel; uitsluitend T03 of T04 onderzoekt het volledige bronargument. Geen optelling tot totaalscore.",
-        "administration_conditions": "Fase 1: docent en leerlingen bespreken het doel en C01/C02 aan de hand van andere voorbeelden zonder de oplossingen voor T01/T03/T04 te geven. Fase 2: verzamel eigen responsen T01 en T03, met hulpregistratie. Fase 3: duid per criterium en vraag zo nodig aanvullende informatie. Fase 4: bespreek bevindingen en vervolgmogelijkheden met de leerling. Fase 5: kies een passende aanpassing, laat de leerling T02 of gerichte instructie uitvoeren, controleer daadwerkelijk herstel waar aan de orde en bied T04 zo nodig als nieuwe eigen uitvoering aan. Registreer voorbereiding, hulp en vervolg.",
+        "assessment_basis": "Beoordeel broninterpretatie, inhoudelijke verbinding en relevante eigen uitvoering afzonderlijk. T01 is alleen een deelcheck van C01; T02 reflectie en eventueel herstel; uitsluitend T03 of T04 onderzoekt het volledige bronargument. Geen optelling tot totaalscore. Houd het zelf opmerken en het uitleggen van de bronbeperking gescheiden.",
+        "administration_conditions": "Fase 1: docent en leerlingen bespreken het doel en C01/C02 aan de hand van andere voorbeelden zonder de oplossingen voor T01/T03/T04 te geven. Fase 2: verzamel eigen responsen T01 en T03, met hulpregistratie. Fase 3: duid per criterium en vraag zo nodig aanvullende informatie. Fase 4: bespreek bevindingen en vervolgmogelijkheden met de leerling. Fase 5: kies een passende aanpassing, laat de leerling T02 of gerichte instructie uitvoeren, controleer daadwerkelijk herstel waar aan de orde en bied T04 zo nodig als nieuwe eigen uitvoering aan. Registreer voorbereiding, hulp en vervolg. Geef bij T03 en T04 alleen het bronfragment en de taak; houd referentieantwoord en voorbeelden van concrete beperkingen buiten de afname.",
         "interpretation_limits": "Dit instrument is een ontwerp, niet afgenomen of empirisch gevalideerd; geen algemene vaardigheids- of effectclaim.",
         "scoring_aggregation": {
           "status": "not_applicable",

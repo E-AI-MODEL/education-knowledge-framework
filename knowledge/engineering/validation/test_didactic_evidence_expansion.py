@@ -1,5 +1,7 @@
 """Check the first targeted knowledge expansion, including baseline preservation."""
+from fractions import Fraction
 import json
+import re
 from pathlib import Path
 import subprocess
 import unittest
@@ -76,16 +78,30 @@ class DidacticEvidenceExpansionTests(unittest.TestCase):
         self.assertIn("respondenten", t1["reference_response"])
         self.assertIn("Alleen de populatiegrens corrigeren is niet volledig juist", t1["scoring"]["value"])
         self.assertEqual(t1["response_patterns"]["status"], "value")
-        self.assertIn("18 van de 30", t3["task_text"])
-        self.assertIn("26 van 40", t4["task_text"])
+        shares = []
+        for key, task, expected_share in (("T03", t3, Fraction(3, 5)),
+                                          ("T04", t4, Fraction(13, 20))):
+            counts = design["scenario"]["poll_counts"][key]
+            self.assertEqual(counts["ja"] + counts["nee"], counts["deelnemers"])
+            # Bind counts to their labels, not to the order or the surrounding prose.
+            pairs = re.findall(r"\b(deelnemers|ja|nee)\s+(\d+)\b", task["task_text"])
+            self.assertEqual(len(pairs), 3)
+            self.assertEqual({label: int(value) for label, value in pairs}, counts)
+            shares.append(Fraction(counts["ja"], counts["deelnemers"]))
+            self.assertEqual(shares[-1], expected_share)
+            self.assertNotRegex(task["task_text"].lower(), r"selectie|representativiteit|steekproef")
+            self.assertIn("het zelf benoemen", task["scoring"]["value"])
+            self.assertIn("de uitleg van de consequentie", task["scoring"]["value"])
+        self.assertNotEqual(*shares)
         self.assertIn("65%", t4["reference_response"])
-        self.assertNotEqual(18 / 30, 26 / 40)
+        self.assertEqual(t3["task_text"], design["scenario"]["context"] + " " + design["scenario"]["task"])
         r32 = next(e for e in batch["relations"] if e["id"] == "DID001-R032")
         self.assertEqual(r32["predicate"], "related_to")
         self.assertIn("deelcheck", r32["conditions"])
         components = records["DID001-A01"]["instrument_components"]
         self.assertEqual(components[0]["criterion_scope"], "partial")
         self.assertEqual(components[1]["criterion_scope"], "full")
+        self.assertIn("alleen mee voor de uitleg", components[1]["decision"])
         self.assertEqual(components[2]["criterion_scope"], "reflection_and_conditional_repair")
 
     def test_quality_repair_reflection_and_model(self):

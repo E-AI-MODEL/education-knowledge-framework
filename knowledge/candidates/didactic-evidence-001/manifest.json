@@ -33,7 +33,7 @@
     {
       "id": "SRC-000093",
       "path": "knowledge/candidates/didactic-evidence-001/design-notes.json",
-      "blob_sha": "bef6f73ed9b3422ad007a388763baf3e386b8811"
+      "blob_sha": "a268b3671b348f56990500fe0163782f3a6f4770"
     }
   ],
   "generation_or_extraction_method_version": "Bronnotities uit openbare overzichtspagina's; expliciete kandidaatcontracten, auteursuitwerking en vergelijking met bestaande records. Geen volledige literatuurreview.",
@@ -162,7 +162,7 @@
   "failed_or_unfinished_record_ids": [],
   "quality_results": {
     "status": "author_repaired_ci_pending",
-    "record_blob_sha": "c8ff0e4306f4397471d7a75cd46bb1e91e675322",
+    "record_blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4",
     "semantic_review": "ai_assisted_review_and_author_repair_not_independently_reviewed",
     "previous_validation": {
       "head": "947365f278ba6095016fb1a6530be4d4333b7da5",
@@ -189,6 +189,11 @@
       "version": "1.1-candidate",
       "previous_commit": "947365f278ba6095016fb1a6530be4d4333b7da5",
       "changes": "Bronvindplaatsen, afbakening en taakontwerp gecorrigeerd; deelcheck en volledig criterium onderscheiden; reflectie en daadwerkelijk herstel gescheiden; vervolgtaak gevarieerd; expliciete vijf fasen; enkelvoudige groepen als registratie beschreven; negatieve regressiegevallen toegevoegd. 55 records, 53 interne en 19 intercollectierelaties behouden."
+    },
+    {
+      "version": "1.2-candidate",
+      "previous_commit": "a90e09659c79e38ab67af064b737fb0f41935a8b",
+      "changes": "Zelf opmerken en uitleg van een bronbeperking als afzonderlijke beoordelingspunten; verifieer aantallen onafhankelijk van woordvolgorde."
     }
   ]
 }
