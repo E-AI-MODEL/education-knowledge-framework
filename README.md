@@ -6,6 +6,12 @@ Onderwijskennis wordt hier vastgelegd als afzonderlijke begrippen, handelingen, 
 
 [Framework](knowledge/framework/README.md) · [Kenniscollecties](knowledge/candidates/README.md) · [Curriculum](knowledge/curriculum/README.md) · [Gegevensmodel](docs/DATA-MODEL.md) · [Gebruikslicentie](LICENSE.md)
 
+## Start met de hele kennisbank
+
+[**Download de repo (ZIP)**](https://github.com/E-AI-MODEL/education-knowledge-framework/archive/refs/heads/main.zip) · [**Bekijk de GitHub-controles**](https://github.com/E-AI-MODEL/education-knowledge-framework/actions/workflows/framework-validation.yml) · [**Open de laad- en testinstructie**](docs/INTEGRATION-TRIAL.md)
+
+**Download** haalt een ZIP van de huidige hoofdbranch op. **GitHub-controles** opent de bestaande testruns. **Laad- en testinstructie** opent de stappen om de hele kennisbank lokaal te laden en in je eigen assistent te testen. Je voert het commando zelf uit; er wordt niets automatisch gekoppeld of verstuurd. Gebruik voor een herhaalbare proef één vastgelegde commit.
+
 ## Architectuur
 
 ![Projectarchitectuur: zelfstandig framework, curriculum, kennisbank, index en herkomst, mogelijke toepassingen en afzonderlijk onderzoek.](docs/illustraties/project-overzicht.svg)
