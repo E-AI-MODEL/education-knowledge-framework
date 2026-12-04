@@ -1,0 +1,90 @@
+{
+  "version": "1.1-candidate",
+  "retrieved": "2026-12-03",
+  "method": "Auteursparafrases van openbare websamenvattingen, geen integrale kopie of onafhankelijke literatuurreview. Ontwerpvoorbeelden in de kennisbatch zijn nieuw en worden niet aan de bronnen toegeschreven.",
+  "entries": [
+    {
+      "id": "slo-cycle",
+      "publisher": "SLO",
+      "title": "Aan de slag met formatief evalueren",
+      "date": "2025-11-04",
+      "url": "https://www.slo.nl/thema/meer/10-14-onderwijs/werken-leerdoelen/slag-formatief-evalueren/",
+      "source_scope": "10-14 onderwijs, inclusief vmbo en havo/vwo onderbouw; vijf fasen toegeschreven aan Gulikers en Baartman (2017).",
+      "points": [
+        "Verduidelijk doelen en criteria met leerlingen.",
+        "Kies activiteiten die doelrelevante antwoorden opleveren.",
+        "Interpreteer die antwoorden; verzamel extra informatie bij twijfel.",
+        "Bespreek bevindingen en volgende stappen met leerlingen.",
+        "Pas onderwijs en leeractiviteiten op de bevindingen aan."
+      ],
+      "limit": "Praktijkbeschrijving van de cyclus, geen zelfstandig effectonderzoek naar deze specifieke ontwerpen."
+    },
+    {
+      "id": "wwc-study",
+      "publisher": "Institute of Education Sciences / What Works Clearinghouse",
+      "title": "Organizing Instruction and Study to Improve Student Learning",
+      "date": "2007-09",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "source_scope": "Gepubliceerde aanbevelingen en bewijssterkten op de overzichtspagina; verschillende vakken en leeftijden.",
+      "points": [
+        "Gespreide terugkeer naar leerstof (matig bewijs, aanbeveling 1).",
+        "Afwisselen van uitgewerkte voorbeelden en eigen opgaven (matig, 2).",
+        "Verbinden van abstracte en concrete representaties (matig, 4).",
+        "Quizzen over eerder aangeboden kerninhoud (sterk bewijs, aanbeveling 5b); voorafgaande vragen bij introductie van een nieuw onderwerp (minimaal bewijs, 5a). De tweede aanbeveling is niet specifiek bewijs voor voorkennis ophalen.",
+        "Diepgaande verklarende vragen (sterk, 7).",
+        "Leerlingen helpen bepalen wat nog studie vraagt (minimaal, 6a/6b)."
+      ],
+      "limit": "Bewijslabels zijn die van de gids uit 2007; geen effectschatting voor Nederlandse scholen of de nieuwe recorduitwerkingen.",
+      "locator": "Recommendations 1, 2, 4, 5a, 5b, 6a/6b, 7; separate evidence ratings on the overview page."
+    },
+    {
+      "id": "eef-meta",
+      "publisher": "Education Endowment Foundation",
+      "title": "Metacognition and Self-Regulated Learning, second edition",
+      "date": "2025-11-13",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition",
+      "source_scope": "Overzicht bij tweede editie, primair en secundair onderwijs.",
+      "points": [
+        "Maak het plannen, volgen en beoordelen van de eigen aanpak expliciet leerbaar.",
+        "Verbind strategieën met concrete vakinhoud en lesdoelen.",
+        "Ondersteun het geleidelijk zelfstandiger toepassen; de website verwijst naar hulpmiddelen rond taak, strategie en eigen leren."
+      ],
+      "limit": "Overzicht en beschreven hulpmiddelen, geen volledige bronreview of effectclaim voor een afzonderlijke strategie."
+    },
+    {
+      "id": "eef-meta-toolkit",
+      "publisher": "Education Endowment Foundation",
+      "title": "Metacognition and self-regulation",
+      "date": "geraadpleegd 2026-12-03",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation/",
+      "source_scope": "Onderzoekssamenvatting en praktische aanbevelingen; geen individuele leerlingdata.",
+      "points": [
+        "Leer metacognitieve strategieën expliciet binnen de gebruikelijke vaklessen.",
+        "Modelleer de eigen afwegingen als docent en bied oefening en reflectie.",
+        "Help leerlingen doelen, voortgang, sterke punten en mogelijke veranderingen van aanpak te onderzoeken.",
+        "Laat leerlingen doelen bepalen en relevante voorkennis activeren; EEF Toolkit, onderdeel How could you implement in your setting?"
+      ],
+      "limit": "Het gemiddelde effect in de Toolkit wordt niet overgenomen als effect van een losse handeling.",
+      "locator": "How could you implement in your setting?; Key findings."
+    },
+    {
+      "id": "eef-feedback",
+      "publisher": "Education Endowment Foundation",
+      "title": "Teacher Feedback to Improve Pupil Learning",
+      "date": "2021-06-11",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback/",
+      "source_scope": "Overzicht van docentfeedback voor 5-18 jaar.",
+      "points": [
+        "Goede voorafgaande instructie en formatieve informatie bieden een basis voor gerichte feedback.",
+        "De inhoudelijke functie van feedback verdient meer aandacht dan het medium.",
+        "Feedback kan ook ongunstig uitpakken; de kwaliteit en context van de uitvoering zijn van belang."
+      ],
+      "limit": "Geen automatische generalisatie naar AI-feedback, individuele interventies of gemeten leerwinst."
+    }
+  ],
+  "revision": {
+    "previous_commit": "947365f278ba6095016fb1a6530be4d4333b7da5",
+    "previous_blob_sha": "6ba9fa7feb5fa4678236e7e526a8f9dd433e5809",
+    "note": "Bronvindplaatsen verduidelijkt; oorspronkelijke websamenvattingen en beperkingen behouden."
+  }
+}

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="1024" viewBox="0 0 760 1024" role="img" aria-labelledby="title description">
-<title id="title">Architectuur van het Education Knowledge Framework</title><desc id="description">Het zelfstandige framework definieert de structuur voor curriculum en kennisbank. Catalogus en register maken inhoud en herkomst vindbaar. Mogelijke toepassingen zijn geen bestaande runtimekoppelingen. Digitaal assistentonderzoek staat apart. 979 kennisrecords · 1481 relaties; 1068 binnen bestanden · 413 tussen bestanden.</desc>
+<title id="title">Architectuur van het Education Knowledge Framework</title><desc id="description">Het zelfstandige framework definieert de structuur voor curriculum en kennisbank. Catalogus en register maken inhoud en herkomst vindbaar. Mogelijke toepassingen zijn geen bestaande runtimekoppelingen. Digitaal assistentonderzoek staat apart. 1034 kennisrecords · 1553 relaties; 1121 binnen bestanden · 432 tussen bestanden.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#718596"/></marker></defs>
 <rect x="0" y="0" width="760" height="1024" rx="14" fill="#f3f6f7" stroke="none"/><g font-family="Arial, Helvetica, sans-serif">
 <text x="28" y="38" font-size="15" fill="#285779" font-weight="700" text-anchor="start">EDUCATION KNOWLEDGE FRAMEWORK / ARCHITECTUUR</text>
@@ -26,19 +26,19 @@
 <text x="46" y="529" font-size="17" fill="#506677" font-weight="400" text-anchor="start">Versies en toepasselijkheid</text>
 <rect x="330" y="365" width="402" height="180" rx="10" fill="#dceee7" stroke="none"/>
 <text x="350" y="395" font-size="17" fill="#147966" font-weight="700" text-anchor="start">VO-KENNISBANK</text>
-<text x="350" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">979</text>
-<text x="540" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">1.481</text>
+<text x="350" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">1.034</text>
+<text x="540" y="447" font-size="48" fill="#147966" font-weight="700" text-anchor="start">1.553</text>
 <text x="350" y="474" font-size="19" fill="#152c3e" font-weight="700" text-anchor="start">kennisrecords</text>
 <text x="540" y="474" font-size="19" fill="#152c3e" font-weight="700" text-anchor="start">relaties</text>
-<text x="350" y="511" font-size="18" fill="#152c3e" font-weight="400" text-anchor="start">1.068 binnen bestanden</text>
-<text x="350" y="534" font-size="18" fill="#506677" font-weight="400" text-anchor="start">413 tussen bestanden</text>
+<text x="350" y="511" font-size="18" fill="#152c3e" font-weight="400" text-anchor="start">1.121 binnen bestanden</text>
+<text x="350" y="534" font-size="18" fill="#506677" font-weight="400" text-anchor="start">432 tussen bestanden</text>
 <path d="M171 545V566H531V545" fill="none" stroke="#718596" stroke-width="2.2" />
 <path d="M380 566V583" fill="none" stroke="#718596" stroke-width="2.2" marker-end="url(#a)"/>
 <rect x="28" y="588" width="704" height="140" rx="10" fill="#f1e7d2" stroke="none"/>
 <text x="48" y="620" font-size="17" fill="#95631f" font-weight="700" text-anchor="start">INDEX, IDENTITEIT EN HERKOMST</text>
 <text x="48" y="655" font-size="26" fill="#152c3e" font-weight="700" text-anchor="start">Catalogus + bestands- en bronregister</text>
-<text x="48" y="690" font-size="19" fill="#152c3e" font-weight="400" text-anchor="start">573 bestandidentiteiten / 91 bronregistraties / 1.695 vindplaatsen</text>
-<text x="48" y="714" font-size="17" fill="#506677" font-weight="400" text-anchor="start">348 vergelijkingsgroepen · 82 indexdimensies in het framework</text>
+<text x="48" y="690" font-size="19" fill="#152c3e" font-weight="400" text-anchor="start">573 bestandidentiteiten / 93 bronregistraties / 1.695 vindplaatsen</text>
+<text x="48" y="714" font-size="17" fill="#506677" font-weight="400" text-anchor="start">384 vergelijkingsgroepen · 82 indexdimensies in het framework</text>
 <path d="M380 728V758" fill="none" stroke="#718596" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
 <rect x="28" y="765" width="704" height="145" rx="10" fill="#fff" stroke="#8ba2b0"/>
 <text x="48" y="796" font-size="17" fill="#285779" font-weight="700" text-anchor="start">MOGELIJKE TOEPASSINGEN</text>

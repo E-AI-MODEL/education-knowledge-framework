@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "revision": 12,
+  "revision": 14,
   "as_of": "2026-12-03",
   "status": "author_comparison_not_independently_reviewed",
-  "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking.",
+  "method": "Vergelijk de naam, definitie, type en beoogde context van ieder record. Leg bij gedeelde bronidentiteiten exacte bronzin, editie, pointer en bronidentiteit vast; vergelijk bij gedeelde betekenis de inhoudelijke velden en toepassingsvoorwaarden. De vergelijkingsgroepen zijn zoek- en reviewmetadata, geen classificatietypen of goedgekeurde equivalentierelaties. Een gedeelde identiteit vervangt geen oorspronkelijk record, revisie of relatie. Inhoudelijke vakreview en verdere semantische normalisatie staan los van deze eerste vergelijking. Een enkelvoudige groep is registratie en vindbaarheid, geen uitgevoerde vergelijking tussen meerdere records. Typeverschil alleen bewijst geen inhoudelijke uniciteit.",
   "batch_versions": [
     {
       "artifact_id": "ART-000044",
@@ -68,6 +68,10 @@
     {
       "artifact_id": "ART-000689",
       "blob_sha": "7c9bec584867fdbcdf409946438c33c6c36071c1"
+    },
+    {
+      "artifact_id": "ART-000699",
+      "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
     }
   ],
   "comparisons": [
@@ -339,9 +343,11 @@
         "WI-FADE",
         "NL-FADE",
         "PP002-WI-S01",
-        "PP002-NL-S01"
+        "PP002-NL-S01",
+        "DID001-P06",
+        "DID001-P07"
       ],
-      "basis": "Algemeen afbouwpatroon, vakspecifieke afbouw en gerichte hints hebben eigen trigger, handeling, voorwaarden en vervolgtaak. Een hint is geen afbouwbesluit.",
+      "basis": "Algemeen afbouwpatroon, vakspecifieke afbouw en gerichte hints hebben eigen trigger, handeling, voorwaarden en vervolgtaak. Een hint is geen afbouwbesluit. Toevoeging DID001-P06: Didactisch principe voor afgebakende strategische hulp tegenover specifieke ondersteuning en hints. Toevoeging DID001-P07: Voorwaardelijk afbouwprincipe tegenover concrete hints en afbouwpatronen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -719,9 +725,10 @@
         "DK-000002",
         "DK-000003",
         "WF-000001",
-        "WF-000006"
+        "WF-000006",
+        "DID001-P02"
       ],
-      "basis": "Instructie voor actief ophalen, herstel van onvolledige ophaalpoging en werkvorm voor voorkennis verzamelen zijn onderscheiden typen. Het woordweb onderzoekt associaties en verbindingen; de vorige-les-quiz onderzoekt eigen ophalen. De activiteiten en hulpvoorwaarden verschillen.",
+      "basis": "Instructie voor actief ophalen, herstel van onvolledige ophaalpoging en werkvorm voor voorkennis verzamelen zijn onderscheiden typen. Het woordweb onderzoekt associaties en verbindingen; de vorige-les-quiz onderzoekt eigen ophalen. De activiteiten en hulpvoorwaarden verschillen. Toevoeging DID001-P02: Principe van actief ophalen tegenover afzonderlijke werkvormen, signalen en herstelhandelingen.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -747,9 +754,10 @@
         "SK-000026",
         "SK-000027",
         "SK-000062",
-        "SK-000115"
+        "SK-000115",
+        "DID001-S12"
       ],
-      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies. Een positief signaal van criteriumgebonden beoordeling en een gerichte interventie bij oppervlakkig beoordelen hebben andere functies dan feedback ontvangen, verwerken of zelf reviseren. Aanvullende afzonderlijke uitwerkingen: Eigen werk vanuit een denkbeeldige medelezer bekritiseren (workform); Een benoemd verbeterpunt omzetten in eigen revisie (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Bruikbare feedback aan een ander geven' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete terugkoppeling geven over zichtbaar werk van een ander, verbonden met doel of criterium en een bruikbare vervolgmogelijkheid. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Ontvangen feedback interpreteren, aan relevante criteria toetsen, een keuze over verwerking maken en de gekozen wijziging zelf uitvoeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback kiezen voor een afgebakend leerprobleem' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Feedback selecteren die aansluit op een relevante moeilijkheid en de leerling ruimte laat de beoogde handeling zelf uit te voeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI-feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-feedback interpreteren, aan criteria toetsen en zelf bepalen en uitvoeren welke gerichte wijziging bij het doel past. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Waarneembaar antwoordpatroon, waarschuwingssignaal, beoordelingsinstructie, herstelpatroon en werkvorm houden hun eigen rollen. Geen automatische diagnose. Herformuleren, peerfeedback en zelfcontrole geven verschillende routes naar herziening, met eigen taakvoorwaarden en criteriumgebruik. De nieuwe voorstelafwegingen en feedback zonder herschrijven onderscheiden het beoordelen van een suggestie, uitvoeren van een keuze en de rol van feedbackgever. De bestaande feedbacksignalen, interventies, peerfeedback en nieuwe eigen poging behouden hun afzonderlijke functies. Een positief signaal van criteriumgebonden beoordeling en een gerichte interventie bij oppervlakkig beoordelen hebben andere functies dan feedback ontvangen, verwerken of zelf reviseren. Aanvullende afzonderlijke uitwerkingen: Eigen werk vanuit een denkbeeldige medelezer bekritiseren (workform); Een benoemd verbeterpunt omzetten in eigen revisie (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Bruikbare feedback aan een ander geven' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete terugkoppeling geven over zichtbaar werk van een ander, verbonden met doel of criterium en een bruikbare vervolgmogelijkheid. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Ontvangen feedback interpreteren, aan relevante criteria toetsen, een keuze over verwerking maken en de gekozen wijziging zelf uitvoeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Feedback kiezen voor een afgebakend leerprobleem' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Feedback selecteren die aansluit op een relevante moeilijkheid en de leerling ruimte laat de beoogde handeling zelf uit te voeren. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'AI-feedback afwegen en zelf verwerken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. AI-feedback interpreteren, aan criteria toetsen en zelf bepalen en uitvoeren welke gerichte wijziging bij het doel past. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. Toevoeging DID001-S12: Afweging over ontvangen feedback tegenover concrete feedback- en herstelactiviteiten.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -773,9 +781,11 @@
         "SK-000081",
         "SK-000101",
         "SK-000102",
-        "SK-000110"
+        "SK-000110",
+        "DID001-L01",
+        "DID001-H04"
       ],
-      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype. Zeggenschap, passende hulpverdeling, mogelijke afhankelijkheid en niet-passende steun zijn onderscheiden signalen; zij vervangen geen bewijs over zelfstandigheid en schrijven geen hulpconditie voor. Aanvullende afzonderlijke uitwerkingen: Een onduidelijk eigen aandeel in de opdracht afbakenen (fix); Een overgenomen inhoudelijke handeling opnieuw bij de leerling leggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een doelhandeling opnieuw uitvoeren met afgesproken hulpgrens' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vergelijkbare nieuwe taak uitvoeren met ondersteuning beperkt tot het niveau dat voor de beoogde beoordelingsuitspraak is toegestaan. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Ondersteuning afbouwen op grond van uitvoering' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete ondersteuningslaag verminderen in reactie op relevante informatie over leerlinguitvoering en de nieuwe poging onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een ontbrekende deelhandeling gericht herstellen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een onvoldoende uitgevoerde of overgenomen deelhandeling gericht oefenen of reconstrueren en vervolgens weer verbinden met de grotere taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Betekenisvolle keuzevrijheid ondersteunen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling betekenisvolle keuzeruimte geven binnen passende onderwijs-, veiligheids- en professionele voorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Herkennen dat AI de beoogde eigen handeling overneemt' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vaststellen dat een AI-bijdrage een handeling uitvoert die gezien het doel bij de mens moet blijven, en de hulp passend verminderen of stoppen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een moment voor teruggave van een handeling bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een moment en nieuwe uitvoeringsmogelijkheid bepalen waarop AI-hulp wordt verminderd of verwijderd voor een relevante menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Eigen uitvoering herstellen na te veel AI-overname' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eerder door AI overgenomen menselijke handeling opnieuw bij de mens leggen en gelegenheid bieden tot nieuwe eigen uitvoering met passende beoordeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Algemene begripsdefinitie; geen taakgebonden bewijsontwerp. De afzonderlijke vakinhoudelijke bewijsontwerpen blijven toepassingen, geen identieke begripsrecords. Gerichte tijdelijke ontkoppeling, afbouw van één laag en een teruggegeven handeling zijn concrete varianten van het onderscheiden van ondersteunde en eigen uitvoering. De bestaande begripsgrens blijft een ander recordtype. Zeggenschap, passende hulpverdeling, mogelijke afhankelijkheid en niet-passende steun zijn onderscheiden signalen; zij vervangen geen bewijs over zelfstandigheid en schrijven geen hulpconditie voor. Aanvullende afzonderlijke uitwerkingen: Een onduidelijk eigen aandeel in de opdracht afbakenen (fix); Een overgenomen inhoudelijke handeling opnieuw bij de leerling leggen (fix). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Een doelhandeling opnieuw uitvoeren met afgesproken hulpgrens' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vergelijkbare nieuwe taak uitvoeren met ondersteuning beperkt tot het niveau dat voor de beoogde beoordelingsuitspraak is toegestaan. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Ondersteuning afbouwen op grond van uitvoering' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een concrete ondersteuningslaag verminderen in reactie op relevante informatie over leerlinguitvoering en de nieuwe poging onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een ontbrekende deelhandeling gericht herstellen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een onvoldoende uitgevoerde of overgenomen deelhandeling gericht oefenen of reconstrueren en vervolgens weer verbinden met de grotere taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Betekenisvolle keuzevrijheid ondersteunen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerling betekenisvolle keuzeruimte geven binnen passende onderwijs-, veiligheids- en professionele voorwaarden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Herkennen dat AI de beoogde eigen handeling overneemt' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Vaststellen dat een AI-bijdrage een handeling uitvoert die gezien het doel bij de mens moet blijven, en de hulp passend verminderen of stoppen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een moment voor teruggave van een handeling bepalen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een moment en nieuwe uitvoeringsmogelijkheid bepalen waarop AI-hulp wordt verminderd of verwijderd voor een relevante menselijke handeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Eigen uitvoering herstellen na te veel AI-overname' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een eerder door AI overgenomen menselijke handeling opnieuw bij de mens leggen en gelegenheid bieden tot nieuwe eigen uitvoering met passende beoordeling. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. Toevoeging DID001-L01: Beschreven verandering onder afnemende ondersteuning tegenover bestaande taken, werkvormen en signalen. Toevoeging DID001-H04: Ontwerp van teruggave van de eigen operatie tegenover eerdere beschrijvingen van ondersteunde en zelfstandige uitvoering.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -946,9 +956,10 @@
         "SK-000059",
         "HIV-000002",
         "HIV-000003",
-        "HIV-000011"
+        "HIV-000011",
+        "DID001-P09"
       ],
-      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Beginsituatie onderbouwd interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare leerlingresponsen en contextinformatie een begrensde interpretatie vormen van relevante voorkennis, mogelijkheden en behoeften. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Mogelijke misconcepties en fouten voorzien' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele en doelrelevante misconcepties of uitvoeringsfouten vooraf benoemen en mogelijkheden plannen om deze te onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Begrip tijdens instructie controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens instructie bruikbare leerlingresponsen verzamelen en interpreteren voordat een vervolgstap wordt gekozen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onderscheidende diagnostische informatie uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag, taak of interactie kiezen die tussen concrete plausibele interpretaties van leerlinguitvoering helpt onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het eerste relevante vastlooppunt lokaliseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Terugvolgen waar in een leerlinguitvoering een eerste relevante stap, keuze of begripsrelatie onvoldoende blijkt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere verklaringen voor een leerlingrespons formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Meerdere bij de beschikbare leerlingrespons passende verklaringen formuleren en verbinden met relevante aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een diagnostische hypothese toetsen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige diagnostische verklaring confronteren met gerichte aanvullende informatie die haar kan ondersteunen, verzwakken of onderscheiden van alternatieven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000002 beschrijft: Vragen ontwerpen en vragen beantwoorden zijn verschillende handelingen. Een door AI gemaakte quiz of een geslaagde ondersteunde respons bewijst geen zelfstandig vragenontwerp of duurzame beheersing. De afzonderlijke historische uitwerking HIV-000003 beschrijft: De oorspronkelijke tekst legt geen uitvoerder vast. Dit kandidaatvoorstel maakt de ontbrekende afspraak expliciet en stelt Hub niet gelijk aan AI-ontwerp in Learn of leerlingontwerp in versie 17. De afzonderlijke historische uitwerking HIV-000011 beschrijft: Learn E1 benoemt de fout vooraf; Learn TD5 vraagt de leerling een fout in een gegenereerd antwoord zelf te vinden. De eerste respons toont niet noodzakelijk zelfstandig foutdetectievermogen.",
+      "basis": "Gelijktijdige respons, quiz met uitleg, foutanalyse en afsluitvraag verschillen in moment, informatie, taakvorm en vervolg. De bestaande vakinhoudelijke taken en antwoordpatronen blijven afzonderlijke records. Een leerlingrespons of voorbeeldfout onderzoeken verschilt van docentdiagnostiek: verklaringen openhouden, het eerste breekpunt lokaliseren en een onderscheidende vervolgvraag ontwerpen. Begripsherstel is een gerichte interventie bij een voorlopig onderbouwde onjuiste betekenis; de andere records beschrijven werkvormen en diagnostische responsen. Aanvullende afzonderlijke uitwerkingen: Zelf controleerbare vragen over behandelde stof ontwerpen (workform); De conclusie kan een omkering van een voorwaardelijke relatie bevatten (observation_pattern). De vergelijking groepeert verwante onderwerpen; de beschreven rollen, concrete handelingen, bewijsgrenzen en voorwaarden blijven afzonderlijk. Geen gelijkstelling of samensmelting. De kandidaat 'Beginsituatie onderbouwd interpreteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Uit beschikbare leerlingresponsen en contextinformatie een begrensde interpretatie vormen van relevante voorkennis, mogelijkheden en behoeften. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Mogelijke misconcepties en fouten voorzien' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Plausibele en doelrelevante misconcepties of uitvoeringsfouten vooraf benoemen en mogelijkheden plannen om deze te onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Begrip tijdens instructie controleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Tijdens instructie bruikbare leerlingresponsen verzamelen en interpreteren voordat een vervolgstap wordt gekozen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Onderscheidende diagnostische informatie uitlokken' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een vraag, taak of interactie kiezen die tussen concrete plausibele interpretaties van leerlinguitvoering helpt onderscheiden. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Het eerste relevante vastlooppunt lokaliseren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Terugvolgen waar in een leerlinguitvoering een eerste relevante stap, keuze of begripsrelatie onvoldoende blijkt. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Meerdere verklaringen voor een leerlingrespons formuleren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Meerdere bij de beschikbare leerlingrespons passende verklaringen formuleren en verbinden met relevante aanwijzingen. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De kandidaat 'Een diagnostische hypothese toetsen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een voorlopige diagnostische verklaring confronteren met gerichte aanvullende informatie die haar kan ondersteunen, verzwakken of onderscheiden van alternatieven. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. De afzonderlijke historische uitwerking HIV-000002 beschrijft: Vragen ontwerpen en vragen beantwoorden zijn verschillende handelingen. Een door AI gemaakte quiz of een geslaagde ondersteunde respons bewijst geen zelfstandig vragenontwerp of duurzame beheersing. De afzonderlijke historische uitwerking HIV-000003 beschrijft: De oorspronkelijke tekst legt geen uitvoerder vast. Dit kandidaatvoorstel maakt de ontbrekende afspraak expliciet en stelt Hub niet gelijk aan AI-ontwerp in Learn of leerlingontwerp in versie 17. De afzonderlijke historische uitwerking HIV-000011 beschrijft: Learn E1 benoemt de fout vooraf; Learn TD5 vraagt de leerling een fout in een gegenereerd antwoord zelf te vinden. De eerste respons toont niet noodzakelijk zelfstandig foutdetectievermogen. Toevoeging DID001-P09: Principe voor eigen foutonderzoek tegenover specifieke werkvormen voor foutanalyse.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1815,9 +1826,10 @@
       "disposition": "separate_roles",
       "record_ids": [
         "HA-000058",
-        "SK-000002"
+        "SK-000002",
+        "DID001-P01"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herkennen van een gegeven antwoord is niet hetzelfde als ophalen. Brononderscheid: herkennen: koppelt aangeboden informatie aan iets bekends. herhalen: reproduceert iets opnieuw. herinneren: is breder en kan ook persoonlijke of episodische informatie betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Relevante voorkennis activeren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Eerder verworven kennis zonder vooraf aangeboden antwoord ophalen en verbinden met de nieuwe taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Herkennen van een gegeven antwoord is niet hetzelfde als ophalen. Brononderscheid: herkennen: koppelt aangeboden informatie aan iets bekends. herhalen: reproduceert iets opnieuw. herinneren: is breder en kan ook persoonlijke of episodische informatie betreffen. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Relevante voorkennis activeren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Eerder verworven kennis zonder vooraf aangeboden antwoord ophalen en verbinden met de nieuwe taak. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. Toevoeging DID001-P01: Onderwijsprincipe voor doelgerichte activering tegenover een menselijke ophaalhandeling.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1867,9 +1879,12 @@
       "disposition": "separate_roles",
       "record_ids": [
         "HA-000063",
-        "SK-000018"
+        "SK-000018",
+        "DID001-S02",
+        "DID001-S03",
+        "DID001-S04"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een activiteitenlijst zonder aansluiting op doel en tijd is geen bruikbaar plan. Brononderscheid: voorbereiden: zorgt dat voorwaarden voor uitvoering aanwezig zijn. inplannen: legt activiteiten in tijd vast. reguleren: stuurt het proces tijdens uitvoering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een passende leerstrategie kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerstrategie kiezen en waar nodig wijzigen op grond van de beoogde kennis of vaardigheid en de actuele voortgang. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Een activiteitenlijst zonder aansluiting op doel en tijd is geen bruikbaar plan. Brononderscheid: voorbereiden: zorgt dat voorwaarden voor uitvoering aanwezig zijn. inplannen: legt activiteiten in tijd vast. reguleren: stuurt het proces tijdens uitvoering. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Een passende leerstrategie kiezen' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Een leerstrategie kiezen en waar nodig wijzigen op grond van de beoogde kennis of vaardigheid en de actuele voortgang. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. Toevoeging DID001-S02: Metacognitieve planning binnen de eigen leertaak tegenover algemene planning en vaardigheid. Toevoeging DID001-S03: Taakgebonden eigen strategiekeuze tegenover algemene planning en leerstrategiekeuze. Toevoeging DID001-S04: Gemotiveerde bijstelling tijdens uitvoering tegenover voorafgaande planning en strategiekeuze.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -1918,9 +1933,11 @@
       "disposition": "separate_roles",
       "record_ids": [
         "HA-000069",
-        "SK-000093"
+        "SK-000093",
+        "DID001-S10",
+        "DID001-S11"
       ],
-      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Terugkijken zonder concrete analyse van de eigen keuze is onvoldoende. Brononderscheid: evalueren: kan ook een product of proces van iemand anders beoordelen. herzien: verandert daadwerkelijk iets. terugkijken: kan beschrijvend blijven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Op het eigen professionele proces reflecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Het eigen professionele proces, de gevolgde redenering, beslismomenten en onzekerheden reconstrueren en onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging.",
+      "basis": "Zelfstandige bronbetekenis binnen de beschreven toepassingscontext. Terugkijken zonder concrete analyse van de eigen keuze is onvoldoende. Brononderscheid: evalueren: kan ook een product of proces van iemand anders beoordelen. herzien: verandert daadwerkelijk iets. terugkijken: kan beschrijvend blijven. Concrete eerdere taakuitwerkingen worden niet op basis van overeenkomst in naam samengevoegd. De kandidaat 'Op het eigen professionele proces reflecteren' beschrijft een afzonderlijke vaardigheid met eigen uitvoerder, voorwaarden en kwaliteitsgrens. Het eigen professionele proces, de gevolgde redenering, beslismomenten en onzekerheden reconstrueren en onderzoeken. Vergelijking betekent geen gedeelde identiteit, verplichting of samenvoeging. Toevoeging DID001-S10: Procesreflectie binnen de eigen leertaak tegenover algemene reflectiehandeling. Toevoeging DID001-S11: Reflectie op de passendheid van een strategie tegenover algemene reflectiehandeling.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3419,11 +3436,12 @@
     {
       "id": "CMP-000273",
       "label": "AI-ondersteuning",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HG-000007"
+        "HG-000007",
+        "DID001-H02"
       ],
-      "basis": "De bron onderscheidt of benadrukt: Niet de hoeveelheid hulp bepaalt of iets ondersteuning is. De functie van die hulp ten opzichte van de kernhandeling doet dat. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "basis": "De bron onderscheidt of benadrukt: Niet de hoeveelheid hulp bepaalt of iets ondersteuning is. De functie van die hulp ten opzichte van de kernhandeling doet dat. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric. Toevoeging DID001-H02: Afgebakende beoogde actorverdeling tegenover algemene brondefinitie van AI-ondersteuning.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3640,11 +3658,12 @@
     {
       "id": "CMP-000295",
       "label": "Feedback",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HG-000030"
+        "HG-000030",
+        "DID001-P05"
       ],
-      "basis": "De bron onderscheidt of benadrukt: De twee betekenissen delen een woord maar verschillen in doel, actor en bewijs van effect. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "basis": "De bron onderscheidt of benadrukt: De twee betekenissen delen een woord maar verschillen in doel, actor en bewijs van effect. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric. Toevoeging DID001-P05: Didactisch feedbackprincipe met vervolghandeling tegenover bredere begripsdefinitie.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3710,11 +3729,12 @@
     {
       "id": "CMP-000302",
       "label": "Bewijs van zelfstandige beheersing",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HG-000037"
+        "HG-000037",
+        "DID001-E01"
       ],
-      "basis": "De bron onderscheidt of benadrukt: Ondersteunde prestatie en zelfstandige beschikbaarheid zijn verschillende claims en vragen om verschillend bewijs. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "basis": "De bron onderscheidt of benadrukt: Ondersteunde prestatie en zelfstandige beschikbaarheid zijn verschillende claims en vragen om verschillend bewijs. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric. Toevoeging DID001-E01: Concreet bewijsontwerp voor eigen bronselectie tegenover algemene definitie van zelfstandigheidsbewijs.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -3924,11 +3944,12 @@
     {
       "id": "CMP-000323",
       "label": "Procesbewijs",
-      "disposition": "distinct_content",
+      "disposition": "separate_roles",
       "record_ids": [
-        "HG-000058"
+        "HG-000058",
+        "DID001-E03"
       ],
-      "basis": "De bron onderscheidt of benadrukt: Wanneer AI uitkomsten kan verbeteren, wordt bewijs uit het proces belangrijker voor uitspraken over leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric.",
+      "basis": "De bron onderscheidt of benadrukt: Wanneer AI uitkomsten kan verbeteren, wordt bewijs uit het proces belangrijker voor uitspraken over leren. Begripsdefinitie, geen menselijke vaardigheid, observatie of actuele rubric. Toevoeging DID001-E03: Concreet bewijsontwerp voor een revisiebeslissing tegenover algemene definitie van procesbewijs.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4057,9 +4078,10 @@
       "disposition": "preserve_variants",
       "record_ids": [
         "HG-000071",
-        "HG-000087"
+        "HG-000087",
+        "DID001-H03"
       ],
-      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Breder dan de brongebonden, leerlingspecifieke grens bij AI-ondersteuning; de beoordeling hangt af van het doel en de uitvoerder.",
+      "basis": "Woordenboekbetekenis en afzonderlijke sectorterm(en) beschrijven verwante, maar niet identieke reikwijdtes. Breder dan de brongebonden, leerlingspecifieke grens bij AI-ondersteuning; de beoordeling hangt af van het doel en de uitvoerder. Toevoeging DID001-H03: Concrete overname van bronselectie tegenover de algemene grens tussen ondersteuning en overname.",
       "review_depth": "record_definition_and_type_comparison"
     },
     {
@@ -4175,11 +4197,372 @@
     {
       "id": "CMP-000348",
       "label": "formatief handelen",
+      "disposition": "separate_roles",
+      "record_ids": [
+        "HG-000091",
+        "DID001-M01"
+      ],
+      "basis": "Brede veldterm, niet beperkt tot de fasenamen van één formatieve-toetscyclus en geen toetsvorm of effectclaim op zichzelf. De term blijft een afzonderlijke beschrijvende ingang. Toevoeging DID001-M01: Bronmodel met vijf functies tegenover de bredere veldterm formatief handelen.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000349",
+      "label": "Verwachtingen verhelderen",
       "disposition": "distinct_content",
       "record_ids": [
-        "HG-000091"
+        "DID001-M02"
       ],
-      "basis": "Brede veldterm, niet beperkt tot de fasenamen van één formatieve-toetscyclus en geen toetsvorm of effectclaim op zichzelf. De term blijft een afzonderlijke beschrijvende ingang.",
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Docent en leerlingen onderzoeken wat het leerdoel betekent en welke kwaliteit daarbij herkenbaar is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000350",
+      "label": "Doelrelevante reacties verkrijgen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M03"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Selecteer een activiteit die informatie oplevert over het afgesproken doel. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000351",
+      "label": "Reacties analyseren en duiden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M04"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Vergelijk informatie over de uitvoering met het doel en onderzoek of een vervolgkeuze gerechtvaardigd is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000352",
+      "label": "Bevindingen met leerlingen bespreken",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M05"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Bespreek wat de uitvoering ten opzichte van het doel laat zien en welke verbetering aan de orde is. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000353",
+      "label": "Onderwijs en leren aanpassen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M06"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Kies een vervolghandeling die past bij de informatie over de uitvoering. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000354",
+      "label": "Is de verzamelde informatie voldoende?",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M07"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Beslis of de reacties de beoogde conclusie en vervolgstap voldoende ondersteunen. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000355",
+      "label": "Van interpretatie naar passende vervolgactie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M08"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: Een vervolgactie wordt gekozen op basis van informatie die de betreffende leerbehoefte voldoende afbakent. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000356",
+      "label": "Docentrol in de formatieve cyclus",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M09"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: De docent kiest doelrelevante activiteiten, duidt informatie en past onderwijs aan. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000357",
+      "label": "Leerlingrol in de formatieve cyclus",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-M10"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens model_component: De leerling draagt bij aan het begrijpen van verwachtingen, voert taken uit, onderzoekt reacties en gebruikt terugkoppeling. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000358",
+      "label": "Gespreid terugkeren naar leerstof",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-P03"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Plan een nieuwe ontmoeting met belangrijke kennis of handeling na een relevant tijdsinterval. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000359",
+      "label": "Uitgewerkte voorbeelden afwisselen met eigen opgaven",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-P04"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Wissel uitgewerkte oplossingsvoorbeelden af met opgaven waarin de leerling dezelfde relevante operatie zelf uitvoert. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000360",
+      "label": "Begrip expliciteren via verklarende vragen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-P08"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Laat de leerling een relevante relatie of verklaring verwoorden met een inhoudelijk aanknopingspunt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000361",
+      "label": "Abstracte en concrete representaties verbinden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-P10"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens didactic_principle: Laat de leerling overeenkomende elementen in twee representaties benoemen en verklaren waarom die overeenkomst geldt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000362",
+      "label": "Eigen doeloriëntatie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens human_action: Onderzoek welke prestatie de taak vraagt en maak duidelijk waarop de eigen aanpak moet zijn gericht. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000363",
+      "label": "Eigen aanpak evalueren",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S05"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens human_action: Vergelijk de gevolgde aanpak en de uitkomst met de bedoeling en bepaal wat bij een volgende taak behouden of veranderd wordt. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000364",
+      "label": "Weten wat een taak vereist",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S06"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Taakkennis omvat kenmerken van de opdracht die bepalend zijn voor een passende aanpak, zoals de gevraagde prestatie, bewijsbasis en toegestane hulp. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000365",
+      "label": "Weten wat verschillende strategieën doen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S07"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Strategiekennis omvat de werking en verschillen van beschikbare aanpakken voor een taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000366",
+      "label": "Informatie over het eigen leren kennen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S08"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Een leerling kan kennis over de eigen huidige uitvoering opbouwen door voorspellingen, pogingen en gecontroleerde uitkomsten te vergelijken. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000367",
+      "label": "Weten wanneer een strategie passend is",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-S09"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens knowledge: Voorwaardelijke strategiekennis verbindt een aanpak aan kenmerken van een taak en aan de kennis die de leerling al beschikbaar heeft. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000368",
+      "label": "Standpunt onderbouwen met een brongegeven",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-G01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens goal: De leerling kiest zelf een passend gegeven uit een korte bron en onderbouwt een standpunt met dat gegeven en een inhoudelijke reden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000369",
+      "label": "Brongegeven en standpunt inhoudelijk verbinden",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-C01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens criterion: Een standpunt is onderbouwd wanneer een correct geïnterpreteerd relevant gegeven met een navolgbare reden aan het standpunt is verbonden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000370",
+      "label": "Zelfstandig brongegeven selecteren en onderbouwen",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-C02"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens criterion: De leerling verricht de selectie en inhoudelijke onderbouwing zelf onder vastgelegde hulpvoorwaarden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000371",
+      "label": "Checkvraag: wie betreft een peiling?",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-T01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school vraagt 20 deelnemende leerlingen naar fietsenstalling. 9 geven aan soms geen plek voor hun fiets te vinden; 11 niet. De wijze van selectie is niet beschreven. Een leerling zegt: '45% van alle leerlingen kan geen plek voor de fiets vinden.' Wat klopt aan deze uitspraak, en wat is niet vastgesteld? De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000372",
+      "label": "Reflectievraag bij een eigen bronargument",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-T02"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Neem je eigen onderbouwing uit de taak over de stille werkruimte. Wijs aan welk gegeven je koos, waarom je dit passend vond en wat je wilt wijzigen of behouden. Gebruik het criterium, de oorspronkelijke bron en je eigen tekst. Leg eerst je afweging vast. Voer een gekozen wijziging vervolgens zelf uit, of leg uit waarom je de tekst behoudt; bewaar beide versies. Benoem bij een wijziging of de fout al door iemand anders is aangewezen. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000373",
+      "label": "Eigen onderbouwd standpunt bij een schoolmaatregel",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-T03"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school overweegt een stille werkruimte tijdens de lunch. In de eerste peiling antwoordden 18 van de 30 deelnemende leerlingen dat zij soms geen rustige plek vinden; 12 antwoordden van niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met de werkruimte. Gebruik minstens één juist geïnterpreteerd gegeven, leg het verband met je standpunt uit en benoem één beperking van de peiling. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000374",
+      "label": "Nieuwe eigen onderbouwing bij een vergelijkbare peiling",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-T04"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens task: Een fictieve school overweegt een extra spreekuur na schooltijd. Van 40 deelnemende leerlingen willen 26 soms vragen stellen na school; 14 willen dat niet. De wijze van selectie is niet vastgesteld. Neem een standpunt in over een proef met het spreekuur. Gebruik minstens één juist geïnterpreteerd gegeven, verklaar het verband en benoem één beperking. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000375",
+      "label": "Mondelinge verklaring van een bronbeperking",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-E02"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling kan in eigen woorden verklaren waarom 45% van de respondenten die soms een probleem ervaren niet gelijkstaat aan 45% van alle leerlingen met een blijvend probleem. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000376",
+      "label": "Eigen correctie van een te ruime conclusie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-E04"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling herstelt een zelf vastgestelde of aangereikte fout in de broninterpretatie. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000377",
+      "label": "Vergelijking van twee eigen bronargumenten",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-E05"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_design: De leerling kan de afgebakende argumentatieve operatie opnieuw uitvoeren in een vergelijkbare taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000378",
+      "label": "Toereikendheid van een zelfstandig argument",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-I01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Een juiste tekst met passende reden kan de afgebakende claim ondersteunen wanneer de relevante operatie aantoonbaar zelf is uitgevoerd. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000379",
+      "label": "Alternatieve verklaring voor een goed argument",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-I02"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Dezelfde tekst kan ontstaan door eigen redenering of door het overnemen van een aangeboden argument. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000380",
+      "label": "Reikwijdte van een nieuwe eigen uitvoering",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-I03"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Een geslaagde vergelijkbare nieuwe uitvoering ondersteunt hoogstens een begrensde uitspraak over deze argumentatieve operatie onder de vastgelegde voorwaarden. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000381",
+      "label": "Onzekerheid bij een te ruime bronconclusie",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-I04"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: Dit kan wijzen op verwarring over representativiteit, verlies van de tijdsnuance of beide; de precieze verklaring is niet vastgesteld. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000382",
+      "label": "Aanvullende informatie voor een uitspraak over behoud",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-I05"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens evidence_interpretation: De huidige taken bieden onvoldoende informatie over behoud over tijd. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000383",
+      "label": "Formatief instrument voor brononderbouwing",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-A01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens assessment_instrument: Een samenhangend instrument met een inhoudscheck, eigen uitvoering en gerichte vervolgkeuze voor het lokaal ontworpen doel. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
+      "review_depth": "record_definition_and_type_comparison"
+    },
+    {
+      "id": "CMP-000384",
+      "label": "Docent modelleert brononderbouwing op andere inhoud",
+      "disposition": "distinct_content",
+      "record_ids": [
+        "DID001-H01"
+      ],
+      "basis": "Enkelvoudige registratie; geen vergelijking tussen twee records binnen deze groep. Functie volgens action_allocation: De docent laat op andere gegevens zien hoe een onderbouwing wordt gemaakt; de leerling verricht selectie en redenering bij de eigen taak. De typevulling is geen bewijs van semantische uniciteit. Geen samenvoeging voorgesteld.",
       "review_depth": "record_definition_and_type_comparison"
     }
   ],

@@ -9500,6 +9500,443 @@
         "artifact_id": "ART-000617",
         "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
       }
+    },
+    {
+      "id": "CBR-000414",
+      "subject_id": "DID001-M01",
+      "predicate": "related_to",
+      "object_id": "HG-000091",
+      "rationale": "Het bronmodel werkt de brede term formatief handelen uit in vijf expliciete functies.",
+      "conditions": "Bronmodel SLO; de bredere definitie wordt niet tot dit ene model beperkt.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000415",
+      "subject_id": "DID001-P01",
+      "predicate": "related_to",
+      "object_id": "SK-000002",
+      "rationale": "De vaardigheid beschrijft de eigen ophaal- en verbindingshandeling die het didactische principe kan uitlokken.",
+      "conditions": "De opgehaalde voorkennis is relevant voor de nieuwe taak.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      }
+    },
+    {
+      "id": "CBR-000416",
+      "subject_id": "DID001-P02",
+      "predicate": "related_to",
+      "object_id": "HA-000058",
+      "rationale": "Het principe beschrijft de onderwijsinzet; de handeling beschrijft wat de leerling zelf doet.",
+      "conditions": "De antwoordbron is niet zichtbaar tijdens de eigen poging.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      }
+    },
+    {
+      "id": "CBR-000417",
+      "subject_id": "DK-000002",
+      "predicate": "implements",
+      "object_id": "DID001-P02",
+      "rationale": "Het herstelpatroon eindigt met een nieuwe eigen ophaalpoging na correctie.",
+      "conditions": "Het specifieke ontbrekende of onjuiste kenniselement is afgebakend.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000044",
+        "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+      },
+      "object_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      }
+    },
+    {
+      "id": "CBR-000418",
+      "subject_id": "DID001-P03",
+      "predicate": "related_to",
+      "object_id": "PP002-WI-T04",
+      "rationale": "Het principe plant gespreide terugkeer; de rekentaak is een apart ontwerp voor latere uitvoering met een geregistreerd interval.",
+      "conditions": "Een vertraagde oefening en een retentiemeting hebben verschillende bewijsfuncties.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000057",
+        "blob_sha": "4687f08c5057834b592a939d2a8f6a84d8023420"
+      }
+    },
+    {
+      "id": "CBR-000419",
+      "subject_id": "DID001-P05",
+      "predicate": "related_to",
+      "object_id": "HG-000030",
+      "rationale": "Het didactisch principe concretiseert de pedagogische feedbackbetekenis met doel en vervolghandeling.",
+      "conditions": "De technische feedbackbetekenis in het oudere record blijft apart.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000420",
+      "subject_id": "PP002-WI-S01",
+      "predicate": "implements",
+      "object_id": "DID001-P06",
+      "rationale": "De gerichte vraag bij referentiekeuze is een concrete vorm van begrensde hulp.",
+      "conditions": "De hint levert het antwoord op de rekentaak niet.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000057",
+        "blob_sha": "4687f08c5057834b592a939d2a8f6a84d8023420"
+      },
+      "object_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      }
+    },
+    {
+      "id": "CBR-000421",
+      "subject_id": "DK-000009",
+      "predicate": "implements",
+      "object_id": "DID001-P07",
+      "rationale": "Het herstel- en afbouwpatroon vermindert een gespecificeerd hulpdeel en vraagt een nieuwe uitvoering.",
+      "conditions": "Leg de beoogde operatie en hulpvoorwaarden vast.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000044",
+        "blob_sha": "52ec615f1a7860d2b6ddd347a9bdec853be3de30"
+      },
+      "object_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      }
+    },
+    {
+      "id": "CBR-000422",
+      "subject_id": "WF-000028",
+      "predicate": "implements",
+      "object_id": "DID001-P09",
+      "rationale": "De werkvorm concretiseert foutonderzoek, verklaring, correctie en een nieuwe poging.",
+      "conditions": "Onderscheid zelf gevonden fouten en vooraf aangewezen fouten.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000617",
+        "blob_sha": "aeecba5fe4af5c6d684f9477c190b72c6843f4ad"
+      },
+      "object_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      }
+    },
+    {
+      "id": "CBR-000423",
+      "subject_id": "DID001-S02",
+      "predicate": "related_to",
+      "object_id": "HA-000063",
+      "rationale": "Metacognitieve planning is een afgebakende toepassing van de algemene menselijke planhandeling.",
+      "conditions": "De leerling bepaalt zelf een taakgebonden aanpak en controlepunten.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      }
+    },
+    {
+      "id": "CBR-000424",
+      "subject_id": "DID001-S03",
+      "predicate": "related_to",
+      "object_id": "SK-000018",
+      "rationale": "Beide betreffen het kiezen van een passende leerstrategie; het nieuwe record scheidt keuze van latere aanpassing.",
+      "conditions": "Geen gedeelde identiteit vastgesteld; de vaardigheid behoudt haar eerdere scope.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      }
+    },
+    {
+      "id": "CBR-000425",
+      "subject_id": "DID001-S04",
+      "predicate": "related_to",
+      "object_id": "SK-000018",
+      "rationale": "Gericht aanpassen beschrijft een afzonderlijke operatie tijdens de voortgang van een taak.",
+      "conditions": "Een veranderde aanpak berust op passende informatie over de eerdere uitvoering.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000643",
+        "blob_sha": "28ac94e43b1e3ed2b1f3dbb4f26b04f0338244e1"
+      }
+    },
+    {
+      "id": "CBR-000426",
+      "subject_id": "DID001-S10",
+      "predicate": "related_to",
+      "object_id": "HA-000069",
+      "rationale": "De procesreflectie beschrijft een specifiek eigen procesmoment binnen de bredere reflectiehandeling.",
+      "conditions": "Eigen uitvoering en een afgebakende aanleiding zijn beschikbaar.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000635",
+        "blob_sha": "9c6df4e78f061f1c4e7f27f935839a6a51e7c5ea"
+      }
+    },
+    {
+      "id": "CBR-000427",
+      "subject_id": "DID001-E01",
+      "predicate": "related_to",
+      "object_id": "HG-000037",
+      "rationale": "Het bewijsontwerp operationaliseert de brede definitie voor eigen bronselectie onder bekende hulpgrenzen.",
+      "conditions": "Een ontworpen taak is nog geen waargenomen bewijs.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000428",
+      "subject_id": "DID001-E03",
+      "predicate": "related_to",
+      "object_id": "HG-000058",
+      "rationale": "Registratie van een concrete keuze en reden kan informatie leveren over de eigen uitvoering.",
+      "conditions": "Een log of versieverschil alleen bewijst de eigen beslissing niet.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000429",
+      "subject_id": "DID001-E03",
+      "predicate": "related_to",
+      "object_id": "PP002-NL-E01",
+      "rationale": "Beide ontwerpen bewaren de eigen uitvoering en een concrete controlebeslissing; de inhoudelijke doelen verschillen.",
+      "conditions": "Geen identieke taak of algemeen bewijs van schrijfvaardigheid.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000055",
+        "blob_sha": "215ad257798690b53df9038750b41d1b2fb8836d"
+      }
+    },
+    {
+      "id": "CBR-000430",
+      "subject_id": "DID001-H02",
+      "predicate": "related_to",
+      "object_id": "HG-000007",
+      "rationale": "De beoogde AI-bijdrage is een afgebakend voorbeeld van ondersteuning zonder inhoudelijke bronselectie.",
+      "conditions": "Een procedurele vraag kan zelf een deel van het doel overnemen wanneer de leerling die vraag zelf moet vormen.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000431",
+      "subject_id": "DID001-H03",
+      "predicate": "related_to",
+      "object_id": "HG-000071",
+      "rationale": "Het ontwerp maakt concreet welke beoogde handelingen een andere actor overneemt.",
+      "conditions": "Instructievoorbeeld onderscheiden van zelfstandige uitvoering.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000671",
+        "blob_sha": "03dbd0bf11f0ed6d0e27ff81000ad027a5bc54bc"
+      }
+    },
+    {
+      "id": "CBR-000432",
+      "subject_id": "DID001-E05",
+      "predicate": "contrasts_with",
+      "object_id": "PP002-WI-T04",
+      "rationale": "Vergelijkbare herhaling zonder vastgesteld interval verschilt van een expliciet uitgesteld notatiecontroleontwerp.",
+      "conditions": "Geen behoudsclaim zonder vastgelegde vertraging en passende voorwaarden.",
+      "context": "Versiegebonden vergelijking van nieuwe brongebonden didactiek en bestaande kandidaatkennis.",
+      "provenance": {
+        "origin": "derived",
+        "basis": "Auteursvergelijking van beide volledige kandidaatuitwerkingen; geen onafhankelijke beoordeling."
+      },
+      "review_status": "not_checked",
+      "production_admitted": false,
+      "subject_version": {
+        "artifact_id": "ART-000699",
+        "blob_sha": "ea8cdfe124c1f7b8146937a35d62ec5c0620cde4"
+      },
+      "object_version": {
+        "artifact_id": "ART-000057",
+        "blob_sha": "4687f08c5057834b592a939d2a8f6a84d8023420"
+      }
     }
   ]
 }

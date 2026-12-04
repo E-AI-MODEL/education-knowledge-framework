@@ -27,9 +27,9 @@
 <path d="M28 625H732" fill="none" stroke="#c4d2da" stroke-width="2" />
 <text x="28" y="666" font-size="29" fill="#152c3e" font-weight="700" text-anchor="start">Identiteiten blijven afzonderlijk</text>
 <rect x="28" y="686" width="704" height="98" rx="10" fill="#dce9f2" stroke="none"/>
-<text x="48" y="719" font-size="25" fill="#285779" font-weight="700" text-anchor="start">348 vergelijkingsgroepen</text>
+<text x="48" y="719" font-size="25" fill="#285779" font-weight="700" text-anchor="start">384 vergelijkingsgroepen</text>
 <text x="48" y="750" font-size="17" fill="#152c3e" font-weight="400" text-anchor="start">4 gedeelde curriculumidentiteiten · 6 voorstellen voor gedeelde betekenis</text>
-<text x="48" y="771" font-size="17" fill="#506677" font-weight="400" text-anchor="start">De 979 record-ID’s en hun relaties blijven behouden.</text>
+<text x="48" y="771" font-size="17" fill="#506677" font-weight="400" text-anchor="start">De 1.034 record-ID’s en hun relaties blijven behouden.</text>
 <rect x="28" y="802" width="704" height="113" rx="10" fill="#f1e7d2" stroke="none"/>
 <text x="48" y="835" font-size="24" fill="#152c3e" font-weight="700" text-anchor="start">Bronversie + selector + record-ID + relatie</text>
 <text x="48" y="865" font-size="19" fill="#152c3e" font-weight="400" text-anchor="start">De catalogus maakt vindplaatsen, versies en beoordelingen vindbaar.</text>

@@ -16,9 +16,11 @@ Het [digitale assistentonderzoek](technical-research/README.md) is een afzonderl
 
 ## Omvang en samenhang van de kennisbank
 
-![Werkelijke verdeling van de 979 kennisrecords over veertien families en een relatiematrix met alle 1.481 inhoudelijke relaties.](docs/illustraties/kennisfamilies.svg)
+![Werkelijke verdeling van de 1.034 kennisrecords over veertien families en een relatiematrix met alle 1.553 inhoudelijke relaties.](docs/illustraties/kennisfamilies.svg)
 
-De zestien gegevensbestanden bevatten samen 979 kennisrecords en 1.068 relaties. Nog eens 413 relaties verbinden kennisrecords uit verschillende bestanden. De illustratie groepeert die gegevens per kennisfamilie. De matrix telt relaties tussen families, onafhankelijk van de richting; een relatie binnen dezelfde familie kan wel tussen bestanden lopen. De afzonderlijke records, richting, reden en voorwaarden blijven in de gegevens beschikbaar.
+De zeventien gegevensbestanden bevatten samen 1.034 kennisrecords en 1.121 relaties. Nog eens 432 relaties verbinden kennisrecords uit verschillende bestanden. De illustratie groepeert die gegevens per kennisfamilie. De matrix telt relaties tussen families, onafhankelijk van de richting; een relatie binnen dezelfde familie kan wel tussen bestanden lopen. De afzonderlijke records, richting, reden en voorwaarden blijven in de gegevens beschikbaar.
+
+De eerste doelgerichte uitbreiding na verwerking van het historische archief voegt 55 kennisrecords toe in 51 voorheen ongevulde recordtypen. De 53 interne en 19 intercollectierelaties zijn afzonderlijk geregistreerd. De kennisbank bevat nu kandidaatuitwerkingen in 152 van de 337 recordtypen. Dit is een telling van vertegenwoordigde typen, geen bewijs van volledige inhoud per type. [Nieuwe collectie didactiek, zelfregulatie en bewijs](knowledge/candidates/didactic-evidence-001/README.md).
 
 De aantallen laten ook zien waar de kennisbank nog beperkt gevuld is. Dit is geen volledige landelijke dekking en geen telling van goedgekeurde onderwijsinhoud.
 
