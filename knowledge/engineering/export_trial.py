@@ -8,6 +8,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
+FRENCH_CASE = "knowledge/candidates/french-havo2-trial/case.json"
 
 
 def read(path):
@@ -74,6 +75,20 @@ def load_package(root):
         endpoints = {rel["subject_id"], rel["object_id"]}
         if not endpoints <= records:
             raise ValueError(f"Relatie verwijst naar onbekend kennisrecord: {rel['id']}")
+    case = root / FRENCH_CASE
+    if str(case.relative_to(root)) in {a["publication_path"] for a in artifacts.values()}:
+        # Application card is separate from knowledge records; the same index verifies its identity.
+        entry = next(a for a in artifacts.values() if a["publication_path"] == FRENCH_CASE)
+        raw = case.read_bytes()
+        digest = hashlib.sha1(f"blob {len(raw)}\0".encode() + raw, usedforsecurity=False).hexdigest()
+        if digest != entry["publication_blob_sha"]:
+            raise ValueError(f"Proefkaart wijkt af van register: {FRENCH_CASE}")
+        data = json.loads(raw)
+        if data["schema"] != "ekf-phase-trial/1" or not all(
+            set(phase["knowledge_refs"]) <= records for phase in data["phases"]
+        ):
+            raise ValueError("Ongeldige proefkaart of kennisverwijzing")
+        result["trial_cases"] = [{"repository_path": FRENCH_CASE, "data": data}]
     refs = {s for entries in groups.values() for x in entries for s in x.get("source_ids", [])}
     result["sources"] = [sources[s] for s in sorted(refs)]
     manifest = {

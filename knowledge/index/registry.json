@@ -8555,8 +8555,8 @@
       "id": "ART-000703",
       "origin": "publication_native",
       "publication_path": "docs/INTEGRATION-TRIAL.md",
-      "publication_blob_sha": "d9bf0014708bc8cc81e4afbdf471b629775b51b3",
-      "availability": "local_exact",
+      "publication_blob_sha": "65674c57a61e6711329dc7d2cddd7313a9afd8a1",
+      "availability": "local_revised",
       "provenance": {
         "path": "docs/INTEGRATION-TRIAL.md",
         "blob_sha": "d9bf0014708bc8cc81e4afbdf471b629775b51b3",
@@ -8567,8 +8567,8 @@
       "id": "ART-000704",
       "origin": "publication_native",
       "publication_path": "knowledge/engineering/export_trial.py",
-      "publication_blob_sha": "788749cd4b87f11af739a0dcda725a189c47a896",
-      "availability": "local_exact",
+      "publication_blob_sha": "0d87fc3aef5eba50a08ab60d0a7c72b8fb7762de",
+      "availability": "local_revised",
       "provenance": {
         "path": "knowledge/engineering/export_trial.py",
         "blob_sha": "788749cd4b87f11af739a0dcda725a189c47a896",
@@ -8585,6 +8585,54 @@
         "path": "knowledge/engineering/validation/test_trial_export.py",
         "blob_sha": "99da5a3bc7fa4b9cd1815f3234ea702438d37ee6",
         "byte_size": 1638
+      }
+    },
+    {
+      "id": "ART-000720",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/french-havo2-trial/case.json",
+      "publication_blob_sha": "a47c2399cac1388b14d2dbaf2158eb7e652859d7",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/french-havo2-trial/case.json",
+        "blob_sha": "a47c2399cac1388b14d2dbaf2158eb7e652859d7",
+        "byte_size": 8376
+      }
+    },
+    {
+      "id": "ART-000721",
+      "origin": "publication_native",
+      "publication_path": "knowledge/candidates/french-havo2-trial/README.md",
+      "publication_blob_sha": "838a79285b72b8d185525a1ea8aa8e474661e2ba",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/candidates/french-havo2-trial/README.md",
+        "blob_sha": "838a79285b72b8d185525a1ea8aa8e474661e2ba",
+        "byte_size": 1278
+      }
+    },
+    {
+      "id": "ART-000722",
+      "origin": "publication_native",
+      "publication_path": "knowledge/engineering/validation/test_french_trial_card.py",
+      "publication_blob_sha": "1b096527776b7c70635988feaf040b52c82a1291",
+      "availability": "local_exact",
+      "provenance": {
+        "path": "knowledge/engineering/validation/test_french_trial_card.py",
+        "blob_sha": "1b096527776b7c70635988feaf040b52c82a1291",
+        "byte_size": 2009
+      }
+    },
+    {
+      "id": "ART-000723",
+      "origin": "publication_native",
+      "publication_path": "docs/illustraties/frans-futur-proche.svg",
+      "availability": "local_exact",
+      "publication_blob_sha": "6d7df1560e03086e3bfe6a2bd1b8ffd0d6b3ee3d",
+      "provenance": {
+        "path": "docs/illustraties/frans-futur-proche.svg",
+        "blob_sha": "6d7df1560e03086e3bfe6a2bd1b8ffd0d6b3ee3d",
+        "byte_size": 3062
       }
     }
   ],
