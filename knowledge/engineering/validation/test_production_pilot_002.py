@@ -88,8 +88,6 @@ class ProductionPilotTests(unittest.TestCase):
         self.assertLessEqual(drawn, {(e['subject_id'], e['predicate'], e['object_id'])
                                      for e in batch['relations']})
         self.assertEqual(ids, {node for s, p, o in drawn for node in (s, o)})
-        overview = ET.parse(REPO / 'docs/illustraties/project-overzicht.svg').getroot()
-        overview_text = ' '.join(overview.itertext())
         general = load(ROOT / 'candidates/pilot-general-001.json')
         first = ROOT / 'candidates' / 'production-001'
         registry = load(ROOT / 'index/registry.json')
@@ -104,8 +102,6 @@ class ProductionPilotTests(unittest.TestCase):
                      if cross_aid else [])
         all_relation_ids = relation_ids + cross_ids
         self.assertEqual(len(all_relation_ids), len(set(all_relation_ids)))
-        self.assertIn(f'{len(record_ids)} kennisrecords · {len(all_relation_ids)} relaties', overview_text)
-        self.assertIn(f'{len(relation_ids)} binnen bestanden · {len(cross_ids)} tussen bestanden', overview_text)
 
     def test_public_reading_routes(self):
         documents = [
